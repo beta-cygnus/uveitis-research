@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · A missing reference can overturn the three-visit test
+
+The [fixed-baseline analysis](validation/next/calibration/Linked.md) tested 5,376 recording scenarios against the Shayan chart. At a hypothetical 20 µV shared offset limit and 300 µV scaling contribution, Reg-2.3 fits at each date separately but fails across the same ten eyes under the positive a-magnitude convention. [One changed eye or reference](validation/next/calibration/Loss.md) or a small extra allowance can remove that conflict. [Eleven paired minipig right eyes](validation/next/calibration/observed/README.md) provide a separate check of the recording model outside uveitis. The [task list](TASKS.md) marks six of nine follow-up tasks complete. All three biological evidence requirements remain open.
+
 ## 28 December 2026 · Verified downloads and a further Shayan question
 
 All eight assets in the [archive release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) were retrieved anonymously and matched. The [download receipt](validation/next/Verification.md) covers all 861 tracked source files, the review kit and the replay from both ZIPs.

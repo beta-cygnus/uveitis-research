@@ -1,6 +1,6 @@
 # Bristol · How much could recording changes explain?
 
-**2026-12-28 21:37 UTC** · 1 of 9 complete · 4 active · 4 planned. The archived 20 tasks are complete. Three external validation questions remain open.
+**2026-12-28 21:49 UTC** · 6 of 9 complete · 2 active · 1 planned. The archived 20 tasks are complete. Three external validation questions remain open.
 
 [Current analysis](validation/next/calibration/PLAN.md) · [Complete task table](tasks.csv) · [Archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) · [Data requirements](validation/PLAN.md)
 
@@ -9,21 +9,21 @@ flowchart LR
     N14["N14 · Verified archive kit"]:::done
     K01["K01 · Define recording model"]:::done
     N14 --> K01
-    K02["K02 · Bound single-visit offsets"]:::active
+    K02["K02 · Bound single-visit offsets"]:::done
     K01 --> K02
-    K03["K03 · Test joint assignments"]:::active
+    K03["K03 · Test joint assignments"]:::done
     K01 --> K03
-    K04["K04 · Use verified paired traces"]:::active
+    K04["K04 · Use verified paired traces"]:::done
     K01 --> K04
-    K05["K05 · Check explicit fits"]:::active
+    K05["K05 · Check explicit fits"]:::done
     K01 --> K05
-    K06["K06 · Test longitudinal conflict"]:::planned
+    K06["K06 · Test longitudinal conflict"]:::done
     K02 --> K06
     K03 --> K06
     K05 --> K06
-    K08["K08 · Verify the expanded graph"]:::planned
+    K08["K08 · Verify the expanded graph"]:::active
     K03 --> K08
-    K07["K07 · Reassess practical value"]:::planned
+    K07["K07 · Reassess practical value"]:::active
     K04 --> K07
     K06 --> K07
     K09["K09 · Check the published work"]:::planned
@@ -37,13 +37,13 @@ flowchart LR
 | Task | Status | Evidence | Prerequisites |
 |---|---|---|---|
 | K01 | done | **[Define recording model](validation/next/calibration/PLAN.md)** · Specify the bounds and the eye-level assumptions. | N14 |
-| K02 | active | **Bound single-visit offsets** · Check the minimum reference movement with unrestricted gain. | K01 |
-| K03 | active | **Test joint assignments** · Vary finite bounds and keep each eye’s starting ratio fixed. | K01 |
-| K04 | active | **Use verified paired traces** · Test a common scale on the eleven measured right-eye pairs. | K01 |
-| K05 | active | **Check explicit fits** · Independently verify parameters, positive amplitudes and marker use. | K01 |
-| K06 | planned | **Test longitudinal conflict** · Exhibit a contradiction or a verified compatible assignment. | K02 K03 K05 |
-| K08 | planned | **Verify the expanded graph** · Check dependencies and the extra degree of parallelism. | K03 |
-| K07 | planned | **Reassess practical value** · Say what the laboratory could rule out and what remains unknown. | K04 K06 |
+| K02 | done | **[Bound single-visit offsets](validation/next/calibration/Offset.md)** · Check the minimum reference movement with unrestricted gain. | K01 |
+| K03 | done | **[Test joint assignments](validation/next/calibration/solve.py)** · Vary finite bounds and keep each eye’s starting ratio fixed. | K01 |
+| K04 | done | **[Use verified paired traces](validation/next/calibration/observed/README.md)** · Test a common scale on the eleven measured right-eye pairs. | K01 |
+| K05 | done | **[Check explicit fits](validation/next/calibration/verify.py)** · Independently verify parameters, positive amplitudes and marker use. | K01 |
+| K06 | done | **[Test longitudinal conflict](validation/next/calibration/Linked.md)** · Exhibit a contradiction or a verified compatible assignment. | K02 K03 K05 |
+| K08 | active | **Verify the expanded graph** · Check dependencies and the extra degree of parallelism. | K03 |
+| K07 | active | **Reassess practical value** · Say what the laboratory could rule out and what remains unknown. | K04 K06 |
 | K09 | planned | **Check the published work** · Reproduce the new calculations and public release receipts. | K07 K08 |
 
 Four parts can start together after K01. K06 requires the bound, search and independent verifier. The chain K01 → K03 → K06 → K07 → K09 takes five equal stages. A four-worker schedule attains five. This is a model of dependencies. The [measured worker speedups](validation/next/parallel/README.md) apply to the software.
