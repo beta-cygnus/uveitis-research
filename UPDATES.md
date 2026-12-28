@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Test one light shift against two waves and check dates in an independent primate series
+
+In [the Harvard study’s published figure](validation/leads/harvard/README.md), one common horizontal shift fails at the nominal amplitude means. With individual shifts, [four constructive examples](validation/leads/harvard/Heterogeneity.md) preserve both waves’ means and SDs for their respective chart readings. Assuming eight complete units, no vertical change and zero amplitude error, at least three of eight need less than a tenth of the original effective input at the nominal readings. Permitting one-pixel variations already lowers that minimum to two. The shifts are hypothetical. The [registered files](ledger/Harvard.md) still lack verified headers.
+
+[Schalken’s printed tables](validation/leads/primate/README.md) link both eyes of one animal to repeated vitreous grades and terminal central retinal findings. Depending on the earlier date, zero or two eyes show a clinical decline. No earlier injury grade was available. The [task graph](TASKS.md) now includes four follow-up checks. Across 18 batches in the [prespecified timing test](validation/profiles/parallel/README.md), four workers saved 81 ms against a serial median of 440 ms. Two workers took longer than one and the Amdahl forecast missed by 45.3%. The calculation remains inexpensive locally.
+
 ## 28 December 2026 · Check the response model in a second language and fix the timing test
 
 The [offline calculation](validation/profiles/profiles.js) reproduced 960 control comparisons and 15 additional examples against Python and rejected 84 invalid inputs in [both JavaScript entry points](validation/profiles/parity.cjs). Decisions use integer arithmetic before rounding for display. [A separate shape check](validation/profiles/Slope.md) shows how the number of compatible rabbit profiles changes when light input can vary by at most 10%. Allowing steeper curves changes the answer. Neither slope nor light change was measured.

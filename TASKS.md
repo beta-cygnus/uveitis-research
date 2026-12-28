@@ -1,8 +1,8 @@
 # Bristol · External validation and simulations
 
-**2026-12-28 09:10 UTC** · 7 of 12 complete · 3 active · 2 planned · three external questions open.
+**2026-12-28 09:39 UTC** · 11 of 16 complete · 4 active · 1 planned · three external questions open.
 
-The [analysis plan](validation/leads/PLAN.md) distinguishes original same-eye evidence from control datasets and simulations. The [register](tasks.csv) includes earlier work. The 65-task diagram below covers a completed phase.
+Four follow-up tasks (L13–L16) test heterogeneous input, dates and retinal regions, computation time and archive linkage. The [analysis plan](validation/leads/PLAN.md) distinguishes original same-eye evidence from control datasets and simulations. The [register](tasks.csv) includes earlier work. The 65-task diagram below covers a completed phase.
 
 ```mermaid
 flowchart LR
@@ -15,7 +15,7 @@ flowchart LR
     Z8 --> L03
     L04["L04 · Crabtree"]:::done
     Z8 --> L04
-    L05["L05 · Harvard"]:::active
+    L05["L05 · Harvard"]:::done
     Z8 --> L05
     L06["L06 · Response model"]:::done
     L01 --> L06
@@ -27,17 +27,29 @@ flowchart LR
     L06 --> L09
     L10["L10 · Check calculations independently"]:::done
     L06 --> L10
-    L11["L11 · Reconcile validation gaps"]:::planned
+    L13["L13 · Check heterogeneous responses"]:::done
+    L06 --> L13
+    L14["L14 · Check an independent primate series"]:::done
+    Z8 --> L14
+    L15["L15 · Time the profile workload"]:::done
+    L10 --> L15
+    L16["L16 · Link existing records locally"]:::active
+    L06 --> L16
+    L11["L11 · Reconcile validation gaps"]:::active
     L02 --> L11
     L03 --> L11
     L04 --> L11
     L05 --> L11
+    L13 --> L11
+    L14 --> L11
     L12["L12 · Verify and publish"]:::planned
     L07 --> L12
     L08 --> L12
     L09 --> L12
     L10 --> L12
     L11 --> L12
+    L15 --> L12
+    L16 --> L12
     classDef done fill:#e3f4ef,color:#0c5049,stroke:#8fc7bb
     classDef active fill:#e4f0ff,color:#12559e,stroke:#90b8e4
     classDef planned fill:#ffffff,color:#415a6d,stroke:#bdcfdc
@@ -49,16 +61,20 @@ flowchart LR
 | L02 | done | **[Shayan](validation/leads/shayan/README.md)** · Check eye correspondence, repeat visits, chart uncertainty and any accessible source table. | Z8 | Animal |
 | L03 | done | **[Zhang](validation/leads/zhang/README.md)** · Resolve what can be verified across publications, repositories and related cohorts. | Z8 | Evidence |
 | L04 | done | **[Crabtree](validation/leads/crab/README.md)** · Check analysis side, accessible files and reader requirements. | Z8 | Rodent |
-| L05 | active | **Harvard** · Compare metadata with published figures. Preserve uncertain dates and units. | Z8 | Lead |
+| L05 | done | **[Harvard](validation/leads/harvard/README.md)** · Compare metadata with published figures. Preserve uncertain dates and units. | Z8 | Lead |
 | L06 | done | **[Response model](validation/profiles/Method.md)** · Distinguish effective light from vertical response on an ordered curve with bounded error. | L01 | Lead |
 | L07 | done | **[Test held-out peaks](validation/profiles/Control.md)** · Predict the middle strength and test linkage and measurement assumptions. | L06 | Lead |
 | L08 | active | **Simulate joint observations** · Test clearing, shared reader error and technical exclusions with known truth. | L06 | Lead |
-| L09 | active | **Review tool** · Offer an offline example and local sensitivity check with explicit stop conditions. | L06 | Lead |
+| L09 | active | **Review tool** · Offer an offline example and local sensitivity check with explicit stop conditions. | L06 | Lead + audit |
 | L10 | done | **[Check calculations independently](validation/profiles/Checks.md)** · Compare with an independent solution and check edge cases and examples. | L06 | Rodent |
-| L11 | planned | **Reconcile validation gaps** · Assess source overlap, separate direct from partial evidence and rank the next existing record. | L02 L03 L04 L05 | Evidence |
-| L12 | planned | **Verify and publish** · Reproduce from a public copy and publish a concise Bristol handoff and research summary. | L07 L08 L09 L10 L11 | Lead |
+| L13 | done | **[Check heterogeneous responses](validation/leads/harvard/Heterogeneity.md)** · Prove which combinations of input changes can reproduce the published means and SDs. | L06 | Rodent |
+| L14 | done | **[Check an independent primate series](validation/leads/primate/README.md)** · Verify printed eye labels and examine sensitivity to date and retinal region. | Z8 | Animal |
+| L15 | done | **[Time the profile workload](validation/profiles/parallel/README.md)** · Compare one, two and four workers with the prespecified Amdahl prediction. | L10 | Audit |
+| L16 | active | **Link existing records locally** · Test recording keys and coverage in a local batch using fictional records. | L06 | Audit |
+| L11 | active | **Reconcile validation gaps** · Assess source overlap, separate direct from partial evidence and rank the next existing record. | L02 L03 L04 L05 L13 L14 | Evidence + lead |
+| L12 | planned | **Verify and publish** · Reproduce from a public copy and publish a concise Bristol handoff and research summary. | L07 L08 L09 L10 L11 L15 L16 | Lead |
 
-[Source assessment](validation/Evidence.md) · [Updates](UPDATES.md) · [Independent questions](parallel/Readiness.md)
+[Source assessment](validation/Evidence.md) · [Updates](UPDATES.md) · [Independent questions](parallel/Readiness.md) · [New Amdahl test](validation/profiles/parallel/README.md)
 
 ## Prior release · 65 tasks
 
