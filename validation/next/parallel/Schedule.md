@@ -12,6 +12,8 @@
 | 6 | 7 | 2.86× | 20/42 |
 | 7 | 6 | 3.33× | 20/42 |
 
+The final dependency check adds the three inputs to N08 from N07, N16 and N17 and the solver input to N13 from N18. They are reused in the linkage and timing tests. The [diagram](../../../SameEye.svg) marks these four edges with dashes. All 33 internal edges and the incoming W7 edge are checked. The minimum stage counts are unchanged.
+
 ## Why these are minima
 
 Take any set of tasks that each require at least `a` earlier stages and `b` later stages. If the set contains `n` tasks, a schedule on `p` workers must last at least `a + ceil(n/p) + b` stages. Longest prerequisite and successor chains give those limits for each task.

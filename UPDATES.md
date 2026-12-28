@@ -2,6 +2,14 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Three assumptions that change the answer
+
+The [Shayan reference check](validation/next/selection/reference/README.md) preserves every plotted change in two hypothetical constructions. A 3/6 count of in-band records down from their own baseline at two visits becomes 0/6 under a different reference. This is a sensitivity check, with no evidence the authors used that alternative.
+
+In the [Bristol archive](validation/next/planes/README.md), four of ten central increases surviving removal of any matched plane ran opposite to the sum across 18 other sampled positions. In [minipig ERGs](validation/next/pig/session/README.md), nine of eleven eye profiles fit individually but at most six fit a gain shared within each date pair at 10% tolerance and a log-slope limit of one. Calendar dates are a proxy. Both checks limit inference from incomplete records.
+
+The [graph](SameEye.svg) now includes four additional dependencies for the linked data and benchmark. The [verified seven-stage optimum](validation/next/parallel/Schedule.md) is unchanged.
+
 ## 28 December 2026 · What keeping the eye key changes
 
 The [current graph](SameEye.svg) has 17 of 20 tasks complete. [Four workers](validation/next/parallel/README.md) reached 3.11× with reuse and 1.49× with startup, against 3.79× ideal across the same 660 numerical settings. The [schedule proof](validation/next/parallel/Schedule.md) separately gives seven equal stages.

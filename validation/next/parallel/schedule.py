@@ -45,7 +45,7 @@ def graph(root):
             artifact = (root/row['artifact']).resolve()
             check(artifact.is_relative_to(root) and artifact.is_file(), k+' evidence path')
         deps[k] = set(links)-{'W7'}
-    check(sum(map(len, deps.values())) == 29, 'internal edges')
+    check(sum(map(len, deps.values())) == 33, 'internal edges')
     return record, deps
 
 
@@ -153,7 +153,7 @@ def main():
         estimate = TARGET[0]*(f+(1-f)/p)
         print(f'Abstract Amdahl fraction {f}, workers {p}, predicted stages {estimate}, '
               f'relative error {abs(estimate-TARGET[p-1])/TARGET[p-1]}')
-    print('PASS 20 equal-duration tasks, 29 internal arrows, W7 complete, three gates open')
+    print('PASS 20 equal-duration tasks, 33 internal arrows, W7 complete, three gates open')
 
 
 if __name__ == '__main__':

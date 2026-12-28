@@ -1,0 +1,7 @@
+# Calendar-pair stress test
+
+Post hoc, 28 December 2026. After inspecting the [continuous model](../smooth/README.md), we grouped the 11 retained right-eye DA profiles by their two printed report dates and saw preliminary gain conflicts. The primary check below uses the printed amplitudes at a ±10% error allowance and log-slope limit 1, with each eye's own response curves and input shift. Test whether a single positive gain ratio works for every animal in each date pair. No treatment comparison, assumed linkage across eyes or presumed shared instrument session.
+
+Retain the order and slope constraints on dark steps 3–6. Compare against the earlier individual-feasibility results at all five slope limits and four allowances. Keep conflicts from pooling individually feasible fits separate from cases already disqualified in a single eye. Count how many eye pairs can fit one gain in each date block. Do not treat repeated settings as new samples.
+
+The following additional checks precede their calculation. Repeat the primary analysis using the [first displayed vertex](../reference/README.md) as a geometric sensitivity and test whether the common-gain conflicts persist. Assess how close the two illustrative counterexamples are to losing their contradictions by increasing the relative allowance at slope 1 in one-percentage-point increments from 10 to 20%. The calendar grouping remains a hypothetical restriction.

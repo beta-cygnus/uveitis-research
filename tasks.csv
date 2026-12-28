@@ -134,18 +134,18 @@ N04,Evidence,Resolve Zhang overlap,Check the journal and SPIE records for cohort
 N05,Lead,Find independent eyes,Search for actual repeat records and report what the best ones identify.,N01,done,2026-12-28 21:03:43,validation/next/Search.md
 N06,Lead,Test thickness selection,Bound persistent b-wave losses in eyes near baseline thickness.,N01,done,2026-12-28 20:37:02,validation/next/selection/README.md
 N07,Evidence,Read rat repeats,"Check source, wave conventions, repeat intervals and absolute readings in Tang.",N01,done,2026-12-28 20:29:26,validation/next/tang/README.md
-N08,Lead,Hide and restore keys,Measure the consequences of removing labels from real same-eye data.,N05,done,2026-12-28 21:03:43,validation/next/linkage/README.md
-N09,Audit,Challenge thickness bounds,Independently challenge the limits and check one missing link.,N06,done,2026-12-28 20:37:02,validation/next/selection/check.py
-N10,Lead,Perturb paired responses,Compare new and pre-existing flags across imposed decreases and reading errors.,N07,done,2026-12-28 20:37:02,validation/next/repeat/README.md
 N15,Measurement,Match terminal tissue,Identify which terminal observations can legitimately be associated with repeated ERGs.,N01,done,2026-12-28 20:37:02,validation/next/pig/Source.md
 N16,Lead,Link recorded eyes,"Verify side, time, units and stimulus labels in the minipig report archive.",N01,done,2026-12-28 20:37:02,validation/next/pig/extract.py
 N17,Audit,Check trace markers,Compare tabulated values with visible marker timing and polarity.,N01,done,2026-12-28 20:37:26,validation/next/pig/audit/README.md
+N08,Lead,Hide and restore keys,Measure the consequences of removing labels from real same-eye data.,N05 N07 N16 N17,done,2026-12-28 21:03:43,validation/next/linkage/README.md
+N09,Audit,Challenge thickness bounds,Independently challenge the limits and check one missing link.,N06,done,2026-12-28 20:37:02,validation/next/selection/check.py
+N10,Lead,Perturb paired responses,Compare new and pre-existing flags across imposed decreases and reading errors.,N07,done,2026-12-28 20:37:02,validation/next/repeat/README.md
 N18,Lead,Test changes in light,Challenge a shift and scale explanation against real repeated six-step responses.,N15 N16 N17,done,2026-12-28 20:49:21,validation/next/pig/README.md
 N19,Evidence,Trace four right eyes,"Verify the same-eye EAU table, masked assessments and ambiguities in the paper.",N01,done,2026-12-28 20:49:21,validation/next/eyes/README.md
 N20,Lead,Bound changes in detection,Calculate the visibility or field change needed to explain two recorded rises.,N19,done,2026-12-28 20:49:21,validation/next/eyes/Detection.md
 N11,Audit,Cross-check simulations,"Independently verify arithmetic and source interpretations, including failures.",N08 N09 N10 N18 N20,active,2026-12-28 21:03:43,validation/next/Checks.md
 N12,Review,Reassess impact,State separately what an archive review can test and which questions remain open.,N02 N03 N04 N11,planned,2026-12-28 20:20:57,validation/next/README.md
-N13,Performance,Verify parallel speed,Check the schedule and Amdahl prediction against measured numerical work.,N10,done,2026-12-28 21:03:43,validation/next/parallel/README.md
+N13,Performance,Verify parallel speed,Check the schedule and Amdahl prediction against measured numerical work.,N10 N18,done,2026-12-28 21:03:43,validation/next/parallel/README.md
 N14,Release,Publish verified kit,"Replay clean published code, verify the deliverables and publish the handoff.",N12 N13,planned,2026-12-28 20:20:57,validation/next/Verification.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md

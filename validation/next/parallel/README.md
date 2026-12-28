@@ -1,6 +1,6 @@
 # What four workers actually saved
 
-**Four workers completed the 660-case check in 366 ms with a fresh pool and 182 ms with a reused pool.** The median speedups were **1.49×** and **3.11×**, respectively. The ideal prediction was 3.79×. Four workers were fastest among the tested configurations. A single local pass is already under one second. Reuse a pool for repeated sweeps, and leave isolated checks simple if saving about 0.18 seconds is immaterial. This workload gives no reason to rent cloud capacity.
+**Four workers completed the 660-case check in 366 ms with a fresh pool and 182 ms with a reused pool.** The ratios of median times were **1.49×** and **3.11×**, respectively. The ideal prediction was 3.79×. Four workers were fastest among the tested configurations. A single local pass is already under one second. Reuse a pool for repeated sweeps, and leave isolated checks simple if saving about 0.18 seconds is immaterial. This workload gives no reason to rent cloud capacity.
 
 [Timing plan](PLAN.md) · [Frozen predictions](prediction.json) · [Elapsed times](runs.csv) · [20-task schedule proof](Schedule.md) · [Current graph](../../../TASKS.md)
 
@@ -15,7 +15,7 @@
 
 Five serial calibrations put a median fraction s = 0.01821765 of elapsed time in preparation, assembly, validation and digest calculation. The remaining 55 computations, one per animal and slope, could run concurrently. If their cost divides evenly and the overhead is zero, the time ratio on p workers is s + (1−s)/p. Its reciprocal is the speedup. Substituting p = 4 gives 3.7927. We wrote those predictions **before** running any worker comparison.
 
-The four-worker fresh pass saved 178.70 ms at the median. With reuse, the comparison saved 383.21 ms. Across four paired rounds, four-worker speeds ranged from 1.43–1.57× fresh and 2.77–3.20× reused. Rounds rotate worker order within each condition. They cannot fully control background load or order effects across conditions. Communication, child process startup, uneven costs and contention are absent from the ideal equation. These results measure elapsed software time on this Windows system running Python 3.12.14, with no hardware generalization. They are not a measured speedup of literature review.
+The four-worker fresh pass saved 178.70 ms at the median. With reuse, the comparison saved 383.20 ms. Across four paired rounds, four-worker speeds ranged from 1.43–1.57× fresh and 2.77–3.20× reused. Rounds rotate worker order within each condition. They cannot fully control background load or order effects across conditions. Communication, child process startup, uneven costs and contention are absent from the ideal equation. These results measure elapsed software time on this Windows system running Python 3.12.14, with no hardware generalization. They are not a measured speedup of literature review.
 
 ## Two different limits
 

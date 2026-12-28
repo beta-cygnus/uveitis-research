@@ -2,7 +2,7 @@
 
 **Retain the strength series, the trace reference and the same eye.** In three of eleven right eyes with resolvable marker directions on dark steps 3–6, the b-wave fell at least 20% from step 4 to the stronger step 5 in the very same later session. The three reductions were about 21%, 22% and 23%. More effective light cannot automatically be treated as an increase in this endpoint over every measured range.
 
-[Study and source checks](Source.md) · [Report geometry](audit/README.md) · [Analysis plan](PLAN.md) · [Input substitution](Starts.md) · [Model proof](Proof.md) · [Reference sensitivity](reference/README.md) · [Continuous shift limits](smooth/README.md)
+[Study and source checks](Source.md) · [Report geometry](audit/README.md) · [Analysis plan](PLAN.md) · [Input substitution](Starts.md) · [Model proof](Proof.md) · [Reference sensitivity](reference/README.md) · [Continuous shift limits](smooth/README.md) · [Shared gain by date](session/README.md)
 
 ## What happened in the same eye?
 

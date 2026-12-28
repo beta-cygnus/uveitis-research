@@ -31,7 +31,7 @@ def graph():
             return median(int(r['total_ns']) for r in runs if r['mode']==mode
                           and int(r['workers'])==p)
         return time(1)/time(4)
-    assert len(links)==30 and len({r['exact_sha256'] for r in runs})==1
+    assert len(links)==34 and len({r['exact_sha256'] for r in runs})==1
     latest = max(tasks[k]['last_status_recorded_utc'] for k in keys)[:16]
     ink, sub, muted = '#122f45','#375767','#53727e'
     colors = {'done':('#e1f3ed','#0a6153','#acd8c8','DONE'),
@@ -53,7 +53,7 @@ def graph():
     rect(0,0,1600,150,ink)
     text(42,39,'BRISTOL   /   PRECLINICAL UVEITIS     •     INDEPENDENT PROJECT',17,600,'#93dfce')
     text(42,85,'Which eyes can we follow across visits?',40,650,'#ffffff')
-    text(43,122,'Arrows show prerequisites. Shared lines carry several arrows. The prior mouse study is marked W7.',19,400,'#d1e3ea')
+    text(43,122,'Arrows show prerequisites. Dashed routes mark reused data and code. W7 is the prior mouse study.',19,400,'#d1e3ea')
     text(1554,45,latest+' UTC',18,500,'#d1e3ea','end')
     text(1554,86,f'{done["done"]} / 20 complete',32,650,'#ffffff','end')
     text(1554,121,f'{done["active"]} active    ·    {done["planned"]} planned    ·    3 external questions open',18,500,'#d1e3ea','end')
@@ -72,10 +72,19 @@ def graph():
              12:'Reassess impact',13:'Verify speedup',14:'Publish kit',15:'Check tissue links',
              16:'Match minipig eyes',17:'Audit trace markers',18:'Model changes in light',
              19:'Trace four EAU eyes',20:'Test detection changes'}
-    for a,b in links:
+    extra = {('N07','N08'),('N16','N08'),('N17','N08'),('N18','N13')}
+    assert extra <= set(links)
+    for a,b in sorted(links, key=lambda l:l in extra):
         x,y,w = pos[a]
         u,v,_ = pos[b]
-        if a=='W7':
+        style = 'stroke="#6c8a99"'
+        if (a,b) in extra:
+            style = 'stroke="#7650a5" stroke-dasharray="5 3"'
+            if b=='N08':
+                d=f'M{x+w} {y-17} H532 V{v+17} H{u-3}'
+            else:
+                d=f'M{x+w} {y+17} H846 V{v-17} H{u-3}'
+        elif a=='W7':
             d=f'M{x+w//2} {y+32} V{v-35}'
         else:
             if a=='N01': fork=246
@@ -86,7 +95,7 @@ def graph():
             else: fork=(x+w+u)//2
             assert x+w<fork<u
             d=f'M{x+w} {y} H{fork} V{v} H{u-3}'
-        doc.append(f'<g data-from="{a}" data-to="{b}"><title>{a} → {b}</title><path d="{d}" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>')
+        doc.append(f'<g data-from="{a}" data-to="{b}"><title>{a} → {b}</title><path d="{d}" fill="none" {style} stroke-width="2.2" marker-end="url(#arrow)"/></g>')
     for k,(x,y,w) in pos.items():
         state = tasks[k]['status']
         fill,tone,bd,tag = colors[state]
@@ -122,4 +131,4 @@ if __name__=='__main__':
     if p.parse_args().write:
         FILE.write_text(graph(),encoding='utf8',newline='\n')
     assert FILE.read_text(encoding='utf8')==graph()
-    print('PASS diagram, 20 current tasks, 30 arrows including W7, 3 separate evidence questions')
+    print('PASS diagram, 20 current tasks, 34 arrows including W7, 3 separate evidence questions')

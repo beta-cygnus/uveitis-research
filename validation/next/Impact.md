@@ -2,6 +2,8 @@
 
 **Decision.** If a summary relies on a representative OCT line, can an apparent disappearance of vitreous infiltrate be reported across the available views? A second archived orientation could change the wording or identify eyes for review. This is a proposed retrospective comparison. We do not know which files are retained or whether the team already performs this check.
 
+The [Bristol volume comparison](planes/README.md) gives a reason to check. In one eye, three central counts rose together while the sum at 18 other positions fell. These are optical features without verified cell identity. That different day pair and scan geometry cannot tell us how many day-21 findings this pilot would add.
+
 ## Where this fits
 
 [Bristol’s inflammatory eye disease group](https://www.bristol.ac.uk/clinical-sciences/research/ophthalmology/research/inflammatory-disease/) studies inflammation and tissue damage. [Dave Copland](https://www.bristol.ac.uk/people/person/Dave-Copland-40a9c8c5-5a37-4728-be6c-3efd3bbdc595/) lists fundus imaging and OCT. [Lindsay Nicholson](https://www.bristol.ac.uk/people/person/Lindsay-Nicholson-1b81aee5-6258-4249-812d-48abaa5e4690/) has collaborated on [automated particle detection](https://doi.org/10.1364/BOE.489271). [Bradley et al.](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2021.630022/full) already distinguish structural damage, discuss signal loss and recommend comparable regions. The added result would be the number of **eye-level interpretations changed** by retaining the second view.

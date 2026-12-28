@@ -7,7 +7,7 @@
 <rect x="0" y="0" width="1600" height="150" rx="0" fill="#122f45" stroke="none"/>
 <text x="42" y="39" font-size="17" font-weight="600" fill="#93dfce" text-anchor="start">BRISTOL   /   PRECLINICAL UVEITIS     •     INDEPENDENT PROJECT</text>
 <text x="42" y="85" font-size="40" font-weight="650" fill="#ffffff" text-anchor="start">Which eyes can we follow across visits?</text>
-<text x="43" y="122" font-size="19" font-weight="400" fill="#d1e3ea" text-anchor="start">Arrows show prerequisites. Shared lines carry several arrows. The prior mouse study is marked W7.</text>
+<text x="43" y="122" font-size="19" font-weight="400" fill="#d1e3ea" text-anchor="start">Arrows show prerequisites. Dashed routes mark reused data and code. W7 is the prior mouse study.</text>
 <text x="1554" y="45" font-size="18" font-weight="500" fill="#d1e3ea" text-anchor="end">2026-12-28 21:03 UTC</text>
 <text x="1554" y="86" font-size="32" font-weight="650" fill="#ffffff" text-anchor="end">17 / 20 complete</text>
 <text x="1554" y="121" font-size="18" font-weight="500" fill="#d1e3ea" text-anchor="end">1 active    ·    2 planned    ·    3 external questions open</text>
@@ -41,6 +41,10 @@
 <g data-from="N19" data-to="N20"><title>N19 → N20</title><path d="M518 601 H542 V601 H563" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
 <g data-from="N20" data-to="N11"><title>N20 → N11</title><path d="M836 601 H861 V562 H883" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
 <g data-from="W7" data-to="N01"><title>W7 → N01</title><path d="M133 471 V528" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N07" data-to="N08"><title>N07 → N08</title><path d="M518 900 H532 V460 H563" fill="none" stroke="#7650a5" stroke-dasharray="5 3" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N16" data-to="N08"><title>N16 → N08</title><path d="M518 742 H532 V460 H563" fill="none" stroke="#7650a5" stroke-dasharray="5 3" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N17" data-to="N08"><title>N17 → N08</title><path d="M518 821 H532 V460 H563" fill="none" stroke="#7650a5" stroke-dasharray="5 3" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N18" data-to="N13"><title>N18 → N13</title><path d="M836 776 H846 V900 H1141" fill="none" stroke="#7650a5" stroke-dasharray="5 3" stroke-width="2.2" marker-end="url(#arrow)"/></g>
 <g data-task="W7" data-status="done"><title>Check and publish</title>
 <rect x="42" y="407" width="183" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
 <text x="55" y="432" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">W7   /   DONE</text>
