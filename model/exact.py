@@ -1,11 +1,77 @@
 """Sharp sensitivity results for a hypothetical missed structural grade."""
 from itertools import combinations_with_replacement
 from collections import Counter
+from functools import lru_cache
 import argparse
-from eyes import (Setting, Score, spectrum, marks, record, MICE, READINGS,
-                  edge, FORBID, RULES, csvtext, check_or_write, add, start)
+from eyes import (Setting, Score, marks, record, MICE, READINGS,
+                  edge, FORBID, RULES, csvtext, check_or_write, add, start,
+                  eligible, options, retain, one)
 
 CASES = ('free', 'a', 'b', 'c', 'ac', 'bc')
+
+
+@lru_cache(8192)
+def _packed(flag, credit, inc):
+    # Equal transition summaries share storage even across distinct pairs of states.
+    # The reference cache can return integral floats from an equal custom curve.
+    return flag, credit, int.from_bytes(bytes(map(int, inc)), 'big')
+
+
+@lru_cache(2048)
+def _layer(xs, ys):
+    """Use the same ordered transition table across rules, restrictions and readings."""
+    return tuple(tuple(_packed(*edge(x, y)) for x in xs) for y in ys)
+
+
+@lru_cache(8192)
+def _one(sequence, q):
+    """The original per-mouse recurrence with additive, lexicographic byte costs.
+
+    Every coordinate is nonnegative and at most eight per visit (two eyes,
+    four points each). No carry is possible, so integer addition and ordering
+    exactly implement componentwise addition and lexicographic comparison.
+    Decode before combining animals. Retain the first witness on ties.
+    """
+    if 8*len(sequence) >= 256 or q.limit > 4 or any(type(u) is not int or u < 0 for u in q.curve):
+        return one(sequence, q)
+    block, index = FORBID[q.case], RULES.index(q.rule)
+    xs = options(q, *sequence[0], len(sequence) == 1)
+    dp = [[(0, int.from_bytes(bytes(map(int, start(x))), 'big'), (x,))] for x in xs]
+    for i, visit in enumerate(sequence[1:], 1):
+        ys = options(q, *visit, i == len(sequence)-1)
+        after = []
+        for y, column in zip(ys, _layer(xs, ys)):
+            tab = {}
+            for old, (flag, credit, inc) in zip(dp, column):
+                if not old or flag & block:
+                    continue
+                delta = credit[index]
+                for n, cost, path in old:
+                    key, total = n+delta, cost+inc
+                    if key not in tab or total < tab[key][0]:
+                        tab[key] = (total, path+(y,))
+            # Each predecessor list is scanned for many destinations, in insertion order.
+            after.append([(n, value, history) for n, (value, history) in tab.items()])
+        xs, dp = ys, after
+    out = {}
+    for table in dp:
+        for n, cost, path in table:
+            retain(out, n, tuple(cost.to_bytes(len(Score._fields), 'big')), path)
+    return out
+
+
+def _fast(q, reading=4, mice=MICE):
+    """Same ordered animal join as spectrum, using the batched recurrence."""
+    if q.reported and not eligible(reading):
+        return {}
+    result = {0: ((0,)*len(Score._fields), ())}
+    for m in mice:
+        joined = {}
+        for j, (cost, history) in _one(record(m, reading), q).items():
+            for k, (other, paths) in result.items():
+                retain(joined, j+k, add(cost, other), paths+((m, history),))
+        result = joined
+    return {n: (Score(*cost), paths) for n, (cost, paths) in result.items()}
 
 
 def summary(q, k, a, mice=MICE):
@@ -37,7 +103,7 @@ def run():
             for case in CASES:
                 q = Setting(cap, cut, case)
                 for k in range(1, 9):
-                    a = spectrum(q, k)
+                    a = _fast(q, k)
                     grid.append(summary(q, k, a))
                     if k == 4:
                         for n in sorted(a):
@@ -45,7 +111,7 @@ def run():
                                               explained=n, **a[n][0]._asdict()))
     grid.sort(key=lambda r: (r['reading'], CASES.index(r['case']), r['cap'], r['cut']))
     def include(name, q, k=4, mice=MICE, save=False):
-        a = spectrum(q, k, mice)
+        a = _fast(q, k, mice)
         scenarios.append(dict(name=name, target=q.rule, limit=q.limit,
                               reported=int(q.reported), curve=''.join(map(str,q.curve)),
                               **summary(q, k, a, mice),

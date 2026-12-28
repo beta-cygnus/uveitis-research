@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Check Bristol reporting limits and certify the four-agent plan
+
+[Bristol’s aggregate curves](validation/ward/README.md) admit more than one eye count. [Using only 1–4 grades](validation/ward/alt/README.md), five constructed examples match the two plotted means and SEMs to 0.001, preserve every paired total and both structural histograms, yet permit zero to four rises in the four tied eyes. The [local test](validation/ward/alt/demo.py) reproduces all five and withholds corroboration. These are numerical examples. The two dates are neighbors on a plot, with no proof of consecutive scheduled visits. [Three further source records](validation/animal/README.md) bring the targeted review to 62. All direct questions remain open.
+
+[The schedule certificate](parallel/Graph.md) gives a 16-task chain and a feasible 16-step arrangement of all 57 tasks for four interchangeable agents under equal durations. [The graph](Task-Graph.svg) shows every task. [The faster score calculation](parallel/kernels/Exact.md) and [path search](parallel/kernels/Paths.md) matched the reference histories, costs and files. In all four planned comparisons with 152 commands at four workers, the changed code won, with 13.20% median paired savings. The separate worker-count experiment is underway. The timing snapshot predates new checks in this update.
+
 ## 28 December 2026 · Test one report locally and audit the full queue
 
 [The Bristol decision](validation/README.md) asks when a stable total warrants a qualification. [Lab report](decision/README.md) now checks the complete eye roster, full-field coverage, masked readings and comparable ERGs offline. In the invented example 9 eyes have stable totals, 6 have matching clear fields, 5 of those have higher structural grades and 4 pass both readers. [Independent SQL](window/Independent.md) and [two engines](window/Parity.md) check denominators and errors. All 152 commands including four browser checks and 234 unit tests passed. The separate large test covered 25,000 and 25,001 eyes.

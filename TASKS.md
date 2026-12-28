@@ -1,12 +1,12 @@
 # Bristol · Same-eye validation
 
-**2026-12-28 08:04 UTC** · 50 of 54 new tasks complete · 2 active · 2 planned · 40 earlier tasks complete · 3 evidence questions open.
+**2026-12-28 08:16 UTC** · 53 of 57 new tasks complete · 3 active · 1 planned · 40 earlier tasks complete · 3 evidence questions open.
 
-![Four parallel assignments inform the lab decision and tool. Three external evidence questions remain open.](Task-Graph.svg)
+![Four-agent plan, one critical chain and three open evidence questions.](Task-Graph.svg)
 
 [Decision rules](validation/PLAN.md) · [Dependency register](tasks.csv) · [Updates](UPDATES.md) · [Project](README.md)
 
-The four columns group related assignments. The lower rows group follow-up work. Arrows in the overview show the flow of work, without imposing a wait on concurrent tasks. The register gives the exact prerequisites, including checks that can run independently. The lead supervised [two Python timing runs](parallel/Work.md) and a [full browser comparison](parallel/schedule/Results.md). The performance audit could finish independently of the evidence review. The task count includes calculations, source checks and delivery. Evidence status changes only when the observations support a test.
+The diagram shows one optimal four-agent schedule if all 57 tasks take one equal step. The left column marks a longest dependency chain. Rows give feasible simultaneous work. The register gives the complete prerequisites. See the [proof and limits](parallel/Graph.md). This is a scenario, separate from measured computer time. The lead supervised [two Python timing runs](parallel/Work.md) and a [full browser comparison](parallel/schedule/Results.md). The performance audit could finish independently of the evidence review. The task count includes calculations, source checks and delivery. Evidence status changes only when the observations support a test.
 
 <details>
 <summary>Show the dependency graph for all new tasks</summary>
@@ -132,19 +132,27 @@ flowchart TB
     Y29 --> Y50
     Y51["Y51 · Independent report replay"]:::done
     Y50 --> Y51
-    Y52["Y52 · Speed up exact bounds"]:::active
+    Y52["Y52 · Speed up exact bounds"]:::done
     Y49 --> Y52
-    Y53["Y53 · Speed up path search"]:::active
+    Y53["Y53 · Speed up path search"]:::done
     Y49 --> Y53
-    Y54["Y54 · Retime identical work"]:::planned
+    Y54["Y54 · Retime identical work"]:::active
     Y52 --> Y54
     Y53 --> Y54
+    Y55["Y55 · Bristol cohort check"]:::done
+    Y51 --> Y55
+    Y56["Y56 · Direction of visibility"]:::active
+    Y51 --> Y56
+    Y57["Y57 · ERG recordability"]:::active
+    Y51 --> Y57
     Y11["Y11 · Verify and release"]:::planned
     Y09 --> Y11
     Y46 --> Y11
     Y48 --> Y11
-    Y51 --> Y11
     Y54 --> Y11
+    Y55 --> Y11
+    Y56 --> Y11
+    Y57 --> Y11
     classDef done fill:#e3f4ef,color:#0c5049,stroke:#8fc7bb
     classDef active fill:#e4f0ff,color:#12559e,stroke:#90b8e4
     classDef planned fill:#ffffff,color:#415a6d,stroke:#bdcfdc
@@ -206,10 +214,13 @@ flowchart TB
 | Y49 | done | **[Time the full queue](parallel/schedule/Results.md)** · Compare four worker counts and test a rearranged browser queue on the identical release snapshot | Y10 Y29 Y47 | Lead |
 | Y50 | done | **[Test one report](window/README.md)** · Reconcile the original roster, comparable fields, reader agreement and qualified same-eye function with the report | Y08 Y39 Y29 | Lead |
 | Y51 | done | **[Independent report replay](window/Independent.md)** · Challenge the local report with missing, mismatched and contradictory rows without exposing any eye record | Y50 | Evidence |
-| Y52 | active | **Speed up exact bounds** · Match every score and history, including cap, overflow and tie checks | Y49 | Rodent |
-| Y53 | active | **Speed up path search** · Verify feasibility, minimum cost and witness selection with independent tests | Y49 | Evidence |
-| Y54 | planned | **Retime identical work** · Run matched four-worker comparisons and a new Amdahl forecast on unchanged commands | Y52 Y53 | Lead |
-| Y11 | planned | **Verify and release** · Check calculations, public package, summaries and task dependencies | Y09 Y10 Y29 Y46 Y47 Y48 Y49 Y51 Y54 | Lead |
+| Y52 | done | **[Speed up exact bounds](parallel/kernels/Exact.md)** · Match every score and history, including cap, overflow and tie checks | Y49 | Rodent |
+| Y53 | done | **[Speed up path search](parallel/kernels/Paths.md)** · Verify feasibility, minimum cost and witness selection with independent tests | Y49 | Evidence |
+| Y54 | active | **Retime identical work** · Run matched four-worker comparisons and a new Amdahl forecast on unchanged commands | Y52 Y53 | Lead |
+| Y55 | done | **[Bristol cohort check](validation/ward/README.md)** · Test which within-eye conclusions survive changing membership and identical structural grade distributions | Y51 | Evidence |
+| Y56 | active | **Direction of visibility** · Separate improving and worsening fields and require original structural pairs in every numeric comparison | Y51 | Rodent |
+| Y57 | active | **[ERG recordability](validation/animal/recordability.md)** · Keep absent and non-recordable outcomes apart from numeric zero and technical rejection in the local report | Y51 | Animal |
+| Y11 | planned | **Verify and release** · Check calculations, public package, summaries and task dependencies | Y09 Y10 Y29 Y46 Y47 Y48 Y49 Y51 Y54 Y55 Y56 Y57 | Lead |
 
 ## External evidence still needed
 

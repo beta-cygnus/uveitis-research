@@ -62,25 +62,35 @@ def marked(path):
 
 def shortest(layers, flags, case, terminal):
     # Dijkstra on mouse states with fixed accept/reject masks for marked transitions.
-    # An arrival's cost is charged once, irrespective of the two adjacent intervals.
+    # Each arc into a given state charges exactly the same nonnegative arrival fee.
+    # Thus the first admissible predecessor popped gives a minimum-cost path to it.
+    # Retire it from this layer's candidates immediately. Fees depending on the
+    # predecessor would invalidate this simplification.
+    pending = list(layers)
+    if pending:
+        pending[-1] = [z for z in pending[-1] if z[0][2:4].count(3)==terminal]
+    last = len(layers)-1
     queue = [(0,-1,(),())]
-    seen = set()
     while queue:
-        cost, j, prev, trail = heappop(queue)
-        if (j,prev) in seen:
-            continue
-        seen.add((j,prev))
-        if j==len(layers)-1:
+        # Within cost and layer, sort by trail so the first predecessor gives
+        # the same least trail on ties. Keep the terminal state as final tie key
+        # ahead of the trail, as in the original full-queue search.
+        cost, j, _, trail = heappop(queue)
+        if j==last:
             return cost, trail
-        for x, fee in layers[j+1]:
-            if (j+1,x) in seen or (j+2==len(layers) and x[2:4].count(3)!=terminal):
-                continue
+        if not pending[j+1]:
+            continue
+        rejected = []
+        for item in pending[j+1]:
+            x, fee = item
             if j>=0:
-                opposite, added, drop, ok = signs(prev,x)
+                opposite, added, drop, ok = signs(trail[-1],x)
                 if (("c" in case and opposite) or ("a" in case and added) or
                     ("b" in case and drop) or (j in flags and ok!=flags[j])):
+                    rejected.append(item)
                     continue
-            heappush(queue,(cost+fee,j+1,x,trail+(x,)))
+            heappush(queue,(cost+fee,j+1,x if j+1==last else (),trail+(x,)))
+        pending[j+1] = rejected
     return None
 
 

@@ -10,17 +10,17 @@ Independent computational project for discussion with ocular inflammation resear
 
 Open the saved file and choose **Lab report**. The fictional 16-eye example shows how many eyes can be compared after requiring the same clear field, masked agreement and qualified electrical recordings. An approved [two-visit extract](window/README.md) can be checked locally. No server, cloud account or transfer of records is needed.
 
-[Research updates](UPDATES.md) · [Current task graph](Task-Graph.svg) · [Dependencies](TASKS.md) · [Full timing study](parallel/schedule/Results.md) · [Independent timing audit](parallel/schedule/audit/README.md) · [Next checks](NEXT.md)
+[Research updates](UPDATES.md) · [Current task graph](Task-Graph.svg) · [Dependencies](TASKS.md) · [Four-agent schedule and proof](parallel/Graph.md) · [Full timing study](parallel/schedule/Results.md) · [Independent timing audit](parallel/schedule/audit/README.md) · [Next checks](NEXT.md)
 
 ## What to bring to a lab
 
-Ask whether a report of stable fundus scores would change if a component rose in the same eye. Verify the whole eligible roster and coverage of the original grading field. Count unresolved views and missing recordings separately. [Why this could matter in Bristol](bridge/Bristol.md) · [Independent example check](window/Independent.md) · [Uncertain visibility](components/Visibility.md)
+Ask whether a report of stable fundus scores would change if a component rose in the same eye. Verify the whole eligible roster and coverage of the original grading field. Count unresolved views and missing recordings separately. [Bristol’s aggregate scores](validation/ward/README.md) · [Why this could matter in Bristol](bridge/Bristol.md) · [Independent example check](window/Independent.md) · [Uncertain visibility](components/Visibility.md)
 
 If only bilateral scores are accessible, [which original eye records must be retrieved?](bridge/README.md) In one six-mouse series, 58 of 72 mouse-weeks suffice to retain every possible joint grade change under the exact-sum assumptions. A [two-stage review](bridge/adaptive/README.md) can start at 39 and may need all 58. [One possible missed grade](bridge/adaptive/Stress.md) changes this calculation. Frequency estimates need the entire eligible roster.
 
 ## Three open evidence questions
 
-[59 source records](validation/Evidence.md) · [Four unresolved leads](validation/Rechecks.md) · [Selection before registration](validation/Tian.md) · [Rat side ambiguity](validation/crab/change/audit/README.md) · [Same eye with an obscured earlier view](validation/Chen.md) · [Decision rules](validation/PLAN.md)
+[62 source records](validation/Evidence.md) · [Four unresolved leads](validation/Rechecks.md) · [Selection before registration](validation/Tian.md) · [Rat side ambiguity](validation/crab/change/audit/README.md) · [Same eye with an obscured earlier view](validation/Chen.md) · [Decision rules](validation/PLAN.md)
 
 No reviewed independent preclinical cohort supplied a testable series for all three outcomes. The evidence needed is separate same-eye inflammation and structural grades over time, independent visibility and masked grading over the same fields, and comparable quality-accepted absolute ERGs. Cross-study controls only test narrower assumptions.
 
