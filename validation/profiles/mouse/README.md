@@ -4,6 +4,8 @@
 
 These are real control-eye response profiles with a **digital change to two amplitudes**. There are no repeated visits, measured changes in ocular transmission or uveitis observations. The analysis tests a reporting method. It cannot estimate how often function was lost, assign a structural cause or establish an optimal flash protocol.
 
+**[Offline mouse demonstration](../../../Mouse.html)** · Open the saved page locally. At the initial 25% setting, compare the profile with the matched single pair. Try 75%, then select **Same or higher**. The table shows when apparent reversals depend on the allowed light direction. The [regeneration timing plan](Timing-plan.md) covers this page’s calculation.
+
 [Plan published before calculations](https://github.com/beta-cygnus/uveitis-research/blob/9d053a991a9a0569011bf0be2e3754864c7940d8/validation/profiles/mouse/PLAN.md) · [Source and licence](Source.md) · [Signal definition](Signal.md) · [All order and eye-pair counts](orders.csv) · [All detection counts](detection.csv)
 
 ## What changed our interpretation

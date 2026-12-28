@@ -1,6 +1,6 @@
 # Uveitis research · Same-eye outcomes
 
-**[Download the Bristol kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-profiles/Bristol-Optics-Kit.zip) · [ERG tool](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-profiles/Profile.html) · [Two-page handout](Profiles.pdf) · [Five-minute walkthrough](Profiles.md) · [Evidence and decisions](validation/leads/README.md) · [Task graph](Leads.svg)**
+**[Download the Bristol kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-profiles/Bristol-Optics-Kit.zip) · [ERG tool](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-profiles/Profile.html) · [Two-page handout](Profiles.pdf) · [Five-minute walkthrough](Profiles.md) · [Evidence and decisions](validation/leads/README.md) · [Task graph](Mouse.svg)**
 
 Extract the kit and open **Profiles.pdf** followed by **Profile.html**. Open **Validation.html** for a two-visit report. [Complete project](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-profiles/Bristol-Optics.zip) · [Verified downloads](validation/leads/Verification.md)
 
@@ -24,7 +24,7 @@ Use the [two-visit form](Review-plan.md) with **Lab report**. For persistence at
 
 ## Current work
 
-**[Independent mouse measurement check](validation/profiles/mouse/README.md)** · In controls from 60 mice, a 25% digital reduction ruled out an unchanged scale in 45 of 119 eligible eyes on one set of flash levels and 0 of 119 on another. With the same tolerance, a simple comparison of one pair flagged the very same 45 eyes. Different peaks were reduced in the two splits. This is a stress test of the method. The [downloaded lab kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-profiles/Bristol-Optics-Kit.zip) predates this study. The new analysis is in the repository.
+**[Mouse demonstration](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Mouse.html) · [Independent mouse measurement check](validation/profiles/mouse/README.md)** · In controls from 60 mice, a 25% digital reduction ruled out an unchanged scale in 45 of 119 eligible eyes on one set of flash levels and 0 of 119 on another. With the same tolerance, a simple comparison of one pair flagged the very same 45 eyes. Different peaks were reduced in the two splits. This is a stress test of the method. The [downloaded lab kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-profiles/Bristol-Optics-Kit.zip) predates this study. The new analysis is in the repository.
 
 **[Why a stable peak can hide opposite response changes](validation/profiles/Simulation.md)** · [Check existing archive files locally](validation/profiles/archive/README.md) · [When a second strength helps](validation/profiles/frontier/README.md) · [Real wave control](validation/profiles/direction/README.md) · [Two-wave plan](validation/profiles/coupled/PLAN.md) · [Independent model check](validation/profiles/coupled/Reverse.md) · [What two readers cannot establish](validation/profiles/selection/README.md) · [Check filled scores](validation/leads/provenance/README.md)
 

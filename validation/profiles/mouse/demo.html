@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src @@HASH@@; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>When a larger reduction can be missed · Mouse ERG controls</title>
+<style>
+:root{color-scheme:light;--paper:#f5f6f1;--surface:#fff;--ink:#132f37;--mute:#49616a;--line:#d4dfdd;--a:#00675e;--b:#a44716;--soft:#e8f2ed;--grid:#dce5e4;--focus:#185fbd}
+*{box-sizing:border-box}
+body{font:15px/1.48 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--paper);margin:0;font-variant-numeric:tabular-nums}
+main{max-width:1080px;width:calc(100% - 64px);margin:0 auto}
+h1,h2,h3,p,figure{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.03em;line-height:1.09}
+h1{font-size:clamp(35px,4.3vw,52px);margin:24px 0 10px}
+h2{font-size:clamp(24px,2.8vw,32px)}
+h3,summary{font-size:16px;font-weight:650}
+header,footer,.row,.fieldtop,.key{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:20px 0 14px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.brand,.eyebrow{font-size:12px;letter-spacing:.115em;text-transform:uppercase;color:var(--a);font-weight:700}
+.brand{display:flex;align-items:center;gap:9px}.brand svg{width:37px;height:24px}
+.sub,footer,.tiny,figcaption{color:var(--mute)}.sub{font-size:16px;max-width:93ch}.tiny,footer,figcaption{font-size:13px}
+.panel{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:22px 25px;margin:22px 0 16px}
+.filters{display:grid;grid-template-columns:minmax(280px,1.5fr) minmax(136px,.6fr) minmax(185px,.9fr);gap:26px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:17px;margin-bottom:20px}
+label,.fieldtop{display:block;font-weight:650;font-size:14px}
+.fieldtop{display:flex}output{font:600 26px/1.15 "Segoe UI",system-ui;color:var(--a)}
+button,select,input{font:inherit;color:inherit}button,select{background:var(--surface);border-radius:7px;border:1px solid #aabdb8;cursor:pointer;font-size:14px}
+select{display:block;width:100%;padding:9px 8px;min-height:44px;margin:5px 0}
+button{padding:6px 12px;font-weight:600;min-height:40px}
+button[aria-pressed=true]{background:var(--a);border-color:var(--a);color:#fff}
+button:hover{border-color:var(--a)}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+input{display:block;width:100%;margin:0;height:35px;accent-color:var(--a);cursor:pointer}
+.chartrow{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(222px,.95fr);gap:32px;margin-top:14px;align-items:start}
+.key{gap:22px;justify-content:flex-start;flex-wrap:wrap;font-weight:650;font-size:14px}
+.key span{display:flex;align-items:center;gap:8px}
+.key i{width:24px;border-top:3px solid}.key .b i{border-top-style:dashed}
+.a{color:var(--a)}.b{color:var(--b)}
+figure{min-width:0}#plot{display:block;width:100%;height:260px;margin-top:7px;overflow:visible;cursor:crosshair}
+.grid{stroke:var(--grid);stroke-width:1}.axis{fill:var(--mute);font-size:12px}
+.chartrow aside{border-left:1px solid var(--line);padding-left:26px}
+.metric{display:flex;align-items:baseline;justify-content:space-between;gap:7px;line-height:1.25;margin:5px 0 12px;font-size:14px;font-weight:600}
+.num{font-size:32px;letter-spacing:-1px;font-weight:650}.num small{font:500 16px "Segoe UI",system-ui;color:var(--mute);letter-spacing:0}
+.try{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}
+#interpret{font-size:15px;line-height:1.47;min-height:86px;border-top:1px solid var(--line);padding-top:14px}
+.note{background:var(--soft);border-radius:9px;padding:14px 16px;margin-top:18px}
+.bottom{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;margin:19px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+th,td{text-align:right;padding:7px 2px 7px 10px;border-bottom:1px solid var(--line);font-weight:400}th:first-child{text-align:left;padding-left:0}thead th{font-weight:650}tr:last-child td,tr:last-child th{border:0}
+details{border-top:1px solid var(--line);padding:15px 0}summary{cursor:pointer}details p{margin:12px 0 0;max-width:94ch}
+a{color:var(--a);text-underline-offset:3px}footer{border-top:1px solid var(--line);padding:15px 0 28px;flex-wrap:wrap}
+@media(max-width:830px){main{width:calc(100% - 36px)}.filters{grid-template-columns:1fr 1fr;gap:8px 18px}.adjust{grid-column:1/-1}.panel{padding:18px}.chartrow{grid-template-columns:1fr;gap:15px}.chartrow aside{border:0;border-top:1px solid var(--line);padding:8px 0 0}.metric{margin:3px 0 4px}.num{font-size:26px}#interpret{min-height:0;margin-top:12px}.try{margin-top:12px}.bottom{grid-template-columns:1fr;gap:15px}.key{gap:8px 18px}}
+@media(max-width:510px){main{width:calc(100% - 24px)}header{gap:4px;padding:15px 0 10px}.brand{font-size:11px}.panel{padding:13px; margin-top:16px}.filters{grid-template-columns:1fr 1.3fr;gap:5px 10px;align-items:end;padding-bottom:6px}.filters label{font-size:13px}select{padding:6px 3px;font-size:13px}#plot{height:215px}.key{font-size:13px;gap:10px}.key i{width:18px}.sub{font-size:15px}h1{margin:15px 0 8px}.tiny,footer,figcaption{font-size:12px}.note{padding:11px}.note,table{font-size:13px}.try button{min-height:44px}.fieldtop{gap:6px}}
+@media(max-width:365px){.filters{grid-template-columns:1fr;gap:0}.filters label:not([for]){display:grid;grid-template-columns:94px 1fr;gap:8px;align-items:center}.key{font-size:12px}.num{font-size:22px}.row{gap:5px}}
+@media print{body{background:white}main{width:97%}header{padding:0 0 5px}h1{margin-top:10px;font-size:33px}h2{font-size:24px}.panel{padding:10px;margin:12px 0}.try,input,.tiny a{display:none}#plot{height:185px}.bottom,.chartrow{break-inside:avoid}.note{padding:6px}.filters{grid-template-columns:1fr 1fr 1fr;padding-bottom:5px}.adjust{grid-column:auto}footer{padding:12px 0}}
+</style>
+</head>
+<body><main>
+<header><div class="brand"><svg viewBox="0 0 42 26" aria-hidden="true"><path d="M1 15h9l4 6 6-18 5 13 4-5 4 4h8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg>Same-eye research</div><div class="tiny">60 control mice &nbsp;·&nbsp; 120 eyes &nbsp;·&nbsp; Offline study</div></header>
+<h1>When a larger reduction can be missed</h1>
+<p class="sub">We reduced two electrical responses in each mouse eye’s recorded flash series by a known amount. Can the altered readings still fit a response with no change in scale? Try a 25% reduction, then 75%.</p>
+<noscript>Enable JavaScript to view the stored aggregate calculations.</noscript>
+<section class="panel" aria-label="Digital reduction in dark-adapted b-wave peaks">
+<div class="filters">
+<div class="adjust"><div class="fieldtop"><label for="loss">Reduction applied in software</label><output id="amount" for="loss">25%</output></div>
+<input type="range" min="0" max="99" step="1" value="25" id="loss" aria-label="Digital reduction, percent"></div>
+<label>Per-peak error<select id="error"><option value="0">0%</option><option value="5">5%</option><option value="10" selected>10%</option><option value="20">20%</option></select></label>
+<label>Allowed light input<select id="direction"><option value="either">Either direction</option><option value="nominal">Same or higher</option></select></label>
+</div>
+<h2>Eyes that rule out an unchanged scale</h2>
+<div class="chartrow">
+<figure>
+<div class="key"><span class="a"><i></i>Lower four levels</span><span class="b"><i></i>Upper four levels</span></div>
+<svg id="plot" role="img" aria-label="Eligible eye counts by reduction applied"></svg>
+<figcaption id="caption">The groups use the same eyes. Different peaks are reduced in each comparison.</figcaption>
+</figure>
+<aside aria-live="polite" aria-atomic="true">
+<div class="eyebrow" id="current">At 25% reduction</div>
+<div class="metric a">Lower four<span class="num"><span id="lowerHits"></span><small> / <span id="lowerN"></span></small></span></div>
+<div class="metric b">Upper four<span class="num"><span id="upperHits"></span><small> / <span id="upperN"></span></small></span></div>
+<p id="interpret"></p>
+<div class="try"><button id="set25" type="button">Try 25%</button><button id="set75" type="button">Try 75%</button></div>
+</aside></div>
+<p class="note"><strong>How to read this.</strong> An eye counts when the model cannot explain the altered peaks by light alone at the chosen error. An unflagged eye can still have the full imposed reduction. The changes are simulated within a single recording series. No loss was measured over time.</p>
+</section>
+<div class="bottom">
+<section><h3>How much does the rule matter?</h3>
+<table><thead><tr><th scope="col">Eyes flagged</th><th scope="col" class="a">Lower</th><th scope="col" class="b">Upper</th></tr></thead><tbody>
+<tr><th scope="row">Full profile</th><td id="lowerTotal"></td><td id="upperTotal"></td></tr>
+<tr><th scope="row">Brighter pair, matched error</th><td id="lowerMatched"></td><td id="upperMatched"></td></tr>
+<tr><th scope="row">Brighter pair, ≥20% drop</th><td id="lowerDirect"></td><td id="upperDirect"></td></tr>
+</tbody></table><p class="tiny" id="contrast"></p></section>
+<section><h3>Count the mice as well as the eyes</h3>
+<table><thead><tr><th scope="col">Full profile</th><th scope="col" class="a">Lower</th><th scope="col" class="b">Upper</th></tr></thead><tbody>
+<tr><th scope="row">Mice with any eye flagged</th><td><span id="lowerMice"></span> / <span id="lowerAnimals"></span></td><td><span id="upperMice"></span> / <span id="upperAnimals"></span></td></tr>
+<tr><th scope="row">Mice with both flagged</th><td><span id="lowerBoth"></span> / <span id="lowerPairs"></span></td><td><span id="upperBoth"></span> / <span id="upperPairs"></span></td></tr>
+</tbody></table><p class="tiny" id="exclusions"></p></section>
+</div>
+<details><summary>Which peaks change in this simulation?</summary>
+<p>Each control eye has five dark-adapted b-wave peaks in increasing flash order. The log strengths are −3.7, −2.7, −1.7, −0.7 and +0.3. The lower comparison reduces peaks 2 and 4 and leaves 1 and 3 unchanged. The upper comparison reduces 3 and 5 and leaves 2 and 4 unchanged. These are two different changes to overlapping sets of peaks. The comparison cannot establish an optimal flash range.</p>
+<p>We first require the four unmodified values to fit their nominal order. At zero error 108 eyes qualify, at 5% or 10% 119 qualify, and at 20% all 120 qualify. Each control eye is a single strength series. Measurements were made in a separate research setting without a uveitis endpoint.</p></details>
+<details><summary>Why can a stronger reduction escape detection?</summary>
+<p>We compare alternating flashes against the two remaining flashes. The nominal input ratio is ten. The broader test deliberately ignores that direction and allows a multiplier from 0.1 to 10. At some reductions the peaks are compatible with neither direction. At a larger reduction the reversed order can fit again. The “same or higher” test uses 1 to 10 and removes this explanation. A clearer image alone cannot justify restricting the direction in a real archive.</p>
+<p>The matched brighter-pair rule checks only the last two peaks of each split. It flags a ratio strictly below (1−error)/(1+error), using the newly scaled fourth peak over the unchanged third. It assumes the fourth input is higher. It cannot establish the direction alone. Both simpler rules retain the full profile’s original eligibility check.</p>
+<p>At 25% reduction, 10% error and either direction, the lower comparison flags exactly the same 45 eyes as the matched pair. The upper comparison flags none. A reduction of 75% was explored after the planned comparison. Counts at other reductions are exploratory. Measurements, processing and rejection of individual sweeps may affect the results.</p></details>
+<footer><span>Adapted from <a href="https://doi.gin.g-node.org/10.12751/g-node.91g71z/">Liber et al.</a> · normalized wild-type b-waves and simulations · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span><a href="https://github.com/beta-cygnus/uveitis-research/blob/main/validation/profiles/mouse/README.md">Methods and source checks ↗</a></footer>
+</main>
+<script>
+/* VIEW */
+</script>
+</body></html>

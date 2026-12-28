@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-0+Lsfa2SOPS9NJ6wqJlBaYdyhTl1M/qOsVozy6cR6U4='; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>When a larger reduction can be missed · Mouse ERG controls</title>
+<style>
+:root{color-scheme:light;--paper:#f5f6f1;--surface:#fff;--ink:#132f37;--mute:#49616a;--line:#d4dfdd;--a:#00675e;--b:#a44716;--soft:#e8f2ed;--grid:#dce5e4;--focus:#185fbd}
+*{box-sizing:border-box}
+body{font:15px/1.48 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--paper);margin:0;font-variant-numeric:tabular-nums}
+main{max-width:1080px;width:calc(100% - 64px);margin:0 auto}
+h1,h2,h3,p,figure{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.03em;line-height:1.09}
+h1{font-size:clamp(35px,4.3vw,52px);margin:24px 0 10px}
+h2{font-size:clamp(24px,2.8vw,32px)}
+h3,summary{font-size:16px;font-weight:650}
+header,footer,.row,.fieldtop,.key{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:20px 0 14px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.brand,.eyebrow{font-size:12px;letter-spacing:.115em;text-transform:uppercase;color:var(--a);font-weight:700}
+.brand{display:flex;align-items:center;gap:9px}.brand svg{width:37px;height:24px}
+.sub,footer,.tiny,figcaption{color:var(--mute)}.sub{font-size:16px;max-width:93ch}.tiny,footer,figcaption{font-size:13px}
+.panel{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:22px 25px;margin:22px 0 16px}
+.filters{display:grid;grid-template-columns:minmax(280px,1.5fr) minmax(136px,.6fr) minmax(185px,.9fr);gap:26px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:17px;margin-bottom:20px}
+label,.fieldtop{display:block;font-weight:650;font-size:14px}
+.fieldtop{display:flex}output{font:600 26px/1.15 "Segoe UI",system-ui;color:var(--a)}
+button,select,input{font:inherit;color:inherit}button,select{background:var(--surface);border-radius:7px;border:1px solid #aabdb8;cursor:pointer;font-size:14px}
+select{display:block;width:100%;padding:9px 8px;min-height:44px;margin:5px 0}
+button{padding:6px 12px;font-weight:600;min-height:40px}
+button[aria-pressed=true]{background:var(--a);border-color:var(--a);color:#fff}
+button:hover{border-color:var(--a)}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+input{display:block;width:100%;margin:0;height:35px;accent-color:var(--a);cursor:pointer}
+.chartrow{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(222px,.95fr);gap:32px;margin-top:14px;align-items:start}
+.key{gap:22px;justify-content:flex-start;flex-wrap:wrap;font-weight:650;font-size:14px}
+.key span{display:flex;align-items:center;gap:8px}
+.key i{width:24px;border-top:3px solid}.key .b i{border-top-style:dashed}
+.a{color:var(--a)}.b{color:var(--b)}
+figure{min-width:0}#plot{display:block;width:100%;height:260px;margin-top:7px;overflow:visible;cursor:crosshair}
+.grid{stroke:var(--grid);stroke-width:1}.axis{fill:var(--mute);font-size:12px}
+.chartrow aside{border-left:1px solid var(--line);padding-left:26px}
+.metric{display:flex;align-items:baseline;justify-content:space-between;gap:7px;line-height:1.25;margin:5px 0 12px;font-size:14px;font-weight:600}
+.num{font-size:32px;letter-spacing:-1px;font-weight:650}.num small{font:500 16px "Segoe UI",system-ui;color:var(--mute);letter-spacing:0}
+.try{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}
+#interpret{font-size:15px;line-height:1.47;min-height:86px;border-top:1px solid var(--line);padding-top:14px}
+.note{background:var(--soft);border-radius:9px;padding:14px 16px;margin-top:18px}
+.bottom{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;margin:19px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+th,td{text-align:right;padding:7px 2px 7px 10px;border-bottom:1px solid var(--line);font-weight:400}th:first-child{text-align:left;padding-left:0}thead th{font-weight:650}tr:last-child td,tr:last-child th{border:0}
+details{border-top:1px solid var(--line);padding:15px 0}summary{cursor:pointer}details p{margin:12px 0 0;max-width:94ch}
+a{color:var(--a);text-underline-offset:3px}footer{border-top:1px solid var(--line);padding:15px 0 28px;flex-wrap:wrap}
+@media(max-width:830px){main{width:calc(100% - 36px)}.filters{grid-template-columns:1fr 1fr;gap:8px 18px}.adjust{grid-column:1/-1}.panel{padding:18px}.chartrow{grid-template-columns:1fr;gap:15px}.chartrow aside{border:0;border-top:1px solid var(--line);padding:8px 0 0}.metric{margin:3px 0 4px}.num{font-size:26px}#interpret{min-height:0;margin-top:12px}.try{margin-top:12px}.bottom{grid-template-columns:1fr;gap:15px}.key{gap:8px 18px}}
+@media(max-width:510px){main{width:calc(100% - 24px)}header{gap:4px;padding:15px 0 10px}.brand{font-size:11px}.panel{padding:13px; margin-top:16px}.filters{grid-template-columns:1fr 1.3fr;gap:5px 10px;align-items:end;padding-bottom:6px}.filters label{font-size:13px}select{padding:6px 3px;font-size:13px}#plot{height:215px}.key{font-size:13px;gap:10px}.key i{width:18px}.sub{font-size:15px}h1{margin:15px 0 8px}.tiny,footer,figcaption{font-size:12px}.note{padding:11px}.note,table{font-size:13px}.try button{min-height:44px}.fieldtop{gap:6px}}
+@media(max-width:365px){.filters{grid-template-columns:1fr;gap:0}.filters label:not([for]){display:grid;grid-template-columns:94px 1fr;gap:8px;align-items:center}.key{font-size:12px}.num{font-size:22px}.row{gap:5px}}
+@media print{body{background:white}main{width:97%}header{padding:0 0 5px}h1{margin-top:10px;font-size:33px}h2{font-size:24px}.panel{padding:10px;margin:12px 0}.try,input,.tiny a{display:none}#plot{height:185px}.bottom,.chartrow{break-inside:avoid}.note{padding:6px}.filters{grid-template-columns:1fr 1fr 1fr;padding-bottom:5px}.adjust{grid-column:auto}footer{padding:12px 0}}
+</style>
+</head>
+<body><main>
+<header><div class="brand"><svg viewBox="0 0 42 26" aria-hidden="true"><path d="M1 15h9l4 6 6-18 5 13 4-5 4 4h8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg>Same-eye research</div><div class="tiny">60 control mice &nbsp;·&nbsp; 120 eyes &nbsp;·&nbsp; Offline study</div></header>
+<h1>When a larger reduction can be missed</h1>
+<p class="sub">We reduced two electrical responses in each mouse eye’s recorded flash series by a known amount. Can the altered readings still fit a response with no change in scale? Try a 25% reduction, then 75%.</p>
+<noscript>Enable JavaScript to view the stored aggregate calculations.</noscript>
+<section class="panel" aria-label="Digital reduction in dark-adapted b-wave peaks">
+<div class="filters">
+<div class="adjust"><div class="fieldtop"><label for="loss">Reduction applied in software</label><output id="amount" for="loss">25%</output></div>
+<input type="range" min="0" max="99" step="1" value="25" id="loss" aria-label="Digital reduction, percent"></div>
+<label>Per-peak error<select id="error"><option value="0">0%</option><option value="5">5%</option><option value="10" selected>10%</option><option value="20">20%</option></select></label>
+<label>Allowed light input<select id="direction"><option value="either">Either direction</option><option value="nominal">Same or higher</option></select></label>
+</div>
+<h2>Eyes that rule out an unchanged scale</h2>
+<div class="chartrow">
+<figure>
+<div class="key"><span class="a"><i></i>Lower four levels</span><span class="b"><i></i>Upper four levels</span></div>
+<svg id="plot" role="img" aria-label="Eligible eye counts by reduction applied"></svg>
+<figcaption id="caption">The groups use the same eyes. Different peaks are reduced in each comparison.</figcaption>
+</figure>
+<aside aria-live="polite" aria-atomic="true">
+<div class="eyebrow" id="current">At 25% reduction</div>
+<div class="metric a">Lower four<span class="num"><span id="lowerHits"></span><small> / <span id="lowerN"></span></small></span></div>
+<div class="metric b">Upper four<span class="num"><span id="upperHits"></span><small> / <span id="upperN"></span></small></span></div>
+<p id="interpret"></p>
+<div class="try"><button id="set25" type="button">Try 25%</button><button id="set75" type="button">Try 75%</button></div>
+</aside></div>
+<p class="note"><strong>How to read this.</strong> An eye counts when the model cannot explain the altered peaks by light alone at the chosen error. An unflagged eye can still have the full imposed reduction. The changes are simulated within a single recording series. No loss was measured over time.</p>
+</section>
+<div class="bottom">
+<section><h3>How much does the rule matter?</h3>
+<table><thead><tr><th scope="col">Eyes flagged</th><th scope="col" class="a">Lower</th><th scope="col" class="b">Upper</th></tr></thead><tbody>
+<tr><th scope="row">Full profile</th><td id="lowerTotal"></td><td id="upperTotal"></td></tr>
+<tr><th scope="row">Brighter pair, matched error</th><td id="lowerMatched"></td><td id="upperMatched"></td></tr>
+<tr><th scope="row">Brighter pair, ≥20% drop</th><td id="lowerDirect"></td><td id="upperDirect"></td></tr>
+</tbody></table><p class="tiny" id="contrast"></p></section>
+<section><h3>Count the mice as well as the eyes</h3>
+<table><thead><tr><th scope="col">Full profile</th><th scope="col" class="a">Lower</th><th scope="col" class="b">Upper</th></tr></thead><tbody>
+<tr><th scope="row">Mice with any eye flagged</th><td><span id="lowerMice"></span> / <span id="lowerAnimals"></span></td><td><span id="upperMice"></span> / <span id="upperAnimals"></span></td></tr>
+<tr><th scope="row">Mice with both flagged</th><td><span id="lowerBoth"></span> / <span id="lowerPairs"></span></td><td><span id="upperBoth"></span> / <span id="upperPairs"></span></td></tr>
+</tbody></table><p class="tiny" id="exclusions"></p></section>
+</div>
+<details><summary>Which peaks change in this simulation?</summary>
+<p>Each control eye has five dark-adapted b-wave peaks in increasing flash order. The log strengths are −3.7, −2.7, −1.7, −0.7 and +0.3. The lower comparison reduces peaks 2 and 4 and leaves 1 and 3 unchanged. The upper comparison reduces 3 and 5 and leaves 2 and 4 unchanged. These are two different changes to overlapping sets of peaks. The comparison cannot establish an optimal flash range.</p>
+<p>We first require the four unmodified values to fit their nominal order. At zero error 108 eyes qualify, at 5% or 10% 119 qualify, and at 20% all 120 qualify. Each control eye is a single strength series. Measurements were made in a separate research setting without a uveitis endpoint.</p></details>
+<details><summary>Why can a stronger reduction escape detection?</summary>
+<p>We compare alternating flashes against the two remaining flashes. The nominal input ratio is ten. The broader test deliberately ignores that direction and allows a multiplier from 0.1 to 10. At some reductions the peaks are compatible with neither direction. At a larger reduction the reversed order can fit again. The “same or higher” test uses 1 to 10 and removes this explanation. A clearer image alone cannot justify restricting the direction in a real archive.</p>
+<p>The matched brighter-pair rule checks only the last two peaks of each split. It flags a ratio strictly below (1−error)/(1+error), using the newly scaled fourth peak over the unchanged third. It assumes the fourth input is higher. It cannot establish the direction alone. Both simpler rules retain the full profile’s original eligibility check.</p>
+<p>At 25% reduction, 10% error and either direction, the lower comparison flags exactly the same 45 eyes as the matched pair. The upper comparison flags none. A reduction of 75% was explored after the planned comparison. Counts at other reductions are exploratory. Measurements, processing and rejection of individual sweeps may affect the results.</p></details>
+<footer><span>Adapted from <a href="https://doi.gin.g-node.org/10.12751/g-node.91g71z/">Liber et al.</a> · normalized wild-type b-waves and simulations · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span><a href="https://github.com/beta-cygnus/uveitis-research/blob/main/validation/profiles/mouse/README.md">Methods and source checks ↗</a></footer>
+</main>
+<script>
+'use strict';
+(() => {
+  const curves = {"lower":{"0":{"eyes":108,"mice":55,"both":53,"rows":[[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[3,3,3,0,2,2,1,1,0],[4,4,4,0,3,3,1,1,0],[7,7,7,0,6,6,1,1,0],[13,13,13,0,12,12,1,1,0],[16,16,16,0,14,14,2,2,0],[23,23,23,0,19,19,4,4,0],[32,32,32,0,23,23,9,9,0],[39,39,39,0,28,28,11,11,0],[47,47,47,0,30,30,17,17,0],[51,51,51,0,31,31,20,20,0],[58,58,58,0,36,36,22,22,0],[68,68,68,0,41,41,27,27,0],[74,74,74,0,43,43,31,31,0],[78,78,78,0,44,44,34,34,0],[84,84,84,0,49,49,35,35,0],[88,88,88,0,51,51,37,37,0],[92,92,92,0,53,53,39,39,0],[95,95,95,0,53,53,42,42,0],[97,97,97,0,53,53,44,44,0],[98,98,98,1,53,53,45,45,0],[100,100,100,3,53,53,47,47,0],[101,101,101,7,53,53,48,48,0],[103,103,103,13,54,54,49,49,0],[105,105,105,17,55,55,50,50,0],[105,105,105,25,55,55,50,50,0],[105,105,105,37,55,55,50,50,0],[107,107,107,47,55,55,52,52,0],[107,107,107,53,55,55,52,52,0],[107,107,107,65,55,55,52,52,0],[108,108,108,74,55,55,53,53,0],[108,108,108,78,55,55,53,53,0],[107,108,108,84,55,55,52,53,0],[105,108,108,91,55,55,50,53,1],[105,108,108,94,55,55,50,53,1],[105,108,108,97,55,55,50,53,1],[105,108,108,99,55,55,50,53,1],[105,108,108,101,55,55,50,53,1],[104,108,108,102,54,55,50,53,2],[103,108,108,105,54,55,49,53,3],[103,108,108,105,54,55,49,53,3],[102,108,108,107,53,55,49,53,4],[101,108,108,107,52,55,49,53,4],[101,108,108,107,52,55,49,53,4],[100,108,108,108,52,55,48,53,5],[99,108,108,108,52,55,47,53,6],[98,108,108,108,52,55,46,53,7],[97,108,108,108,51,55,46,53,8],[96,108,108,108,51,55,45,53,9],[93,108,108,108,51,55,42,53,12],[92,108,108,108,50,55,42,53,13],[90,108,108,108,49,55,41,53,15],[89,108,108,108,48,55,41,53,16],[88,108,108,108,48,55,40,53,17],[85,108,108,108,48,55,37,53,20],[85,108,108,108,48,55,37,53,20],[81,108,108,108,47,55,34,53,24],[74,108,108,108,44,55,30,53,31],[73,108,108,108,43,55,30,53,32],[70,108,108,108,43,55,27,53,35],[63,108,108,108,40,55,23,53,42],[55,108,108,108,36,55,19,53,50],[48,108,108,108,34,55,14,53,57],[43,108,108,108,32,55,11,53,62],[34,108,108,108,25,55,9,53,71],[36,108,108,108,27,55,9,53,69],[32,108,108,108,24,55,8,53,73],[29,108,108,108,22,55,7,53,77],[30,108,108,108,22,55,8,53,76],[33,108,108,108,23,55,10,53,73],[33,108,108,108,22,55,11,53,74],[37,108,108,108,24,55,13,53,70],[40,108,108,108,26,55,14,53,67],[46,108,108,108,30,55,16,53,61],[53,108,108,108,34,55,19,53,54],[63,108,108,108,39,55,24,53,44],[74,108,108,108,46,55,28,53,33],[83,108,108,108,48,55,35,53,24],[87,108,108,108,50,55,37,53,20],[90,108,108,108,51,55,39,53,17],[93,108,108,108,51,55,42,53,14],[97,108,108,108,53,55,44,53,10],[102,108,108,108,54,55,48,53,5],[102,108,108,108,54,55,48,53,5],[104,108,108,108,54,55,50,53,3],[106,108,108,108,54,55,52,53,1],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0]]},"5":{"eyes":119,"mice":60,"both":59,"rows":[[0,0,0,0,0,0,0,0,0],[1,1,1,0,1,1,0,0,0],[1,1,1,0,1,1,0,0,0],[1,1,1,0,1,1,0,0,0],[1,1,1,0,1,1,0,0,0],[1,1,1,0,1,1,0,0,0],[1,1,1,0,1,1,0,0,0],[2,2,2,0,2,2,0,0,0],[5,5,5,0,5,5,0,0,0],[8,8,8,0,6,6,2,2,0],[10,10,10,0,6,6,4,4,0],[12,12,12,0,8,8,4,4,0],[13,13,13,0,8,8,5,5,0],[17,17,17,1,12,12,5,5,0],[23,23,23,1,18,18,5,5,0],[27,27,27,1,20,20,7,7,0],[33,33,33,1,25,25,8,8,0],[45,45,45,1,31,31,14,14,0],[51,51,51,2,35,35,16,16,0],[59,59,59,7,37,37,22,22,0],[66,66,66,10,40,40,26,26,0],[76,76,76,11,44,44,32,32,0],[84,84,84,13,48,48,36,36,0],[88,88,88,17,49,49,39,39,0],[94,94,94,23,54,54,40,40,0],[99,99,99,27,57,57,42,42,0],[103,103,103,35,58,58,45,45,0],[105,106,106,47,57,58,48,48,1],[107,108,108,57,57,58,50,50,1],[109,110,110,63,58,58,51,52,1],[110,111,111,75,58,58,52,53,1],[112,113,113,84,59,59,53,54,1],[114,116,116,88,59,60,55,56,1],[113,116,116,94,58,60,55,56,2],[113,116,116,101,58,60,55,56,2],[114,118,118,104,59,60,55,58,2],[113,118,118,107,58,60,55,58,2],[112,119,119,109,57,60,55,59,2],[112,119,119,111,57,60,55,59,2],[111,119,119,113,57,60,54,59,2],[110,119,119,116,57,60,53,59,3],[108,119,119,116,57,60,51,59,5],[108,119,119,118,57,60,51,59,5],[106,119,119,118,56,60,50,59,6],[106,119,119,118,56,60,50,59,6],[102,119,119,119,55,60,47,59,10],[101,119,119,119,54,60,47,59,10],[99,119,119,119,53,60,46,59,12],[98,119,119,119,52,60,46,59,13],[97,119,119,119,52,60,45,59,13],[95,119,119,119,52,60,43,59,15],[93,119,119,119,52,60,41,59,16],[90,119,119,119,51,60,39,59,19],[86,119,119,119,50,60,36,59,23],[81,119,119,119,47,60,34,59,27],[80,119,119,119,47,60,33,59,28],[75,119,119,119,45,60,30,59,32],[68,119,119,119,43,60,25,59,37],[59,119,119,119,39,60,20,59,45],[52,119,119,119,36,60,16,59,52],[43,119,119,119,32,60,11,59,60],[35,119,119,119,27,60,8,59,65],[30,119,119,119,23,60,7,59,70],[28,119,119,119,22,60,6,59,72],[21,119,119,119,16,60,5,59,79],[19,119,119,119,15,60,4,59,80],[14,119,119,119,12,60,2,59,86],[14,119,119,119,12,60,2,59,86],[13,119,119,119,10,60,3,59,88],[16,119,119,119,13,60,3,59,85],[16,119,119,119,13,60,3,59,85],[17,119,119,119,14,60,3,59,86],[23,119,119,119,17,60,6,59,81],[30,119,119,119,21,60,9,59,76],[34,119,119,119,24,60,10,59,73],[41,119,119,119,28,60,13,59,67],[47,119,119,119,33,60,14,59,62],[56,119,119,119,40,60,16,59,55],[67,119,119,119,43,60,24,59,46],[81,119,119,119,51,60,30,59,34],[92,119,119,119,54,60,38,59,25],[97,119,119,119,56,60,41,59,21],[100,119,119,119,57,60,43,59,18],[104,119,119,119,58,60,46,59,14],[109,119,119,119,59,60,50,59,9],[113,119,119,119,60,60,53,59,5],[114,119,119,119,60,60,54,59,4],[117,119,119,119,60,60,57,59,1],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0]]},"10":{"eyes":119,"mice":60,"both":59,"rows":[[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[1,1,1,0,1,1,0,0,0],[1,1,1,0,1,1,0,0,0],[1,1,1,1,1,1,0,0,0],[1,1,1,1,1,1,0,0,0],[1,1,1,1,1,1,0,0,0],[2,2,2,1,2,2,0,0,0],[7,7,7,1,6,6,1,1,0],[9,9,9,2,6,6,3,3,0],[10,10,10,7,6,6,4,4,0],[13,13,13,10,8,8,5,5,0],[16,16,16,11,11,11,5,5,0],[21,21,21,13,16,16,5,5,0],[26,26,26,17,20,20,6,6,0],[33,33,33,23,25,25,8,8,0],[45,45,45,27,31,31,14,14,0],[51,52,52,35,34,35,17,17,0],[60,61,61,47,36,37,24,24,0],[67,68,68,57,40,41,27,27,0],[77,78,78,63,45,46,32,32,0],[84,85,85,75,48,49,36,36,0],[92,93,93,84,52,53,40,40,0],[96,98,98,88,54,56,42,42,0],[100,103,103,94,56,58,44,45,1],[102,106,106,101,56,58,46,48,2],[103,108,108,104,56,58,47,50,2],[104,110,110,107,56,58,48,52,2],[103,111,111,109,55,58,48,53,2],[105,115,115,111,56,60,49,55,2],[102,116,116,113,55,60,47,56,3],[101,116,116,116,54,60,47,56,3],[99,118,118,116,53,60,46,58,4],[99,118,118,118,53,60,46,58,4],[97,119,119,118,52,60,45,59,5],[95,119,119,118,52,60,43,59,6],[94,119,119,119,52,60,42,59,6],[93,119,119,119,52,60,41,59,7],[89,119,119,119,51,60,38,59,9],[86,119,119,119,50,60,36,59,9],[82,119,119,119,48,60,34,59,11],[81,119,119,119,47,60,34,59,11],[76,119,119,119,46,60,30,59,14],[72,119,119,119,44,60,28,59,14],[63,119,119,119,40,60,23,59,16],[57,119,119,119,39,60,18,59,18],[49,119,119,119,35,60,14,59,24],[43,119,119,119,32,60,11,59,28],[35,119,119,119,27,60,8,59,29],[30,119,119,119,23,60,7,59,33],[29,119,119,119,22,60,7,59,33],[21,119,119,119,16,60,5,59,36],[18,119,119,119,14,60,4,59,36],[14,119,119,119,12,60,2,59,40],[12,119,119,119,11,60,1,59,40],[7,119,119,119,6,60,1,59,43],[6,119,119,119,5,60,1,59,43],[6,119,119,119,5,60,1,59,43],[5,119,119,119,4,60,1,59,43],[3,119,119,119,3,60,0,59,44],[4,119,119,119,3,60,1,59,44],[7,119,119,119,6,60,1,59,43],[8,119,119,119,6,60,2,59,43],[11,119,119,119,9,60,2,59,41],[11,119,119,119,9,60,2,59,42],[15,119,119,119,12,60,3,59,42],[23,119,119,119,17,60,6,59,37],[29,119,119,119,20,60,9,59,35],[37,119,119,119,25,60,12,59,30],[43,119,119,119,30,60,13,59,27],[54,119,119,119,38,60,16,59,23],[67,119,119,119,43,60,24,59,20],[80,119,119,119,51,60,29,59,14],[93,119,119,119,54,60,39,59,10],[97,119,119,119,56,60,41,59,9],[102,119,119,119,57,60,45,59,6],[108,119,119,119,59,60,49,59,5],[112,119,119,119,60,60,52,59,3],[113,119,119,119,60,60,53,59,2],[116,119,119,119,60,60,56,59,1],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0]]},"20":{"eyes":120,"mice":60,"both":60,"rows":[[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,1,0,0,0,0,0],[0,0,0,1,0,0,0,0,0],[0,0,0,1,0,0,0,0,0],[0,0,0,1,0,0,0,0,0],[0,0,0,1,0,0,0,0,0],[0,0,0,1,0,0,0,0,0],[0,0,0,1,0,0,0,0,0],[0,0,0,1,0,0,0,0,0],[0,0,0,1,0,0,0,0,0],[0,0,0,1,0,0,0,0,0],[0,0,0,1,0,0,0,0,0],[0,0,0,2,0,0,0,0,0],[0,0,0,2,0,0,0,0,0],[0,0,0,2,0,0,0,0,0],[0,0,0,2,0,0,0,0,0],[0,0,0,2,0,0,0,0,0],[1,1,1,3,1,1,0,0,0],[1,1,1,8,1,1,0,0,0],[1,1,1,11,1,1,0,0,0],[1,1,1,12,1,1,0,0,0],[1,1,1,14,1,1,0,0,0],[1,1,1,18,1,1,0,0,0],[1,1,1,24,1,1,0,0,0],[1,1,1,28,1,1,0,0,0],[1,1,1,36,1,1,0,0,0],[1,2,2,48,1,1,0,1,0],[1,2,2,58,1,1,0,1,0],[1,2,2,64,1,1,0,1,0],[1,2,2,76,1,1,0,1,0],[1,3,3,85,1,2,0,1,0],[3,5,5,89,3,4,0,1,0],[6,9,9,95,4,6,2,3,0],[8,11,11,102,5,6,3,5,0],[11,14,14,105,7,8,4,6,0],[13,18,18,108,9,12,4,6,0],[18,25,25,110,14,18,4,7,0],[23,34,34,112,18,25,5,9,0],[34,46,46,114,23,31,11,15,0],[38,58,58,117,27,36,11,22,0],[46,67,67,117,30,40,16,27,0],[53,79,79,119,36,46,17,33,0],[51,86,86,119,34,49,17,37,0],[47,95,95,119,33,54,14,41,0],[46,102,102,120,32,57,14,45,0],[41,106,106,120,30,58,11,48,0],[36,109,109,120,28,58,8,51,0],[32,111,111,120,25,58,7,53,0],[30,113,113,120,23,59,7,54,0],[27,117,117,120,21,60,6,57,0],[22,117,117,120,17,60,5,57,0],[19,119,119,120,15,60,4,59,0],[18,119,119,120,14,60,4,59,0],[13,120,120,120,12,60,1,60,0],[11,120,120,120,10,60,1,60,0],[8,120,120,120,7,60,1,60,0],[7,120,120,120,6,60,1,60,0],[6,120,120,120,5,60,1,60,1],[5,120,120,120,4,60,1,60,1],[3,120,120,120,3,60,0,60,1],[2,120,120,120,2,60,0,60,1],[2,120,120,120,2,60,0,60,1],[2,120,120,120,2,60,0,60,1],[1,120,120,120,1,60,0,60,1],[1,120,120,120,1,60,0,60,1],[0,120,120,120,0,60,0,60,1],[0,120,120,120,0,60,0,60,1],[0,120,120,120,0,60,0,60,1],[0,120,120,120,0,60,0,60,1],[0,120,120,120,0,60,0,60,1],[0,120,120,120,0,60,0,60,1],[0,120,120,120,0,60,0,60,1],[0,120,120,120,0,60,0,60,1],[1,120,120,120,1,60,0,60,1],[2,120,120,120,1,60,1,60,1],[6,120,120,120,5,60,1,60,1],[8,120,120,120,6,60,2,60,1],[11,120,120,120,9,60,2,60,1],[17,120,120,120,12,60,5,60,1],[28,120,120,120,19,60,9,60,1],[34,120,120,120,23,60,11,60,1],[42,120,120,120,29,60,13,60,1],[56,120,120,120,40,60,16,60,1],[71,120,120,120,44,60,27,60,1],[89,120,120,120,53,60,36,60,1],[97,120,120,120,56,60,41,60,1],[103,120,120,120,57,60,46,60,0],[109,120,120,120,59,60,50,60,0],[114,120,120,120,60,60,54,60,0],[116,120,120,120,60,60,56,60,0],[120,120,120,120,60,60,60,60,0],[120,120,120,120,60,60,60,60,0],[120,120,120,120,60,60,60,60,0],[120,120,120,120,60,60,60,60,0],[120,120,120,120,60,60,60,60,0],[120,120,120,120,60,60,60,60,0],[120,120,120,120,60,60,60,60,0],[120,120,120,120,60,60,60,60,0],[120,120,120,120,60,60,60,60,0]]}},"upper":{"0":{"eyes":108,"mice":55,"both":53,"rows":[[0,0,0,0,0,0,0,0,0],[1,1,0,0,1,1,0,0,0],[1,1,0,0,1,1,0,0,0],[1,1,0,0,1,1,0,0,0],[1,1,0,0,1,1,0,0,0],[1,1,0,0,1,1,0,0,0],[1,1,0,0,1,1,0,0,0],[2,2,0,0,2,2,0,0,0],[3,3,0,0,2,2,1,1,0],[3,3,0,0,2,2,1,1,0],[3,3,0,0,2,2,1,1,0],[4,4,0,0,3,3,1,1,0],[4,4,0,0,3,3,1,1,0],[5,6,1,0,4,5,1,1,0],[9,10,3,0,7,8,2,2,0],[12,13,4,0,10,11,2,2,0],[17,18,7,0,13,14,4,4,0],[22,23,9,0,15,16,7,7,0],[25,27,9,0,18,19,7,8,0],[30,32,14,0,21,22,9,10,0],[32,35,14,0,22,24,10,11,0],[34,39,14,0,23,27,11,12,0],[39,45,15,0,27,31,12,14,0],[43,52,21,0,30,36,13,16,0],[49,60,25,0,33,39,16,21,0],[50,63,27,0,33,40,17,23,0],[53,69,30,0,37,44,16,25,3],[51,76,41,0,38,47,13,29,9],[58,89,55,0,41,50,17,39,12],[57,93,62,0,40,53,17,40,15],[52,97,71,1,36,55,16,42,20],[54,104,78,3,35,55,19,49,24],[47,106,85,4,30,55,17,51,25],[40,108,92,7,27,55,13,53,32],[36,108,96,9,24,55,12,53,35],[29,108,98,14,19,55,10,53,38],[24,108,101,14,16,55,8,53,42],[19,108,104,14,15,55,4,53,45],[16,108,106,20,14,55,2,53,47],[15,108,107,25,13,55,2,53,48],[15,108,107,27,13,55,2,53,48],[14,108,107,34,11,55,3,53,48],[14,108,107,50,12,55,2,53,48],[13,108,107,60,11,55,2,53,48],[16,108,107,71,13,55,3,53,47],[18,108,107,80,15,55,3,53,45],[16,108,107,91,13,55,3,53,45],[20,108,107,96,16,55,4,53,40],[24,108,107,98,19,55,5,53,37],[29,108,107,101,22,55,7,53,33],[37,108,107,105,27,55,10,53,27],[42,108,107,107,29,55,13,53,22],[51,108,107,107,35,55,16,53,18],[62,108,107,107,42,55,20,53,13],[66,108,108,107,42,55,24,53,9],[71,108,108,107,44,55,27,53,9],[74,108,108,107,45,55,29,53,7],[80,108,108,107,45,55,35,53,3],[83,108,108,107,46,55,37,53,3],[85,108,108,107,47,55,38,53,1],[90,108,108,107,51,55,39,53,1],[94,108,108,107,51,55,43,53,1],[96,108,108,107,52,55,44,53,1],[99,108,108,108,52,55,47,53,1],[101,108,108,108,53,55,48,53,1],[103,108,108,108,54,55,49,53,1],[104,108,108,108,54,55,50,53,1],[105,108,108,108,54,55,51,53,1],[106,108,108,108,54,55,52,53,0],[106,108,108,108,54,55,52,53,0],[107,108,108,108,55,55,52,53,0],[108,108,108,108,55,55,53,53,0],[107,108,108,108,55,55,52,53,0],[107,108,108,108,55,55,52,53,0],[107,108,108,108,55,55,52,53,0],[107,108,108,108,55,55,52,53,0],[107,108,108,108,55,55,52,53,0],[107,108,108,108,55,55,52,53,0],[107,108,108,108,55,55,52,53,0],[107,108,108,108,55,55,52,53,0],[107,108,108,108,55,55,52,53,0],[107,108,108,108,55,55,52,53,0],[107,108,108,108,55,55,52,53,0],[107,108,108,108,55,55,52,53,0],[107,108,108,108,55,55,52,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0],[108,108,108,108,55,55,53,53,0]]},"5":{"eyes":119,"mice":60,"both":59,"rows":[[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[1,1,0,0,1,1,0,0,0],[1,1,0,0,1,1,0,0,0],[1,1,0,0,1,1,0,0,0],[1,1,0,0,1,1,0,0,0],[1,1,0,0,1,1,0,0,0],[1,2,0,0,1,1,0,1,0],[1,2,0,0,1,1,0,1,0],[1,2,0,0,1,1,0,1,0],[1,2,0,0,1,1,0,1,0],[1,2,0,0,1,1,0,1,0],[2,3,0,0,2,2,0,1,0],[3,4,0,0,2,2,1,2,0],[3,4,0,0,2,2,1,2,0],[3,4,0,0,2,2,1,2,0],[4,5,0,0,3,3,1,2,0],[5,7,1,0,4,5,1,2,0],[5,10,3,0,4,8,1,2,0],[5,14,4,0,4,11,1,3,0],[6,19,7,0,5,14,1,5,0],[7,25,9,0,5,17,2,8,0],[8,29,10,0,6,19,2,10,1],[6,35,14,0,4,24,2,11,1],[7,38,14,0,4,25,3,13,1],[7,45,15,0,6,31,1,14,5],[9,53,23,1,7,35,2,18,5],[5,64,27,3,5,41,0,23,6],[3,67,29,4,3,42,0,25,7],[3,75,33,7,3,48,0,27,7],[3,85,45,9,3,51,0,34,7],[5,99,60,14,5,55,0,44,7],[6,105,72,14,6,59,0,46,7],[6,111,82,14,5,59,1,52,7],[7,116,89,21,6,59,1,57,7],[7,118,99,27,6,59,1,59,7],[6,119,103,29,5,60,1,59,7],[7,119,105,37,6,60,1,59,7],[6,119,109,54,5,60,1,59,7],[6,119,113,64,5,60,1,59,7],[5,119,115,78,4,60,1,59,7],[4,119,117,87,4,60,0,59,7],[6,119,117,99,6,60,0,59,7],[8,119,117,104,7,60,1,59,7],[9,119,117,106,8,60,1,59,7],[10,119,117,109,8,60,2,59,7],[13,119,117,114,10,60,3,59,7],[14,119,117,117,11,60,3,59,7],[22,119,117,117,16,60,6,59,6],[26,119,117,117,19,60,7,59,6],[33,119,118,117,23,60,10,59,3],[43,119,118,117,30,60,13,59,3],[49,119,118,117,32,60,17,59,2],[63,119,118,117,41,60,22,59,0],[72,119,118,117,45,60,27,59,0],[77,119,119,117,47,60,30,59,0],[83,119,119,118,49,60,34,59,0],[89,119,119,118,50,60,39,59,0],[93,119,119,118,51,60,42,59,0],[95,119,119,119,52,60,43,59,0],[102,119,119,119,56,60,46,59,0],[106,119,119,119,57,60,49,59,0],[108,119,119,119,57,60,51,59,0],[112,119,119,119,58,60,54,59,0],[113,119,119,119,58,60,55,59,0],[114,119,119,119,59,60,55,59,0],[115,119,119,119,59,60,56,59,0],[116,119,119,119,59,60,57,59,0],[116,119,119,119,59,60,57,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0]]},"10":{"eyes":119,"mice":60,"both":59,"rows":[[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,1,0,0,0,1,0,0,0],[0,1,0,0,0,1,0,0,0],[0,1,0,0,0,1,0,0,0],[0,1,0,0,0,1,0,0,0],[0,2,0,0,0,1,0,1,0],[0,2,0,0,0,1,0,1,0],[0,2,0,0,0,1,0,1,0],[0,2,0,0,0,1,0,1,0],[0,2,0,0,0,1,0,1,0],[1,3,0,0,1,2,0,1,0],[0,4,0,0,0,2,0,2,0],[0,4,0,0,0,2,0,2,0],[0,4,0,0,0,2,0,2,0],[0,5,0,0,0,3,0,2,0],[0,7,1,0,0,5,0,2,0],[0,13,4,1,0,10,0,3,0],[0,17,6,3,0,13,0,4,0],[0,24,9,4,0,16,0,8,0],[0,28,9,7,0,19,0,9,0],[0,35,14,9,0,24,0,11,0],[0,38,14,14,0,25,0,13,0],[1,46,15,14,1,32,0,14,0],[1,56,23,14,1,38,0,18,0],[1,64,27,21,1,41,0,23,0],[1,72,32,27,1,45,0,27,0],[1,82,41,29,1,50,0,32,0],[2,97,58,37,2,53,0,44,0],[2,102,69,54,2,57,0,45,0],[2,109,80,64,2,59,0,50,0],[1,116,89,78,1,59,0,57,0],[1,118,100,87,1,59,0,59,0],[1,119,104,99,1,60,0,59,0],[2,119,109,104,2,60,0,59,0],[2,119,109,106,2,60,0,59,0],[2,119,114,109,2,60,0,59,0],[2,119,117,114,2,60,0,59,0],[3,119,117,117,3,60,0,59,0],[6,119,117,117,5,60,1,59,0],[7,119,117,117,6,60,1,59,0],[10,119,117,117,8,60,2,59,0],[13,119,117,117,10,60,3,59,0],[15,119,117,117,12,60,3,59,0],[24,119,117,117,17,60,7,59,0],[30,119,117,117,22,60,8,59,0],[40,119,118,117,27,60,13,59,0],[48,119,118,118,32,60,16,59,0],[61,119,118,118,41,60,20,59,0],[71,119,118,118,45,60,26,59,0],[77,119,119,119,47,60,30,59,0],[84,119,119,119,50,60,34,59,0],[89,119,119,119,50,60,39,59,0],[92,119,119,119,51,60,41,59,0],[97,119,119,119,54,60,43,59,0],[103,119,119,119,56,60,47,59,0],[107,119,119,119,57,60,50,59,0],[111,119,119,119,58,60,53,59,0],[112,119,119,119,58,60,54,59,0],[114,119,119,119,59,60,55,59,0],[115,119,119,119,59,60,56,59,0],[116,119,119,119,59,60,57,59,0],[116,119,119,119,59,60,57,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[118,119,119,119,60,60,58,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0],[119,119,119,119,60,60,59,59,0]]},"20":{"eyes":120,"mice":60,"both":60,"rows":[[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0],[0,0,0,1,0,0,0,0,0],[0,1,0,3,0,1,0,0,0],[0,1,0,4,0,1,0,0,0],[0,1,0,7,0,1,0,0,0],[0,2,0,9,0,1,0,1,0],[0,2,0,14,0,1,0,1,0],[0,2,0,14,0,1,0,1,0],[0,2,0,14,0,1,0,1,0],[0,3,0,21,0,2,0,1,0],[0,4,0,27,0,2,0,2,0],[0,4,0,29,0,2,0,2,0],[0,5,0,37,0,3,0,2,0],[0,7,1,54,0,5,0,2,0],[0,13,4,64,0,10,0,3,0],[0,19,7,78,0,14,0,5,0],[0,26,9,87,0,18,0,8,0],[0,33,14,99,0,22,0,11,0],[0,38,14,104,0,25,0,13,0],[0,48,16,106,0,33,0,15,0],[0,63,27,109,0,41,0,22,0],[0,67,29,114,0,42,0,25,0],[0,82,41,117,0,50,0,32,0],[1,98,59,117,1,54,0,44,0],[1,106,76,117,1,59,0,47,0],[1,113,85,117,1,59,0,54,0],[1,118,99,118,1,59,0,59,0],[1,119,104,118,1,60,0,59,0],[1,119,109,118,1,60,0,59,0],[1,119,113,118,1,60,0,59,0],[1,119,117,118,1,60,0,59,0],[2,119,117,119,2,60,0,59,0],[5,119,117,119,4,60,1,59,0],[6,119,117,119,5,60,1,59,0],[11,120,118,120,8,60,3,60,0],[14,120,118,120,11,60,3,60,0],[23,120,118,120,16,60,7,60,0],[30,120,119,120,21,60,9,60,0],[42,120,119,120,29,60,13,60,0],[56,120,119,120,37,60,19,60,0],[69,120,119,120,45,60,24,60,0],[79,120,120,120,48,60,31,60,0],[88,120,120,120,50,60,38,60,0],[92,120,120,120,51,60,41,60,0],[96,120,120,120,53,60,43,60,0],[104,120,120,120,57,60,47,60,0],[109,120,120,120,58,60,51,60,0],[112,120,120,120,58,60,54,60,0],[114,120,120,120,59,60,55,60,0],[116,120,120,120,59,60,57,60,0],[117,120,120,120,59,60,58,60,0],[118,120,120,120,60,60,58,60,0],[119,120,120,120,60,60,59,60,0],[119,120,120,120,60,60,59,60,0],[119,120,120,120,60,60,59,60,0],[119,120,120,120,60,60,59,60,0],[119,120,120,120,60,60,59,60,0],[119,120,120,120,60,60,59,60,0],[119,120,120,120,60,60,59,60,0],[119,120,120,120,60,60,59,60,0],[119,120,120,120,60,60,59,60,0],[120,120,120,120,60,60,60,60,0],[120,120,120,120,60,60,60,60,0],[120,120,120,120,60,60,60,60,0],[120,120,120,120,60,60,60,60,0],[120,120,120,120,60,60,60,60,0],[120,120,120,120,60,60,60,60,0],[120,120,120,120,60,60,60,60,0],[120,120,120,120,60,60,60,60,0],[120,120,120,120,60,60,60,60,0],[120,120,120,120,60,60,60,60,0]]}}};
+  const el = id => document.getElementById(id);
+  const text = (id,t) => { el(id).textContent=String(t); };
+  const svg=el('plot');
+  const ns='http://www.w3.org/2000/svg';
+  const scales=['lower','upper'];
+  const left=31, right=16;
+  let shape='', mapX=x=>x, mapY=y=>y, track=[];
+  function add(kind,attrs,label){
+    const n=document.createElementNS(ns,kind);
+    for(const [k,v] of Object.entries(attrs)) n.setAttribute(k,v);
+    if(label!==undefined)n.textContent=label;
+    svg.appendChild(n);
+    return n;
+  }
+  function rebuild(w,h,error,mode){
+    svg.replaceChildren();
+    const top=9,base=h-45;
+    mapX=i=>left+(w-left-right)*i/99;
+    mapY=n=>base-(base-top)*n/120;
+    for(const v of [0,30,60,90,120]){
+      add('line',{x1:left,x2:w-right,y1:mapY(v),y2:mapY(v),class:'grid'});
+      add('text',{x:left-6,y:mapY(v)+4,'text-anchor':'end',class:'axis'},v);
+    }
+    for(const v of [0,25,50,75,99]){
+      add('text',{x:mapX(v),y:base+17,'text-anchor':'middle',class:'axis'},v+'%');
+    }
+    add('text',{class:'axis',x:(w+left-right)/2,y:h-4,'text-anchor':'middle'},'Reduction applied in software');
+    const line=add('line',{y1:top,y2:base,stroke:'var(--mute)','stroke-width':1.4,'stroke-dasharray':'3 3'});
+    for(const [i,split] of scales.entries()){
+      const points=curves[split][error].rows.map((row,index)=>
+        mapX(index).toFixed(2)+','+mapY(row[mode]).toFixed(2)).join(' ');
+      const style={points,fill:'none',stroke:i?'var(--b)':'var(--a)','stroke-width':3,
+        'stroke-linejoin':'round','stroke-linecap':'round'};
+      if(i)style['stroke-dasharray']='7 5';
+      add('polyline',style);
+    }
+    track=[line,
+      add('circle',{r:6.5,fill:'var(--a)',stroke:'white','stroke-width':1.5}),
+      add('rect',{width:8,height:8,fill:'var(--b)',stroke:'white','stroke-width':1.2})];
+  }
+
+  function update(){
+    const error=el('error').value, p=Number(el('loss').value);
+    const mode=Number(el('direction').value==='nominal');
+    const w=svg.clientWidth, h=svg.clientHeight;
+    const key=[error,mode,w,h].join('/');
+    if(shape!==key){
+      rebuild(w,h,error,mode);
+      shape=key;
+    }
+    text('amount',p+'%');
+    el('loss').setAttribute('aria-valuetext',p+' percent');
+    text('current','At '+p+'% reduction');
+    for(const n of [25,75]) el('set'+n).setAttribute('aria-pressed',String(p===n));
+    const x=mapX(p);
+    track[0].setAttribute('x1',x);
+    track[0].setAttribute('x2',x);
+    for (const [i,s] of scales.entries()){
+      const group=curves[s][error],r=group.rows[p];
+      const columns={Hits:r[mode], N:group.eyes, Total:r[mode], Matched:r[2],Direct:r[3],
+        Mice:r[4+mode],Both:r[6+mode],Animals:group.mice,Pairs:group.both};
+      for(const [k,v] of Object.entries(columns))text(s+k,v);
+      const y=mapY(r[mode]);
+      track[i+1].setAttribute('transform',i?'translate('+(x-4)+' '+(y-4)+')':'translate('+x+' '+y+')');
+    }
+    const g=curves.lower[error], a=g.rows[p], b=curves.upper[error].rows[p];
+    const relative=((1-(100-Number(error))/(100+Number(error)))*100);
+    const cutoff=relative.toFixed(2).replace(/\.00$/,'');
+    text('contrast','The matched rule requires a drop greater than '+cutoff+'%'+
+         (Number(error)?' (rounded).':'.')+' Both simpler checks use only the last two peaks after eligibility is established.');
+    text('exclusions',g.eyes+' of 120 eyes fit the unmodified nominal order in both comparisons. The second row requires two eligible eyes.');
+    const title='At '+p+'% digital reduction, '+a[mode]+' lower and '+b[mode]+' upper eyes exclude an unchanged scale among '+g.eyes+' eligible eyes per split.';
+    svg.setAttribute('aria-label',title);
+    let summary;
+    if(p===0)summary='Before any change, the nominal order must fit. Ineligible eyes stay out of both comparisons.';
+    else if(!mode && p>25 && a[8]){
+      const n=a[8], start=g.rows[25][0];
+      summary='Of the '+start+' lower-level eyes flagged at 25%, '+n+(n===1?' now fits':' now fit')+' an unchanged scale again, but only if the light direction reverses.';
+    }else if(!mode && p===25 && error==='10'){
+      summary='The same 45 eyes are flagged by the simpler brighter-pair rule at matched error. Now try 75%.';
+    }else if(mode){
+      summary='Ruling out a decrease in effective light adds '+(a[1]-a[0])+' lower and '+(b[1]-b[0])+' upper flags. That restriction needs separate evidence.';
+    }else{
+      summary='Allowing a decrease in effective light removes '+(a[1]-a[0])+' lower and '+(b[1]-b[0])+' upper flags compared with the same-or-higher setting.';
+    }
+    text('interpret',summary);
+  }
+  function setLoss(v){el('loss').value=String(v);update();}
+  for(const p of [25,75])el('set'+p).addEventListener('click',()=>setLoss(p));
+  el('loss').addEventListener('input',update);
+  el('error').addEventListener('change',update);
+  el('direction').addEventListener('change',update);
+  svg.addEventListener('click',e=>{
+    const rect=svg.getBoundingClientRect();
+    const x=e.clientX-rect.left-left;
+    setLoss(Math.min(99,Math.max(0,Math.round(99*x/(rect.width-left-right)))));
+  });
+  new ResizeObserver(update).observe(svg);
+  update();
+})();
+</script>
+</body></html>

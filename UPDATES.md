@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Publish the interactive mouse control and set the regeneration benchmark
+
+[Mouse.html](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Mouse.html) shows how counts change with the simulated reduction, error allowance and permitted direction of effective input. A [separate browser calculation](validation/profiles/mouse/browser_check.cjs) agreed on 9,600 displayed counts across 800 settings at four error allowances. The presets also passed at four widths without network access. The page runs locally with aggregate counts only.
+
+The [updated 23-task graph](Mouse.svg) covers the 16 profile tasks and seven mouse follow-up tasks. The [new timing plan](validation/profiles/mouse/Timing-plan.md) specifies 18 fresh calculations to test whether parallel regeneration saves time. The three external questions remain open.
+
 ## 28 December 2026 · Separate a threshold effect from a true contribution of multiple strengths
 
 The [matched rule](validation/profiles/mouse/Threshold.md) identifies the same 45 eyes as the lower-split profile at 10% error. All 18 flags beyond the prespecified single-peak count come from relaxing the cutoff to a drop strictly greater than 2/11. [Keeping the same 108 eyes](validation/profiles/mouse/Stability.md) across every tested tolerance gives 35 versus zero detections at 10%.
