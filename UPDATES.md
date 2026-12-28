@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Check the grade boundary and the value of retaining side labels
+
+A single vitreous-grade reread can remove either illustrative guarantee in the Auckland figures only across [the grade 1 to 2 boundary](read/README.md). An artificial swap of two mouse totals can remove both despite preserving group summaries. No evidence suggests that this swap occurred.
+
+In [Dušek and colleagues’ supplementary grades](https://doi.org/10.3390/cells10010023), 6 of 50 complete mouse rows in panel 2A had inter-eye differences in both day-27 fundus and day-28 histology grades. All six higher sides agreed. Holding group-specific side counts fixed already forces more agreements than disagreements among those six. The [side analysis](side/README.md) and [Bristol decision review](value/README.md) support checking endpoint reporting before training a predictor. We added checks of a fixed rereading budget, lost views and overlapping score components.
+
 ## 28 December 2026 · Measure parallel execution against a held-out prediction
 
 Four workers took a median 1.672 s for eight fixed cases, compared with 4.407 s at one worker. The [measured speedup was 2.636×](replay/README.md). Fitting Amdahl’s law on one and two workers predicted 2.478 s for four, an overestimate of 48.22%. It failed the planned 10% tolerance. The benchmark supports using four workers for this batch on this desktop. It does not measure the speed of research or forecast other machines.

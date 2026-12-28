@@ -1,0 +1,8 @@
+stress,M4_pair_forced,M6_V_total_fall_forced,M6_corrected_R_rise_forced,M6_flat_with_matched_V_falls_possible,both_main_claims_can_fail
+exact,1,1,1,0,0
+other,1,0,1,0,0
+down21,0,0,1,0,0
+up12,0,0,0,1,1
+one,0,0,0,1,1
+swap_V7,0,1,0,1,1
+one_total,0,0,0,1,0

@@ -22,12 +22,15 @@ T2,Methods,Browser parity,Compare browser and Python aggregate counts and error 
 T3,Methods,Visibility coding,Keep a lost view distinct from the worst score and model field coverage,T1,done,2026-12-28 04:16:55,clarity/README.md
 T4,Evidence,Bristol archive fit,Check original eye identifiers in candidate records and decision value,F1 T1,done,2026-12-28 04:24:04,external/README.md
 T5,Evidence,Next scheduled visit,Check persistence without skipping unavailable follow-up,T1,done,2026-12-28 04:24:04,persistence/README.md
-V7,Anatomy,Vitreous grade sensitivity,Test how local grading errors affect the two illustrative mice,V2 M6,active,2026-12-28 04:24:04,read/README.md
-F7,Evidence,Decision and prior work,Challenge novelty and define a decision worth changing,F1 T4,active,2026-12-28 04:24:04,value/README.md
-T6,Evidence,Laterality check,Test whether within-mouse orientation predicts later histology beyond tied outcomes,T1,active,2026-12-28 04:24:04,side/README.md
+V7,Anatomy,Vitreous grade sensitivity,Test how local grading errors affect the two illustrative mice,V2 M6,done,2026-12-28 04:32:12,read/README.md
+F7,Evidence,Decision and prior work,Challenge novelty and define a decision worth changing,F1 T4,done,2026-12-28 04:32:12,value/README.md
+T6,Evidence,Laterality check,Test whether within-mouse orientation predicts later histology beyond tied outcomes,T1,done,2026-12-28 04:32:12,side/README.md
+T7,Evidence,Fixed review budget,Compare dates under a fixed review budget with all feasible ties,T6,active,2026-12-28 04:32:12,reread/README.md
+T8,Methods,Lost structural views,Account for all measured vitreous falls even when the structural image is ungradable,T1,active,2026-12-28 04:32:12,missing/README.md
+M7,Anatomy,Shared score components,Identify whether the same features enter two nominally separate measurements,F1,active,2026-12-28 04:32:12,anchors/README.md
 H1,Lead,Offline workbench,Exercise assumptions and a fictional archive offline on desktop and mobile,M4 V4 V6 F6 T2 T5,active,2026-12-28 04:16:55,Explore.html
 H2,Lead,Reproduction and scaling,"Time identical work on one, two and four workers and test a held-out Amdahl prediction",V5 F5 M5 T2,done,2026-12-28 04:30:50,replay/README.md
-H3,Lead,Lab decision brief,"Provide a one-meeting archive proposal, alternatives and stopping criteria",V6 V7 F6 F7 M6 T3 T4 T5 T6 H1,planned,2026-12-28 04:16:55,Brief.pdf
+H3,Lead,Lab decision brief,"Provide a one-meeting archive proposal, alternatives and stopping criteria",V6 V7 F6 F7 M6 M7 T3 T4 T5 T6 T7 T8 H1,planned,2026-12-28 04:16:55,Brief.pdf
 H4,Lead,Release checks,"Check the extracted package, references and public repository",H2 H3,planned,2026-12-28 04:16:55,VERIFICATION.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md

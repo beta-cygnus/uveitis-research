@@ -8,7 +8,7 @@
 <text class="ser" x="49" y="110" font-size="51" font-weight="400" text-anchor="start" fill="#122e3b">When a quieter eye looks more damaged</text>
 <text x="50" y="153" font-size="24" font-weight="400" text-anchor="start" fill="#435f68">Use existing records to separate a clearer view, persistent structural change and a lower electrical response.</text>
 <rect x="49" y="181" width="1312" height="63" rx="8" fill="#122e3b"/>
-<text x="71" y="221" font-size="23" font-weight="600" text-anchor="start" fill="#ffffff">24 / 30 complete      ·      4 active      ·      2 planned</text>
+<text x="71" y="221" font-size="23" font-weight="600" text-anchor="start" fill="#ffffff">27 / 33 complete      ·      4 active      ·      2 planned</text>
 <text x="1338" y="221" font-size="21" font-weight="500" text-anchor="end" fill="#d7efec">4 workers used    /    3 external questions</text>
 <text x="50" y="289" font-size="24" font-weight="600" text-anchor="start" fill="#122e3b">Visibility</text>
 <rect x="49" y="303" width="313" height="3" rx="0" fill="#046d63"/>
@@ -28,9 +28,9 @@
 <text x="67" y="605" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">with targeted placement.</text>
 <path d="M205,628 l0,29" stroke="#77959b" stroke-width="2" fill="none"/>
 <path d="M199,648h12l-6,9z" fill="#77959b"/>
-<rect x="49" y="657" width="313" height="139" rx="9" fill="#fff1dc"/>
-<text x="67" y="685" font-size="16" font-weight="600" text-anchor="start" fill="#97500e">V6 · V7</text>
-<text x="344" y="685" font-size="15" font-weight="700" text-anchor="end" fill="#97500e">ACTIVE</text>
+<rect x="49" y="657" width="313" height="139" rx="9" fill="#ecf1ef"/>
+<text x="67" y="685" font-size="16" font-weight="600" text-anchor="start" fill="#046d63">V6 · V7</text>
+<text x="344" y="685" font-size="15" font-weight="700" text-anchor="end" fill="#046d63">DONE</text>
 <text x="67" y="718" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Stress-test grades</text>
 <text x="67" y="748" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Bound hidden grades and</text>
 <text x="67" y="773" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">vary the vitreous reading.</text>
@@ -53,9 +53,9 @@
 <text x="400" y="605" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">and human study tables.</text>
 <path d="M538,628 l0,29" stroke="#77959b" stroke-width="2" fill="none"/>
 <path d="M532,648h12l-6,9z" fill="#77959b"/>
-<rect x="382" y="657" width="313" height="139" rx="9" fill="#fff1dc"/>
-<text x="400" y="685" font-size="16" font-weight="600" text-anchor="start" fill="#97500e">F6 · F7</text>
-<text x="677" y="685" font-size="15" font-weight="700" text-anchor="end" fill="#97500e">ACTIVE</text>
+<rect x="382" y="657" width="313" height="139" rx="9" fill="#ecf1ef"/>
+<text x="400" y="685" font-size="16" font-weight="600" text-anchor="start" fill="#046d63">F6 · F7</text>
+<text x="677" y="685" font-size="15" font-weight="700" text-anchor="end" fill="#046d63">DONE</text>
 <text x="400" y="718" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Test the implication</text>
 <text x="400" y="748" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Model optical effects and</text>
 <text x="400" y="773" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">challenge the lab use case.</text>
@@ -78,12 +78,12 @@
 <text x="733" y="605" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">ERG and reading precision.</text>
 <path d="M871,628 l0,29" stroke="#77959b" stroke-width="2" fill="none"/>
 <path d="M865,648h12l-6,9z" fill="#77959b"/>
-<rect x="715" y="657" width="313" height="139" rx="9" fill="#ecf1ef"/>
-<text x="733" y="685" font-size="16" font-weight="600" text-anchor="start" fill="#046d63">M6</text>
-<text x="1010" y="685" font-size="15" font-weight="700" text-anchor="end" fill="#046d63">DONE</text>
+<rect x="715" y="657" width="313" height="139" rx="9" fill="#fff1dc"/>
+<text x="733" y="685" font-size="16" font-weight="600" text-anchor="start" fill="#97500e">M6 · M7</text>
+<text x="1010" y="685" font-size="15" font-weight="700" text-anchor="end" fill="#97500e">ACTIVE</text>
 <text x="733" y="718" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Check two measures</text>
-<text x="733" y="748" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Can better visibility explain</text>
-<text x="733" y="773" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">both structural scores?</text>
+<text x="733" y="748" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Test visibility and look for</text>
+<text x="733" y="773" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">shared score components.</text>
 <path d="M871,796 l0,22" stroke="#77959b" stroke-width="2" fill="none"/>
 <text x="1049" y="289" font-size="24" font-weight="600" text-anchor="start" fill="#122e3b">Archived visits</text>
 <rect x="1048" y="303" width="313" height="3" rx="0" fill="#046d63"/>
@@ -95,20 +95,20 @@
 <text x="1066" y="437" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">a second implementation.</text>
 <path d="M1204,460 l0,29" stroke="#77959b" stroke-width="2" fill="none"/>
 <path d="M1198,480h12l-6,9z" fill="#77959b"/>
-<rect x="1048" y="489" width="313" height="139" rx="9" fill="#ecf1ef"/>
-<text x="1066" y="517" font-size="16" font-weight="600" text-anchor="start" fill="#046d63">T3 · T4</text>
-<text x="1343" y="517" font-size="15" font-weight="700" text-anchor="end" fill="#046d63">DONE</text>
+<rect x="1048" y="489" width="313" height="139" rx="9" fill="#fff1dc"/>
+<text x="1066" y="517" font-size="16" font-weight="600" text-anchor="start" fill="#97500e">T3 · T4 · T8</text>
+<text x="1343" y="517" font-size="15" font-weight="700" text-anchor="end" fill="#97500e">ACTIVE</text>
 <text x="1066" y="550" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Check comparability</text>
 <text x="1066" y="580" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Identify lost views, shared</text>
 <text x="1066" y="605" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">fields and labelled eyes.</text>
 <path d="M1204,628 l0,29" stroke="#77959b" stroke-width="2" fill="none"/>
 <path d="M1198,648h12l-6,9z" fill="#77959b"/>
 <rect x="1048" y="657" width="313" height="139" rx="9" fill="#fff1dc"/>
-<text x="1066" y="685" font-size="16" font-weight="600" text-anchor="start" fill="#97500e">T5 · T6</text>
+<text x="1066" y="685" font-size="16" font-weight="600" text-anchor="start" fill="#97500e">T5 · T6 · T7</text>
 <text x="1343" y="685" font-size="15" font-weight="700" text-anchor="end" fill="#97500e">ACTIVE</text>
 <text x="1066" y="718" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Check persistence</text>
-<text x="1066" y="748" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Retain missed visits and</text>
-<text x="1066" y="773" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">test the value of laterality.</text>
+<text x="1066" y="748" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Test eye identity and a</text>
+<text x="1066" y="773" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">limited rereading budget.</text>
 <path d="M1204,796 l0,22" stroke="#77959b" stroke-width="2" fill="none"/>
 <path d="M205,818 l999,0" stroke="#77959b" stroke-width="2" fill="none"/>
 <path d="M372,818 l0,23" stroke="#77959b" stroke-width="2" fill="none"/>

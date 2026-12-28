@@ -1,0 +1,14 @@
+# Precalculation note
+
+This is a new retrospective question about Dušek et al.'s public expert grades, prompted by prior analyses of the same study. The primary panel and day follow the closest published clinical assessment before histology in the first panel. No claim of independent validation or prospective registration.
+
+* In Figure 2A compare day 27 clinical and day 28 histological order **within each mouse row**. Count missing bilateral comparisons, ties in either or both outcomes, strictly concordant sides (C), strictly opposite sides (D). Count each row once. Swapping the second pair interchanges C and D. Primary contrast C − D per complete mouse, ties zero. Also give C/(C+D), its denominator, right/left breakdown and informative synthetic row numbers. No grade arithmetic across modalities.
+* Preserve the possibility of common right/left scoring preference. Report expected C if the histology directions were arbitrarily permuted among strictly informative rows within each panel, holding both side margins fixed. Descriptive reference only. Show the smallest number of whole side-label exchanges at one endpoint that could remove any positive C − D.
+* For each incomplete comparison jointly enumerate all 0–4 completions. Report attainable ranges for C − D and C/(C+D) including whether the latter can be undefined. Never impute grades. As sensitivity require a gap of ≥2 recorded points on both scales, also compare day 21 and day 27 on the same rows with all six grades. The two-point filter is an illustrative stress test.
+* Repeat separately for 2B, 3A and each of the three Figure 4 tables in workbook order. Keep all rows regardless of group and report no intervention contrasts. Do not pool panels or treat them as independent. Do not infer function, worsening, reader error, causation or exchangeability of the eyes. A one-day difference and a change of modality both separate the primary measurements.
+
+## Additional check after seeing the first results
+
+How much of agreement is already possible with the same left/right frequencies but no mouse linkage? Enumerate the distribution of C − D over all distinct assignments of the observed histology directions to the observed fundus directions. Use each panel separately, first as one set and then preserving each of the two source groups inside that panel. Use the fully observed rows with ties retained, and separately condition on the originally informative rows only. Repeat on the same fully observed rows for the day 21 and day 27 comparison. Report the fraction reaching or exceeding the observed net count and whether the result is forced. This is a finite sensitivity reference, without a claim that mice are exchangeable.
+
+After computing this reference, separate overlap from direction. Among complete rows count the possible numbers of mice showing asymmetry in both modalities under the same reassignment, ignoring which side is higher.
