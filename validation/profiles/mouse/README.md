@@ -6,6 +6,12 @@ These are real control-eye response profiles with a **digital change to two ampl
 
 [Plan published before calculations](https://github.com/beta-cygnus/uveitis-research/blob/9d053a991a9a0569011bf0be2e3754864c7940d8/validation/profiles/mouse/PLAN.md) · [Source and licence](Source.md) · [Signal definition](Signal.md) · [All order and eye-pair counts](orders.csv) · [All detection counts](detection.csv)
 
+## What changed our interpretation
+
+* [Threshold comparison](Threshold.md) · In the primary split, matching the per-peak error allowance let one pair reproduce every one of the 45 flags. The apparent benefit over the 20% rule came from the cutoff.
+* [Fixed roster and omissions](Stability.md) · The eligible eyes were the same in both splits. Restricting to the 108 eyes eligible even at zero error leaves 35 versus zero at 10%. Neither comparison identifies a superior protocol.
+* [Exact response limits](Frontier.md) · In a post hoc stress test at a larger 75% digital reduction, **37 of the original 45 lower-split flags disappeared** because the revised peaks could fit by reversing the input direction. Fifteen other eyes became newly incompatible. If independent records justify same or higher effective input, all 119 fail at 75%. The nominal labels themselves are known here. The unrestricted model deliberately withholds that information to test an optical ambiguity.
+
 ## From source records to a controlled comparison
 
 Use 60 wild-type control mice from four current panels in [Liber et al.](https://doi.gin.g-node.org/10.12751/g-node.91g71z/). Each eye has five dark-adapted b-wave amplitudes at log strengths −3.7, −2.7, −1.7, −0.7 and +0.3. The lower split uses levels 1–4. The upper split uses 2–5. They overlap. In the first simulation the modified positions are 2 and 4. In the second they are 3 and 5. These are two different digital changes to the same original series.

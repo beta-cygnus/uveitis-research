@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Separate a threshold effect from a true contribution of multiple strengths
+
+The [matched rule](validation/profiles/mouse/Threshold.md) identifies the same 45 eyes as the lower-split profile at 10% error. All 18 flags beyond the prespecified single-peak count come from relaxing the cutoff to a drop strictly greater than 2/11. [Keeping the same 108 eyes](validation/profiles/mouse/Stability.md) across every tested tolerance gives 35 versus zero detections at 10%.
+
+In a [post hoc 75% stress](validation/profiles/mouse/Frontier.md), 37 of 45 lower-split flags vanished when the model could reverse input direction. They came from 26 mice. Fifteen other eyes became newly flagged. With direction fixed to same or higher input, 119 of 119 eyes excluded an unchanged scale. The two disjoint fit intervals explain how a larger signal change can escape the test. This establishes an interpretive limit in the control calculation.
+
 ## 28 December 2026 · Test a known digital reduction on five-level mouse b-wave profiles
 
 The [mouse control comparison](validation/profiles/mouse/README.md) uses 120 eyes in 60 current controls, with six older controls kept separate. The nominal order was compatible with 119 of 120 eyes at 10% tolerance. Reducing alternating peaks by a quarter ruled out an unchanged scale in 45/119 on the lower split and 0/119 on the upper split when input could move either way. Different peaks were reduced in the two splits. The older panel did not reproduce the direction of that difference.
