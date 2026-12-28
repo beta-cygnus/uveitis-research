@@ -5,6 +5,8 @@ The two CSV files contain project readings of the published appendix plots of **
 * [paths.csv](paths.csv) gives one possible whole trajectory per panel, mouse and path number. Weeks 1–12 provide the analysis window. Week 0 is excluded. A3a is vitreous OCT grade, A2d is fundus structural grade, A3b is retinal layer grade on OCT. Each total represents two eyes, each graded 0 to 4.
 * [readings.csv](readings.csv) gives combinations of six paths in mouse order M1 to M6. A nominated combination is consistent with the additional published summaries. The broader readings encode uncertainty in the plots. No probability is assigned to them. The structural cap of 3 and six final grade-3 eyes follow §3.1.4 and further restrict feasible combinations.
 
+[How the plot readings were selected](PROVENANCE.md) gives the ambiguous positions, additional assumptions and the effect of alternative interpretations. The [offline replay](check_paths.py) reproduces the candidate readings from 39 panel-week summaries.
+
 ## One forced interval
 
 M4 weeks 7 to 8 has vitreous total 6 then 1. Both eyes must begin at 2 or above and end at 1 or below. A simultaneous structural change from 3 to 4 requires exactly one eye to increase, since integer changes in two eyes add to one. That eye’s vitreous score necessarily fell. Its identity remains unknown. If changes of at least two are required in both components, the example is no longer forced.

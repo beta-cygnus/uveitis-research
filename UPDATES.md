@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Replay the source choices
+
+The [source reconstruction](source/PROVENANCE.md) records the nine ambiguous readings and reproduces 27 candidate paths and 25 reading rows. Group summaries alone retain two OCT layer readings. Marker fragments and drawing order favor one under explicit assumptions. The wider 96 combinations meeting the structural limits remain in the sensitivity analysis. These are readings of the same published plots.
+
 ## 28 December 2026 · Keep measured vitreous declines when structural views are lost
 
 The [fourth browser example](app/README.md) starts with zero rises in one completely graded window. Retaining [all five measured vitreous declines](missing/README.md) permits one or two structural rises. Allowing vitreous grades to be missing too changes the denominator. The [full-schedule sensitivity](denominator/README.md) optimizes numerator and denominator together. This example is fictional. If a lost view has no meaningful 0–4 structural grade, report only measured counts and exclusions.
@@ -22,7 +26,7 @@ We also [compared two ways of selecting mouse images](reread/README.md). Within 
 
 ## 28 December 2026 · Check the grade boundary and the value of retaining side labels
 
-A single vitreous-grade reread can remove either illustrative guarantee in the Auckland figures only across [the grade 1 to 2 boundary](read/README.md). An artificial swap of two mouse totals can remove both despite preserving group summaries. No evidence suggests that this swap occurred.
+A one-category change to a single eye’s vitreous grade at one visit, with both anatomical readings fixed, can remove either illustrative guarantee in the Auckland figures only across [the grade 1 to 2 boundary](read/README.md). An artificial swap of two mouse totals can remove both despite preserving group summaries. No evidence suggests that this swap occurred.
 
 In [Dušek and colleagues’ supplementary grades](https://doi.org/10.3390/cells10010023), 6 of 50 complete mouse rows in panel 2A had inter-eye differences in both day-27 fundus and day-28 histology grades. All six higher sides agreed. Holding group-specific side counts fixed already forces more agreements than disagreements among those six. The [side analysis](side/README.md) and [Bristol decision review](value/README.md) support checking endpoint reporting before training a predictor. We added checks of a fixed rereading budget, lost views and overlapping score components.
 
