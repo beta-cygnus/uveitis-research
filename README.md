@@ -18,6 +18,8 @@ Independent computational project for discussion with ocular inflammation resear
 
 [Current graph and assignments](TASKS.md) · [Three evidence tests and timing protocol](validation/PLAN.md). The release above preserves the previous analysis. Updates here examine whether external studies can supply repeated eye identifiers, visibility assessments and comparable ERG amplitudes together.
 
+[Mouse group estimates](rodent/README.md) · [Primate case with matched images and recordings](animal/README.md) · [Human recurrence, fibrosis and ERG](human-link/README.md) · [Serial amplitudes](human-link/Serial.md) · [69-command timing study](parallel/README.md)
+
 ## Where to start
 
 | Question | Evidence and next test |

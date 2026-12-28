@@ -1,0 +1,11 @@
+case_id,group,index_side,other_operated,blur_d5,clear_since_day,leak_d28,atrophy_d28,scar_if_no_atrophy,onl_d28,fig3_key,lens_opacity_mentioned
+7,A,R,0,0,5,0,0,none,slight,,
+8,A,L,1,0,5,0,0,tiny,maintained,,
+9,A,R,0,0,5,0,1,,marked,,
+10,A,R,0,0,5,0,0,tiny,slight,,
+11,A,R,0,1,14,0,0,tiny,marked,,
+3,B,R,0,1,14,1,1,,marked,,
+5,B,R,0,0,5,1,1,,marked,,
+6,B,R,0,0,5,1,0,tiny,slight,,
+12,B,R,0,1,14,0,1,,marked,B5,yes
+13,B,R,0,0,5,0,1,,marked,,

@@ -1,0 +1,11 @@
+# Offline checks
+
+Run `python -B read.py` with Python 3.10+ from this folder or use the script path from another directory. It recomputes the eight group contrasts from the manual coordinates and checks coverage and internal consistency of the rounded band table. It cannot verify the original figures without their exact files.
+
+For optional direct verification use `python -B read.py --archive DIRECTORY` with Pillow and the five JPEGs identified by [manifest](sources.csv) filenames `pone.0072161.g00{2,3,4,7}.jpg` and `nihms-1787310-f0006.jpg`. This checks hashes, searches for the red hollow markers and recomputes the band profiles. Only explicit `--write` with these files regenerates tables. The code has no network calls. Chen et al. released the PLOS material under CC0. No source images, raw data or other publications are distributed.
+
+Coordinates in [symbols.csv](symbols.csv) and [anchors.csv](anchors.csv) start at the top left, zero based.
+
+* Linear interpolation between the two labeled vertical ticks gives each mean. For unknown offsets up to r rows at both ages the change varies by up to 2r times the scale per pixel. This is a deterministic range, without axis error or biological uncertainty. Equation values are rounded after subtraction. The shape check searches within five rows vertically for a red border against a central 3 × 3 patch. The largest vertical discrepancy from the hand read was one pixel.
+* In each panel part, five 5 × 3 grayscale strips centered at x offsets −8, −4, 0, 4 and 8 search ±6 rows about the hand locator for the highest mean. Subtract the brighter of two same-sized strips centered seven rows above and below. Tabulate the median of the five contrasts. Alternate offsets are five and nine. As a print-range check divide by the 95th minus 5th percentile in the rectangle [20,180) × [12,124) relative to the panel corner. The five nearby profiles overlap and are not independent observations.
+* The `n_edge` fields count edge hits in each search window. B on day 21 fails all five on both sides, so negative contrasts there are failed locations. The ±12 search was **added after** detecting that the hand locator was too low as an error check, never as a replacement for the original read.

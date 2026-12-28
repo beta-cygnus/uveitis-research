@@ -40,13 +40,18 @@ V8,Lead,Eye correspondence,Test whether a single unknown left-right match change
 H6,Lead,Interactive eye match,Recalculate the matched example offline and cross-check all 84 comparison settings,V8 H5,done,2026-12-28 05:04:49,app/README.md
 H4,Lead,Release checks,"Check the extracted package, references and public repository",H2 H3 H6 F1a,done,2026-12-28 05:09:58,VERIFICATION.md
 Y01,Lead,Freeze decision rules,"Define the three tests, independence and the held-out timing target",H4,done,2026-12-28 06:16:41,validation/PLAN.md
-Y02,Rodent,Rodent sources,Check independent eye identifiers and repeated ocular observations,F1a M3,active,2026-12-28 06:16:41,rodent/README.md
-Y03,Animal,Other species,"Check retinal findings, opacity, visit timing and absolute ERG",F3 F4,active,2026-12-28 06:16:41,animal/README.md
-Y04,Human,Human comparisons,Test an eye-level implication in a separate population without exporting participant records,F5 F8,active,2026-12-28 06:16:41,human-link/README.md
+Y02,Rodent,Rodent sources,Check independent eye identifiers and repeated ocular observations,F1a M3,done,2026-12-28 06:26:58,rodent/README.md
+Y03,Animal,Other species,"Check retinal findings, opacity, visit timing and absolute ERG",F3 F4,done,2026-12-28 06:26:58,animal/README.md
+Y04,Human,Human comparisons,Test an eye-level implication in a separate population without exporting participant records,F5 F8,done,2026-12-28 06:26:58,human-link/README.md
 Y05,Lead,Bristol and visibility,"Check accessible primary labels, repeated fields and the effect of losing a view",T3 T4,active,2026-12-28 06:16:41,validation/Bristol.md
-Y06,Lead,Time the fixed queue,"Measure all 69 checks at 1, 2 and 4 workers and audit the forecast and load balance",Y01 H2,active,2026-12-28 06:16:41,parallel/README.md
+Y06,Lead,Time the fixed queue,"Measure all 69 checks at 1, 2 and 4 workers and audit the forecast and load balance",Y01 H2,done,2026-12-28 06:26:58,parallel/README.md
 Y07,Lead,Independent control,Test one measurement assumption against externally linked observations,Y01,active,2026-12-28 06:21:14,control/README.md
-Y08,Lead,Cross-check linkage,"Verify best candidates, population independence, endpoint keys and exclusions",Y02 Y03 Y04 Y05 Y07,planned,2026-12-28 06:16:41,validation/evidence.csv
+Y12,Rodent,Independent graders,Check whether reported agreement includes invisible or ungradable regions,Y02,active,2026-12-28 06:26:58,fields-link/README.md
+Y13,Human,Repeated human recordings,Verify paired amplitude changes under uncertain side order and optical exclusions,Y04,done,2026-12-28 06:29:02,human-link/Serial.md
+Y14,Animal,Independent control replay,Recount the locked sample and evaluate directional bias from the same public records,Y03 Y01,active,2026-12-28 06:26:58,control/Audit.md
+Y15,Human,Repeated rat outcomes,"Test the identity, schedule and attrition assumptions in recurrent uveitis records",Y13,active,2026-12-28 06:29:02,rat-link/README.md
+Y16,Lead,Held-out side comparison,Check a suspected direction effect in animals outside the paired analysis,Y01,active,2026-12-28 06:29:02,control/Holdout.md
+Y08,Lead,Cross-check linkage,"Verify best candidates, population independence, endpoint keys and exclusions",Y02 Y03 Y04 Y05 Y07 Y12 Y13 Y14 Y15 Y16,planned,2026-12-28 06:16:41,validation/evidence.csv
 Y09,Lead,Decide lab value,State which external questions changed and specify the next test capable of changing a lab conclusion,Y08,planned,2026-12-28 06:16:41,validation/README.md
 Y10,Lead,Audit parallel work,Separate observed agent overlap from numerical speedup and identify serial dependencies,Y06 Y08,planned,2026-12-28 06:16:41,parallel/Work.md
 Y11,Lead,Verify and release,"Check calculations, public package, summaries and task dependencies",Y09 Y10,planned,2026-12-28 06:16:41,validation/Verification.md

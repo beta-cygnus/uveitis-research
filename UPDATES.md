@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Linked individual observations and measured four-worker speed
+
+In [one primate eye](animal/README.md), clear vitreous from day 14 coexisted with day-28 foveal atrophy and smaller responses than the fellow eye in all four printed conditions. The missing baseline and the earlier lens problem matter. In [a human series](human-link/README.md), 9 of 40 eyes without recorded anterior reactivation had both fibrosis and subnormal ERG. A [separate serial check](human-link/Serial.md) found 5 of 12 eyes below an illustrative amplitude threshold despite stable broad fundus grades. Human cohorts may overlap. [Rodent group summaries](rodent/README.md) still lack individual joins. No source passes all three preclinical tests.
+
+The [frozen release queue](parallel/README.md) ran 3.596× faster at four workers. The median Amdahl forecast missed by 0.46%, although three blocks exceeded 10% error. An independent recount of the first mouse opacity sample prompted a [held-out side comparison](control/Holdout-plan.md) before retrieving the remaining amplitudes. The [register](TASKS.md) adds checks of masked reading, side bias and recurrent rat outcomes.
+
 ## 28 December 2026 · Identified a same-eye optical control before examining ERG values
 
 The [measurement plan](control/PLAN.md) fixes a side-specific test using IMPC mouse records. The 269 mice with matching identifiers include 281 unilateral opacity flags. None of the 20 abnormal vitreous records matched the selected ERG series. This can test a measurement assumption. The search for direct uveitis replication continues.

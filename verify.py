@@ -37,6 +37,9 @@ CORE = (
     "replay/test_timing.py", "replay/timing.py", "replay/diagnose.py", "app/build.py",
     "spatial/response.py", "spatial/challenge.py", "spatial/test_response.py",
     "spatial/decimal_check.py", "source/check_paths.py", "evidence/identification.py",
+    "parallel/check.py", "parallel/test_bench.py", "rodent/read.py",
+    "animal/animal.py", "animal/test_animal.py", "human-link/check.py",
+    "human-link/qualification.py", "human-link/serial_grades.py", "human-link/test_check.py",
 )
 EXAMPLES = {
     "archive/archive.py": ("same-eye-v1", {"all.joint": [2, 1], "all.joint_upper": [5, 3]}),

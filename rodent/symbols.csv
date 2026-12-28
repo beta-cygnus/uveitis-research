@@ -1,0 +1,9 @@
+panel,model,readout,unit,x8,y8,x12,y12,low,low_y,high,high_y,radius
+2B,R161H,fundus,score,202,398.5,256,371.5,0,440,3,302,5
+2C,AIRE-deficient,fundus,score,196,664,248,634,0,708.5,3,576.5,5
+3C,R161H,thickness,um,498,310.5,571,334,100,365.5,300,288.5,5
+3D,AIRE-deficient,thickness,um,489,522.5,548,538,100,558.5,300,480.5,5
+4D,R161H,vitreous,pp,531,350,601,380,0,443.5,120,304.5,5
+4F,AIRE-deficient,vitreous,pp,532,634.5,601,623,0,697.5,120,551.5,5
+7B,R161H,dark_b,uV,141,328.5,180,338,0,340,800,248.5,3
+7C,AIRE-deficient,dark_b,uV,157,504,194,505,0,516,800,424,3
