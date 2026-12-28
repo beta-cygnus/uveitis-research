@@ -1,6 +1,6 @@
 # Did a stable fundus total hide a higher structural grade?
 
-Unzip the folder, open [Validation.html](Validation.html) locally and choose **Lab report**. Start with the fictional example. It covers 16 eyes from eight mice on days 7 and 14. Each row below narrows the previous one.
+Extract the kit, read the [two-page note](Review.pdf), open [Validation.html](Validation.html) locally and choose **Lab report**. Start with the fictional example. It covers 16 eyes from eight mice on days 7 and 14. Each row below narrows the previous one.
 
 | What can be checked? | Eyes | Mice |
 |---|---:|---:|

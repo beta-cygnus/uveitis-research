@@ -2,7 +2,7 @@
 
 On this host the median fell from **58.52 seconds to 18.79 seconds**, saving 67.9%. Four workers finished first in all four balanced blocks. The Amdahl model fitted to the one- and two-worker medians **missed both held-out times**. Use the measured times to plan local replays. See the [separate proof for equal-duration research tasks](../Graph.md).
 
-[Plan before timing](https://github.com/beta-cygnus/uveitis-research/blob/843384548eb225cfb5515c33370971daec12f724/parallel/kernels/PLAN.md) · [Raw timings](metrics.json) · [Independent arithmetic check](audit.py) · [Exact solver](Exact.md) · [Path search](Paths.md) · [Follow-up on job order](Order.md)
+[Plan before timing](https://github.com/beta-cygnus/uveitis-research/blob/843384548eb225cfb5515c33370971daec12f724/parallel/kernels/PLAN.md) · [Raw timings](metrics.json) · [Independent arithmetic check](audit.py) · [Exact solver](Exact.md) · [Path search](Paths.md) · [Schedule comparison](Dispatch.md)
 
 ## Did the changes save time at four workers?
 

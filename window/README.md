@@ -29,7 +29,7 @@ Without the matching-field requirement, eight of nine stable totals had a higher
 
 **Do not interpret the final row as one out of three confirmed declines in function.** Two of the three have inadequate functional evidence. Across *all* total directions four eyes have a corroborated structural rise with a vitreous decline. One meets the ERG criterion and the other three have an absent recording, a different endpoint or poor quality.
 
-Among the nine eyes with a vitreous decline, four had a corroborated rise, two failed at least one observed requirement and three were unresolved. In six eyes with measured vitreous grades and no qualifying fall, the corresponding counts were one, two and three. Treat unresolved review statuses as possible passes or failures. The resulting difference in proportions ranges from **−2/9 to +11/18**. Either direction remains possible. The one-animal deletion envelope runs from −17/40 to +3/4. This illustrates a selection problem, without estimating an effect.
+Among the nine eyes with a vitreous decline, four had a corroborated rise, two failed at least one observed requirement and three were unresolved. In six eyes with measured vitreous grades and no qualifying fall, the corresponding counts were one, two and three. Treat unresolved review statuses as possible passes or failures. The resulting difference in proportions ranges from **−2/9 to +11/18**. These bounds span both directions. The one-animal deletion envelope runs from −17/40 to +3/4. This illustrates a selection problem, without estimating an effect.
 
 ## Prepare an authorized local extract
 

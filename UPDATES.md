@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Adopt the measured schedule and prepare the Bristol package
+
+[The two-page discussion note](Review.pdf) contrasts two constructed assignments of identical totals, reports conditional visibility simulations and walks through an explicitly fictional cohort. [The reviewer guide](Review.md) includes a no-ERG check. Removing the ERG file preserves the four corroborated stable-total rises and leaves all three corresponding vitreous falls without a functional test.
+
+In the [prespecified scheduling trial](parallel/kernels/Dispatch.md), staggering local browser work reduced paired wall time by 5.2304% on the 152-command workload. All four pairs favoured the change. The dispatcher uses it only for four-worker browser runs. The [expanded verification](validation/Verification.md) passed 166 commands and 256 unit tests. These timings are separate from [the one-to-four-worker trial](parallel/kernels/README.md). Final archive and release checks remain.
+
 ## 28 December 2026 · Separate visibility changes and trace quality, then check fixed-work speed
 
 [The lab report](Review.md) now separates field changes and measured structural pairs. [The extended ERG format](Columns.md) keeps the source response label, numeric amplitude and technical quality distinct. [Cross-engine tests](window/Parity.md) agreed on 45 reports and 49 rejections including the 25,000-eye limit. All 163 current commands and 253 unit tests passed.

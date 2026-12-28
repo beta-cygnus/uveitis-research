@@ -1,12 +1,12 @@
 # Bristol · Same-eye validation
 
-**2026-12-28 08:22 UTC** · 55 of 57 new tasks complete · 1 active · 1 planned · 40 earlier tasks complete · 3 evidence questions open.
+**2026-12-28 08:28 UTC** · 56 of 57 new tasks complete · 1 active · 0 planned · 40 earlier tasks complete · 3 evidence questions open.
 
 ![Four-agent plan, one critical chain and three open evidence questions.](Task-Graph.svg)
 
 [Decision rules](validation/PLAN.md) · [Dependency register](tasks.csv) · [Updates](UPDATES.md) · [Project](README.md)
 
-The diagram shows one optimal four-agent schedule if all 57 tasks take one equal step. The left column marks a longest dependency chain. Rows give feasible simultaneous work. The register gives the complete prerequisites. See the [proof and limits](parallel/Graph.md). This is a scenario, separate from measured computer time. The lead supervised [two Python timing runs](parallel/Work.md) and a [full browser comparison](parallel/schedule/Results.md). The performance audit could finish independently of the evidence review. The task count includes calculations, source checks and delivery. Evidence status changes only when the observations support a test.
+The diagram shows one optimal four-agent schedule if all 57 tasks take one equal step. The left column marks a longest dependency chain. Rows give feasible simultaneous work. The register gives the complete prerequisites. See the [proof and limits](parallel/Graph.md). This is a scenario, separate from measured computer time. The lead supervised [two Python timing runs](parallel/Work.md), [fixed-work timing](parallel/kernels/README.md) and a [browser order trial](parallel/kernels/Dispatch.md). The performance audit could finish independently of the evidence review. The task count includes calculations, source checks and delivery. Evidence status changes only when the observations support a test.
 
 <details>
 <summary>Show the dependency graph for all new tasks</summary>
@@ -136,7 +136,7 @@ flowchart TB
     Y49 --> Y52
     Y53["Y53 · Speed up path search"]:::done
     Y49 --> Y53
-    Y54["Y54 · Retime identical work"]:::active
+    Y54["Y54 · Retime identical work"]:::done
     Y52 --> Y54
     Y53 --> Y54
     Y55["Y55 · Bristol cohort check"]:::done
@@ -145,7 +145,7 @@ flowchart TB
     Y51 --> Y56
     Y57["Y57 · ERG recordability"]:::done
     Y51 --> Y57
-    Y11["Y11 · Verify and release"]:::planned
+    Y11["Y11 · Verify and release"]:::active
     Y09 --> Y11
     Y46 --> Y11
     Y48 --> Y11
@@ -216,11 +216,11 @@ flowchart TB
 | Y51 | done | **[Independent report replay](window/Independent.md)** · Challenge the local report with missing, mismatched and contradictory rows without exposing any eye record | Y50 | Evidence |
 | Y52 | done | **[Speed up exact bounds](parallel/kernels/Exact.md)** · Match every score and history, including cap, overflow and tie checks | Y49 | Rodent |
 | Y53 | done | **[Speed up path search](parallel/kernels/Paths.md)** · Verify feasibility, minimum cost and witness selection with independent tests | Y49 | Evidence |
-| Y54 | active | **Retime identical work** · Run matched four-worker comparisons and a new Amdahl forecast on unchanged commands | Y52 Y53 | Lead |
+| Y54 | done | **[Retime identical work](parallel/kernels/README.md)** · Run matched four-worker comparisons and a new Amdahl forecast on unchanged commands | Y52 Y53 | Lead |
 | Y55 | done | **[Bristol cohort check](validation/ward/README.md)** · Test which within-eye conclusions survive changing membership and identical structural grade distributions | Y51 | Evidence |
 | Y56 | done | **[Direction of visibility](window/Visibility.md)** · Separate improving and worsening fields and require original structural pairs in every numeric comparison | Y51 | Rodent |
 | Y57 | done | **[ERG recordability](validation/animal/recordability.md)** · Keep absent and non-recordable outcomes apart from numeric zero and technical rejection in the local report | Y51 | Animal |
-| Y11 | planned | **Verify and release** · Check calculations, public package, summaries and task dependencies | Y09 Y10 Y29 Y46 Y47 Y48 Y49 Y51 Y54 Y55 Y56 Y57 | Lead |
+| Y11 | active | **[Verify and release](validation/Verification.md)** · Check calculations, public package, summaries and task dependencies | Y09 Y10 Y29 Y46 Y47 Y48 Y49 Y51 Y54 Y55 Y56 Y57 | Lead |
 
 ## External evidence still needed
 

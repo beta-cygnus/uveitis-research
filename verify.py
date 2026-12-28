@@ -8,6 +8,7 @@ import re
 import shutil
 import subprocess
 import sys
+from threading import Lock
 
 HERE = Path(__file__).resolve().parent
 
@@ -58,6 +59,8 @@ CORE = (
     "validation/crab/change/changes.py", "validation/yield/coverage_bound.py",
     "parallel/schedule/audit/audit.py", "window/independent.py", "parallel/dag.py", "parallel/kernels/audit.py",
     "parallel/kernels/experiment.py check parallel/kernels/metrics.json",
+    "parallel/kernels/packing.py", "parallel/kernels/order.py parallel/kernels/order.json",
+    "parallel/kernels/test_dispatch.py",
     "parallel/kernels/test_exact.py", "parallel/kernels/test_paths.py",
     "validation/ward/verify.py", "validation/ward/alt/verify.py", "validation/ward/alt/demo.py",
     "validation/ward/lattice/lattice.py",
@@ -147,6 +150,31 @@ def execute(task, root, node, env):
         return 0, str(exc)[:240]
 
 
+def submit_checks(pool, tasks, root, node, env, interleave):
+    if not interleave:
+        return [pool.submit(execute, task, root, node, env) for task in tasks]
+    # Schedule B from parallel/schedule/schedule.py. Keep the inventory and
+    # reporting order. Interleave submissions and serialize browser checks.
+    p, n = len(CORE)+len(EXAMPLES), len(NODE)
+    c = len(tasks)-p-n
+    slots = [(i, 2, i) for i in range(p)]
+    slots += [((2*j+1)*p//(4*n), 1, p+j) for j in range(n)]
+    slots += [(j*p//(2*max(1, c-1)), 0, p+n+j) for j in range(c)]
+    gate = Lock()
+
+    def browser_check(task):
+        with gate:
+            return execute(task, root, node, env)
+
+    futures = [None]*len(tasks)
+    for _, _, i in sorted(slots):
+        if i >= p+n:
+            futures[i] = pool.submit(browser_check, tasks[i])
+        else:
+            futures[i] = pool.submit(execute, tasks[i], root, node, env)
+    return futures
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     p.add_argument("--root", type=Path, default=HERE, help="trusted project root")
@@ -177,7 +205,7 @@ def main():
     env = environment()
     failed, tests = 0, 0
     with ThreadPoolExecutor(max_workers=args.jobs) as pool:
-        futures = [pool.submit(execute, task, root, node, env) for task in tasks]
+        futures = submit_checks(pool, tasks, root, node, env, args.browser and args.jobs == 4)
         for task, future in zip(tasks, futures):
             n, error = future.result()
             tests += n

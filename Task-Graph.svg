@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1812" width="1240" height="1812" role="img" aria-labelledby="title desc"><title id="title">Bristol same-eye validation</title><desc id="desc">55 of 57 new tasks complete · 1 active · 1 planned · 40 earlier tasks complete · 3 evidence questions open. The four columns show an optimal equal-duration schedule. The left column is a critical chain. The register contains every dependency.</desc><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#65839b"/></marker></defs><rect width="1240" height="1812" fill="#f5f8fa"/><g font-family="Segoe UI, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1812" width="1240" height="1812" role="img" aria-labelledby="title desc"><title id="title">Bristol same-eye validation</title><desc id="desc">56 of 57 new tasks complete · 1 active · 0 planned · 40 earlier tasks complete · 3 evidence questions open. The four columns show an optimal equal-duration schedule. The left column is a critical chain. The register contains every dependency.</desc><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#65839b"/></marker></defs><rect width="1240" height="1812" fill="#f5f8fa"/><g font-family="Segoe UI, Arial, sans-serif">
 <text x="35" y="37" fill="#137369" font-size="17" font-weight="700" text-anchor="start">BRISTOL   /   SAME-EYE RESEARCH</text>
-<text x="1205" y="37" fill="#496579" font-size="17" font-weight="500" text-anchor="end">2026-12-28 08:22 UTC</text>
+<text x="1205" y="37" fill="#496579" font-size="17" font-weight="500" text-anchor="end">2026-12-28 08:28 UTC</text>
 <text x="35" y="81" fill="#173449" font-size="38" font-weight="600" text-anchor="start">What can run in parallel?</text>
-<text x="35" y="116" fill="#425d71" font-size="19" font-weight="500" text-anchor="start">55 of 57 new tasks complete · 1 active · 1 planned · 40 earlier tasks complete · 3 evidence questions open</text>
+<text x="35" y="116" fill="#425d71" font-size="19" font-weight="500" text-anchor="start">56 of 57 new tasks complete · 1 active · 0 planned · 40 earlier tasks complete · 3 evidence questions open</text>
 <text x="35" y="151" fill="#38566a" font-size="17" font-weight="400" text-anchor="start">Equal-duration scenario   ·   Each row takes one step. The first column is a longest chain. Numbers below each task show prerequisites.</text>
 <text x="35" y="193" fill="#496579" font-size="14" font-weight="700" text-anchor="start">STEP</text>
 <text x="96" y="193" fill="#125753" font-size="16" font-weight="700" text-anchor="start">CRITICAL CHAIN</text>
@@ -308,8 +308,8 @@
 </g>
 <text x="36" y="1454" fill="#547183" font-size="20" font-weight="600" text-anchor="start">15</text>
 <path d="M225 1396 V1410" stroke="#65839b" stroke-width="2.5" fill="none" stroke-linejoin="round" marker-end="url(#a)"/>
-<g data-task="Y54"><rect x="90" y="1412" rx="9" width="268" height="70" fill="#e4f0ff" stroke="#90b8e4" stroke-width="1.25"/>
-<text x="102" y="1431" fill="#12559e" font-size="14" font-weight="700" text-anchor="start">Y54   ·   ACTIVE</text>
+<g data-task="Y54"><rect x="90" y="1412" rx="9" width="268" height="70" fill="#d0eee6" stroke="#67b4a2" stroke-width="1.25"/>
+<text x="102" y="1431" fill="#0c685e" font-size="14" font-weight="700" text-anchor="start">Y54   ·   DONE</text>
 <text x="102" y="1453" fill="#173449" font-size="19" font-weight="600" text-anchor="start">Fixed queue retest</text>
 <text x="102" y="1472" fill="#355569" font-size="14" font-weight="400" text-anchor="start">After 52, 53</text>
 </g>
@@ -320,8 +320,8 @@
 </g>
 <text x="36" y="1540" fill="#547183" font-size="20" font-weight="600" text-anchor="start">16</text>
 <path d="M225 1482 V1496" stroke="#65839b" stroke-width="2.5" fill="none" stroke-linejoin="round" marker-end="url(#a)"/>
-<g data-task="Y11"><rect x="90" y="1498" rx="9" width="268" height="70" fill="#ffffff" stroke="#bdcfdc" stroke-width="1.25"/>
-<text x="102" y="1517" fill="#51687b" font-size="14" font-weight="700" text-anchor="start">Y11   ·   PLANNED</text>
+<g data-task="Y11"><rect x="90" y="1498" rx="9" width="268" height="70" fill="#e4f0ff" stroke="#90b8e4" stroke-width="1.25"/>
+<text x="102" y="1517" fill="#12559e" font-size="14" font-weight="700" text-anchor="start">Y11   ·   ACTIVE</text>
 <text x="102" y="1539" fill="#173449" font-size="19" font-weight="600" text-anchor="start">Verify and release</text>
 <text x="102" y="1558" fill="#355569" font-size="14" font-weight="400" text-anchor="start">After 09, 46, 48, 54, 55, 56, 57</text>
 </g>
@@ -343,5 +343,5 @@
 <text x="845" y="1685" fill="#173449" font-size="20" font-weight="600" text-anchor="start">Qualified ERG</text>
 <text x="845" y="1711" fill="#3a5366" font-size="16" font-weight="400" text-anchor="start">Comparable absolute amplitudes</text>
 </g>
-<text x="35" y="1776" fill="#125753" font-size="19" font-weight="600" text-anchor="start">Y49   ·   137 FIXED CHECKS   /   Order B, 1 → 4 workers   ·   55.50 s → 18.84 s   ·   2.95× speedup   ·   73.65% efficiency</text>
+<text x="35" y="1776" fill="#125753" font-size="19" font-weight="600" text-anchor="start">Y54   ·   152 FIXED CHECKS   /   Order A, 1 → 4 workers   ·   58.52 s → 18.79 s   ·   3.12× speedup   ·   77.88% efficiency</text>
 </g></svg>

@@ -1,6 +1,6 @@
 # Historical verification · v2026.12.28
 
-These instructions and file counts refer to the original full-schedule release. [Current project](README.md) · [Two-visit report](window/README.md)
+These instructions and file counts refer to the original full-schedule release. [Current verification](validation/Verification.md) · [Two-visit report](window/README.md)
 
 **28 December 2026 UTC.** The [public build containing the seven workbench views](https://github.com/beta-cygnus/uveitis-research/commit/270962536fed3dafcff760cd753bee33502f5bfd) matched all 251 tracked files when downloaded without a login. The full extracted copy passed **74 of 74 commands, including 148 unit tests**. The compact copy passed a separate offline browser check. The final package also checks the [12 Harvard file records](ledger/Harvard.md) and includes the updated research plan and task register.
 

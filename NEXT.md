@@ -25,8 +25,8 @@ If a new release appears, record the version and reuse terms. Read the header, c
 
 * A new OCT detector needs externally verified labels on the original scans, with negative regions and omitted fields documented. Counting bright foci without that comparison cannot validate cell counts.
 * A molecular signature needs independent experiment-level replication and a linked outcome. The present grade and function checks cannot identify a therapeutic mechanism.
-* Before adding computing capacity, time a fixed workload. The [four-worker benchmark](replay/README.md) supports local calculations and shows why a simple extrapolation failed.
+* Before adding computing capacity, time a fixed workload. The [four-worker benchmark](parallel/kernels/README.md) supports local calculations and shows why a simple extrapolation failed.
 
 ## Continuing the record
 
-For every material update, publish a dated [summary](UPDATES.md), changed code, study version, unit of analysis, evidence gained or ruled out, remaining uncertainty and the decision to continue or stop. Update the [task register](tasks.csv) and [graph](Task-Graph.svg) when dependencies change. Recheck the [downloaded release](VERIFICATION.md). Keep unpublished records and research correspondence out of the public repository. Include evidence of a failed replication as readily as a successful one.
+For every material update, publish a dated [summary](UPDATES.md), changed code, study version, unit of analysis, evidence gained or ruled out, remaining uncertainty and the decision to continue or stop. Update the [task register](tasks.csv) and [graph](Task-Graph.svg) when dependencies change. Recheck the [downloaded release](validation/Verification.md). Keep unpublished records and research correspondence out of the public repository. Include evidence of a failed replication as readily as a successful one.

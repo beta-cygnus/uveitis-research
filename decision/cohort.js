@@ -94,7 +94,7 @@
          ["Vitreous fall",v.roster],["Also a recorded structural rise",v.recorded_rise.yes],
          ["Also corroborated",v.corroboration.yes],
          ["Also a qualified ERG fall",vER.drop]]),
-      n("p",all?"Comparable ERG pairs were available for "+tested+" of "+all+" qualifying structural changes. The remaining count was "+(all-tested)+".":"No eye passes both the vitreous and corroborated structural criteria.","note"));
+      n("p",all?"Comparable ERG pairs were available for "+tested+" of "+all+" qualifying structural changes. The number without a comparable ERG pair was "+(all-tested)+".":"No eye passes both the vitreous and corroborated structural criteria.","note"));
     const sens=n("section",undefined,"paper");
     const clearRate=q=>{
       const tally=q.clear_structural, num=tally.yes[0], total=num+tally.no[0];
@@ -104,7 +104,7 @@
       makeTable("Complete clear comparisons",["Recorded structural rises in matched clear fields","Eyes with a rise / graded eyes"],[
         ["Vitreous fall",clearRate(v)],["Other measured eyes",clearRate(d.vitreous.other)]]),
       n("p","For corroboration, allow each unresolved structural review to fail or pass. Use all eyes with measured vitreous grades. These fractions describe uncertainty about the records."),
-      makeTable("Corroborated structural rises under review uncertainty",["Comparison","Possible fraction"],[
+      makeTable("Corroborated structural rises under review uncertainty",["Comparison","Review bounds"],[
         ["With vitreous fall ("+s.fall.n+")",rate(s.fall)],
         ["Other measured eyes ("+s.other.n+")",rate(s.other)],
         ["Difference, fall minus other",range(s.risk_difference)],
@@ -112,7 +112,7 @@
     let message="The comparison requires measured eyes in both groups.";
     if(s.risk_difference){
       const [lo,hi]=s.risk_difference.map(q=>Number(q.split("/")[0]));
-      message=lo<0 && hi>0?"Either direction is possible. The complete records alone cannot settle this comparison.":
+      message=lo<0 && hi>0?"The bounds span both directions. They allow every unresolved review to pass or fail, even if some grades rule that out.":
         lo>0 || hi<0?"The sign holds across these possible review outcomes. Check whether removing one animal changes it.":
         "The range includes a tie. A strict difference is not required.";
     }

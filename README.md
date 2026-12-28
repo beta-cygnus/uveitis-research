@@ -6,11 +6,11 @@ The [question for a lab](value/README.md) is whether a report based on inflammat
 
 Independent computational project for discussion with ocular inflammation researchers, including groups in Bristol. No institutional affiliation or endorsement is implied. Exploratory preclinical research only. No clinical decisions, treatment effects or new animal work.
 
-**[Start with the Bristol decision](validation/README.md)** · [Save the offline tool](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Validation.html) · [Reviewer handout](Review.md) · [Input guide](Columns.md) · [Five views](decision/README.md) · [Plan a review](Review-plan.md)
+**[Two-page Bristol note](Review.pdf)** · [Decision and limits](validation/README.md) · [Save the offline tool](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Validation.html) · [Reviewer handout](Review.md) · [Input guide](Columns.md) · [Five views](decision/README.md) · [Plan a review](Review-plan.md)
 
 Open the saved file and choose **Lab report**. The fictional 16-eye example shows how many eyes can be compared after requiring the same clear field, masked agreement and qualified electrical recordings. An approved [two-visit extract](window/README.md) can be checked locally. No server, cloud account or transfer of records is needed.
 
-[Research updates](UPDATES.md) · [Current task graph](Task-Graph.svg) · [Dependencies](TASKS.md) · [Four-agent schedule and proof](parallel/Graph.md) · [152-command timing experiment](parallel/kernels/README.md) · [Earlier full timing study](parallel/schedule/Results.md) · [Next checks](NEXT.md)
+[Research updates](UPDATES.md) · [Current task graph](Task-Graph.svg) · [Dependencies](TASKS.md) · [Four-agent schedule and proof](parallel/Graph.md) · [152-command timing experiment](parallel/kernels/README.md) · [Schedule comparison](parallel/kernels/Dispatch.md) · [Verification](validation/Verification.md) · [Next checks](NEXT.md)
 
 ## What to bring to a lab
 
@@ -60,10 +60,8 @@ No reviewed independent preclinical cohort supplied a testable series for all th
 | Does a rise move or persist? | [Linked grade bounds](intervals/README.md) reuse each visit across adjacent windows. [Follow-up](persistence/README.md) checks whether the higher grade persists to the next scheduled visit. The [Bristol and veterinary sources](external/README.md) illustrate why linkage matters. |
 | Why retain the side and the original grade? | [Single-grade changes](read/README.md) test the crucial boundary. [Paired histology](side/README.md) distinguishes informative from tied mice. [Value to Bristol](value/README.md) sets a practical stopping rule. |
 | Are the endpoints independent? | [A Bristol example](anchors/README.md) uses some of the same marked regions in two domains. [Same-eye human observations](linked/README.md) separate global recovery and local function. An [equal-slot comparison](reread/README.md) tests whether earlier mouse grades add value. |
-| Does more parallel work help? | [Timing study](replay/README.md) checks the same 80,000 simulations at one, two and four workers. |
-| What has changed? | **[New offline review tool](Validation.html)** · [Save the standalone file](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Validation.html) and open it locally. Explore the review list, choose a fixed budget, test paired grades and compare ERG denominators. [Instructions](decision/README.md) · [Unequal retrieval costs](bridge/value/README.md)
-
-[Research updates](UPDATES.md) summarize completed work, caveats and current priorities. |
+| Does more parallel work help? | The [simulation timing study](replay/README.md) checks 80,000 simulations. The [full-queue study](parallel/kernels/README.md) measures 152 fixed checks. The [schedule trial](parallel/kernels/Dispatch.md) evaluates the order of the work. |
+| What has changed? | [Research updates](UPDATES.md) record completed work, caveats and new evidence. |
 
 ## Reproduce the calculations
 
