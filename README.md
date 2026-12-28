@@ -1,16 +1,18 @@
 # Same-eye evidence in preclinical uveitis
 
-**[Download the Bristol kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-archive/Bristol-Archive-Kit.zip) · [Open the two-page Bristol note](SameEye.pdf) · [Five-minute walkthrough](START-HERE.md) · [Offline explorer](SameEye.html) · [Current results](validation/next/README.md) · [Task graph](SameEye.svg) · [Research updates](UPDATES.md)**
+**[Download the Bristol kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-archive/Bristol-Archive-Kit.zip) · [Open the two-page Bristol note](SameEye.pdf) · [Five-minute walkthrough](START-HERE.md) · [Offline explorer](SameEye.html) · [Current results](validation/next/README.md) · [Task graph](Calibration.svg) · [Research updates](UPDATES.md)**
 
 Would a second archived OCT view change a statement about recovery in the same eye? [One Bristol example](validation/next/planes/README.md) shows why it is worth checking. All three central counts increased while 18 separate positions went from 30 to 11 optical peaks in total. That comparison demonstrates a sampling problem. It cannot identify cells or measure whole-eye inflammation.
 
 Download [SameEye.html](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-archive/SameEye.html) or extract the kit. Open the file locally and select **03 Bristol scans**, then **06 Review**. The [proposed pilot](validation/next/Impact.md) uses existing records, includes a fictional example and stops if the original review already reconciled both views. The browser performs the calculation locally. Keep animal records and small counts on site.
 
+The [three-visit recording check](validation/next/calibration/Linked.md) makes one record particularly valuable. Verify the largest week-10 a-wave change, its week-0 reference and the same eye at week 8. A [small change in chart allowance](validation/next/calibration/Loss.md) or a changed reference can overturn the result.
+
 [Shayan](validation/next/selection/README.md) remains the first external priority. Given ten common eyes and a two-pixel reading allowance, setting aside eyes within 5 µm of baseline thickness would omit at least two with a negative plotted b-wave change at both selected visits in the first display. A [reference check](validation/next/selection/reference/README.md) shows why the eye-specific baseline matters. Other evidence includes [four real EAU eyes](validation/next/eyes/README.md), [25 repeat rat recordings](validation/next/repeat/README.md) and [paired minipig signals](validation/next/pig/README.md).
 
 **All three external questions remain open.** No eligible independent source in the [78-record review](validation/Evidence.md) provided the required same-eye inflammation and injury grades, comparable visibility or quality-accepted repeat ERGs. Separate controls challenge assumptions. They cannot fill a missing measurement in another study.
 
-[Full project and checksums](validation/next/Verification.md) · [Tasks and dependencies](TASKS.md) · [Measurement and code checks](validation/next/Checks.md) · [Amdahl benchmark](validation/next/parallel/README.md) · [Full verification timing](validation/next/parallel/Batch.md) · [Schedule proof](validation/next/parallel/Schedule.md) · [Next decisions](NEXT.md)
+[Full project and checksums](validation/next/Verification.md) · [Tasks and dependencies](TASKS.md) · [Measurement and code checks](validation/next/Checks.md) · [Amdahl benchmark](validation/next/parallel/README.md) · [Full verification timing](validation/next/parallel/Batch.md) · [Updated timing and schedule proof](validation/next/calibration/Schedule.md) · [Next decisions](NEXT.md)
 
 Independent, exploratory research. No institutional affiliation, endorsement or clinical use. The Bristol-derived counts and results are for non-commercial use under the [source terms](validation/next/planes/README.md). Other datasets retain their respective terms and credits.
 

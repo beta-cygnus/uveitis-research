@@ -1,8 +1,8 @@
 # Bristol · How much could recording changes explain?
 
-**2026-12-28 21:49 UTC** · 6 of 9 complete · 2 active · 1 planned. The archived 20 tasks are complete. Three external validation questions remain open.
+**2026-12-28 21:55 UTC** · 7 of 9 complete · 1 active · 1 planned. The archived 20 tasks are complete. Three external validation questions remain open.
 
-[Current analysis](validation/next/calibration/PLAN.md) · [Complete task table](tasks.csv) · [Archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) · [Data requirements](validation/PLAN.md)
+[Current graph](Calibration.svg) · [Current analysis](validation/next/calibration/PLAN.md) · [Complete task table](tasks.csv) · [Archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) · [Data requirements](validation/PLAN.md)
 
 ```mermaid
 flowchart LR
@@ -21,7 +21,7 @@ flowchart LR
     K02 --> K06
     K03 --> K06
     K05 --> K06
-    K08["K08 · Verify the expanded graph"]:::active
+    K08["K08 · Verify the expanded graph"]:::done
     K03 --> K08
     K07["K07 · Reassess practical value"]:::active
     K04 --> K07
@@ -42,7 +42,7 @@ flowchart LR
 | K04 | done | **[Use verified paired traces](validation/next/calibration/observed/README.md)** · Test a common scale on the eleven measured right-eye pairs. | K01 |
 | K05 | done | **[Check explicit fits](validation/next/calibration/verify.py)** · Independently verify parameters, positive amplitudes and marker use. | K01 |
 | K06 | done | **[Test longitudinal conflict](validation/next/calibration/Linked.md)** · Exhibit a contradiction or a verified compatible assignment. | K02 K03 K05 |
-| K08 | active | **Verify the expanded graph** · Check dependencies and the extra degree of parallelism. | K03 |
+| K08 | done | **[Verify the expanded graph](validation/next/calibration/Schedule.md)** · Check dependencies and the extra degree of parallelism. | K03 |
 | K07 | active | **Reassess practical value** · Say what the laboratory could rule out and what remains unknown. | K04 K06 |
 | K09 | planned | **Check the published work** · Reproduce the new calculations and public release receipts. | K07 K08 |
 

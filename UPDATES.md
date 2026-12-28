@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Four workers shorten the checked grid replay to 436 ms
+
+[Four workers](validation/next/calibration/Schedule.md) won all eight comparisons. Relative to one worker the fresh and reused speeds were 2.43× and 3.37×. Amdahl’s ideal was 3.95×. The [updated graph](Calibration.svg) shows the new nine-task extension. In a separate unit-time model the 29 archive and recording tasks require at least 12 stages at four workers. Seven follow-up tasks are complete. The [baseline ratio calculation](validation/next/calibration/Ratios.md) also shows why a barely compatible solution might require unusually large measured ratios.
+
 ## 28 December 2026 · Separate common trough errors from changes in the two measured distances
 
 The [negative control](validation/next/calibration/observed/Interpretation.md) shows that common trough motion cancels from the peak-to-reference distance. None of the eleven minipig profiles fits one gain across dark steps with only such motion. The ten compatible cases at 10% need additional freedom. The minimum independent allowances for the printed profiles span roughly 1.41% to 25.32%. These are model requirements. Instrument precision remains unknown.
