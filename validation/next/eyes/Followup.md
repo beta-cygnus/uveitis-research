@@ -1,0 +1,16 @@
+# What the Gutowski follow-up adds
+
+**Keep posterior visibility separate from both inflammation and retinal injury.** A later study documents how one can lose the posterior view while still observing the front of the eye. None of the records checked supplies the missing day-15 injury assessments for the [Gutowski et al. mouse series](https://pmc.ncbi.nlm.nih.gov/articles/PMC5361579/), a registered field reread or repeated absolute ERG. The [three questions](../../PLAN.md) remain open for this series.
+
+## Two different ways a posterior observation can fail
+
+* **No usable image.** [Cuartero-Martínez et al. 2024](https://doi.org/10.1016/j.ijpharm.2024.124516), a separate rat study citing Gutowski, report anterior findings but describe turbidity preventing reliable posterior examination ([§3.2, p. 5](https://scientiasalut.gencat.cat/bitstream/11351/12088/1/preclinical_characterization_endotoxin_induced_uveitis_models_using_oct_pet_ct_proteomics_2024.pdf#page=5), discussion p. 9). The report gives no eye-by-visit roster of lost fields. No loss rate or individual cause can be transferred to the four EAU eyes.
+* **A recorded grade with ambiguous meaning.** [John et al. 2020, Fig. 2a and OCT scoring](https://pmc.ncbi.nlm.nih.gov/articles/PMC7347586/) used three masked grades per image and reported the median. Severe opacity could leave the posterior score unavailable. Where scorable, a 3 or 4 could reflect vitreous opacity or retinal findings. Even concordant grades cannot resolve those alternatives. The figure's 108 and 9 refer to groups spanning two study streams, with no paired field denominator. The supplement contains figures and legends. This mouse study complements the [later PMU scoring check](../../../rodent/evidence.md).
+
+For an archive review, retain separate entries for **posterior assessment attempted**, **field readable** and **retinal injury scored**. Leave each unknown when undocumented. Visibility loss can coexist with a valid anterior observation. A later visible lesion still needs comparable earlier coverage before calling it new.
+
+## Why the other series cannot fill the gap
+
+[Pepple et al. 2016, Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC4942250/) links rats 10 and 11 across days 0, 2, 4 and 14 for anterior chamber cells and a ciliary body index. Neither measures retinal injury. [Pepple et al. 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5963002/) links two compartments within an eye at peak inflammation. [Wilson et al. 2023, Fig. 1 and Supplement 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10064916/) distinguish serial clinical summaries, terminal histology and fellow-eye comparisons. These links cannot establish repeated separate injury grades.
+
+Targeted check, 28 December 2026. The [public PMC file inventory](https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC5361579.) contains article formats, five figures and a table image. We screened author and citing records in Europe PMC and OpenAlex, checked the above article supplements where available, and searched UW thesis records, related DOI records in DataCite, Figshare and Dryad. No additional keyed archive was verified. This was a targeted search, with incomplete author-index coverage.

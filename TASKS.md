@@ -1,6 +1,6 @@
 # Bristol · Shayan and independent repeat measurements
 
-**2026-12-28 20:37 UTC** · 11 of 20 complete · 3 active · 6 planned · three external questions open.
+**2026-12-28 20:49 UTC** · 14 of 20 complete · 2 active · 4 planned · three external questions open.
 
 [Analysis decisions](validation/next/PLAN.md) · [Minipig addition](validation/next/pig/PLAN.md) · [Validation requirements](validation/PLAN.md) · [Prior graph](Mouse.svg) · [All dependencies](tasks.csv)
 
@@ -35,13 +35,13 @@ flowchart LR
     N01 --> N16
     N17["N17 · Check trace markers"]:::done
     N01 --> N17
-    N18["N18 · Test changes in light"]:::active
+    N18["N18 · Test changes in light"]:::done
     N15 --> N18
     N16 --> N18
     N17 --> N18
-    N19["N19 · Trace four right eyes"]:::active
+    N19["N19 · Trace four right eyes"]:::done
     N01 --> N19
-    N20["N20 · Bound changes in detection"]:::planned
+    N20["N20 · Bound changes in detection"]:::done
     N19 --> N20
     N11["N11 · Cross-check simulations"]:::planned
     N08 --> N11
@@ -54,7 +54,7 @@ flowchart LR
     N03 --> N12
     N04 --> N12
     N11 --> N12
-    N13["N13 · Verify parallel speed"]:::planned
+    N13["N13 · Verify parallel speed"]:::active
     N10 --> N13
     N14["N14 · Publish verified kit"]:::planned
     N12 --> N14
@@ -79,12 +79,12 @@ flowchart LR
 | N15 | done | **[Match terminal tissue](validation/next/pig/Source.md)** · Identify which terminal observations can legitimately be associated with repeated ERGs. | N01 |
 | N16 | done | **[Link recorded eyes](validation/next/pig/extract.py)** · Verify side, time, units and stimulus labels in the minipig report archive. | N01 |
 | N17 | done | **[Check trace markers](validation/next/pig/audit/README.md)** · Compare tabulated values with visible marker timing and polarity. | N01 |
-| N18 | active | **Test changes in light** · Challenge a shift and scale explanation against real repeated six-step responses. | N15 N16 N17 |
-| N19 | active | **Trace four right eyes** · Verify the same-eye EAU table, masked assessments and ambiguities in the paper. | N01 |
-| N20 | planned | **Bound changes in detection** · Calculate the visibility or field change needed to explain two recorded rises. | N19 |
+| N18 | done | **[Test changes in light](validation/next/pig/README.md)** · Challenge a shift and scale explanation against real repeated six-step responses. | N15 N16 N17 |
+| N19 | done | **[Trace four right eyes](validation/next/eyes/README.md)** · Verify the same-eye EAU table, masked assessments and ambiguities in the paper. | N01 |
+| N20 | done | **[Bound changes in detection](validation/next/eyes/Detection.md)** · Calculate the visibility or field change needed to explain two recorded rises. | N19 |
 | N11 | planned | **Cross-check simulations** · Independently verify arithmetic and source interpretations, including failures. | N08 N09 N10 N18 N20 |
 | N12 | planned | **Reassess impact** · State separately what an archive review can test and which questions remain open. | N02 N03 N04 N11 |
-| N13 | planned | **Verify parallel speed** · Check the schedule and Amdahl prediction against measured numerical work. | N10 |
+| N13 | active | **Verify parallel speed** · Check the schedule and Amdahl prediction against measured numerical work. | N10 |
 | N14 | planned | **Publish verified kit** · Replay clean published code, verify the deliverables and publish the handoff. | N12 N13 |
 
 ## How much parallel work fits?

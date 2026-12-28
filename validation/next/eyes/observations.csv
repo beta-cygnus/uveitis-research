@@ -1,0 +1,9 @@
+animal,side,day,oct_vitreous,consolidation,hist_vitreous,hist_grade
+EAU1,R,15,38,absent,,
+EAU1,R,21,47,present,178,1
+EAU2,R,15,4,absent,,
+EAU2,R,21,62,absent,56,0.5
+EAU3,R,15,slash_zero,absent,,
+EAU3,R,21,slash_zero,absent,2,0
+EAU4,R,15,slash_zero,absent,,
+EAU4,R,21,slash_zero,absent,1,0

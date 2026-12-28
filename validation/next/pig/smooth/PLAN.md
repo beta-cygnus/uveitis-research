@@ -1,0 +1,7 @@
+# Does a shared curve require implausibly steep segments?
+
+The earlier [order test](../Method.md) can fit an arbitrarily small nonzero change as soon as the rank order is favorable. That is a mathematical limitation. This post hoc extension asks how much effective light would have to change when the response cannot turn arbitrarily steeply.
+
+Keep the 11 right eyes and dark steps 3–6 from the [two-wave extension](../Extension.md). Fit the same two wave shapes with a shared positive vertical gain. Impose an upper bound K on the absolute change in log response per unit change of log input. On the a magnitude the slope lies in [0,K]. On b it may switch from [0,K] to [−K,0] once. Interpolate linearly in log coordinates between knots. We will examine K = 0.5, 1, 2, 4 and 8, with tolerance 0%, 5%, 10% and 20% on each wave value. Keep g equal to one, within [1/1.10,1.10], or unrestricted positive. Search continuously over q in [1/3,3]. Preserve separate possible intervals, equality at coincident strengths and infeasible settings.
+
+These bounds are sensitivity settings. None is calibrated to this cohort, an optical clarity grade or disease. The ordered profile results, reference sensitivity and the tissue example are already known. The continuous bounds were unknown when these decisions were recorded. Compare the full set of 660 combinations to an independent solution and to the unrestricted shape check.

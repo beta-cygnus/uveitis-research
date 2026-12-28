@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Four mouse eye records and a test of input changes
+
+[Gutowski’s four right eyes](validation/next/eyes/README.md) bring the inflammation comparison into an actual EAU table. The one numeric pair without a consolidation flag rose from 4 to 62 visible cells per scan. With constant burden and comparable sampling, [detection alone](validation/next/eyes/Detection.md) would have to rise 15.5-fold. [Changing one scan position](validation/next/eyes/Evidence.md) could still produce that average. The early structural grades and ERGs are missing. A [separate veterinary series](validation/next/equine/README.md) warns against selecting records by clinical recurrence alone.
+
+[The paired preclinical simulations](validation/next/pig/README.md) verify 420 minimum tolerances against a second calculation. On the stronger steps in 11 minipig right eyes, nine fit shared light and gain changes at ±10%. The count rises to ten with an exploratory voltage reference. The eye with terminal atrophy and retinal inflammatory cells can fit the common-gain model exactly. A good fit cannot exclude a tissue finding. [New continuous sensitivity question](validation/next/pig/smooth/PLAN.md) · [Parallel schedule](validation/next/parallel/Schedule.md)
+
 ## 28 December 2026 · When selecting eyes by thickness or by a single electrical cutoff can fail
 
 With a common ten-eye roster, both marker readings and a two-pixel allowance, a [5 µm thickness screen](validation/next/selection/README.md) in the first Shayan series would omit at least two eyes with dark b-wave losses at both weeks 8 and 12. At least one is down by 50 µV at both visits. A third pixel removes the magnitude guarantee. In the other series no positive minimum follows.
