@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Verify the downloads and lock a forecast for the shipped package
+
+[All five release downloads](parallel/release/Receipt.md) matched their checksums without a login. The [updated register](TASKS.md) keeps the 57 original tasks intact and adds eight release checks, including a review of the separate two-visit and full-schedule form instructions. [Two predictions](parallel/release/Plan.md) are fixed before measuring the actual 166-command program. At four workers the earlier Amdahl fit predicts 2.49× speedup. Using the earlier measured ratios with a schedule adjustment predicts 3.29×. The difference is large enough to matter for planning.
+
 ## 28 December 2026 · Complete the validation package checks
 
 The [preflight source export](https://github.com/beta-cygnus/uveitis-research/tree/f3628fae4c01f2126e25a6c2f36d576bf17fea32) matched all 557 tracked files. The [three verification modes](validation/Verification.md) passed 154, 162 and 166 commands respectively, including 256 unit tests each. Both ZIPs passed manifest checks. The extracted reviewer kit ran offline with and without ERG data. All 57 new tasks and 40 earlier tasks in the [public register](TASKS.md) are complete.

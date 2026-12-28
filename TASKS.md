@@ -1,6 +1,54 @@
-# Bristol · Same-eye validation
+# Bristol · Current work
 
-**2026-12-28 08:30 UTC** · 57 of 57 new tasks complete · 0 active · 0 planned · 40 earlier tasks complete · 3 evidence questions open.
+**2026-12-28 08:36 UTC** · 2/8 release checks complete · 3 active · 3 planned · 57/57 original tasks complete · 3 external questions open.
+
+[Release verification](parallel/release/Receipt.md) · [Dependency register](tasks.csv) · [Four-agent schedule](parallel/Graph.md) · [Updates](UPDATES.md)
+
+## Post-release checks
+
+These eight checks extend the 57-task research phase. Four independent checks follow the original release. An arrow is a prerequisite. The three external questions can be investigated independently once their own source records are available.
+
+```mermaid
+flowchart LR
+    Y11["Verified release"]:::done
+    Z1["Z1 · Verify public downloads"]:::done
+    Y11 --> Z1
+    Z2["Z2 · Specialist capacity"]:::active
+    Y11 --> Z2
+    Z3["Z3 · Freeze two predictions"]:::done
+    Y11 --> Z3
+    Z4["Z4 · Check independent gates"]:::active
+    Y11 --> Z4
+    Z5["Z5 · Time the released verifier"]:::active
+    Z1 --> Z5
+    Z3 --> Z5
+    Z6["Z6 · Audit forecast errors"]:::planned
+    Z5 --> Z6
+    Z7["Z7 · Correct the compact form"]:::planned
+    Z4 --> Z7
+    Z8["Z8 · Publish verified status"]:::planned
+    Z2 --> Z8
+    Z6 --> Z8
+    Z7 --> Z8
+    classDef done fill:#e3f4ef,color:#0c5049,stroke:#8fc7bb
+    classDef active fill:#e4f0ff,color:#12559e,stroke:#90b8e4
+    classDef planned fill:#ffffff,color:#415a6d,stroke:#bdcfdc
+```
+
+| Task | Status | Check | Requires | Owner |
+|---|---|---|---|---|
+| Z1 | done | **[Verify public downloads](parallel/release/Receipt.md)** · Check all five anonymous assets and both manifests | Y11 | Lead |
+| Z2 | active | **Specialist capacity** · Prove the minimum number of transfers required to shorten the fixed-role schedule | Y11 | Rodent |
+| Z3 | done | **[Freeze two predictions](parallel/release/Plan.md)** · Derive the two scaling predictions using only earlier trials | Y11 | Evidence |
+| Z4 | active | **Check independent gates** · Identify which existing records can answer each question independently | Y11 | Animal |
+| Z5 | active | **Time the released verifier** · Run all 166 shipped commands in balanced blocks at one through four workers | Z1 Z3 | Lead |
+| Z6 | planned | **Audit forecast errors** · Check output equality, forecast errors and sensitivity to excluding a block | Z5 | Evidence |
+| Z7 | planned | **[Correct the compact form](Review-plan.md)** · Match the two-visit controls, distinguish missing endpoints and retest the handout | Z4 | Animal |
+| Z8 | planned | **Publish verified status** · Reconcile the board, verify the updated kit and publish the evidence and timing decisions | Z2 Z6 Z7 | Lead |
+
+## Frozen 57-task phase
+
+These task and timing counts refer to the earlier phase. The 40 older completed entries are distinct. All phases track the same three open research questions.
 
 ![Four-agent plan, one critical chain and three open evidence questions.](Task-Graph.svg)
 

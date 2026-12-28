@@ -6,11 +6,13 @@ The [question for a lab](value/README.md) is whether a report based on inflammat
 
 Independent computational project for discussion with ocular inflammation researchers, including groups in Bristol. No institutional affiliation or endorsement is implied. Exploratory preclinical research only. No clinical decisions, treatment effects or new animal work.
 
-**[Two-page Bristol note](Review.pdf)** · [Decision and limits](validation/README.md) · [Save the offline tool](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Validation.html) · [Reviewer handout](Review.md) · [Input guide](Columns.md) · [Five views](decision/README.md) · [Plan a review](Review-plan.md)
+**[Download the checked release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-validation)** · [Two-page Bristol note](Review.pdf) · [Decision and limits](validation/README.md) · [Save the offline tool](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Validation.html) · [Reviewer handout](Review.md) · [Input guide](Columns.md) · [Five views](decision/README.md) · [Plan a review](Review-plan.md)
 
 Open the saved file and choose **Lab report**. The fictional 16-eye example shows how many eyes can be compared after requiring the same clear field, masked agreement and qualified electrical recordings. An approved [two-visit extract](window/README.md) can be checked locally. No server, cloud account or transfer of records is needed.
 
-[Research updates](UPDATES.md) · [Current task graph](Task-Graph.svg) · [Dependencies](TASKS.md) · [Four-agent schedule and proof](parallel/Graph.md) · [152-command timing experiment](parallel/kernels/README.md) · [Schedule comparison](parallel/kernels/Dispatch.md) · [Verification](validation/Verification.md) · [Next checks](NEXT.md)
+[Research updates](UPDATES.md) · [Live task graph and checks](TASKS.md) · [57-task diagram](Task-Graph.svg) · [Four-agent schedule and proof](parallel/Graph.md) · [152-command timing experiment](parallel/kernels/README.md) · [Schedule comparison](parallel/kernels/Dispatch.md) · [Verification](validation/Verification.md) · [Next checks](NEXT.md)
+
+Use **Lab report** for a single pair of visits. The **Compare one scheduled pair** instruction in the original release form applies only to the separate [full-schedule workbench](Explore.html). Leave third-visit fields unassessed in the two-visit tool.
 
 ## What to bring to a lab
 
