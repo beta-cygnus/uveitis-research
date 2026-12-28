@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Published the verified kits and rechecked the earlier software
+
+The [versioned release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28) contains the small lab kit, the full research archive, the standalone tool and the brief. All four downloads matched the reviewed files without signing in. The tag fixes the version used for the [verification record](VERIFICATION.md).
+
+Separately, a follow-up review of the earlier classification project found its rule-loading failure resolved. The updated suite passed 568 tests with an optional solver. Identical results on generated cases still leave the coverage of [published criteria](https://discovery.ucl.ac.uk/id/eprint/10126644/1/Dick_SUN_VKH_classification_criteria_2020.pdf#page=17) and agreement on alert inputs as separate questions. No classification logic or private project files are included in the Bristol materials. The preclinical findings are unchanged.
+
 ## 28 December 2026 · Release checks and next decisions
 
 All 40 current project tasks are complete. Three [external evidence requirements](TASKS.md) remain open. The [reproduction record](VERIFICATION.md) covers clean extraction, 74 commands, 148 unit tests and the separate compact-kit browser check. The [next study priorities](NEXT.md) specify when a linked comparison is worth pursuing and when to stop.

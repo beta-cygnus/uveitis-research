@@ -6,9 +6,11 @@ The [question for a lab](value/README.md) is whether a report based on inflammat
 
 Independent computational project for discussion with ocular inflammation researchers, including groups in Bristol. No institutional affiliation or endorsement is implied. Exploratory preclinical research only. No clinical decisions, treatment effects or new animal work.
 
-[Downloadable research kits](https://github.com/beta-cygnus/uveitis-research/releases) · [Four-page brief](Brief.pdf) · [Start here](Start.md) · [Blank review plan](Review-plan.md) · [Empty CSV header](Columns.csv)
+**[Download the lab kit · 124 KB](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28/Bristol-Same-Eye-Lab.zip)** · [Full research archive · 733 KB](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28/Bristol-Same-Eye.zip) · [Release notes and checksums](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28)
 
-**[Download the offline workbench](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Explore.html)** and open the saved HTML file. [Instructions and checks](app/README.md) cover four invented datasets and approved local animal records. No server or cloud subscription is required.
+[Four-page brief](Brief.pdf) · [Start here](Start.md) · [Blank review plan](Review-plan.md) · [Empty CSV header](Columns.csv)
+
+**[Download the offline workbench](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28/Explore.html)** and open the saved HTML file. [Instructions and checks](app/README.md) cover four invented datasets and approved local animal records. No server or cloud subscription is required.
 
 [Research updates](UPDATES.md) · [Task graph](Task-Graph.svg) · [Dependency register](TASKS.md) · [Reproduction checks](VERIFICATION.md) · [Next evidence checks](NEXT.md)
 

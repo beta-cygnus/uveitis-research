@@ -2,6 +2,8 @@
 
 **28 December 2026 UTC.** The [public build containing the seven workbench views](https://github.com/beta-cygnus/uveitis-research/commit/270962536fed3dafcff760cd753bee33502f5bfd) matched all 251 tracked files when downloaded without a login. The full extracted copy passed **74 of 74 commands, including 148 unit tests**. The compact copy passed a separate offline browser check. The final package also checks the [12 Harvard file records](ledger/Harvard.md) and includes the updated research plan and task register.
 
+The [final release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28) at [c0af2aa](https://github.com/beta-cygnus/uveitis-research/commit/c0af2aa23c713d2a28ee025734f82838fe7ac74f) matched 255 tracked files. Its clean extraction also passed 74 of 74 commands with 148 unit tests. Release checks found 424 Markdown references, 27 workbench links and 14 PDF links pointing to files within the project, with no unresolved file targets. All 78 CSVs had consistent field counts. The tag and all four attached downloads were checked without a login. Each matched the local bytes and SHA-256 digest. Documentation on the main branch can advance after this snapshot.
+
 ## Choose the smallest useful check
 
 Open the saved [workbench](Explore.html) directly in a modern browser to try the examples. See [Start](Start.md) and the [review plan](Review-plan.md). No server or installation is needed to use the page. Keep all local animal data outside the public repository and do not enter human records.
