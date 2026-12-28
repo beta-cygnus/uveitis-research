@@ -1,6 +1,6 @@
 # Bristol · Would a recording change alter the research conclusion?
 
-**2026-12-28 22:45 UTC** · 6 of 12 complete · 3 active · 3 planned. Three external validation questions remain open.
+**2026-12-28 22:52 UTC** · 8 of 15 complete · 3 active · 4 planned. Three external validation questions remain open.
 
 [Current analysis](validation/next/limits/PLAN.md) · [Complete task table](tasks.csv) · [Archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) · [Data requirements](validation/PLAN.md)
 
@@ -19,19 +19,25 @@ flowchart LR
     U01 --> U05
     U06["U06 · Test the published comparison"]:::done
     U01 --> U06
-    U07["U07 · Test independent recordings"]:::active
+    U07["U07 · Test independent recordings"]:::done
     U03 --> U07
-    U08["U08 · Stress the gain assumptions"]:::active
+    U08["U08 · Stress the gain assumptions"]:::done
     U06 --> U08
     U03 --> U08
+    U13["U13 · Use one gain for both waves"]:::active
+    U07 --> U13
+    U08 --> U13
+    U14["U14 · Test scan coverage in Bristol"]:::active
+    U05 --> U14
+    U15["U15 · Make a local decision check"]:::planned
+    U13 --> U15
     U09["U09 · Verify numerical claims"]:::planned
     U04 --> U09
-    U07 --> U09
-    U08 --> U09
+    U15 --> U09
     U02 --> U09
     U10["U10 · Evaluate value for Bristol"]:::planned
-    U05 --> U10
-    U08 --> U10
+    U14 --> U10
+    U15 --> U10
     U04 --> U10
     U02 --> U10
     U11["U11 · Check the schedule"]:::active
@@ -53,14 +59,17 @@ flowchart LR
 | U04 | done | **[Measure trough sensitivity](validation/next/limits/markers/README.md)** · Compare readings of an independent stored waveform and check units. | U01 |
 | U05 | done | **[Revisit the three gaps](validation/next/limits/evidence/README.md)** · Check the other leads and independent series against the criteria. | U01 |
 | U06 | done | **[Test the published comparison](validation/next/limits/Contrast.md)** · Bound the dark response contrast after removing a shared trough. | U01 |
-| U07 | active | **Test independent recordings** · Show what actual repeat measurements can constrain. | U03 |
-| U08 | active | **Stress the gain assumptions** · Find recording differences needed to erase the group comparison. | U06 U03 |
-| U09 | planned | **Verify numerical claims** · Reproduce the bounds and challenge the assumptions. | U04 U07 U08 U02 |
-| U10 | planned | **Evaluate value for Bristol** · Show an actionable use and when to stop. | U05 U08 U04 U02 |
+| U07 | done | **[Test independent recordings](validation/next/limits/repeat/README.md)** · Show what actual repeat measurements can constrain. | U03 |
+| U08 | done | **[Stress the gain assumptions](validation/next/limits/Bounds.md)** · Find recording differences needed to erase the group comparison. | U06 U03 |
+| U13 | active | **Use one gain for both waves** · Check a single explanation against both contrasts. | U07 U08 |
+| U14 | active | **Test scan coverage in Bristol** · Use fixed positions across the eligible archive and count exceptions. | U05 |
+| U15 | planned | **Make a local decision check** · Enable a lab to test two measured groups without uploading data. | U13 |
+| U09 | planned | **Verify numerical claims** · Reproduce the bounds and challenge the assumptions. | U04 U15 U02 |
+| U10 | planned | **Evaluate value for Bristol** · Show an actionable use and when to stop. | U14 U15 U04 U02 |
 | U11 | active | **Check the schedule** · Prove a feasible allocation and compare predicted and actual run times. | U06 |
 | U12 | planned | **Verify the public package** · Check the release against the public commit. | U09 U10 U11 |
 
-Four researchers can cover the source, gain, waveform and evidence searches at once. The lead can also start the group comparison without waiting for the source searches. The unit-time path U01 → U03 → U07 → U09 → U12 needs at least five stages. A measured software speedup applies only to the timed calculation.
+Four researchers can cover the source, gain, waveform and evidence searches at once. The lead can also start the group comparison without waiting for the source searches. The unit-time path U01 → U03 → U07 → U13 → U15 → U09 → U12 needs at least seven stages. A measured software speedup applies only to the timed calculation.
 
 ## Previous recording analysis
 

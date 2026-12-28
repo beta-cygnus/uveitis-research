@@ -1,0 +1,7 @@
+# Can the same recording explanation remove both differences?
+
+Post hoc extension after the independent one-endpoint calculations. Because a and b come from one waveform, separate gain fits could disagree. Test a stricter null in which both the a and b mean changes agree between groups after correction. The common change may differ by wave and week. This is a recording sensitivity check, not the null of a formal treatment test.
+
+* Work in mean changes, without inventing eye IDs. Use the reported b means and nominal chart a means at weeks 8 and 12. Check both readings and pixel uncertainty separately. Preserve shared axes. Consider baseline means from the related Zhu study, the distinct B6 illustration, the independent allocation witness and a contrasting example chosen to probe the limits. All are hypothetical scales when applied to Shayan.
+* Allow a different gain by group and week but the same one for both waves, with a signed additive trough term per group shared by the waves. Distinguish a per-date bound including a fixed reference error from a bound on the net term alone. Report which type was fitted. Do not simulate a gain change for one wave alone.
+* Report necessary limits, a constructive fit if possible and a failure mode. Check whether the result adds value over simply comparing the b-wave. No probability interpretation, transfer of controls, individual reconstruction or p-value.

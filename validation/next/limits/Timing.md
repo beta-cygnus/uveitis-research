@@ -1,0 +1,7 @@
+# How much local speedup is available?
+
+Plan recorded after one untimed functional allocation check and before measuring the queue. Use all 24 panel, level and outcome batches from [alloc.py](alloc.py) and compare both generated CSVs against the reference every time. Keep numerical libraries at one internal thread. Do not time web access, external file verification, independent code, lab interpretation or agent discovery.
+
+1. Run with one, two, three and four workers, local Python, warmed processes. Allow one warm-up per condition. Keep the same 24 jobs in descending panel size. Rotate the worker order over four rounds so each position occurs once. The one-worker path runs directly in the parent. Retain elapsed times and correctness checks.
+2. Estimate serial fraction from median timed input preparation and final assembly and comparison divided by median serial time. Predict ideal speedup 1 / (s + (1−s)/p). Also predict four-worker time from the effective fraction fitted at two workers. Report observed medians, efficiencies, ranges and forecast error. Keep irregular predictions without clipping.
+3. For a one-off job check fresh startup separately with one and four workers, two alternating orders. Report the two timing regimes independently. Use the smallest worker count within 5% of the fastest median. Validate the research dependency graph separately with an exact schedule. No serial rerun of the research searches exists.

@@ -1,0 +1,12 @@
+window,base_max_quanta,later_max_quanta
+1_vertices,0,1
+2_vertices,1,1
+3_vertices,3,2
+4_vertices,6,4
+1_ms_vertices,1,1
+1_ms_linear,52/25,67/40
+2_ms_vertices,9,7
+2_ms_linear,93/10,73/10
+4_ms_vertices,19,19
+4_ms_linear,96/5,96/5
+4_ms_local,0,2

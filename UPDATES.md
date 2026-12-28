@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Test recording changes against real voltage scales
+
+The [independent control stress](validation/next/limits/Bounds.md) checks 6,070,680 ordered group assignments twice. With G=1.10, different gains can erase the b-wave difference at both dates in 3,345,785 assignments, and the derived peak difference in none. At G=1.15, almost all two-date peak fits come from one panel. [Repeated recordings](validation/next/limits/repeat/README.md) show why a mathematical shift can fail when a mark must remain at a displayed trough. [Next test](validation/next/limits/JointPlan.md) requires one gain to explain both waves. [Timing plan](validation/next/limits/Timing.md). These are sensitivity calculations. The three external tests still need same-eye observations.
+
 ## 28 December 2026 · Test the reported Shayan group comparison
 
 After subtracting the a-wave change, the [peak change difference](validation/next/limits/Contrast.md) spans **+81.6 to +96.3 µV** at week 8 and **+68.3 to +82.2 µV** at week 12. This covers chart readings and rounding only. A shared trough shift cannot explain it under complete bilateral weighting with common traces. [Missing-eye stress cases](validation/next/limits/verify/README.md) show why the roster matters. [Independent mouse amplitudes](validation/next/limits/scales/README.md) set up a [gain simulation](validation/next/limits/Stress.md). All three external tests remain open.

@@ -1,0 +1,14 @@
+# One external dark-adapted control waveform
+
+**A control trace at the same nominal flash strength has a peak about 0.95 mV above baseline.** This is the red untreated B6 eye curve in Li et al., [Figure 1B](https://pmc-oa-opendata.s3.amazonaws.com/PMC7483267.2/41434_2020_134_Fig1_HTML.jpg). The [author manuscript](https://pmc-oa-opendata.s3.amazonaws.com/PMC7483267.1/PMC7483267.1.xml) explicitly labels this panel scotopic. Its ERG section identifies an Espion system, gold loop electrodes and 24.1 cd·s/m² for the illustrated scotopic responses. The [published version](https://doi.org/10.1038/s41434-020-0134-z) retains these settings but shortens the panel caption to ERG. The authors differ from [Shayan et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC13842756/), though the teams share an institution.
+
+| Same red curve | Trough depth a | Peak above trough b | Peak above baseline b−a |
+|---|---:|---:|---:|
+| [Manuscript figure](https://pmc-oa-opendata.s3.amazonaws.com/PMC7483267.1/nihms-1563562-f0001.jpg) | 467 µV | 1,415 µV | 947 µV |
+| [Published figure](https://pmc-oa-opendata.s3.amazonaws.com/PMC7483267.2/41434_2020_134_Fig1_HTML.jpg) | 457 µV | 1,414 µV | 957 µV |
+
+These are geometric readings from the same displayed waveform, rounded separately. The signed deflection to the trough is negative and a denotes its positive depth. The plot labels its vertical axis in **mV**. Moving each tick and readout by up to two source pixels gives a combined display envelope of roughly 859–1,065 µV for b−a. This is much larger than the nominal pre-to-peak heights in the [Shayan examples](../shayan/README.md), around 100 µV. Neither figure bounds the typical reference amplitude, relative gain, or marker error of a different archive.
+
+**Interpretation limit.** Figure 1 gives N = 5, while the general ERG section of the published article gives N = 7 per strain and group. The red trace lacks a recording identifier and a stated averaging unit. It illustrates a labelled comparison eye, without establishing a population baseline, independent site calibration, repeatability or a paired uveitis outcome. Figure 8 reports b only. A [later study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11254931/) selected peak values over a strength range, precluding a matched single-strength subtraction.
+
+Run [`python -B -S scale.py`](scale.py) offline. In zero-based rows from the top, use the 1.2 mV and 0 ticks, flat pre-response level, trough and peak. The rows are (273, 368, 367, 404, 292) and (229, 313, 313, 345, 246). Multiply each vertical distance by 1,200 divided by the tick separation. The differences share a trough so it cancels exactly in b−a. The script checks all corner perturbations. Optional `python -B scale.py --v1 FILE1.jpg --v2 FILE2.jpg` with Pillow verifies both linked JPEG hashes, four ticks and red-channel peaks at the chosen columns. No source image is included.

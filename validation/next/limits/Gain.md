@@ -22,4 +22,4 @@ The review looked for Diagnosys Espion and ERG known-voltage records, interlabor
 3. Distinguish changes shared by the entire visit from those specific to a channel, group or eye. A separate drop in effective light reaching the retina can change a waveform’s shape. Do not load optical visibility into a voltage multiplier. Preserve individual strengths.
 4. If no limits are defensible, report how large a change would be needed to reverse the comparison. Provide no probability that it occurred. The [decision checkpoint](Relevance.md) sets the scope.
 
-Examples below and in subsequent calculations are sensitivity scenarios. Most use a reciprocal ceiling G, which means a multiplier between 1/G and G, not a symmetric ± percentage.
+Examples in [the simulation](Bounds.md) are sensitivity scenarios. Most use a reciprocal ceiling G, which means a multiplier between 1/G and G, not a symmetric ± percentage.
