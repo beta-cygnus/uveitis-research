@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Check nominal input direction in two real waves and specify the common-gain test
+
+The [within-block comparison](validation/profiles/direction/README.md) asks whether the model recognises which set of flashes was nominally brighter. At 10% tolerance and fixed gain, the a-wave permits only the nominal direction in 9/9, 10/10 and 10/10 eligible eyes by block. The b-wave already fails within-set ordering in 9/10, 10/10 and 9/10. Removing the weakest pair produces four reverse-only b-wave results in block one. These are reused measurements in five rabbits. No effective light change between visits was measured. The [next comparison](validation/profiles/coupled/PLAN.md) tests whether one common gain and one input shift could account for both waves across visits.
+
+The [register](validation/Evidence.md) now includes 66 selected sources. The four new in-domain records strengthen checks on terminal findings, dependence on the start date, inference from control groups and how missing scores can be filled. The three external questions remain open.
+
 ## 28 December 2026 · Replay a joint visibility and ERG simulation through the archive tools
 
 In the [simulated example](validation/profiles/Simulation.md), three matched ERG peaks permit **a 25% smaller response with more effective input or a 40% larger response with less**. The middle peak is unchanged. The [exact sensitivity calculation](validation/profiles/frontier/README.md) shows when a second strength adds information. Our [local batch command](validation/profiles/archive/README.md) separates opposing scale directions, exclusions, eyes and distinct animals, and checks that reference peaks agree with the original report.

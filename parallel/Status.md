@@ -22,7 +22,7 @@ The 40 older completed entries are outside the 65-task scheduling calculation. T
 2. **Q2 · Visibility.** Confirm full field coverage, independent visibility and two masked readings. [Improved visibility](../window/Visibility.md) can explain a new appearance. Reappearance alone cannot date injury. Recheck images only if this could change the report.
 3. **Q3 · Function.** Use comparable, accepted same-eye electroretinograms at both visits. Count singleton records and check contemporaneous controls first. [The Chu analysis](../validation/reference/README.md) shows how excluding incomplete pairs can reverse an electrical threshold comparison. The individual recordings cannot be linked to the illustrated eyes from the public figures.
 
-[62 selected records](../validation/Evidence.md) include overlaps and controls. None supplied a direct independent test here. [Four specific leads](../validation/Rechecks.md) remain unresolved for Q1, three for Q2 and Q3. A one-eye exception can qualify an absolute sentence. A group estimate or biological explanation would require further evidence.
+[66 selected records](../validation/Evidence.md) include overlaps and controls. None supplied a direct independent test here. [Four specific leads](../validation/Rechecks.md) remain unresolved for Q1, three for Q2 and Q3. A one-eye exception can qualify an absolute sentence. A group estimate or biological explanation would require further evidence.
 
 ## Local checks
 

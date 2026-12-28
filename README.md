@@ -16,7 +16,7 @@ Use the [two-visit form](Review-plan.md) with **Lab report**. For persistence at
 
 ## Current work
 
-**[Why a stable peak can hide opposite response changes](validation/profiles/Simulation.md)** · [Check existing archive files locally](validation/profiles/archive/README.md) · [When a second strength helps](validation/profiles/frontier/README.md) · [What two readers cannot establish](validation/profiles/selection/README.md) · [Check filled scores](validation/leads/provenance/README.md)
+**[Why a stable peak can hide opposite response changes](validation/profiles/Simulation.md)** · [Check existing archive files locally](validation/profiles/archive/README.md) · [When a second strength helps](validation/profiles/frontier/README.md) · [Real wave control](validation/profiles/direction/README.md) · [Two-wave plan](validation/profiles/coupled/PLAN.md) · [What two readers cannot establish](validation/profiles/selection/README.md) · [Check filled scores](validation/leads/provenance/README.md)
 
 [Analysis plan](validation/leads/PLAN.md) · [Shayan](validation/leads/shayan/README.md) · [Zhang](validation/leads/zhang/README.md) · [Crabtree](validation/leads/crab/README.md) · [Harvard](validation/leads/harvard/README.md) · [Independent primate series](validation/leads/primate/README.md) · [Optical test](validation/profiles/Method.md) · [Failed prediction](validation/profiles/Control.md) · [Current task graph](TASKS.md) · [New Amdahl test](validation/profiles/parallel/README.md) · [Last checked release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-validation.1)
 
@@ -28,7 +28,7 @@ If only bilateral scores are accessible, [which original eye records must be ret
 
 ## Three open evidence questions
 
-[62 source records](validation/Evidence.md) · [What each archive file could settle](parallel/Readiness.md) · [Four unresolved leads](validation/Rechecks.md) · [Selection before registration](validation/Tian.md) · [Rat side ambiguity](validation/crab/change/audit/README.md) · [Same eye with an obscured earlier view](validation/Chen.md) · [Decision rules](validation/PLAN.md)
+[66 source records](validation/Evidence.md) · [What each archive file could settle](parallel/Readiness.md) · [Four unresolved leads](validation/Rechecks.md) · [Selection before registration](validation/Tian.md) · [Rat side ambiguity](validation/crab/change/audit/README.md) · [Same eye with an obscured earlier view](validation/Chen.md) · [Decision rules](validation/PLAN.md)
 
 No reviewed independent preclinical cohort supplied a testable series for all three outcomes. The evidence needed is separate same-eye inflammation and structural grades over time, independent visibility and masked grading over the same fields, and comparable quality-accepted absolute ERGs. Cross-study controls only test narrower assumptions. An [ERG example](validation/reference/README.md) shows why counting only animals with two recorded eyes can reverse a threshold comparison. Record how many animals contributed one eye before dropping incomplete pairs.
 
