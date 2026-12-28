@@ -1,6 +1,6 @@
 # Bristol · External validation and simulations
 
-**2026-12-28 09:02 UTC** · 1 of 12 complete · 5 active · 6 planned · three external questions open.
+**2026-12-28 09:10 UTC** · 7 of 12 complete · 3 active · 2 planned · three external questions open.
 
 The [analysis plan](validation/leads/PLAN.md) distinguishes original same-eye evidence from control datasets and simulations. The [register](tasks.csv) includes earlier work. The 65-task diagram below covers a completed phase.
 
@@ -9,23 +9,23 @@ flowchart LR
     Z8[Checked release]:::done
     L01["L01 · Set external tests"]:::done
     Z8 --> L01
-    L02["L02 · Shayan"]:::active
+    L02["L02 · Shayan"]:::done
     Z8 --> L02
-    L03["L03 · Zhang"]:::active
+    L03["L03 · Zhang"]:::done
     Z8 --> L03
-    L04["L04 · Crabtree"]:::active
+    L04["L04 · Crabtree"]:::done
     Z8 --> L04
     L05["L05 · Harvard"]:::active
     Z8 --> L05
-    L06["L06 · Response model"]:::active
+    L06["L06 · Response model"]:::done
     L01 --> L06
-    L07["L07 · Test held-out peaks"]:::planned
+    L07["L07 · Test held-out peaks"]:::done
     L06 --> L07
-    L08["L08 · Simulate joint observations"]:::planned
+    L08["L08 · Simulate joint observations"]:::active
     L06 --> L08
-    L09["L09 · Review tool"]:::planned
+    L09["L09 · Review tool"]:::active
     L06 --> L09
-    L10["L10 · Check calculations independently"]:::planned
+    L10["L10 · Check calculations independently"]:::done
     L06 --> L10
     L11["L11 · Reconcile validation gaps"]:::planned
     L02 --> L11
@@ -46,15 +46,15 @@ flowchart LR
 | Task | Status | Decision or test | Needs | Role |
 |---|---|---|---|---|
 | L01 | done | **[Set external tests](validation/leads/PLAN.md)** · Fix inclusion rules and prediction comparison before calculating new control results. | Z8 | Lead |
-| L02 | active | **Shayan** · Check eye correspondence, repeat visits, chart uncertainty and any accessible source table. | Z8 | Animal |
-| L03 | active | **Zhang** · Resolve what can be verified across publications, repositories and related cohorts. | Z8 | Evidence |
-| L04 | active | **Crabtree** · Check analysis side, accessible files and reader requirements. | Z8 | Rodent |
+| L02 | done | **[Shayan](validation/leads/shayan/README.md)** · Check eye correspondence, repeat visits, chart uncertainty and any accessible source table. | Z8 | Animal |
+| L03 | done | **[Zhang](validation/leads/zhang/README.md)** · Resolve what can be verified across publications, repositories and related cohorts. | Z8 | Evidence |
+| L04 | done | **[Crabtree](validation/leads/crab/README.md)** · Check analysis side, accessible files and reader requirements. | Z8 | Rodent |
 | L05 | active | **Harvard** · Compare metadata with published figures. Preserve uncertain dates and units. | Z8 | Lead |
-| L06 | active | **Response model** · Distinguish effective light from vertical response on an ordered curve with bounded error. | L01 | Lead |
-| L07 | planned | **Test held-out peaks** · Predict the middle strength and test linkage and measurement assumptions. | L06 | Lead |
-| L08 | planned | **Simulate joint observations** · Test clearing, shared reader error and technical exclusions with known truth. | L06 | Lead |
-| L09 | planned | **Review tool** · Offer an offline example and local sensitivity check with explicit stop conditions. | L06 | Lead |
-| L10 | planned | **Check calculations independently** · Compare with an independent solution and check edge cases and examples. | L06 | Rodent |
+| L06 | done | **[Response model](validation/profiles/Method.md)** · Distinguish effective light from vertical response on an ordered curve with bounded error. | L01 | Lead |
+| L07 | done | **[Test held-out peaks](validation/profiles/Control.md)** · Predict the middle strength and test linkage and measurement assumptions. | L06 | Lead |
+| L08 | active | **Simulate joint observations** · Test clearing, shared reader error and technical exclusions with known truth. | L06 | Lead |
+| L09 | active | **Review tool** · Offer an offline example and local sensitivity check with explicit stop conditions. | L06 | Lead |
+| L10 | done | **[Check calculations independently](validation/profiles/Checks.md)** · Compare with an independent solution and check edge cases and examples. | L06 | Rodent |
 | L11 | planned | **Reconcile validation gaps** · Assess source overlap, separate direct from partial evidence and rank the next existing record. | L02 L03 L04 L05 | Evidence |
 | L12 | planned | **Verify and publish** · Reproduce from a public copy and publish a concise Bristol handoff and research summary. | L07 L08 L09 L10 L11 | Lead |
 

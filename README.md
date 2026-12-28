@@ -10,13 +10,13 @@ Independent computational project for discussion with ocular inflammation resear
 
 Extract the kit and open **Validation.html**. Choose **Lab report**. The fictional 16-eye example shows how many eyes can be compared after requiring the same clear field, masked agreement and qualified electrical recordings. An approved [two-visit extract](window/README.md) can be checked locally. No server, cloud account or transfer of records is needed.
 
-[Research updates](UPDATES.md) · [Current decisions](parallel/Status.md) · [Status and dependencies](TASKS.md) · [Current graph](Current.svg) · [65-task proof](parallel/Combined.md) · [Handoff costs](parallel/Cost.md) · [Original 57 tasks](Task-Graph.svg) · [166-command Amdahl test](parallel/release/Results.md) · [Prior timing experiment](parallel/kernels/README.md) · [Schedule comparison](parallel/kernels/Dispatch.md) · [Verification](validation/Verification.md) · [Next checks](NEXT.md)
+[Research updates](UPDATES.md) · [Current decisions](parallel/Status.md) · [Status and dependencies](TASKS.md) · [Prior 65-task graph](Current.svg) · [65-task proof](parallel/Combined.md) · [Handoff costs](parallel/Cost.md) · [Original 57 tasks](Task-Graph.svg) · [166-command Amdahl test](parallel/release/Results.md) · [Prior timing experiment](parallel/kernels/README.md) · [Schedule comparison](parallel/kernels/Dispatch.md) · [Verification](validation/Verification.md) · [Next checks](NEXT.md)
 
 Use the [two-visit form](Review-plan.md) with **Lab report**. For persistence at a third scheduled visit, use the [full-schedule form](Longitudinal-plan.md) with [Explore.html](Explore.html) and its own header. The original release mixed these two workflows. The [correction](parallel/release/Receipt.md) affects the instructions only.
 
 ## Current work
 
-[Four-lead follow-up and planned simulations](validation/leads/PLAN.md) · [Current task graph](TASKS.md) · [Last checked release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-validation.1)
+[Analysis plan](validation/leads/PLAN.md) · [Shayan](validation/leads/shayan/README.md) · [Zhang](validation/leads/zhang/README.md) · [Crabtree](validation/leads/crab/README.md) · [Optical test](validation/profiles/Method.md) · [Failed prediction](validation/profiles/Control.md) · [Current task graph](TASKS.md) · [Last checked release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-validation.1)
 
 ## What to bring to a lab
 

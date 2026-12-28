@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Separate changes in individual eyes from mouse averages and test the ERG prediction
+
+[Shayan’s plotted changes](validation/leads/shayan/README.md) require movements in both directions between adjacent visits **if** all ten eyes and their references are the same. All five mouse means can move together anyway. One missing link can remove the guarantee. [The Zhang follow-up](validation/leads/zhang/README.md) found overlapping study descriptions and [a strong cross-group contrast](validation/leads/zhang/Yang.md) that cannot substitute for an earlier measurement. For [Crabtree](validation/leads/crab/README.md), a guarantee of 3–6 positive structural averages alongside a low clinical grade becomes **0–4** if both readers must be positive under whole-grade assumptions. Three pairs of original readings would be particularly informative.
+
+In a separate [predeclared comparison using known rabbit data](validation/profiles/Control.md), the reciprocal ERG prediction lost to a geometric-ratio baseline in all nine eligible eyes from five animals. Median error was 22.29% versus 15.63%. The [ordered response test](validation/profiles/Method.md) also shows that six of ten five-level profiles already violate the within-visit ordering at 10% tolerance. The [independent replay](validation/profiles/Checks.md) checked 1,184 gain sets. No conditional result supplies a missing eye key.
+
 ## 28 December 2026 · Reopen the four leads and specify a stronger optical test
 
 The [live graph](TASKS.md) now covers twelve tasks, including parallel reviews of Shayan, Zhang, the Harvard deposit and Crabtree. The [analysis plan](validation/leads/PLAN.md) specifies a test of a held-out electrical response, a separate check of how far a change in light delivery can explain a profile, and simulated eye records with known underlying changes. Existing rabbit summaries were already known. These checks can challenge a measurement assumption, while the three independent validation questions still require original source records.
