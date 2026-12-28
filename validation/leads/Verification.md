@@ -2,6 +2,8 @@
 
 **28 December 2026 UTC.** The [two-page handout](../../Profiles.pdf) and [walkthrough](../../Profiles.md) are for a discussion using examples. Extract the current compact kit and start with [the mouse example](../../START-HERE.md). The earlier profile release below included **Profile.html** and **Validation.html**. Replaying the analyses below requires the full project. Use a trusted copy outside any folder holding original records.
 
+[Current mouse release and checksums](../profiles/mouse/Checks.md) · [Compact kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-mouse/Bristol-Same-Eye-Kit.zip) · [Full project](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-mouse/Bristol-Same-Eye.zip)
+
 ## Verified profile release before the mouse study
 
 On 28 December 2026 at 10:14:54 UTC, [v2026.12.28-profiles](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-profiles) was published from [c1c5177e](https://github.com/beta-cygnus/uveitis-research/tree/c1c5177e11d8b2caaf0ec2f22f251c2f7c8b5947). An anonymous check confirmed the owner, tag, latest-release listing and all six downloads. Both ZIPs matched their SHA-256 manifests and the public Git source. The kit has 17 files plus a manifest. The full project has 669 files plus a manifest.

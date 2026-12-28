@@ -1,6 +1,6 @@
 # Bristol status and next decision
 
-**All 23 tasks are complete, including a [mouse control comparison](../validation/profiles/mouse/README.md). The three external validation questions remain open.** [Start here](../START-HERE.md) · [Bristol handout](../Profiles.pdf) · [Five-minute demonstration](../Profiles.md) · [Four leads](../validation/leads/README.md) · [Reproduce the results](../validation/leads/Verification.md)
+**All 23 tasks are complete, including a [mouse control comparison](../validation/profiles/mouse/README.md). The three external validation questions remain open.** [Compact kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-mouse/Bristol-Same-Eye-Kit.zip) · [Start here](../START-HERE.md) · [Bristol handout](../Profiles.pdf) · [Five-minute demonstration](../Profiles.md) · [Four leads](../validation/leads/README.md) · [Reproduce the results](../validation/leads/Verification.md)
 
 **All four available agent roles contributed.** The lead integrated the software and calculations. Parallel work covered source verification, independent mathematical checks, timing trials, the task schedule and a review of the lab workflow. [Current status](../TASKS.md) · [Register](../tasks.csv) · [Graph](../Mouse.svg) · [Individual updates](../UPDATES.md)
 

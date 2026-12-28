@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Publish and verify the combined Bristol kit
+
+[Download the 158 KB kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-mouse/Bristol-Same-Eye-Kit.zip) and open **Mouse.html**. All seven assets were checked anonymously. The [full archive](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-mouse/Bristol-Same-Eye.zip) matched all 699 tagged files and passed 166 core and 42 supplemental commands. The kit’s 19 files matched the same source, and the two-visit review passed with and without ERG records. Both archives include a checksum manifest. [Verification details](validation/profiles/mouse/Checks.md) · [Current graph](Mouse.svg) · [Remaining evidence](validation/leads/README.md)
+
+The measured contribution is a way to challenge interpretation on an existing archive. The matched single-pair comparison showed no additional detections from the full profile in the primary mouse example. No independent uveitis trajectory has been validated.
+
 ## 28 December 2026 · Complete the 23-task graph and measure parallel overhead in the mouse check
 
 The [schedule proof](validation/profiles/mouse/Timing.md) verifies 23, 14, 11 and 9 stages with one through four interchangeable workers. The critical chain reaches nine with four. Durations are equal in this calculation. The [graph](Mouse.svg) also reports the two separate measurement trials.
