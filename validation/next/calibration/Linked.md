@@ -2,7 +2,7 @@
 
 **The first series can fit each week separately and still fail as a repeated-eye recording.** At a 300 µV limit on the gain contribution and a 20 µV limit on shared trough movement, the largest week-10 a-wave change needs a different starting ratio from every possible week-8 pair. This survives any pairing of ten persistent eyes under the stated conventions. **One changed eye or reference can erase the result.** At ±4 chart pixels, a further allowance of about ±0.624 µV on each change can also restore a complete fit.
 
-[Two-week proof](Contrast.md) · [What would overturn it](Loss.md) · [Single-visit bounds](Offset.md) · [Opposite polarity](Bands.md) · [Measured right-eye comparison](observed/README.md) · [Plan](PLAN.md)
+[Two-week proof](Contrast.md) · [What would overturn it](Loss.md) · [Single-visit bounds](Offset.md) · [Opposite polarity](Bands.md) · [Measured right-eye comparison](observed/README.md) · [Use accepted records](records/Joint.md) · [Plan](PLAN.md)
 
 ## What we know and what we assumed
 

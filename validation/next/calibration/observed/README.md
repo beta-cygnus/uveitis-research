@@ -15,6 +15,8 @@ Counts are out of the same 11 animals. Each gain applies to both waves in an eye
 
 [What must vary besides the trough?](Interpretation.md) A shared shift alone preserves B−A. All eleven eyes fail the one-gain test without some separate variation in the two distances. The 10% example permits that extra freedom.
 
+[Removing one strength at a time](Steps.md) tests whether the B435 exclusion depends on a single pair of readings. Use the [local calculator](../records/README.md) with a separately verified file.
+
 ## Two useful checks
 
 * **B435 fails at 20%.** Even after freely shifting both magnitudes together, step 3 requires g ≥ 8259/1762 (about 4.687), while step 5 requires g ≤ 51831/18745 (about 2.765). A timing concern in step 1 falls outside the four labels used. Allowing step-specific gains alone fits this eye at 20%. This failure concerns a single model of recording change.

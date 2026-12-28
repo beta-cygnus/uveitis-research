@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Check all follow-ups against one baseline in the laboratory
+
+[An offline calculator](validation/next/calibration/records/README.md) now takes coded absolute amplitudes from quality-accepted, matched recordings. The [joint test](validation/next/calibration/records/Joint.md) keeps one starting value per eye, strength and wave over up to three follow-ups. Two [fictional examples](validation/next/calibration/records/Free.md) pass every separate gain-only comparison while the shared baseline can fail. They explain why passing each visit can mislead. [Removing steps](validation/next/calibration/observed/Steps.md) from eleven actual minipig profiles tests which source records change the answer. No Shayan eye identifiers or new quality adjudications were recovered.
+
 ## 28 December 2026 · Four workers shorten the checked grid replay to 436 ms
 
 [Four workers](validation/next/calibration/Schedule.md) won all eight comparisons. Relative to one worker the fresh and reused speeds were 2.43× and 3.37×. Amdahl’s ideal was 3.95×. The [updated graph](Calibration.svg) shows the new nine-task extension. In a separate unit-time model the 29 archive and recording tasks require at least 12 stages at four workers. Seven follow-up tasks are complete. The [baseline ratio calculation](validation/next/calibration/Ratios.md) also shows why a barely compatible solution might require unusually large measured ratios.
