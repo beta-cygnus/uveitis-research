@@ -2,6 +2,14 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Test one report locally and audit the full queue
+
+[The Bristol decision](validation/README.md) asks when a stable total warrants a qualification. [Lab report](decision/README.md) now checks the complete eye roster, full-field coverage, masked readings and comparable ERGs offline. In the invented example 9 eyes have stable totals, 6 have matching clear fields, 5 of those have higher structural grades and 4 pass both readers. [Independent SQL](window/Independent.md) and [two engines](window/Parity.md) check denominators and errors. All 152 commands including four browser checks and 234 unit tests passed. The separate large test covered 25,000 and 25,001 eyes.
+
+[Rechecked sources](validation/Rechecks.md) leave all three validation questions open. In [two compatible rat reconstructions](validation/crab/change/audit/README.md) the same side reassignment reverses all six directions. [Retrying image alignment](validation/attempt/README.md) has no guaranteed additional yield from method totals alone.
+
+[Four workers](parallel/schedule/Results.md) ran the fixed 137-command order B in 18.84 s versus 55.50 s with one. The prespecified four-worker forecast passed, the three-worker forecast missed and the improvement from changing order fell short of 5%. Keep order A. Set four workers by default. [Next test](parallel/kernels/PLAN.md) holds all 152 commands fixed while changing two computations.
+
 ## 28 December 2026 · Why both the side and the denominator can change the answer
 
 [Day 12 to 14 in the rat study](validation/crab/change/README.md) requires at least one declining bilateral average among animals with positive terminal structure, yet allows **zero to all six** affected right eyes to decline. This leaves the same-eye question unresolved.

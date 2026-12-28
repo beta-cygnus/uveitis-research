@@ -39,8 +39,8 @@ class Integrity(unittest.TestCase):
         self.assertEqual(result["source_code_5"],[1,1])
         self.assertEqual(result["independent_view_loss"],[1,1])
         first = result["fundus"]["stable"]
-        for k,v in {"roster":[9,6],"recorded_rise":[8,6],"corroborated":[4,3],
-                    "also_v_fall":[3,3],"all_three":[1,1]}.items():
+        for k,v in {"roster":[9,6],"recorded_rise":[8,6],"clear_pairs":[6,4],"clear_rises":[5,4],"corroborated":[4,3],
+                    "also_v_fall":[3,3],"qualified_on_v":[1,1],"all_three":[1,1]}.items():
             self.assertEqual(first[k],v)
         self.assertEqual(result["without_structure"]["stable"]["roster"],[4,4])
         self.assertEqual(result["vitreous"]["fall"]["corroborated_and_erg_drop"],
@@ -132,6 +132,13 @@ class Integrity(unittest.TestCase):
             z=example(modify("views",2,**kw))
             self.assertEqual(z["fundus"]["stable"]["corroborated"],[3,3])
             self.assertEqual(z["fundus"]["stable"]["all_three"],[0,0])
+
+    def test_incomplete_reader_negative(self):
+        for a,b in [("1",""),("","0")]:
+            x=example(modify("views",2,reader_a=a,reader_b=b))["vitreous"]["fall"]
+            self.assertEqual(x["readers"]["incomplete"],[1,1])
+            self.assertEqual(x["corroboration"]["no"],[3,3])
+            self.assertEqual(x["corroboration"]["unresolved"],[3,2])
 
     def test_exact_threshold(self):
         for v,hit in [("80",1),("80.000001",0),("79.999999",1),("0",1)]:

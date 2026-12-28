@@ -23,12 +23,12 @@ Date and version __________ Outcomes already seen __________ Any later changes a
 | Reference comparison in the same window and visibility group. By default, all pairs not meeting the V fall threshold. | __________ |
 | Smallest result that changes the report, minimum coverage and tolerable unresolved cases | __________ |
 
-**Optional electroretinography (ERG)** ☐ Omit ☐ Include. Same-eye amplitude magnitude, units, waveform, adaptation, stimulus and quality rule __________. Minimum fall from A ___% (1–100) justified by __________. Require two comparable good recordings and positive amplitude at A. Track missing, poor and zero-baseline pairs separately. Without ERG, leave amplitude blank and use quality `missing`. The structural comparison still stands.
+**Optional electroretinography (ERG)** ☐ Omit ☐ Include. Same-eye amplitude magnitude, units, waveform, adaptation, stimulus and quality rule __________. Minimum fall from A ___% (1–100) justified by __________. Require two comparable good recordings and positive amplitude at A. Track missing, poor and zero-baseline pairs separately. For the full-schedule tool, leave absent amplitudes blank and use quality `missing`. For the separate two-visit report in `window/`, omit each absent recording from `erg.csv` and keep its eye in `roster.csv`. The structural comparison still stands.
 
 ## 2 · Check the records
 
 - [ ] Reconcile the original roster against one row per mouse, side and scheduled visit. Verify L/R and dates from source keys. Retain both eyes under the same mouse code. Never bridge an absent visit or split a bilateral total.
-- [ ] Verify comparable retinal fields from the source images or coverage records. Record unmatched fields separately. The aggregate checker cannot verify registration or identify lesions.
+- [ ] Verify comparable retinal fields from the source images or coverage records. For a whole-eye grade, verify full rubric-defined coverage. A clear crop alone is insufficient. Record unmatched fields separately. The aggregate checker cannot verify registration or identify lesions.
 - [ ] Record structural visibility independently of V. Clear and partial views require S. Ungradable views have blank S. Keep V only if independently readable. Missing imaging has both grades blank. Keep loss-of-view code 5 separately and never enter it as 0 or 4.
 
 Stop if linkage, denominator, fields, visibility or scale cannot be verified. Reason __________

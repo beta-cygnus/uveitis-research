@@ -6,27 +6,29 @@ The [question for a lab](value/README.md) is whether a report based on inflammat
 
 Independent computational project for discussion with ocular inflammation researchers, including groups in Bristol. No institutional affiliation or endorsement is implied. Exploratory preclinical research only. No clinical decisions, treatment effects or new animal work.
 
-**[Download the lab kit · 124 KB](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28/Bristol-Same-Eye-Lab.zip)** · [Full research archive · 733 KB](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28/Bristol-Same-Eye.zip) · [Release notes and checksums](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28)
+**[Start with the Bristol decision](validation/README.md)** · [Save the offline tool](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Validation.html) · [Five views](decision/README.md) · [Plan a review](Review-plan.md)
 
-[Four-page brief](Brief.pdf) · [Start here](Start.md) · [Blank review plan](Review-plan.md) · [Empty CSV header](Columns.csv)
+Open the saved file and choose **Lab report**. The fictional 16-eye example shows how many eyes can be compared after requiring the same clear field, masked agreement and qualified electrical recordings. An approved [two-visit extract](window/README.md) can be checked locally. No server, cloud account or transfer of records is needed.
 
-**[Download the offline workbench](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28/Explore.html)** and open the saved HTML file. [Instructions and checks](app/README.md) cover four invented datasets and approved local animal records. No server or cloud subscription is required.
-
-**[New offline review tool](Validation.html)** · [Save the standalone file](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Validation.html) and open it locally. Explore the review list, choose a fixed budget, test paired grades and compare ERG denominators. [Instructions](decision/README.md) · [Unequal retrieval costs](bridge/value/README.md)
-
-[Research updates](UPDATES.md) · [Task graph](Task-Graph.svg) · [Dependency register](TASKS.md) · [Reproduction checks](VERIFICATION.md) · [Next evidence checks](NEXT.md)
+[Research updates](UPDATES.md) · [Current task graph](Task-Graph.svg) · [Dependencies](TASKS.md) · [Full timing study](parallel/schedule/Results.md) · [Independent timing audit](parallel/schedule/audit/README.md) · [Next checks](NEXT.md)
 
 ## What to bring to a lab
 
-[Check a single report on site](window/README.md) using a roster, original component grades, independently assessed fields and two masked readers. Count compatible same-eye recordings separately. The included example is fictional. [Bristol catalogue limits](validation/pairs/README.md) · [Selection and stopping bounds](validation/yield/README.md) · [Why an animal average can mislead](validation/crab/change/README.md)
+Ask whether a report of stable fundus scores would change if a component rose in the same eye. Verify the whole eligible roster and coverage of the original grading field. Count unresolved views and missing recordings separately. [Why this could matter in Bristol](bridge/Bristol.md) · [Independent example check](window/Independent.md) · [Uncertain visibility](components/Visibility.md)
 
-If a lab has only bilateral component scores handy, [which original eye records must be retrieved?](bridge/README.md) In one six-mouse dataset, 58 of 72 mouse-weeks suffice to retain every possible same-eye fall in vitreous grade and rise in structural grade, assuming correct sums. [A two-stage check](bridge/adaptive/README.md) can start at 39 and may need all 58. These are coverage bounds. Uncertain visibility can invalidate exclusions. A lab with complete eye-specific grades should use them all.
+If only bilateral scores are accessible, [which original eye records must be retrieved?](bridge/README.md) In one six-mouse series, 58 of 72 mouse-weeks suffice to retain every possible joint grade change under the exact-sum assumptions. A [two-stage review](bridge/adaptive/README.md) can start at 39 and may need all 58. [One possible missed grade](bridge/adaptive/Stress.md) changes this calculation. Frequency estimates need the entire eligible roster.
 
-[Why this could matter in Bristol](bridge/Bristol.md) · [Budget by eye event](bridge/Cost.md) · [Uncertain sums](bridge/quality/README.md) · [One missed category](bridge/adaptive/Stress.md) · [Budget by interval](bridge/budget/README.md) · [Reader changes on unchanged photos](exposure/README.md) · [Rabbit repeat measurements](repeat/README.md) · [Why matching identifiers failed](function-check/README.md) · [Calculator verification](decision/README.md) · [Expanded speed test](parallel/Work.md)
+## Three open evidence questions
 
-## Independent validation in progress
+[59 source records](validation/Evidence.md) · [Four unresolved leads](validation/Rechecks.md) · [Selection before registration](validation/Tian.md) · [Rat side ambiguity](validation/crab/change/audit/README.md) · [Same eye with an obscured earlier view](validation/Chen.md) · [Decision rules](validation/PLAN.md)
 
-[59 source records](validation/Evidence.md) · [Bristol pair selection](validation/Tian.md) · [Terminal rat scores](validation/crab/README.md) · [A censored same-eye example](validation/Chen.md) · [Current graph and assignments](TASKS.md) · [Three evidence tests and timing protocol](validation/PLAN.md). The release above preserves the previous analysis. Updates here examine whether external studies can supply repeated eye identifiers, visibility assessments and comparable ERG amplitudes together.
+No reviewed independent preclinical cohort supplied a testable series for all three outcomes. The evidence needed is separate same-eye inflammation and structural grades over time, independent visibility and masked grading over the same fields, and comparable quality-accepted absolute ERGs. Cross-study controls only test narrower assumptions.
+
+## Methods and earlier material
+
+[Review cost](bridge/value/README.md) · [Budget by eye event](bridge/Cost.md) · [Budget by interval](bridge/budget/README.md) · [Reader changes on unchanged photos](exposure/README.md) · [Rabbit repeat measurements](repeat/README.md) · [Matching identifiers](function-check/README.md) · [109-command timing study](parallel/Work.md)
+
+[Earlier release and checksums](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28) · [Earlier brief](Brief.pdf) · [Full schedule tool](Explore.html) · [Start here for that tool](Start.md) · [Its CSV header](Columns.csv) · [Reproduction checks](VERIFICATION.md)
 
 [Mouse group estimates](rodent/README.md) · [Primate case with matched images and recordings](animal/README.md) · [Human recurrence, fibrosis and ERG](human-link/README.md) · [Serial amplitudes](human-link/Serial.md) · [69-command timing study](parallel/README.md)
 

@@ -195,6 +195,10 @@ def classify(key, days, tables, v_drop, s_rise, erg_drop, endpoint):
     r = readers(views,f,s_rise)
     e = response(erg,endpoint,erg_drop)
     a = test(r,"both_rise",("split","neither"))
+    if r=="incomplete" and any(grade_pair(views,k) and change(views,k)<s_rise
+                               for k in ("reader_a","reader_b")):
+        # A completed negative reader rules out unanimity even if the other is missing.
+        a = False
     z = test(e,"drop",("no_drop",))
     # Administrative sensitivity only. A negative completed component excludes
     # the conjunction. An unresolved component cannot make a positive by itself.
@@ -226,6 +230,7 @@ def group(rows):
     rising = [r for r in rows if r["measured_rise"] is True]
     both = [r for r in rows if r["corroborated"] is True]
     return dict(roster=count(rows), recorded_rise=flags(rows,"measured_rise"),
+                clear_structural=flags([r for r in rows if r["view"]=="clear"],"measured_rise"),
                 views=tally(rows,"view",VIEW_STATES), readers=tally(rows,"reader",READER_STATES),
                 on_recorded_rise=tally(rising,"reader",READER_STATES),
                 corroboration=flags(rows,"corroborated"), recordings=tally(rows,"recording",ERG_STATES),
@@ -239,9 +244,13 @@ def by_sum(rows, name):
         block = [r for r in rows if r[name]==category]
         rises = [r for r in block if r["measured_rise"] is True]
         out[category] = dict(roster=count(block), recorded_rise=count(rises),
+                             clear_pairs=count(r for r in block if r["view"]=="clear"),
+                             clear_rises=count(r for r in rises if r["view"]=="clear"),
                              by_reader=tally(rises,"reader",READER_STATES),
                              corroborated=count(r for r in rises if r["corroborated"]),
                              also_v_fall=count(r for r in block if r["corroborated"] and r["v"]=="fall"),
+                             qualified_on_v=count(r for r in block if r["corroborated"] and r["v"]=="fall"
+                                                  and r["erg_drop"] is not None),
                              all_three=count(r for r in block if r["joint"] and r["v"]=="fall"))
     return out
 

@@ -17,6 +17,8 @@ One point means arithmetic difference ≥1. The paper’s single-eye categories 
 
 **Why the distinction matters.** In the first bar all four rats have structural positives. In quarter-units their bilateral scores total 19 → 16. At least one average must fall. Four falls would require a total decrease of at least four quarter-units. An example of compatible bilateral quarter-units is (2, 3, 4, 10) → (1, 6, 3, 6). In this purely mathematical illustration, taking the smallest permitted right-eye scores at day 12 and largest at day 14 gives zero right-eye falls. Reversing these choices gives four right-eye falls of at least one point with unchanged bilateral records. This is an existence proof without individual linkage.
 
+The [independent construction](audit/README.md) shows that even if the rat averages were paired perfectly over time, exchanging both clinical eye tracks once per rat can turn zero right-eye falls into six. The tissue side stays fixed. This is a mathematical ambiguity in unlabelled summaries, with no evidence of an actual labeling mistake.
+
 ## Reproduce
 
 Run `python -B -S changes.py` here. The script self-checks matching against direct permutations, verifies the example and prints the bounds. Read the three positions within each day left to right. The numbers of rats are 4, 5, 5, with 4, 1, 1 positive structural grades. In the 700 × 480 Figure 1, use 209 pixels per grade, y≈425 as origin. Bar height and upper error length in pixels are (248,95), (20,14), (52,24) at day 12 and (209,64), (31,13), (63,31) at day 14. All reported extrema agree for ±2, ±3, ±4 and ±6 pixels separately on each length. These are graphical tolerances.

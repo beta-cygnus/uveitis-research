@@ -53,7 +53,10 @@ CORE = (
     "outside-transfer/test_transfer.py", "outside-transfer/matched/matched.py",
     "outside-transfer/matched/test_matched.py", "flip/check.py",
     "decision/fixtures.py --full", "parallel/efficiency.py", "bridge/tie_check.py", "bridge/possible.py", "bridge/screen.py",
+    "parallel/schedule/schedule.py check parallel/schedule/fullqueue.json",
+    "validation/crab/change/audit/witness.py", "validation/attempt/verify.py",
     "validation/crab/change/changes.py", "validation/yield/coverage_bound.py",
+    "parallel/schedule/audit/audit.py", "window/independent.py",
     "window/test_report.py", "validation/pairs/pairs.py",
     "parallel/schedule/test_schedule.py", "validation/crab/crab.py", "validation/crab/audit/moments.py",
     "decision/build.py", "validation/register.py", "bridge/test_bridge.py", "bridge/value/verify.py",
@@ -72,7 +75,7 @@ EXAMPLES = {
     "denominator/denominator.py": ("same-eye-denominator-v1", {"hypothetical.lower.fraction": "1/2",
                                                               "hypothetical.upper.fraction": "2/3"}),
 }
-NODE = ("webcheck/parity.py --page Explore.html", "webcheck/extended.py", "app/display.cjs", "webcheck/boundary.cjs", "serial/check.cjs", "decision/exhaust.cjs")
+NODE = ("webcheck/parity.py --page Explore.html", "webcheck/extended.py", "app/display.cjs", "webcheck/boundary.cjs", "serial/check.cjs", "decision/exhaust.cjs", "window/engine-check.cjs", "window/parity.cjs")
 
 
 def commands(python_only, browser):
@@ -81,7 +84,7 @@ def commands(python_only, browser):
     if not python_only:
         selected.extend(NODE)
         if browser:
-            selected.extend(("app/test-page.cjs","decision/test-page.cjs","decision/test-conditional.cjs"))
+            selected.extend(("app/test-page.cjs","decision/test-page.cjs","decision/test-conditional.cjs","decision/test-report.cjs"))
     return [s.split() for s in selected]
 
 
@@ -143,7 +146,7 @@ def execute(task, root, node, env):
 def main():
     p = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     p.add_argument("--root", type=Path, default=HERE, help="trusted project root")
-    p.add_argument("--jobs", type=int, choices=(1, 2, 3, 4), default=2, help="concurrent checks")
+    p.add_argument("--jobs", type=int, choices=(1, 2, 3, 4), default=4, help="concurrent checks")
     p.add_argument("--list", action="store_true", help="list the selected checks without running them")
     mode = p.add_mutually_exclusive_group()
     mode.add_argument("--python-only", action="store_true", help="exclude all Node checks")

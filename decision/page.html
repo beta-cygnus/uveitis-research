@@ -11,7 +11,7 @@
 <body>
 <header><div class="wrap top"><div class="brand"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6"><path d="M3 20Q20 -2 37 20Q20 42 3 20Z"/><circle cx="20" cy="20" r="7"/><path d="M20 5V1M20 39V35"/></g></svg>Same-eye review</div><span class="context">PRECLINICAL UVEITIS &nbsp; / &nbsp; 28 DEC 2026</span></div></header>
 <main class="wrap">
-<nav aria-label="Analysis"><button aria-pressed="true" data-page="retrieval">Review plan</button><button aria-pressed="false" data-page="budget">Fixed budget</button><button aria-pressed="false" data-page="grades">Paired grades</button><button aria-pressed="false" data-page="amplitudes">ERG comparison</button></nav>
+<nav aria-label="Analysis"><button aria-pressed="true" data-page="retrieval">Review plan</button><button aria-pressed="false" data-page="budget">Fixed budget</button><button aria-pressed="false" data-page="grades">Paired grades</button><button aria-pressed="false" data-page="amplitudes">ERG comparison</button><button aria-pressed="false" data-page="cohort">Lab report</button></nav>
 <noscript><p>Enable JavaScript locally to explore the calculations. With exact published sums, 58 of 72 visits cover all 50 possible intervals in this six-mouse example. One possible under-reading raises the requirement to 65. Neither count is a frequency of damage.</p></noscript>
 <div id="planning">
 <section id="retrieval" class="unit">
@@ -78,6 +78,38 @@
 <div id="ampResult" class="paper finding" aria-live="polite"></div></div>
 <div class="columns"><section><h2>Different denominators</h2><p>Same eye compares final with initial amplitude. Fellow eye compares the two eyes at the final visit. Ratio change compares the final and initial index-to-fellow ratios. Thresholds use exact decimals before rounding for display.</p></section>
 <section><h2>Read the source caveat</h2><p>The rabbit workbook’s selected dates differ from the paper. The featured animal also has an unusual timing difference. The public file lacks the traces needed to adjudicate it. No threshold here establishes functional loss.</p><a href="https://github.com/beta-cygnus/uveitis-research/tree/main/repeat">Study and independent audit ↗</a></section></div>
+</section>
+<section id="cohort" class="unit" hidden>
+<p class="kicker">05 &nbsp; / &nbsp; ONE INTERVAL IN AN EXISTING REPORT</p>
+<h1>What did a stable score leave out?</h1>
+<p class="intro">Follow the same eye across two scheduled visits. Compare the four fundus components with two masked readings of the same clear field, then look separately for a fall in ERG amplitude.</p>
+<div class="paper cohortControls">
+<div class="double">
+<div><label for="source">Source for this report</label>
+<select id="source"><option value="sample">Fictional study · 16 eyes</option><option value="local">Local animal CSV files</option></select></div>
+<div><label for="ampCode">ERG endpoint code</label><input type="text" id="ampCode" value="DARK_B" maxlength="40" autocomplete="off" spellcheck="false" readonly></div>
+</div>
+<div class="double" id="dates" hidden>
+<div><label for="before">Earlier study day</label><input id="before" type="text" inputmode="numeric" maxlength="6" autocomplete="off"></div>
+<div><label for="after">Later study day</label><input id="after" type="text" inputmode="numeric" maxlength="6" autocomplete="off"></div>
+</div>
+<div class="triple">
+<div><label for="minV">Vitreous fall</label><select id="minV"></select></div>
+<div><label for="minS">Structural rise</label><select id="minS"></select></div>
+<div><label for="minE">ERG fall (%)</label><input id="minE" inputmode="numeric" type="text" maxlength="3" value="20" autocomplete="off"></div>
+</div>
+<div id="fileArea" hidden>
+<p class="help">Use approved, pseudonymous animal records only. Keep the full eligible roster, lost views and missing visits. Check that these are consecutive days in the study schedule and each trace uses the agreed endpoint and units. No patient data. No upload.</p>
+<div id="labFiles" class="double"></div>
+<p class="help">The roster and original scores are required. Without the optional files, masked confirmation or function remains unavailable. Enter NONE if omitting ERG. Use the exact <a href="https://github.com/beta-cygnus/uveitis-research/tree/main/window/blank" rel="noreferrer" target="_blank">blank headers ↗</a> and <a href="https://github.com/beta-cygnus/uveitis-research/tree/main/window" rel="noreferrer" target="_blank">file guide ↗</a> or the instructions in the downloaded kit.</p>
+<div class="reportActions"><button id="runReview" type="button">Check local files</button><button id="forget" type="button">Clear files and results</button></div>
+</div>
+</div>
+<div id="cohortOutput" aria-live="polite"></div>
+<div class="columns">
+<section><h2>What corroboration requires</h2><p>Two independent masked readers must each see the selected structural rise at the same clear, matched field. Check the complete area required by the rubric at both dates. A clear crop cannot confirm a whole-eye grade. A split verdict cannot corroborate it. A count of zero with no comparable fields means no test was possible.</p></section>
+<section><h2>What to take back to the report</h2><p>Review the underlying images if a stable summary conceals an important change. Record when a finding became visible. An earlier image that cannot show it leaves its onset unknown.</p><a href="https://github.com/beta-cygnus/uveitis-research/blob/main/window/Protocol.md">Review protocol ↗</a></section>
+</div>
 </section>
 </main>
 <footer class="wrap"><strong>Independent research illustration.</strong> No institutional endorsement or clinical use. Calculations run locally with no upload. Links open public notes online. <a href="https://github.com/beta-cygnus/uveitis-research/tree/main/bridge">Review methods</a> · <a href="https://doi.org/10.3390/biomedicines11072022">Shome et al.</a> · <a href="https://doi.org/10.6084/m9.figshare.4246982.v1">Bach data</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 source adaptations</a></footer>

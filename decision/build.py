@@ -47,7 +47,11 @@ def fieldset():
         check(meta[0] == sum(x.bit_count() for x in masks) <= b, "schedule budget")
         budgets.setdefault(row["policy"], {})[b] = meta + masks
     check(len(budgets) == 4, "missing rules")
-    return dict(plans=plans, budgets=budgets, sums=sums)
+    sample = {}
+    for name in ("roster","scores","views","erg"):
+        sample[name] = (ROOT/"window"/"fictional"/(name+".csv")).read_text(encoding="ascii")
+        check(all(row.startswith("DEMO,") for row in sample[name].splitlines()[1:]), "Only synthetic rows")
+    return dict(plans=plans, budgets=budgets, sums=sums, sample=sample)
 
 
 def build():
@@ -56,7 +60,9 @@ def build():
     app = (HERE/"app.js").read_text(encoding="utf8")
     math = (HERE/"math.js").read_text(encoding="utf8")
     data = json.dumps(fieldset(), separators=(",",":")).replace("<","\\u003c")
-    js = math+"\nconst project = "+data+";\n"+app
+    report = (ROOT/"window"/"report.js").read_text(encoding="utf8")
+    ui = (HERE/"cohort.js").read_text(encoding="utf8")
+    js = math+"\n"+report+"\nconst project = "+data+";\n"+app+"\n"+ui
     check("</script" not in js.lower() and "</style" not in css.lower(), "Unsafe inline content")
     for key, body in (("CSS",css),("JS",js)):
         hashcode = b64encode(sha256(body.encode()).digest()).decode()

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-C3551vRMkPx2RouuNFa0d160zqnZSyZ2KJrjaB4nCK4='; script-src 'sha256-0vkRHgT83iM4IeLPv+H5y31W4OrVcn4wEw0R/rD2iQQ='; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-Dl7tdkPwvxK+bKK4hvrs96/hpvYJtCsHF+NWrDsGlgY='; script-src 'sha256-gCFj9is8WowlOP5rjLjDmm4ovN6Y7rCV0DzY2IKPZBA='; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Same-eye review | Preclinical uveitis</title>
 <style>:root{color-scheme:light;--paper:#fff;--bg:#f6f8f8;--ink:#122f42;--copy:#365165;--soft:#506b78;--accent:#086a61;--tint:#dcefe9;--rule:#cfdddf;--fog:#edf2f3;--amber:#8b490e;--honey:#fff2d8;--bad:#a22826}
@@ -89,6 +89,41 @@ details[open] summary{margin-bottom:10px}
 details p{font-size:.94rem;margin-block:8px}
 details .double{margin-block:15px}
 footer{border-top:1px solid var(--rule);padding-block:21px 38px;line-height:1.7}
+.cohortControls{margin-top:20px}
+.cohortControls .double,.triple,.reportActions{margin-top:14px}
+.cohortControls .double:first-child{margin-top:0}
+.triple{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+input[readonly]{background:var(--fog)!important;color:var(--soft)}
+input[type=file]{overflow:hidden;text-overflow:ellipsis}
+.reportActions{display:flex;gap:12px;flex-wrap:wrap}
+.reportActions button{border:1px solid var(--accent);padding:10px 17px;background:var(--paper);color:var(--accent);font-weight:600;border-radius:7px;cursor:pointer}
+#runReview{background:var(--accent);color:var(--paper)}
+#runReview:disabled{opacity:.65}
+#cohortOutput{margin-top:20px}
+#cohortOutput .paper{margin-top:16px;break-inside:avoid}
+#cohortOutput .paper>p{margin-block:8px}
+#cohortOutput h2{margin-top:6px}
+#cohortOutput .eyebrow{color:var(--accent)}
+#cohortOutput table{border-spacing:0;font-size:.94rem;margin-bottom:15px}
+#cohortOutput th,#cohortOutput td{height:auto;padding:9px 4px;line-height:1.25;text-align:right;border-bottom:1px solid var(--rule);font-size:.91rem;font-weight:500}
+#cohortOutput tr>*:first-child{width:58%;text-align:left}
+#cohortOutput tr>*:last-child{width:22%}
+#cohortOutput thead th{color:var(--soft);font-size:.82rem;font-weight:650}
+#cohortOutput .sample{color:var(--amber)}
+#cohortOutput .highlight{background:var(--tint)}
+#cohortOutput .highlight th,#cohortOutput .highlight td{font-weight:650}
+#cohortOutput .collapsed th{width:55%}
+#cohortOutput .collapsed td{width:45%;color:var(--accent)}
+#cohortOutput .collapsed tr>*:last-child{width:42%}
+#cohortOutput .tagline{padding-bottom:10px;border-bottom:1px solid var(--rule);font-weight:600}
+@media(max-width:710px){
+ .cohortControls .double,.triple{grid-template-columns:1fr;gap:12px}
+ #cohortOutput th,#cohortOutput td{font-size:.85rem;padding-inline:2px}
+ #cohortOutput thead th{font-size:.77rem}
+ #cohortOutput tr>*:first-child{width:55%}
+ #cohortOutput tr>*:last-child{width:25%}
+ nav button:last-child{grid-column:span 2}
+}
 @media(max-width:820px){
  .working{grid-template-columns:1fr}
  .inputpane .inputs{grid-template-columns:.68fr 1fr 1fr}
@@ -134,7 +169,7 @@ footer{border-top:1px solid var(--rule);padding-block:21px 38px;line-height:1.7}
  body,html{background:#fff}
  header{background:none;color:var(--ink)}
  .context{color:var(--copy)}
- nav,footer{display:none}
+ nav,footer,.cohortControls{display:none}
  section,.paper,.columns,.metrics{break-inside:avoid}
  .wrap{padding-inline:0}
  .columns,.working{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -148,7 +183,7 @@ footer{border-top:1px solid var(--rule);padding-block:21px 38px;line-height:1.7}
 <body>
 <header><div class="wrap top"><div class="brand"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6"><path d="M3 20Q20 -2 37 20Q20 42 3 20Z"/><circle cx="20" cy="20" r="7"/><path d="M20 5V1M20 39V35"/></g></svg>Same-eye review</div><span class="context">PRECLINICAL UVEITIS &nbsp; / &nbsp; 28 DEC 2026</span></div></header>
 <main class="wrap">
-<nav aria-label="Analysis"><button aria-pressed="true" data-page="retrieval">Review plan</button><button aria-pressed="false" data-page="budget">Fixed budget</button><button aria-pressed="false" data-page="grades">Paired grades</button><button aria-pressed="false" data-page="amplitudes">ERG comparison</button></nav>
+<nav aria-label="Analysis"><button aria-pressed="true" data-page="retrieval">Review plan</button><button aria-pressed="false" data-page="budget">Fixed budget</button><button aria-pressed="false" data-page="grades">Paired grades</button><button aria-pressed="false" data-page="amplitudes">ERG comparison</button><button aria-pressed="false" data-page="cohort">Lab report</button></nav>
 <noscript><p>Enable JavaScript locally to explore the calculations. With exact published sums, 58 of 72 visits cover all 50 possible intervals in this six-mouse example. One possible under-reading raises the requirement to 65. Neither count is a frequency of damage.</p></noscript>
 <div id="planning">
 <section id="retrieval" class="unit">
@@ -216,6 +251,38 @@ footer{border-top:1px solid var(--rule);padding-block:21px 38px;line-height:1.7}
 <div class="columns"><section><h2>Different denominators</h2><p>Same eye compares final with initial amplitude. Fellow eye compares the two eyes at the final visit. Ratio change compares the final and initial index-to-fellow ratios. Thresholds use exact decimals before rounding for display.</p></section>
 <section><h2>Read the source caveat</h2><p>The rabbit workbook’s selected dates differ from the paper. The featured animal also has an unusual timing difference. The public file lacks the traces needed to adjudicate it. No threshold here establishes functional loss.</p><a href="https://github.com/beta-cygnus/uveitis-research/tree/main/repeat">Study and independent audit ↗</a></section></div>
 </section>
+<section id="cohort" class="unit" hidden>
+<p class="kicker">05 &nbsp; / &nbsp; ONE INTERVAL IN AN EXISTING REPORT</p>
+<h1>What did a stable score leave out?</h1>
+<p class="intro">Follow the same eye across two scheduled visits. Compare the four fundus components with two masked readings of the same clear field, then look separately for a fall in ERG amplitude.</p>
+<div class="paper cohortControls">
+<div class="double">
+<div><label for="source">Source for this report</label>
+<select id="source"><option value="sample">Fictional study · 16 eyes</option><option value="local">Local animal CSV files</option></select></div>
+<div><label for="ampCode">ERG endpoint code</label><input type="text" id="ampCode" value="DARK_B" maxlength="40" autocomplete="off" spellcheck="false" readonly></div>
+</div>
+<div class="double" id="dates" hidden>
+<div><label for="before">Earlier study day</label><input id="before" type="text" inputmode="numeric" maxlength="6" autocomplete="off"></div>
+<div><label for="after">Later study day</label><input id="after" type="text" inputmode="numeric" maxlength="6" autocomplete="off"></div>
+</div>
+<div class="triple">
+<div><label for="minV">Vitreous fall</label><select id="minV"></select></div>
+<div><label for="minS">Structural rise</label><select id="minS"></select></div>
+<div><label for="minE">ERG fall (%)</label><input id="minE" inputmode="numeric" type="text" maxlength="3" value="20" autocomplete="off"></div>
+</div>
+<div id="fileArea" hidden>
+<p class="help">Use approved, pseudonymous animal records only. Keep the full eligible roster, lost views and missing visits. Check that these are consecutive days in the study schedule and each trace uses the agreed endpoint and units. No patient data. No upload.</p>
+<div id="labFiles" class="double"></div>
+<p class="help">The roster and original scores are required. Without the optional files, masked confirmation or function remains unavailable. Enter NONE if omitting ERG. Use the exact <a href="https://github.com/beta-cygnus/uveitis-research/tree/main/window/blank" rel="noreferrer" target="_blank">blank headers ↗</a> and <a href="https://github.com/beta-cygnus/uveitis-research/tree/main/window" rel="noreferrer" target="_blank">file guide ↗</a> or the instructions in the downloaded kit.</p>
+<div class="reportActions"><button id="runReview" type="button">Check local files</button><button id="forget" type="button">Clear files and results</button></div>
+</div>
+</div>
+<div id="cohortOutput" aria-live="polite"></div>
+<div class="columns">
+<section><h2>What corroboration requires</h2><p>Two independent masked readers must each see the selected structural rise at the same clear, matched field. Check the complete area required by the rubric at both dates. A clear crop cannot confirm a whole-eye grade. A split verdict cannot corroborate it. A count of zero with no comparable fields means no test was possible.</p></section>
+<section><h2>What to take back to the report</h2><p>Review the underlying images if a stable summary conceals an important change. Record when a finding became visible. An earlier image that cannot show it leaves its onset unknown.</p><a href="https://github.com/beta-cygnus/uveitis-research/blob/main/window/Protocol.md">Review protocol ↗</a></section>
+</div>
+</section>
 </main>
 <footer class="wrap"><strong>Independent research illustration.</strong> No institutional endorsement or clinical use. Calculations run locally with no upload. Links open public notes online. <a href="https://github.com/beta-cygnus/uveitis-research/tree/main/bridge">Review methods</a> · <a href="https://doi.org/10.3390/biomedicines11072022">Shome et al.</a> · <a href="https://doi.org/10.6084/m9.figshare.4246982.v1">Bach data</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 source adaptations</a></footer>
 <script>"use strict";
@@ -272,7 +339,284 @@ const SameEyeMath = (() => {
 })();
 if(typeof module!=="undefined" && module.exports) module.exports=SameEyeMath;
 
-const project = {"plans":[{"visits":{"M1":[0,0,1,2,0,2,1,1,1,2,1,1],"M2":[0,1,1,1,1,2,1,1,2,1,1,2],"M3":[0,0,0,1,2,1,1,1,2,1,1,1],"M4":[0,2,1,1,1,2,1,1,1,2,0,0],"M5":[0,2,1,1,1,2,1,2,1,1,1,2],"M6":[0,0,0,2,1,1,1,2,1,2,1,2]},"windows":{"M1":[3,6,7,8,9,10,11],"M2":[2,3,4,5,6,7,8,9,10,11],"M3":[4,5,6,7,8,9,10,11],"M4":[2,3,4,5,6,7,8,9],"M5":[2,3,4,5,6,7,8,9,10,11],"M6":[4,5,7,8,9,10,11]},"counts":[50,58,39,50]},{"visits":{"M1":[0,0,1,2,1,2,1,1,1,1,1,1],"M2":[0,1,1,1,1,2,1,1,2,1,1,1],"M3":[0,1,1,1,2,1,1,1,2,1,1,1],"M4":[0,2,1,1,1,1,1,1,1,2,1,1],"M5":[0,2,1,1,1,1,1,1,1,1,1,2],"M6":[0,2,1,2,1,1,1,1,1,2,1,2]},"windows":{"M1":[3,4,6,7,8,9,10,11],"M2":[2,3,4,5,6,7,8,9,10,11],"M3":[2,3,4,5,6,7,8,9,10,11],"M4":[2,3,4,5,6,7,8,9,11],"M5":[2,3,4,5,6,7,8,9,10,11],"M6":[2,4,5,7,8,9,10,11]},"counts":[55,65,51,51]},{"visits":{"M1":[0,0,1,2,0,2,1,1,1,2,1,1],"M2":[0,1,1,1,1,2,1,1,2,1,1,2],"M3":[0,0,0,1,2,1,1,1,2,1,1,1],"M4":[0,2,1,1,1,2,1,1,1,2,1,1],"M5":[0,2,1,1,1,2,1,2,1,1,1,2],"M6":[0,0,0,2,1,1,1,2,1,2,1,2]},"windows":{"M1":[3,6,7,8,9,10,11],"M2":[2,3,4,5,6,7,8,9,10,11],"M3":[4,5,6,7,8,9,10,11],"M4":[2,3,4,5,6,7,8,9,11],"M5":[2,3,4,5,6,7,8,9,10,11],"M6":[4,5,7,8,9,10,11]},"counts":[51,60,41,51]}],"budgets":{"unrestricted":{"0":[0,51,0,0,0,0,0,0,0,0,0,0],"1":[0,51,0,0,0,0,0,0,0,0,0,0],"2":[2,49,1,1,1,0,0,6,0,0,0,0],"3":[3,48,2,1,1,0,0,14,0,0,0,0],"4":[4,47,3,1,1,0,0,30,0,0,0,0],"5":[5,46,4,1,1,0,0,62,0,0,0,0],"6":[6,45,5,1,1,0,0,126,0,0,0,0],"7":[7,44,6,1,1,0,0,254,0,0,0,0],"8":[8,43,7,1,1,0,0,510,0,0,0,0],"9":[9,42,8,1,1,0,0,1022,0,0,0,0],"10":[10,41,9,1,1,0,0,2046,0,0,0,0],"11":[11,40,10,1,1,0,0,4094,0,0,0,0],"12":[12,40,10,2,3,1,0,14,0,1022,0,0],"13":[13,39,11,2,3,1,0,30,0,1022,0,0],"14":[14,38,12,2,3,1,0,62,0,1022,0,0],"15":[15,37,13,2,3,1,0,126,0,1022,0,0],"16":[16,36,14,2,3,1,0,254,0,1022,0,0],"17":[17,35,15,2,3,1,0,510,0,1022,0,0],"18":[18,34,16,2,3,1,0,1022,0,1022,0,0],"19":[19,33,17,2,3,1,0,2046,0,1022,0,0],"20":[20,32,18,2,3,1,0,4094,0,1022,0,0],"21":[21,31,19,2,2,0,0,2046,0,0,4094,0],"22":[22,30,20,2,2,0,0,4094,0,0,4094,0],"23":[23,30,20,3,4,1,0,14,0,1022,4094,0],"24":[24,29,21,3,4,1,0,30,0,1022,4094,0],"25":[25,28,22,3,4,1,0,62,0,1022,4094,0],"26":[26,27,23,3,4,1,0,126,0,1022,4094,0],"27":[27,26,24,3,4,1,0,254,0,1022,4094,0],"28":[28,25,25,3,4,1,0,510,0,1022,4094,0],"29":[29,24,26,3,4,1,0,1022,0,1022,4094,0],"30":[30,23,27,3,4,1,0,2046,0,1022,4094,0],"31":[31,22,28,3,4,1,0,4094,0,1022,4094,0],"32":[32,22,28,4,5,1,0,14,4088,1022,4094,0],"33":[33,21,29,4,5,1,0,30,4088,1022,4094,0],"34":[34,20,30,4,5,1,0,62,4088,1022,4094,0],"35":[35,19,31,4,5,1,0,126,4088,1022,4094,0],"36":[36,18,32,4,5,1,0,254,4088,1022,4094,0],"37":[37,17,33,4,5,1,0,510,4088,1022,4094,0],"38":[38,16,34,4,5,1,0,1022,4088,1022,4094,0],"39":[39,15,35,4,5,1,0,2046,4088,1022,4094,0],"40":[40,14,36,4,5,1,0,4094,4088,1022,4094,0],"41":[41,14,36,5,6,1,0,1022,4088,1022,4094,56],"42":[42,13,37,5,6,1,0,2046,4088,1022,4094,56],"43":[43,12,38,5,6,1,0,4094,4088,1022,4094,56],"44":[44,11,39,5,6,1,3840,4094,4088,1022,4094,0],"45":[45,10,40,5,6,1,3968,4094,4088,1022,4094,0],"46":[46,9,41,5,6,1,4032,4094,4088,1022,4094,0],"47":[47,8,42,5,6,1,4064,4094,4088,1022,4094,0],"48":[48,8,42,6,7,1,3968,4094,4088,1022,4094,56],"49":[49,7,43,6,7,1,4032,4094,4088,1022,4094,56],"50":[50,6,44,6,7,1,4064,4094,4088,1022,4094,56],"51":[51,5,45,6,6,1,3968,4094,4088,1022,4094,4032],"52":[52,4,46,6,6,1,4032,4094,4088,1022,4094,4032],"53":[53,3,47,6,6,1,4064,4094,4088,1022,4094,4032],"54":[54,3,47,6,7,1,3968,4094,4088,1022,4094,4088],"55":[55,2,48,6,7,1,4032,4094,4088,1022,4094,4088],"56":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"57":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"58":[58,0,50,6,7,1,4076,4094,4088,1022,4094,4088]},"force_M4":{"2":[2,50,1,1,1,1,0,0,0,192,0,0],"3":[3,49,2,1,1,1,0,0,0,224,0,0],"4":[4,48,3,1,2,1,0,0,0,960,0,0],"5":[5,47,4,1,2,1,0,0,0,992,0,0],"6":[6,46,5,1,2,1,0,0,0,1008,0,0],"7":[7,45,6,1,2,1,0,0,0,1016,0,0],"8":[8,44,7,1,2,1,0,0,0,1020,0,0],"9":[9,43,8,1,2,1,0,0,0,1022,0,0],"10":[10,42,8,2,3,1,0,6,0,1020,0,0],"11":[11,41,9,2,3,1,0,6,0,1022,0,0],"12":[12,40,10,2,3,1,0,14,0,1022,0,0],"13":[13,39,11,2,3,1,0,30,0,1022,0,0],"14":[14,38,12,2,3,1,0,62,0,1022,0,0],"15":[15,37,13,2,3,1,0,126,0,1022,0,0],"16":[16,36,14,2,3,1,0,254,0,1022,0,0],"17":[17,35,15,2,3,1,0,510,0,1022,0,0],"18":[18,34,16,2,3,1,0,1022,0,1022,0,0],"19":[19,33,17,2,3,1,0,2046,0,1022,0,0],"20":[20,32,18,2,3,1,0,4094,0,1022,0,0],"21":[21,32,18,3,4,1,0,6,0,1020,4094,0],"22":[22,31,19,3,4,1,0,6,0,1022,4094,0],"23":[23,30,20,3,4,1,0,14,0,1022,4094,0],"24":[24,29,21,3,4,1,0,30,0,1022,4094,0],"25":[25,28,22,3,4,1,0,62,0,1022,4094,0],"26":[26,27,23,3,4,1,0,126,0,1022,4094,0],"27":[27,26,24,3,4,1,0,254,0,1022,4094,0],"28":[28,25,25,3,4,1,0,510,0,1022,4094,0],"29":[29,24,26,3,4,1,0,1022,0,1022,4094,0],"30":[30,23,27,3,4,1,0,2046,0,1022,4094,0],"31":[31,22,28,3,4,1,0,4094,0,1022,4094,0],"32":[32,22,28,4,5,1,0,14,4088,1022,4094,0],"33":[33,21,29,4,5,1,0,30,4088,1022,4094,0],"34":[34,20,30,4,5,1,0,62,4088,1022,4094,0],"35":[35,19,31,4,5,1,0,126,4088,1022,4094,0],"36":[36,18,32,4,5,1,0,254,4088,1022,4094,0],"37":[37,17,33,4,5,1,0,510,4088,1022,4094,0],"38":[38,16,34,4,5,1,0,1022,4088,1022,4094,0],"39":[39,15,35,4,5,1,0,2046,4088,1022,4094,0],"40":[40,14,36,4,5,1,0,4094,4088,1022,4094,0],"41":[41,14,36,5,6,1,0,1022,4088,1022,4094,56],"42":[42,13,37,5,6,1,0,2046,4088,1022,4094,56],"43":[43,12,38,5,6,1,0,4094,4088,1022,4094,56],"44":[44,11,39,5,6,1,3840,4094,4088,1022,4094,0],"45":[45,10,40,5,6,1,3968,4094,4088,1022,4094,0],"46":[46,9,41,5,6,1,4032,4094,4088,1022,4094,0],"47":[47,8,42,5,6,1,4064,4094,4088,1022,4094,0],"48":[48,8,42,6,7,1,3968,4094,4088,1022,4094,56],"49":[49,7,43,6,7,1,4032,4094,4088,1022,4094,56],"50":[50,6,44,6,7,1,4064,4094,4088,1022,4094,56],"51":[51,5,45,6,6,1,3968,4094,4088,1022,4094,4032],"52":[52,4,46,6,6,1,4032,4094,4088,1022,4094,4032],"53":[53,3,47,6,6,1,4064,4094,4088,1022,4094,4032],"54":[54,3,47,6,7,1,3968,4094,4088,1022,4094,4088],"55":[55,2,48,6,7,1,4032,4094,4088,1022,4094,4088],"56":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"57":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"58":[58,0,50,6,7,1,4076,4094,4088,1022,4094,4088]},"all_mice":{"12":[12,44,6,6,6,1,3072,6,3072,192,768,48],"13":[13,43,7,6,6,1,3072,6,3072,192,768,56],"14":[14,42,8,6,7,1,3072,6,3072,960,768,48],"15":[15,41,9,6,7,1,3072,6,3072,960,768,56],"16":[16,40,10,6,7,1,3072,6,3072,960,896,56],"17":[17,39,11,6,7,1,3072,6,3072,960,960,56],"18":[18,38,12,6,7,1,3072,6,3072,960,992,56],"19":[19,37,13,6,7,1,3072,6,3072,960,1008,56],"20":[20,36,14,6,7,1,3072,6,3072,960,1016,56],"21":[21,35,15,6,7,1,3072,6,3072,960,1020,56],"22":[22,34,16,6,7,1,3072,6,3072,960,1022,56],"23":[23,33,17,6,7,1,3072,6,3072,960,2046,56],"24":[24,32,18,6,7,1,3072,6,3072,960,4094,56],"25":[25,31,19,6,7,1,3072,6,3072,992,4094,56],"26":[26,30,20,6,7,1,3072,6,3072,1008,4094,56],"27":[27,29,21,6,7,1,3072,6,3072,1016,4094,56],"28":[28,28,22,6,7,1,3072,6,3072,1020,4094,56],"29":[29,27,23,6,7,1,3072,6,3072,1022,4094,56],"30":[30,26,24,6,7,1,3072,6,3584,1022,4094,56],"31":[31,25,25,6,7,1,3072,6,3840,1022,4094,56],"32":[32,24,26,6,7,1,3072,6,3968,1022,4094,56],"33":[33,23,27,6,7,1,3072,6,4032,1022,4094,56],"34":[34,22,28,6,7,1,3072,6,4064,1022,4094,56],"35":[35,21,29,6,7,1,3072,6,4080,1022,4094,56],"36":[36,20,30,6,7,1,3072,6,4088,1022,4094,56],"37":[37,19,31,6,7,1,3072,14,4088,1022,4094,56],"38":[38,18,32,6,7,1,3072,30,4088,1022,4094,56],"39":[39,17,33,6,7,1,3072,62,4088,1022,4094,56],"40":[40,16,34,6,7,1,3072,126,4088,1022,4094,56],"41":[41,15,35,6,7,1,3072,254,4088,1022,4094,56],"42":[42,14,36,6,7,1,3072,510,4088,1022,4094,56],"43":[43,13,37,6,7,1,3072,1022,4088,1022,4094,56],"44":[44,12,38,6,7,1,3072,2046,4088,1022,4094,56],"45":[45,11,39,6,7,1,3072,4094,4088,1022,4094,56],"46":[46,10,40,6,7,1,3584,4094,4088,1022,4094,56],"47":[47,9,41,6,7,1,3840,4094,4088,1022,4094,56],"48":[48,8,42,6,7,1,3968,4094,4088,1022,4094,56],"49":[49,7,43,6,7,1,4032,4094,4088,1022,4094,56],"50":[50,6,44,6,7,1,4064,4094,4088,1022,4094,56],"51":[51,5,45,6,6,1,3968,4094,4088,1022,4094,4032],"52":[52,4,46,6,6,1,4032,4094,4088,1022,4094,4032],"53":[53,3,47,6,6,1,4064,4094,4088,1022,4094,4032],"54":[54,3,47,6,7,1,3968,4094,4088,1022,4094,4088],"55":[55,2,48,6,7,1,4032,4094,4088,1022,4094,4088],"56":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"57":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"58":[58,0,50,6,7,1,4076,4094,4088,1022,4094,4088]},"all_seven":{"14":[14,42,8,6,7,1,3072,6,3072,960,768,48],"15":[15,41,9,6,7,1,3072,6,3072,960,768,56],"16":[16,40,10,6,7,1,3072,6,3072,960,896,56],"17":[17,39,11,6,7,1,3072,6,3072,960,960,56],"18":[18,38,12,6,7,1,3072,6,3072,960,992,56],"19":[19,37,13,6,7,1,3072,6,3072,960,1008,56],"20":[20,36,14,6,7,1,3072,6,3072,960,1016,56],"21":[21,35,15,6,7,1,3072,6,3072,960,1020,56],"22":[22,34,16,6,7,1,3072,6,3072,960,1022,56],"23":[23,33,17,6,7,1,3072,6,3072,960,2046,56],"24":[24,32,18,6,7,1,3072,6,3072,960,4094,56],"25":[25,31,19,6,7,1,3072,6,3072,992,4094,56],"26":[26,30,20,6,7,1,3072,6,3072,1008,4094,56],"27":[27,29,21,6,7,1,3072,6,3072,1016,4094,56],"28":[28,28,22,6,7,1,3072,6,3072,1020,4094,56],"29":[29,27,23,6,7,1,3072,6,3072,1022,4094,56],"30":[30,26,24,6,7,1,3072,6,3584,1022,4094,56],"31":[31,25,25,6,7,1,3072,6,3840,1022,4094,56],"32":[32,24,26,6,7,1,3072,6,3968,1022,4094,56],"33":[33,23,27,6,7,1,3072,6,4032,1022,4094,56],"34":[34,22,28,6,7,1,3072,6,4064,1022,4094,56],"35":[35,21,29,6,7,1,3072,6,4080,1022,4094,56],"36":[36,20,30,6,7,1,3072,6,4088,1022,4094,56],"37":[37,19,31,6,7,1,3072,14,4088,1022,4094,56],"38":[38,18,32,6,7,1,3072,30,4088,1022,4094,56],"39":[39,17,33,6,7,1,3072,62,4088,1022,4094,56],"40":[40,16,34,6,7,1,3072,126,4088,1022,4094,56],"41":[41,15,35,6,7,1,3072,254,4088,1022,4094,56],"42":[42,14,36,6,7,1,3072,510,4088,1022,4094,56],"43":[43,13,37,6,7,1,3072,1022,4088,1022,4094,56],"44":[44,12,38,6,7,1,3072,2046,4088,1022,4094,56],"45":[45,11,39,6,7,1,3072,4094,4088,1022,4094,56],"46":[46,10,40,6,7,1,3584,4094,4088,1022,4094,56],"47":[47,9,41,6,7,1,3840,4094,4088,1022,4094,56],"48":[48,8,42,6,7,1,3968,4094,4088,1022,4094,56],"49":[49,7,43,6,7,1,4032,4094,4088,1022,4094,56],"50":[50,6,44,6,7,1,4064,4094,4088,1022,4094,56],"51":[50,6,44,6,7,1,4064,4094,4088,1022,4094,56],"52":[52,5,45,6,7,1,3584,4094,4088,1022,4094,4088],"53":[53,4,46,6,7,1,3840,4094,4088,1022,4094,4088],"54":[54,3,47,6,7,1,3968,4094,4088,1022,4094,4088],"55":[55,2,48,6,7,1,4032,4094,4088,1022,4094,4088],"56":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"57":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"58":[58,0,50,6,7,1,4076,4094,4088,1022,4094,4088]}},"sums":{"M1":[[0,0],[0,0],[3,0],[6,1],[2,0],[7,2],[4,2],[7,3],[7,4],[7,4],[7,4],[6,5]],"M2":[[0,0],[4,0],[2,2],[3,3],[3,3],[6,4],[5,3],[4,3],[7,5],[4,5],[5,5],[5,5]],"M3":[[0,0],[4,0],[3,0],[3,0],[6,1],[5,1],[4,1],[6,3],[7,4],[4,4],[7,4],[5,5]],"M4":[[0,0],[2,0],[5,2],[2,2],[4,2],[3,2],[6,3],[1,4],[4,4],[1,6],[5,6],[3,6]],"M5":[[0,0],[5,0],[5,1],[3,1],[6,2],[6,2],[6,3],[6,3],[6,3],[5,4],[6,4],[7,5]],"M6":[[0,0],[4,0],[2,0],[2,0],[3,1],[0,2],[3,2],[2,2],[4,2],[1,2],[1,3],[2,3]]}};
+/* Offline one-window-v1 calculations. Inputs stay in memory. Only aggregates leave report(). */
+const WindowReport = (() => {
+  "use strict";
+  const SPEC = {
+    roster: "study,animal,eye",
+    scores: "study,animal,eye,day,scan,vitreous,disc,vessel,tissue,structure",
+    views: "study,animal,eye,day,scan,region,visibility,reason,masked,reader_a,reader_b",
+    erg: "study,animal,eye,day,trace,endpoint,amplitude_uv,quality"
+  };
+  const DOMAINS = ["disc", "vessel", "tissue", "structure"];
+  const VIEWS = ["missing", "mismatched_scan", "lost", "unmatched_field",
+                 "partial_to_clear", "clear_to_partial", "both_partial", "clear"];
+  const READERS = ["not_comparable", "unmasked", "incomplete", "both_rise", "split", "neither"];
+  const ERG = ["missing", "other_endpoint", "poor", "zero_baseline", "drop", "no_drop"];
+  const GROUPS = ["fall", "other", "unknown"];
+  const DIRECTIONS = ["lower", "stable", "higher", "unknown"];
+  const REASONS = ["media", "detachment", "technical", "unknown"];
+  const MAX_EYES = 25000, MAX_BYTES = 6000000;
+
+  class Problem extends Error {}
+  function check(ok, message) {
+    if (!ok) throw new Problem(message);
+  }
+  const token = x => typeof x === "string" && /^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$/.test(x);
+  const day = x => typeof x === "string" && /^(0|[1-9][0-9]{0,5})$/.test(x);
+  const grade = (x, cap) => x === "" || (/^[0-9]$/.test(x) && Number(x) <= cap);
+
+  function validate(name, row, loc) {
+    check(token(row.study) && token(row.animal) && ["L", "R"].includes(row.eye), loc+"invalid eye key.");
+    if (name === "roster") return;
+    check(day(row.day), loc+"invalid day.");
+    if (name === "scores") {
+      check(grade(row.vitreous, 4) && DOMAINS.every(k => grade(row[k], 5)), loc+"invalid grade.");
+      check(token(row.scan) || (!row.scan && DOMAINS.every(k => !row[k])),
+            loc+"missing or malformed fundus image key.");
+    } else if (name === "views") {
+      check(token(row.scan) && (token(row.region) || row.region === ""), loc+"invalid image or field key.");
+      const {visibility, reason, masked, reader_a, reader_b} = row;
+      check((visibility === "clear" && reason === "none") ||
+            (["partial", "lost"].includes(visibility) && REASONS.includes(reason)),
+            loc+"inconsistent visibility and reason.");
+      check(["yes", "no", "unknown"].includes(masked) && grade(reader_a, 4) && grade(reader_b, 4),
+            loc+"invalid reader fields.");
+      check(visibility !== "lost" || (!reader_a && !reader_b), loc+"lost view cannot have a reread grade.");
+    } else {
+      check(token(row.trace) && token(row.endpoint) && /^(0|[1-9][0-9]{0,7})(\.[0-9]{1,6})?$/.test(row.amplitude_uv)
+            && ["good", "poor"].includes(row.quality), loc+"invalid recording.");
+    }
+  }
+
+  function load(files, days) {
+    check(Array.isArray(days) && days.length === 2 && day(days[0]) && day(days[1]) &&
+          Number(days[0]) < Number(days[1]), "Specify two consecutive scheduled days in increasing order.");
+    check(files && typeof files === "object", "Supply local file contents.");
+    const roster = new Set();
+    const tables = {scores: new Map(), views: new Map(), erg: new Map()};
+    const seen = {trace: new Map(), scan: new Map()};
+    let study;
+    for (const [name, spec] of Object.entries(SPEC)) {
+      const present = Object.prototype.hasOwnProperty.call(files, name);
+      if (!present && (name === "erg" || name === "views")) continue;
+      check(present && typeof files[name] === "string", name+" needs an ordinary CSV file.");
+      let raw = files[name];
+      check(raw.length <= MAX_BYTES, name+" file too large.");
+      raw = raw.replace(/\r\n/g, "\n");
+      check(!/[^\x00-\x7f]|\r/.test(raw), name+" requires ASCII and ordinary line endings.");
+      if (raw.endsWith("\n")) raw = raw.slice(0, -1);
+      const lines = raw.split("\n", 2*MAX_EYES+2), keys = spec.split(",");
+      check(lines[0] === spec, name+" header mismatch.");
+      check(lines.length <= 2*MAX_EYES+1, name+" row limit exceeded.");
+      for (let i=1; i<lines.length; i++) {
+        const loc = name+" row "+(i+1)+" ";
+        const values = lines[i].split(",", keys.length+1);
+        check(values.length === keys.length, loc+"field count.");
+        const row = Object.create(null);
+        keys.forEach((key, j) => { row[key] = values[j]; });
+        validate(name, row, loc);
+        if (study === undefined) study = row.study;
+        check(row.study === study, loc+"mixed studies.");
+        const key = row.animal+","+row.eye;
+        if (name === "roster") {
+          check(!roster.has(key), loc+"duplicate eye.");
+          roster.add(key);
+          continue;
+        }
+        check(roster.has(key) && days.includes(row.day), loc+"outside roster or schedule.");
+        const slot = key+","+row.day;
+        check(!tables[name].has(slot), loc+"duplicate eye and visit.");
+        for (const k of ["trace", "scan"]) {
+          const id = row[k];
+          if (!id) continue;
+          check(!seen[k].has(id) || seen[k].get(id) === slot, loc+"acquisition reused across eyes or dates.");
+          seen[k].set(id, slot);
+        }
+        tables[name].set(slot, row);
+      }
+      if (name === "roster") check(roster.size && roster.size <= MAX_EYES,
+                                   "Provide a nonempty eligible eye roster within the limit.");
+    }
+    return {roster, tables};
+  }
+
+  const measured = (pair, k) => pair.every(r => r && r[k] && r[k] !== "5");
+  const delta = (pair, k) => Number(pair[1][k])-Number(pair[0][k]);
+  function trend(pair, keys) {
+    if (!keys.every(k => measured(pair, k))) return "unknown";
+    const d = keys.reduce((a, k) => a + delta(pair, k), 0);
+    return d < 0 ? "lower" : d > 0 ? "higher" : "stable";
+  }
+  function field(scores, views) {
+    if (!views.every(Boolean) || !scores.every(x => x && x.scan)) return "missing";
+    if (views.some((v, i) => v.scan !== scores[i].scan)) return "mismatched_scan";
+    const [a, b] = views;
+    if (views.some(x => x.visibility === "lost")) return "lost";
+    if (!a.region || a.region !== b.region) return "unmatched_field";
+    if (a.visibility === b.visibility) return a.visibility === "clear" ? "clear" : "both_partial";
+    return a.visibility === "clear" ? "clear_to_partial" : "partial_to_clear";
+  }
+  function readers(views, view, rise) {
+    if (view !== "clear") return "not_comparable";
+    if (views.some(x => x.masked !== "yes")) return "unmasked";
+    const keys = ["reader_a", "reader_b"];
+    if (!keys.every(k => measured(views, k))) return "incomplete";
+    return ["neither", "split", "both_rise"][keys.filter(k => delta(views, k) >= rise).length];
+  }
+  function response(erg, endpoint, pct) {
+    if (!erg.every(Boolean)) return "missing";
+    if (erg.some(x => x.endpoint !== endpoint)) return "other_endpoint";
+    if (erg.some(x => x.quality !== "good")) return "poor";
+    const [a, b] = erg.map(x => {
+      const [whole, part=""] = x.amplitude_uv.split(".");
+      return BigInt(whole+part.padEnd(6, "0"));
+    });
+    if (a === 0n) return "zero_baseline";
+    return 100n*b <= BigInt(100-pct)*a ? "drop" : "no_drop";
+  }
+  function both(x, y) {
+    if (x === false || y === false) return false;
+    return x === null || y === null ? null : true;
+  }
+  function classify(key, tables, days, endpoint, rules) {
+    const pair = t => days.map(d => t.get(key+","+d));
+    const scores = pair(tables.scores), views = pair(tables.views), erg = pair(tables.erg);
+    const v = !measured(scores, "vitreous") ? "unknown" :
+      delta(scores, "vitreous") <= -rules.v_drop ? "fall" : "other";
+    const rise = measured(scores, "structure") ? delta(scores, "structure") >= rules.s_rise : null;
+    const view = field(scores, views), reader = readers(views, view, rules.s_rise);
+    const recording = response(erg, endpoint, rules.erg_drop);
+    let agreed = reader === "both_rise" ? true : ["split", "neither"].includes(reader) ? false : null;
+    // A clear, masked, complete negative pair rules out agreement even if the other reader is missing.
+    if (reader === "incomplete" && ["reader_a", "reader_b"].some(
+        k => measured(views, k) && delta(views, k) < rules.s_rise)) agreed = false;
+    const drop = recording === "drop" ? true : recording === "no_drop" ? false : null;
+    const corroborated = both(rise, agreed);
+    return {
+      animal:key.split(",")[0], v, view, reader, recording, rise, corroborated, joint:both(corroborated, drop),
+      total:trend(scores, DOMAINS), without_s:trend(scores, DOMAINS.slice(0, 3)),
+      source_lost:scores.some(r => r && DOMAINS.some(k => r[k] === "5")),
+      view_loss:views.some(r => r && r.visibility === "lost"),
+      reasons:views.filter(r => r && r.visibility !== "clear").map(r => r.reason)
+    };
+  }
+
+  const object = (keys, fn) => Object.fromEntries(keys.map(k => [k, fn(k)]));
+  function count(rows, choose) {
+    let n = 0;
+    const animals = new Set();
+    for (const row of rows) {
+      if (choose && !choose(row)) continue;
+      animals.add(row.animal);
+      n++;
+    }
+    return [n, animals.size];
+  }
+  const tally = (rows, key, choices) => object(choices, val => count(rows, r => r[key] === val));
+  const flags = (rows, key) => ({yes:count(rows, r => r[key] === true),
+                                no:count(rows, r => r[key] === false),
+                                unresolved:count(rows, r => r[key] === null)});
+  function group(rows) {
+    return {
+      roster:count(rows), recorded_rise:flags(rows, "rise"),
+      clear_structural:flags(rows.filter(r => r.view === "clear"),"rise"),
+      views:tally(rows, "view", VIEWS), readers:tally(rows, "reader", READERS),
+      on_recorded_rise:tally(rows.filter(r => r.rise), "reader", READERS),
+      corroboration:flags(rows, "corroborated"), recordings:tally(rows, "recording", ERG),
+      recording_on_corroborated:tally(rows.filter(r => r.corroborated), "recording", ERG),
+      corroborated_and_erg_drop:flags(rows, "joint")
+    };
+  }
+  function bySum(rows, key) {
+    return object(DIRECTIONS, dir => {
+      const block = rows.filter(r => r[key] === dir);
+      const rises = block.filter(r => r.rise);
+      return {
+        roster:count(block), recorded_rise:count(rises),
+        clear_pairs:count(block,r => r.view === "clear"),
+        clear_rises:count(rises,r => r.view === "clear"),
+        by_reader:tally(rises, "reader", READERS),
+        corroborated:count(rises, r => r.corroborated),
+        also_v_fall:count(block, r => r.corroborated && r.v === "fall"),
+        qualified_on_v:count(block, r => r.corroborated && r.v === "fall" && ["drop","no_drop"].includes(r.recording)),
+        all_three:count(block, r => r.joint && r.v === "fall")
+      };
+    });
+  }
+  // Exact arithmetic, including comparisons of differences with different denominators.
+  function fraction([num, den]) {
+    let a = num < 0n ? -num : num, b = den;
+    while (b) [a, b] = [b, a%b];
+    return den === a ? String(num/a) : String(num/a)+"/"+String(den/a);
+  }
+  const less = (x, y) => x[0]*y[1] < y[0]*x[1];
+  function contrast(rows) {
+    const vec = () => ({fall:[0,0,0], other:[0,0,0]});
+    const all = vec(), animals = new Map();
+    for (const r of rows) {
+      if (!animals.has(r.animal)) animals.set(r.animal, vec());
+      if (r.v === "unknown") continue;
+      for (const c of [all[r.v], animals.get(r.animal)[r.v]]) {
+        c[0]++;
+        if (r.corroborated === true) c[1]++;
+        if (r.corroborated !== false) c[2]++;
+      }
+    }
+    function limits(skip) {
+      const [p, q] = ["fall", "other"].map(g => all[g].map((x,i) => BigInt(x-skip[g][i])));
+      if (!p[0] || !q[0]) return null;
+      const den = p[0]*q[0];
+      return [[p[1]*q[0]-p[0]*q[2], den], [p[2]*q[0]-p[0]*q[1], den]];
+    }
+    const diff = limits(vec());
+    let lo = null, hi = null, missing = 0;
+    for (const skip of animals.values()) {
+      const d = limits(skip);
+      if (!d) { missing++; continue; }
+      if (!lo || less(d[0], lo)) lo = d[0];
+      if (!hi || less(hi, d[1])) hi = d[1];
+    }
+    const result = {risk_difference:diff && diff.map(fraction), omit_animal_total:animals.size,
+                    omit_animal_unavailable:missing, omit_animal_envelope:lo && [fraction(lo), fraction(hi)]};
+    for (const [g, [n, min_yes, max_yes]] of Object.entries(all)) {
+      const rate = k => n ? fraction([BigInt(k), BigInt(n)]) : null;
+      result[g] = {n, min_yes, max_yes, lower:rate(min_yes), upper:rate(max_yes)};
+    }
+    return result;
+  }
+
+  function report(files, days, endpoint, v_drop=1, s_rise=1, erg_drop=20) {
+    try {
+      check(token(endpoint), "Supply a single valid ERG endpoint code.");
+      for (const [x, cap] of [[v_drop, 4], [s_rise, 4], [erg_drop, 100]]) {
+        check(Number.isInteger(x) && x >= 1 && x <= cap, "Invalid change threshold.");
+      }
+      const rules = {v_drop, s_rise, erg_drop};
+      const {roster, tables} = load(files, days);
+      const rows = Array.from(roster, key => classify(key, tables, days, endpoint, rules));
+      const kinds = Object.keys(tables);
+      return {
+        schema:"one-window-v1", days:days.map(Number), rules, roster:count(rows),
+        source_rows:object(kinds, k => tables[k].size),
+        absent_rows:object(kinds, k => 2*roster.size-tables[k].size),
+        source_code_5:count(rows, r => r.source_lost), independent_view_loss:count(rows, r => r.view_loss),
+        impaired_reasons:object(REASONS, k => count(rows, r => r.reasons.includes(k))),
+        fundus:bySum(rows, "total"), without_structure:bySum(rows, "without_s"),
+        vitreous:object(GROUPS, v => group(rows.filter(r => r.v === v))),
+        sensitivity:contrast(rows)
+      };
+    } catch (err) {
+      if (err instanceof Problem) throw err;
+      throw new Error("Could not evaluate the supplied records.");
+    }
+  }
+
+  return {report};
+})();
+if (typeof module !== "undefined" && module.exports) module.exports = WindowReport;
+
+const project = {"plans":[{"visits":{"M1":[0,0,1,2,0,2,1,1,1,2,1,1],"M2":[0,1,1,1,1,2,1,1,2,1,1,2],"M3":[0,0,0,1,2,1,1,1,2,1,1,1],"M4":[0,2,1,1,1,2,1,1,1,2,0,0],"M5":[0,2,1,1,1,2,1,2,1,1,1,2],"M6":[0,0,0,2,1,1,1,2,1,2,1,2]},"windows":{"M1":[3,6,7,8,9,10,11],"M2":[2,3,4,5,6,7,8,9,10,11],"M3":[4,5,6,7,8,9,10,11],"M4":[2,3,4,5,6,7,8,9],"M5":[2,3,4,5,6,7,8,9,10,11],"M6":[4,5,7,8,9,10,11]},"counts":[50,58,39,50]},{"visits":{"M1":[0,0,1,2,1,2,1,1,1,1,1,1],"M2":[0,1,1,1,1,2,1,1,2,1,1,1],"M3":[0,1,1,1,2,1,1,1,2,1,1,1],"M4":[0,2,1,1,1,1,1,1,1,2,1,1],"M5":[0,2,1,1,1,1,1,1,1,1,1,2],"M6":[0,2,1,2,1,1,1,1,1,2,1,2]},"windows":{"M1":[3,4,6,7,8,9,10,11],"M2":[2,3,4,5,6,7,8,9,10,11],"M3":[2,3,4,5,6,7,8,9,10,11],"M4":[2,3,4,5,6,7,8,9,11],"M5":[2,3,4,5,6,7,8,9,10,11],"M6":[2,4,5,7,8,9,10,11]},"counts":[55,65,51,51]},{"visits":{"M1":[0,0,1,2,0,2,1,1,1,2,1,1],"M2":[0,1,1,1,1,2,1,1,2,1,1,2],"M3":[0,0,0,1,2,1,1,1,2,1,1,1],"M4":[0,2,1,1,1,2,1,1,1,2,1,1],"M5":[0,2,1,1,1,2,1,2,1,1,1,2],"M6":[0,0,0,2,1,1,1,2,1,2,1,2]},"windows":{"M1":[3,6,7,8,9,10,11],"M2":[2,3,4,5,6,7,8,9,10,11],"M3":[4,5,6,7,8,9,10,11],"M4":[2,3,4,5,6,7,8,9,11],"M5":[2,3,4,5,6,7,8,9,10,11],"M6":[4,5,7,8,9,10,11]},"counts":[51,60,41,51]}],"budgets":{"unrestricted":{"0":[0,51,0,0,0,0,0,0,0,0,0,0],"1":[0,51,0,0,0,0,0,0,0,0,0,0],"2":[2,49,1,1,1,0,0,6,0,0,0,0],"3":[3,48,2,1,1,0,0,14,0,0,0,0],"4":[4,47,3,1,1,0,0,30,0,0,0,0],"5":[5,46,4,1,1,0,0,62,0,0,0,0],"6":[6,45,5,1,1,0,0,126,0,0,0,0],"7":[7,44,6,1,1,0,0,254,0,0,0,0],"8":[8,43,7,1,1,0,0,510,0,0,0,0],"9":[9,42,8,1,1,0,0,1022,0,0,0,0],"10":[10,41,9,1,1,0,0,2046,0,0,0,0],"11":[11,40,10,1,1,0,0,4094,0,0,0,0],"12":[12,40,10,2,3,1,0,14,0,1022,0,0],"13":[13,39,11,2,3,1,0,30,0,1022,0,0],"14":[14,38,12,2,3,1,0,62,0,1022,0,0],"15":[15,37,13,2,3,1,0,126,0,1022,0,0],"16":[16,36,14,2,3,1,0,254,0,1022,0,0],"17":[17,35,15,2,3,1,0,510,0,1022,0,0],"18":[18,34,16,2,3,1,0,1022,0,1022,0,0],"19":[19,33,17,2,3,1,0,2046,0,1022,0,0],"20":[20,32,18,2,3,1,0,4094,0,1022,0,0],"21":[21,31,19,2,2,0,0,2046,0,0,4094,0],"22":[22,30,20,2,2,0,0,4094,0,0,4094,0],"23":[23,30,20,3,4,1,0,14,0,1022,4094,0],"24":[24,29,21,3,4,1,0,30,0,1022,4094,0],"25":[25,28,22,3,4,1,0,62,0,1022,4094,0],"26":[26,27,23,3,4,1,0,126,0,1022,4094,0],"27":[27,26,24,3,4,1,0,254,0,1022,4094,0],"28":[28,25,25,3,4,1,0,510,0,1022,4094,0],"29":[29,24,26,3,4,1,0,1022,0,1022,4094,0],"30":[30,23,27,3,4,1,0,2046,0,1022,4094,0],"31":[31,22,28,3,4,1,0,4094,0,1022,4094,0],"32":[32,22,28,4,5,1,0,14,4088,1022,4094,0],"33":[33,21,29,4,5,1,0,30,4088,1022,4094,0],"34":[34,20,30,4,5,1,0,62,4088,1022,4094,0],"35":[35,19,31,4,5,1,0,126,4088,1022,4094,0],"36":[36,18,32,4,5,1,0,254,4088,1022,4094,0],"37":[37,17,33,4,5,1,0,510,4088,1022,4094,0],"38":[38,16,34,4,5,1,0,1022,4088,1022,4094,0],"39":[39,15,35,4,5,1,0,2046,4088,1022,4094,0],"40":[40,14,36,4,5,1,0,4094,4088,1022,4094,0],"41":[41,14,36,5,6,1,0,1022,4088,1022,4094,56],"42":[42,13,37,5,6,1,0,2046,4088,1022,4094,56],"43":[43,12,38,5,6,1,0,4094,4088,1022,4094,56],"44":[44,11,39,5,6,1,3840,4094,4088,1022,4094,0],"45":[45,10,40,5,6,1,3968,4094,4088,1022,4094,0],"46":[46,9,41,5,6,1,4032,4094,4088,1022,4094,0],"47":[47,8,42,5,6,1,4064,4094,4088,1022,4094,0],"48":[48,8,42,6,7,1,3968,4094,4088,1022,4094,56],"49":[49,7,43,6,7,1,4032,4094,4088,1022,4094,56],"50":[50,6,44,6,7,1,4064,4094,4088,1022,4094,56],"51":[51,5,45,6,6,1,3968,4094,4088,1022,4094,4032],"52":[52,4,46,6,6,1,4032,4094,4088,1022,4094,4032],"53":[53,3,47,6,6,1,4064,4094,4088,1022,4094,4032],"54":[54,3,47,6,7,1,3968,4094,4088,1022,4094,4088],"55":[55,2,48,6,7,1,4032,4094,4088,1022,4094,4088],"56":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"57":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"58":[58,0,50,6,7,1,4076,4094,4088,1022,4094,4088]},"force_M4":{"2":[2,50,1,1,1,1,0,0,0,192,0,0],"3":[3,49,2,1,1,1,0,0,0,224,0,0],"4":[4,48,3,1,2,1,0,0,0,960,0,0],"5":[5,47,4,1,2,1,0,0,0,992,0,0],"6":[6,46,5,1,2,1,0,0,0,1008,0,0],"7":[7,45,6,1,2,1,0,0,0,1016,0,0],"8":[8,44,7,1,2,1,0,0,0,1020,0,0],"9":[9,43,8,1,2,1,0,0,0,1022,0,0],"10":[10,42,8,2,3,1,0,6,0,1020,0,0],"11":[11,41,9,2,3,1,0,6,0,1022,0,0],"12":[12,40,10,2,3,1,0,14,0,1022,0,0],"13":[13,39,11,2,3,1,0,30,0,1022,0,0],"14":[14,38,12,2,3,1,0,62,0,1022,0,0],"15":[15,37,13,2,3,1,0,126,0,1022,0,0],"16":[16,36,14,2,3,1,0,254,0,1022,0,0],"17":[17,35,15,2,3,1,0,510,0,1022,0,0],"18":[18,34,16,2,3,1,0,1022,0,1022,0,0],"19":[19,33,17,2,3,1,0,2046,0,1022,0,0],"20":[20,32,18,2,3,1,0,4094,0,1022,0,0],"21":[21,32,18,3,4,1,0,6,0,1020,4094,0],"22":[22,31,19,3,4,1,0,6,0,1022,4094,0],"23":[23,30,20,3,4,1,0,14,0,1022,4094,0],"24":[24,29,21,3,4,1,0,30,0,1022,4094,0],"25":[25,28,22,3,4,1,0,62,0,1022,4094,0],"26":[26,27,23,3,4,1,0,126,0,1022,4094,0],"27":[27,26,24,3,4,1,0,254,0,1022,4094,0],"28":[28,25,25,3,4,1,0,510,0,1022,4094,0],"29":[29,24,26,3,4,1,0,1022,0,1022,4094,0],"30":[30,23,27,3,4,1,0,2046,0,1022,4094,0],"31":[31,22,28,3,4,1,0,4094,0,1022,4094,0],"32":[32,22,28,4,5,1,0,14,4088,1022,4094,0],"33":[33,21,29,4,5,1,0,30,4088,1022,4094,0],"34":[34,20,30,4,5,1,0,62,4088,1022,4094,0],"35":[35,19,31,4,5,1,0,126,4088,1022,4094,0],"36":[36,18,32,4,5,1,0,254,4088,1022,4094,0],"37":[37,17,33,4,5,1,0,510,4088,1022,4094,0],"38":[38,16,34,4,5,1,0,1022,4088,1022,4094,0],"39":[39,15,35,4,5,1,0,2046,4088,1022,4094,0],"40":[40,14,36,4,5,1,0,4094,4088,1022,4094,0],"41":[41,14,36,5,6,1,0,1022,4088,1022,4094,56],"42":[42,13,37,5,6,1,0,2046,4088,1022,4094,56],"43":[43,12,38,5,6,1,0,4094,4088,1022,4094,56],"44":[44,11,39,5,6,1,3840,4094,4088,1022,4094,0],"45":[45,10,40,5,6,1,3968,4094,4088,1022,4094,0],"46":[46,9,41,5,6,1,4032,4094,4088,1022,4094,0],"47":[47,8,42,5,6,1,4064,4094,4088,1022,4094,0],"48":[48,8,42,6,7,1,3968,4094,4088,1022,4094,56],"49":[49,7,43,6,7,1,4032,4094,4088,1022,4094,56],"50":[50,6,44,6,7,1,4064,4094,4088,1022,4094,56],"51":[51,5,45,6,6,1,3968,4094,4088,1022,4094,4032],"52":[52,4,46,6,6,1,4032,4094,4088,1022,4094,4032],"53":[53,3,47,6,6,1,4064,4094,4088,1022,4094,4032],"54":[54,3,47,6,7,1,3968,4094,4088,1022,4094,4088],"55":[55,2,48,6,7,1,4032,4094,4088,1022,4094,4088],"56":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"57":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"58":[58,0,50,6,7,1,4076,4094,4088,1022,4094,4088]},"all_mice":{"12":[12,44,6,6,6,1,3072,6,3072,192,768,48],"13":[13,43,7,6,6,1,3072,6,3072,192,768,56],"14":[14,42,8,6,7,1,3072,6,3072,960,768,48],"15":[15,41,9,6,7,1,3072,6,3072,960,768,56],"16":[16,40,10,6,7,1,3072,6,3072,960,896,56],"17":[17,39,11,6,7,1,3072,6,3072,960,960,56],"18":[18,38,12,6,7,1,3072,6,3072,960,992,56],"19":[19,37,13,6,7,1,3072,6,3072,960,1008,56],"20":[20,36,14,6,7,1,3072,6,3072,960,1016,56],"21":[21,35,15,6,7,1,3072,6,3072,960,1020,56],"22":[22,34,16,6,7,1,3072,6,3072,960,1022,56],"23":[23,33,17,6,7,1,3072,6,3072,960,2046,56],"24":[24,32,18,6,7,1,3072,6,3072,960,4094,56],"25":[25,31,19,6,7,1,3072,6,3072,992,4094,56],"26":[26,30,20,6,7,1,3072,6,3072,1008,4094,56],"27":[27,29,21,6,7,1,3072,6,3072,1016,4094,56],"28":[28,28,22,6,7,1,3072,6,3072,1020,4094,56],"29":[29,27,23,6,7,1,3072,6,3072,1022,4094,56],"30":[30,26,24,6,7,1,3072,6,3584,1022,4094,56],"31":[31,25,25,6,7,1,3072,6,3840,1022,4094,56],"32":[32,24,26,6,7,1,3072,6,3968,1022,4094,56],"33":[33,23,27,6,7,1,3072,6,4032,1022,4094,56],"34":[34,22,28,6,7,1,3072,6,4064,1022,4094,56],"35":[35,21,29,6,7,1,3072,6,4080,1022,4094,56],"36":[36,20,30,6,7,1,3072,6,4088,1022,4094,56],"37":[37,19,31,6,7,1,3072,14,4088,1022,4094,56],"38":[38,18,32,6,7,1,3072,30,4088,1022,4094,56],"39":[39,17,33,6,7,1,3072,62,4088,1022,4094,56],"40":[40,16,34,6,7,1,3072,126,4088,1022,4094,56],"41":[41,15,35,6,7,1,3072,254,4088,1022,4094,56],"42":[42,14,36,6,7,1,3072,510,4088,1022,4094,56],"43":[43,13,37,6,7,1,3072,1022,4088,1022,4094,56],"44":[44,12,38,6,7,1,3072,2046,4088,1022,4094,56],"45":[45,11,39,6,7,1,3072,4094,4088,1022,4094,56],"46":[46,10,40,6,7,1,3584,4094,4088,1022,4094,56],"47":[47,9,41,6,7,1,3840,4094,4088,1022,4094,56],"48":[48,8,42,6,7,1,3968,4094,4088,1022,4094,56],"49":[49,7,43,6,7,1,4032,4094,4088,1022,4094,56],"50":[50,6,44,6,7,1,4064,4094,4088,1022,4094,56],"51":[51,5,45,6,6,1,3968,4094,4088,1022,4094,4032],"52":[52,4,46,6,6,1,4032,4094,4088,1022,4094,4032],"53":[53,3,47,6,6,1,4064,4094,4088,1022,4094,4032],"54":[54,3,47,6,7,1,3968,4094,4088,1022,4094,4088],"55":[55,2,48,6,7,1,4032,4094,4088,1022,4094,4088],"56":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"57":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"58":[58,0,50,6,7,1,4076,4094,4088,1022,4094,4088]},"all_seven":{"14":[14,42,8,6,7,1,3072,6,3072,960,768,48],"15":[15,41,9,6,7,1,3072,6,3072,960,768,56],"16":[16,40,10,6,7,1,3072,6,3072,960,896,56],"17":[17,39,11,6,7,1,3072,6,3072,960,960,56],"18":[18,38,12,6,7,1,3072,6,3072,960,992,56],"19":[19,37,13,6,7,1,3072,6,3072,960,1008,56],"20":[20,36,14,6,7,1,3072,6,3072,960,1016,56],"21":[21,35,15,6,7,1,3072,6,3072,960,1020,56],"22":[22,34,16,6,7,1,3072,6,3072,960,1022,56],"23":[23,33,17,6,7,1,3072,6,3072,960,2046,56],"24":[24,32,18,6,7,1,3072,6,3072,960,4094,56],"25":[25,31,19,6,7,1,3072,6,3072,992,4094,56],"26":[26,30,20,6,7,1,3072,6,3072,1008,4094,56],"27":[27,29,21,6,7,1,3072,6,3072,1016,4094,56],"28":[28,28,22,6,7,1,3072,6,3072,1020,4094,56],"29":[29,27,23,6,7,1,3072,6,3072,1022,4094,56],"30":[30,26,24,6,7,1,3072,6,3584,1022,4094,56],"31":[31,25,25,6,7,1,3072,6,3840,1022,4094,56],"32":[32,24,26,6,7,1,3072,6,3968,1022,4094,56],"33":[33,23,27,6,7,1,3072,6,4032,1022,4094,56],"34":[34,22,28,6,7,1,3072,6,4064,1022,4094,56],"35":[35,21,29,6,7,1,3072,6,4080,1022,4094,56],"36":[36,20,30,6,7,1,3072,6,4088,1022,4094,56],"37":[37,19,31,6,7,1,3072,14,4088,1022,4094,56],"38":[38,18,32,6,7,1,3072,30,4088,1022,4094,56],"39":[39,17,33,6,7,1,3072,62,4088,1022,4094,56],"40":[40,16,34,6,7,1,3072,126,4088,1022,4094,56],"41":[41,15,35,6,7,1,3072,254,4088,1022,4094,56],"42":[42,14,36,6,7,1,3072,510,4088,1022,4094,56],"43":[43,13,37,6,7,1,3072,1022,4088,1022,4094,56],"44":[44,12,38,6,7,1,3072,2046,4088,1022,4094,56],"45":[45,11,39,6,7,1,3072,4094,4088,1022,4094,56],"46":[46,10,40,6,7,1,3584,4094,4088,1022,4094,56],"47":[47,9,41,6,7,1,3840,4094,4088,1022,4094,56],"48":[48,8,42,6,7,1,3968,4094,4088,1022,4094,56],"49":[49,7,43,6,7,1,4032,4094,4088,1022,4094,56],"50":[50,6,44,6,7,1,4064,4094,4088,1022,4094,56],"51":[50,6,44,6,7,1,4064,4094,4088,1022,4094,56],"52":[52,5,45,6,7,1,3584,4094,4088,1022,4094,4088],"53":[53,4,46,6,7,1,3840,4094,4088,1022,4094,4088],"54":[54,3,47,6,7,1,3968,4094,4088,1022,4094,4088],"55":[55,2,48,6,7,1,4032,4094,4088,1022,4094,4088],"56":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"57":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"58":[58,0,50,6,7,1,4076,4094,4088,1022,4094,4088]}},"sums":{"M1":[[0,0],[0,0],[3,0],[6,1],[2,0],[7,2],[4,2],[7,3],[7,4],[7,4],[7,4],[6,5]],"M2":[[0,0],[4,0],[2,2],[3,3],[3,3],[6,4],[5,3],[4,3],[7,5],[4,5],[5,5],[5,5]],"M3":[[0,0],[4,0],[3,0],[3,0],[6,1],[5,1],[4,1],[6,3],[7,4],[4,4],[7,4],[5,5]],"M4":[[0,0],[2,0],[5,2],[2,2],[4,2],[3,2],[6,3],[1,4],[4,4],[1,6],[5,6],[3,6]],"M5":[[0,0],[5,0],[5,1],[3,1],[6,2],[6,2],[6,3],[6,3],[6,3],[5,4],[6,4],[7,5]],"M6":[[0,0],[4,0],[2,0],[2,0],[3,1],[0,2],[3,2],[2,2],[4,2],[1,2],[1,3],[2,3]]},"sample":{"roster":"study,animal,eye\nDEMO,M1,R\nDEMO,M1,L\nDEMO,M2,R\nDEMO,M2,L\nDEMO,M3,R\nDEMO,M3,L\nDEMO,M4,R\nDEMO,M4,L\nDEMO,M5,R\nDEMO,M5,L\nDEMO,M6,R\nDEMO,M6,L\nDEMO,M7,R\nDEMO,M7,L\nDEMO,M8,R\nDEMO,M8,L\n","scores":"study,animal,eye,day,scan,vitreous,disc,vessel,tissue,structure\nDEMO,M1,R,7,S1R7,3,2,1,1,1\nDEMO,M1,R,14,S1R14,2,1,1,1,2\nDEMO,M1,L,7,S1L7,1,1,1,2,1\nDEMO,M1,L,14,S1L14,1,1,1,1,2\nDEMO,M2,R,7,S2R7,2,2,2,1,0\nDEMO,M2,R,14,S2R14,1,1,1,1,1\nDEMO,M2,L,7,S2L7,2,1,1,1,0\nDEMO,M2,L,14,S2L14,1,1,1,1,1\nDEMO,M3,R,7,S3R7,4,2,1,1,2\nDEMO,M3,R,14,S3R14,2,1,1,1,3\nDEMO,M3,L,7,S3L7,3,2,1,1,1\nDEMO,M3,L,14,S3L14,1,5,5,5,5\nDEMO,M4,R,7,S4R7,1,1,1,0,0\nDEMO,M4,R,14,S4R14,2,1,0,0,1\nDEMO,M4,L,7,S4L7,2,1,1,1,2\nDEMO,M4,L,14,S4L14,0,1,1,0,3\nDEMO,M5,R,7,S5R7,4,2,0,0,2\nDEMO,M5,R,14,S5R14,2,1,0,0,2\nDEMO,M5,L,7,S5L7,1,1,1,0,1\nDEMO,M6,R,7,S6R7,1,1,1,1,2\nDEMO,M6,R,14,S6R14,3,1,1,1,1\nDEMO,M6,L,7,S6L7,1,1,1,1,2\nDEMO,M6,L,14,S6L14,1,1,0,1,3\nDEMO,M7,R,7,S7R7,3,1,1,1,0\nDEMO,M7,R,14,S7R14,2,1,1,0,1\nDEMO,M7,L,7,S7L7,2,1,1,1,1\nDEMO,M7,L,14,S7L14,2,1,1,1,2\nDEMO,M8,R,7,S8R7,4,1,1,1,2\nDEMO,M8,R,14,S8R14,2,1,1,0,3\nDEMO,M8,L,7,S8L7,2,1,0,0,0\nDEMO,M8,L,14,S8L14,2,1,0,0,0\n","views":"study,animal,eye,day,scan,region,visibility,reason,masked,reader_a,reader_b\nDEMO,M1,R,7,S1R7,central,clear,none,yes,1,0\nDEMO,M1,R,14,S1R14,central,clear,none,yes,2,2\nDEMO,M1,L,7,S1L7,central,clear,none,yes,2,1\nDEMO,M1,L,14,S1L14,central,clear,none,yes,3,2\nDEMO,M2,R,7,S2R7,central,clear,none,yes,0,1\nDEMO,M2,R,14,S2R14,central,clear,none,yes,1,2\nDEMO,M2,L,7,S2L7,central,clear,none,yes,0,1\nDEMO,M2,L,14,S2L14,central,clear,none,yes,1,1\nDEMO,M3,R,7,S3R7,central,partial,media,yes,1,1\nDEMO,M3,R,14,S3R14,central,clear,none,yes,3,3\nDEMO,M3,L,7,S3L7,central,clear,none,yes,1,2\nDEMO,M3,L,14,S3L14,central,lost,detachment,yes,,\nDEMO,M4,R,7,S4R7,central,clear,none,yes,0,0\nDEMO,M4,R,14,S4R14,upper,clear,none,yes,1,2\nDEMO,M4,L,7,S4L7,central,clear,none,yes,2,1\nDEMO,M4,L,14,S4L14,central,clear,none,yes,3,3\nDEMO,M5,R,7,S5R7,central,clear,none,yes,2,2\nDEMO,M5,R,14,S5R14,central,clear,none,yes,2,2\nDEMO,M5,L,7,S5L7,central,clear,none,yes,1,1\nDEMO,M6,R,7,S6R7,central,clear,none,yes,2,2\nDEMO,M6,R,14,S6R14,central,clear,none,yes,1,1\nDEMO,M6,L,7,S6L7,central,clear,none,yes,2,2\nDEMO,M6,L,14,ALTS6L14,central,clear,none,yes,3,3\nDEMO,M7,R,7,S7R7,central,clear,none,no,0,0\nDEMO,M7,R,14,S7R14,central,clear,none,no,1,1\nDEMO,M7,L,7,S7L7,central,clear,none,yes,0,1\nDEMO,M7,L,14,S7L14,central,clear,none,yes,1,\nDEMO,M8,R,7,S8R7,central,clear,none,yes,2,1\nDEMO,M8,R,14,S8R14,central,clear,none,yes,3,2\nDEMO,M8,L,7,S8L7,central,clear,none,yes,0,0\nDEMO,M8,L,14,S8L14,central,clear,none,yes,0,0\n","erg":"study,animal,eye,day,trace,endpoint,amplitude_uv,quality\nDEMO,M1,R,7,T1R7,DARK_B,100,good\nDEMO,M1,R,14,T1R14,DARK_B,80,good\nDEMO,M1,L,7,T1L7,DARK_B,100,good\nDEMO,M1,L,14,T1L14,DARK_B,81,good\nDEMO,M2,R,7,T2R7,DARK_B,150,good\nDEMO,M2,R,14,T2R14,LIGHT_B,90,good\nDEMO,M2,L,7,T2L7,DARK_B,100,good\nDEMO,M2,L,14,T2L14,DARK_B,50,good\nDEMO,M3,R,7,T3R7,DARK_B,200,good\nDEMO,M3,R,14,T3R14,DARK_B,155,good\nDEMO,M3,L,7,T3L7,DARK_B,110,good\nDEMO,M3,L,14,T3L14,DARK_B,60,good\nDEMO,M4,R,7,T4R7,DARK_B,0,good\nDEMO,M4,R,14,T4R14,DARK_B,10,good\nDEMO,M5,R,7,T5R7,DARK_B,100,good\nDEMO,M5,R,14,T5R14,DARK_B,75,good\nDEMO,M5,L,7,T5L7,DARK_B,100,good\nDEMO,M6,R,7,T6R7,DARK_B,100,good\nDEMO,M6,R,14,T6R14,DARK_B,20,poor\nDEMO,M6,L,7,T6L7,DARK_B,180,good\nDEMO,M6,L,14,T6L14,DARK_B,110,good\nDEMO,M7,R,7,T7R7,DARK_B,100,good\nDEMO,M7,R,14,T7R14,DARK_B,90,good\nDEMO,M7,L,7,T7L7,DARK_B,100,good\nDEMO,M7,L,14,T7L14,DARK_B,80,good\nDEMO,M8,R,7,T8R7,DARK_B,200,good\nDEMO,M8,R,14,T8R14,DARK_B,125,poor\nDEMO,M8,L,7,T8L7,DARK_B,100,good\nDEMO,M8,L,14,T8L14,DARK_B,100,good\n"}};
 "use strict";
 (() => {
   const el = id => document.getElementById(id);
@@ -513,6 +857,189 @@ const project = {"plans":[{"visits":{"M1":[0,0,1,2,0,2,1,1,1,2,1,1],"M2":[0,1,1,
   el("cap").onchange=el("threshold").onchange=grades;
   el("pct").onchange=amplitudes;
   show("retrieval");
+})();
+
+/* A one-window report. Do not display file paths or individual records. */
+(() => {
+  "use strict";
+  const el=id=>document.getElementById(id);
+  function n(tag,text,cls){
+    const a=document.createElement(tag);
+    if(text!==undefined)a.textContent=text;
+    if(cls)a.className=cls;
+    return a;
+  }
+  const cols=["roster","scores","views","erg"];
+  for(const [j,name] of cols.entries()){
+    const div=n("div"), lab=n("label",["Eye roster","Original scores","Field reviews · optional","ERG records · optional"][j]);
+    const input=n("input");
+    input.type="file";input.id="read-"+name;input.accept=".csv,text/csv";
+    input.autocomplete="off";lab.htmlFor=input.id;
+    div.append(lab,input);
+    el("labFiles").append(div);
+  }
+  for(const id of ["minS","minV"])for(let k=1;k<=4;k++)
+    el(id).add(new Option(k+(k===1?" grade":" grades"),String(k)));
+  function makeTable(title,labels,rows,emphasis=-1){
+    const t=n("table");
+    t.setAttribute("aria-label",title);
+    const h=t.createTHead().insertRow(), body=t.createTBody();
+    for(const name of labels){
+      const th=n("th",name);th.scope="col";h.append(th);
+    }
+    rows.forEach(([name,...data],i)=>{
+      const tr=body.insertRow(), th=n("th",name);
+      th.scope="row";tr.append(th,...data.map(x=>n("td",x)));
+      if(i===emphasis)tr.className="highlight";
+    });
+    if(labels.length===2)t.className="collapsed";
+    return t;
+  }
+  const table=(title,items,i)=>makeTable(title,["Requirement","Eyes","Animals"],items.map(([l,a])=>[l,...a]),i);
+  const range=vals=>vals?vals.map(v=>v.replace(/^-/,"−")).join(" to "):"Unavailable";
+  const rate=g=>g.n?range([g.lower,g.upper]):"Unavailable";
+  const detail=(label,...parts)=>{
+    const d=n("details");d.append(n("summary",label),...parts);return d;
+  };
+  const result=el("cohortOutput");
+  function render(d,local){
+    const t=d.fundus.stable, v=d.vitreous.fall, s=d.sensitivity;
+    const out=n("section",undefined,"paper");
+    out.id="studyResults";
+    const source=local?"LOCAL RECORDS":"FICTIONAL EXAMPLE";
+    out.append(n("p",source+"   /   DAYS "+d.days.join(" → "),"eyebrow"+(local?"":" sample")),
+      n("h2","Unchanged four-component total"),
+      n("p","The original roster includes "+d.roster[0]+(d.roster[0]===1?" eye":" eyes")+" from "+d.roster[1]+(d.roster[1]===1?" animal.":" animals.")+" Each row adds a requirement. Count an animal once per row.","tagline"),
+      table("Successive requirements with an unchanged total",[
+        ["Same total at both visits",t.roster],["Also matching clear fields",t.clear_pairs],
+        ["Also a structural rise",t.clear_rises],
+        ["Also corroborated by both readers",t.corroborated],["Also a vitreous fall",t.also_v_fall],
+        ["Also comparable ERG recordings",t.qualified_on_v],["Also an ERG fall at threshold",t.all_three]],3));
+    if(t.roster[0])out.append(n("p","Before field checks, "+t.recorded_rise[0]+" of "+t.roster[0]+" stable pairs had higher structural grades. The matched clear subset includes "+t.clear_rises[0]+" such rises among "+t.clear_pairs[0]+" pairs.","help"));
+    if(!t.roster[0])out.append(n("p","No eligible stable pair. A zero here cannot be interpreted as evidence of agreement."));
+    else if(!t.clear_pairs[0])out.append(n("p","No stable pair has verified matching clear fields. This comparison is unavailable."));
+    else if(!t.corroborated[0] && t.recorded_rise[0])out.append(n("p","No recorded rise in this group has full corroboration. Check which views and readings were unavailable."));
+    else if(!t.recorded_rise[0])out.append(n("p","No recorded structural rise reached the threshold among eyes with stable totals."));
+    else out.append(n("p","A stable total can coexist with a higher structural grade. Check the original matched fields before changing a report. A grade change alone cannot date an injury."));
+    const qc=n("section",undefined,"paper"), vER=v.recording_on_corroborated;
+    const tested=vER.drop[0]+vER.no_drop[0], all=v.corroboration.yes[0];
+    qc.append(n("p","ALL TOTAL DIRECTIONS","eyebrow"),n("h2","How much functional evidence is available?"),
+      n("p","This comparison includes higher, lower, stable and unknown totals. A missing recording cannot confirm or rule out a decline."),
+      table("Evidence in eyes with a vitreous fall",[
+         ["Vitreous fall",v.roster],["Also a recorded structural rise",v.recorded_rise.yes],
+         ["Also corroborated",v.corroboration.yes],
+         ["Also a qualified ERG fall",vER.drop]]),
+      n("p",all?"Comparable ERG pairs were available for "+tested+" of "+all+" qualifying structural changes. The remaining count was "+(all-tested)+".":"No eye passes both the vitreous and corroborated structural criteria.","note"));
+    const sens=n("section",undefined,"paper");
+    const clearRate=q=>{
+      const tally=q.clear_structural, num=tally.yes[0], total=num+tally.no[0];
+      return total?num+" / "+total:"Unavailable";
+    };
+    sens.append(n("p","SENSITIVITY TO UNRESOLVED REVIEWS","eyebrow"),n("h2","Could the comparison change direction?"),
+      makeTable("Complete clear comparisons",["Recorded structural rises in matched clear fields","Eyes with a rise / graded eyes"],[
+        ["Vitreous fall",clearRate(v)],["Other measured eyes",clearRate(d.vitreous.other)]]),
+      n("p","For corroboration, allow each unresolved structural review to fail or pass. Use all eyes with measured vitreous grades. These fractions describe uncertainty about the records."),
+      makeTable("Corroborated structural rises under review uncertainty",["Comparison","Possible fraction"],[
+        ["With vitreous fall ("+s.fall.n+")",rate(s.fall)],
+        ["Other measured eyes ("+s.other.n+")",rate(s.other)],
+        ["Difference, fall minus other",range(s.risk_difference)],
+        ["Omit one animal at a time",range(s.omit_animal_envelope)]],2));
+    let message="The comparison requires measured eyes in both groups.";
+    if(s.risk_difference){
+      const [lo,hi]=s.risk_difference.map(q=>Number(q.split("/")[0]));
+      message=lo<0 && hi>0?"Either direction is possible. The complete records alone cannot settle this comparison.":
+        lo>0 || hi<0?"The sign holds across these possible review outcomes. Check whether removing one animal changes it.":
+        "The range includes a tie. A strict difference is not required.";
+    }
+    sens.append(n("p",message+" "+d.vitreous.unknown.roster[0]+(d.vitreous.unknown.roster[0]===1?" eye lacks":" eyes lack")+" a vitreous pair. "+s.omit_animal_unavailable+" of "+s.omit_animal_total+" deletions leave an empty group.","note"));
+    const allGroups=Object.values(d.vitreous);
+    const qcRows=(key,names)=>Object.entries(names).map(([k,label])=>[label,allGroups.reduce((a,g)=>a+g[key][k][0],0)]);
+    const reading=detail("Which records could not be compared?",
+        n("p","Missing source rows across both dates include "+d.absent_rows.scores+" grade, "+d.absent_rows.views+" view and "+d.absent_rows.erg+" ERG rows. These are visits. Each table below counts eyes."),
+        makeTable("Field coverage",["Field assessment","Eyes"],qcRows("views",{
+          clear:"Clear matched fields",partial_to_clear:"Partial to clear",clear_to_partial:"Clear to partial",
+          both_partial:"Two partial views",lost:"Lost field",mismatched_scan:"Image keys differ",unmatched_field:"Regions unmatched",missing:"Missing view or scan"})),
+        makeTable("Reader assessment",["Readers","Eyes"],qcRows("readers",{
+          both_rise:"Both see a rise",split:"Readers disagree",neither:"Neither sees a rise",unmasked:"Masking unverified",
+          incomplete:"Incomplete assessment",not_comparable:"Fields cannot be used"})),
+        makeTable("Function assessment",["ERG comparison","Eyes"],qcRows("recordings",{
+          drop:"Qualified fall",no_drop:"Below threshold",poor:"Poor recording",other_endpoint:"Other endpoint",
+          zero_baseline:"Zero baseline",missing:"Missing recording"})),
+        n("p","Source loss code 5 occurs in "+d.source_code_5[0]+" eyes. The independent view assessment records a loss in "+d.independent_view_loss[0]+". Check the causes in the source. No automatic relabeling is performed."));
+    const cross=detail("Compare all totals and exclude the structural component",
+        n("p","Each entry gives corroborated structural rises over all eyes in the row. Removing structure from the sum can move an eye between rows. A dash indicates an empty denominator."),
+        makeTable("Component sensitivity",["Direction","Four","Other three"],
+        ["lower","stable","higher","unknown"].map(k=>[k.charAt(0).toUpperCase()+k.slice(1),...[d.fundus[k],d.without_structure[k]].map(g=>g.roster[0]?g.corroborated[0]+"/"+g.roster[0]:"—")])));
+    const info=n("p","Thresholds require vitreous down "+d.rules.v_drop+", structure up "+d.rules.s_rise+" and ERG down "+d.rules.erg_drop+"%. These settings are exploratory. Keep small counts private.","help");
+    result.replaceChildren(out,info,qc,sens,reading,cross);
+  }
+  let ticket=0;
+  const isLocal=()=>el("source").value==="local";
+  function invalidate(){
+    ticket++;
+    result.replaceChildren();
+    el("runReview").disabled=false;
+  }
+  function fail(text){
+    const e=n("p",text);
+    e.setAttribute("role","alert");
+    result.replaceChildren(e);
+  }
+  async function run(){
+    invalidate();
+    const current=ticket, local=isLocal();
+    const input=el("minE").value;
+    if(!/^(100|[1-9][0-9]?)$/.test(input)){fail("Choose an ERG fall of 1–100%, in whole percent.");return;}
+    const days=local?[el("before").value,el("after").value]:["7","14"];
+    const files=local?{}:project.sample;
+    const endpoint=el("ampCode").value;
+    if(local){
+      el("runReview").disabled=true;
+      try{
+        for(const name of cols){
+          const f=el("read-"+name).files[0];
+          if(!f)continue;
+          if(f.size>6000000){fail("One file exceeds 6,000,000 bytes.");return;}
+          files[name]=new TextDecoder("utf-8",{fatal:true,ignoreBOM:true}).decode(await f.arrayBuffer());
+          if(current!==ticket)return;
+        }
+      }catch{
+        if(current===ticket)fail("A file could not be read. Use an unquoted ASCII CSV with the exact header.");
+        return;
+      }finally{
+        if(current===ticket)el("runReview").disabled=false;
+      }
+    }
+    if(current!==ticket)return;
+    let d;
+    try{d=WindowReport.report(files,days,endpoint,Number(el("minV").value),Number(el("minS").value),Number(input));}
+    catch(e){fail(e.message);return;}
+    render(d,local);
+  }
+  function reset(){
+    invalidate();
+    const local=isLocal();
+    el("fileArea").hidden=el("dates").hidden=!local;
+    for(const name of cols)el("read-"+name).value="";
+    el("before").value=el("after").value="";
+    el("ampCode").readOnly=!local;
+    el("ampCode").value=local?"":"DARK_B";
+    el("minV").value=el("minS").value="1";
+    el("minE").value="20";
+    if(!local)run();
+  }
+  const change=()=>isLocal()?invalidate():run();
+  for(const id of ["minV","minS"])el(id).onchange=change;
+  for(const id of ["ampCode","before","after","minE"])el(id).oninput=change;
+  for(const name of cols)el("read-"+name).onchange=invalidate;
+  el("source").onchange=reset;
+  el("forget").onclick=reset;
+  el("runReview").onclick=run;
+  for(const b of document.querySelectorAll("nav button"))b.addEventListener("click",()=>{
+    if(b.dataset.page!=="cohort" && isLocal())reset();
+  });
+  window.addEventListener("pagehide",()=>{if(isLocal())reset();});
+  reset();
 })();
 </script>
 </body></html>

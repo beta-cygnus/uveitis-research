@@ -81,6 +81,41 @@ details[open] summary{margin-bottom:10px}
 details p{font-size:.94rem;margin-block:8px}
 details .double{margin-block:15px}
 footer{border-top:1px solid var(--rule);padding-block:21px 38px;line-height:1.7}
+.cohortControls{margin-top:20px}
+.cohortControls .double,.triple,.reportActions{margin-top:14px}
+.cohortControls .double:first-child{margin-top:0}
+.triple{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+input[readonly]{background:var(--fog)!important;color:var(--soft)}
+input[type=file]{overflow:hidden;text-overflow:ellipsis}
+.reportActions{display:flex;gap:12px;flex-wrap:wrap}
+.reportActions button{border:1px solid var(--accent);padding:10px 17px;background:var(--paper);color:var(--accent);font-weight:600;border-radius:7px;cursor:pointer}
+#runReview{background:var(--accent);color:var(--paper)}
+#runReview:disabled{opacity:.65}
+#cohortOutput{margin-top:20px}
+#cohortOutput .paper{margin-top:16px;break-inside:avoid}
+#cohortOutput .paper>p{margin-block:8px}
+#cohortOutput h2{margin-top:6px}
+#cohortOutput .eyebrow{color:var(--accent)}
+#cohortOutput table{border-spacing:0;font-size:.94rem;margin-bottom:15px}
+#cohortOutput th,#cohortOutput td{height:auto;padding:9px 4px;line-height:1.25;text-align:right;border-bottom:1px solid var(--rule);font-size:.91rem;font-weight:500}
+#cohortOutput tr>*:first-child{width:58%;text-align:left}
+#cohortOutput tr>*:last-child{width:22%}
+#cohortOutput thead th{color:var(--soft);font-size:.82rem;font-weight:650}
+#cohortOutput .sample{color:var(--amber)}
+#cohortOutput .highlight{background:var(--tint)}
+#cohortOutput .highlight th,#cohortOutput .highlight td{font-weight:650}
+#cohortOutput .collapsed th{width:55%}
+#cohortOutput .collapsed td{width:45%;color:var(--accent)}
+#cohortOutput .collapsed tr>*:last-child{width:42%}
+#cohortOutput .tagline{padding-bottom:10px;border-bottom:1px solid var(--rule);font-weight:600}
+@media(max-width:710px){
+ .cohortControls .double,.triple{grid-template-columns:1fr;gap:12px}
+ #cohortOutput th,#cohortOutput td{font-size:.85rem;padding-inline:2px}
+ #cohortOutput thead th{font-size:.77rem}
+ #cohortOutput tr>*:first-child{width:55%}
+ #cohortOutput tr>*:last-child{width:25%}
+ nav button:last-child{grid-column:span 2}
+}
 @media(max-width:820px){
  .working{grid-template-columns:1fr}
  .inputpane .inputs{grid-template-columns:.68fr 1fr 1fr}
@@ -126,7 +161,7 @@ footer{border-top:1px solid var(--rule);padding-block:21px 38px;line-height:1.7}
  body,html{background:#fff}
  header{background:none;color:var(--ink)}
  .context{color:var(--copy)}
- nav,footer{display:none}
+ nav,footer,.cohortControls{display:none}
  section,.paper,.columns,.metrics{break-inside:avoid}
  .wrap{padding-inline:0}
  .columns,.working{grid-template-columns:repeat(2,minmax(0,1fr))}
