@@ -38,7 +38,7 @@ Check the other panels independently. Never add animal counts across rows.
 
 * **Q1.** Across all total directions, eyes with a vitreous fall ___, also a recorded structural rise ___. A missing view review does not erase recorded grades.
 * **Q2.** Among those eyes, also corroborated ___. In **Did the field become easier to grade?** choose Four components · stable. Copy rises / graded eyes for clear twice ___ and impaired to clear ___. Compare the stable row with and without structure. Improved visibility leaves onset uncertain.
-* **Q3.** In **Which records could not be compared?**, copy whole-roster ERG eye counts for qualified fall ___ and below threshold ___. Check exclusions. In **Was the ERG measured or non-recordable?**, counts are per visit. Keep non-recordable responses separate from measured zeros. Missing ERGs leave the structural review intact.
+* **Q3.** In **Which records could not be compared?**, copy whole-roster ERG eye counts for qualified fall ___ and below threshold ___. Check exclusions. In **Was the ERG measured or non-recordable?**, counts are per visit across all endpoint codes. Use the qualified pairs for the chosen endpoint. Keep non-recordable responses separate from measured zeros. Missing ERGs leave the structural review intact.
 
 ## Decide
 

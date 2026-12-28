@@ -6,7 +6,7 @@
 <text x="44" y="44" fill="#006959" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" letter-spacing="1.8">BRISTOL    /    SAME-EYE UVEITIS</text>
 <text x="1236" y="44" fill="#405d70" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="end" letter-spacing="1.3">28 DEC 2026   ·   UTC</text>
 <text x="43" y="95" fill="#123246" font-family="Arial, sans-serif" font-size="42" font-weight="700" text-anchor="start" letter-spacing="0">Research tasks and validation status</text>
-<text x="44" y="133" fill="#006959" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="0">62 of 65 complete     /     1 active     /     2 planned</text>
+<text x="44" y="133" fill="#006959" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="0">64 of 65 complete     /     1 active     /     0 planned</text>
 <text x="1236" y="133" fill="#8a4b0d" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="end" letter-spacing="0">3 external questions open</text>
 <path d="M44 157 L1236 157" stroke="#cedbe0" stroke-width="1.5"/>
 <g data-from="Y11" data-to="Z1">
@@ -68,15 +68,15 @@
 <text x="395.0" y="505" fill="#006959" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8">Z2  /  DONE</text>
 <text x="395.0" y="534" fill="#123246" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Test handoffs</text>
 </g>
-<g id="Z5" data-status="active"><title>Time the released verifier · Lead</title>
-<rect x="587" y="219" width="178" height="104" rx="12" fill="#e7f1ff"/>
-<text x="676.0" y="246" fill="#1757a1" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8">Z5  /  ACTIVE</text>
+<g id="Z5" data-status="done"><title>Time the released verifier · Lead</title>
+<rect x="587" y="219" width="178" height="104" rx="12" fill="#e3f3ee"/>
+<text x="676.0" y="246" fill="#006959" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8">Z5  /  DONE</text>
 <text x="676.0" y="275" fill="#123246" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Time verifier</text>
 <text x="676.0" y="300" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0">1 to 4 workers</text>
 </g>
-<g id="Z6" data-status="planned"><title>Audit forecast errors · Evidence</title>
-<rect x="822" y="219" width="178" height="104" rx="12" fill="#f0f4f6"/>
-<text x="911.0" y="246" fill="#405d70" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8">Z6  /  PLANNED</text>
+<g id="Z6" data-status="done"><title>Audit forecast errors · Evidence</title>
+<rect x="822" y="219" width="178" height="104" rx="12" fill="#e3f3ee"/>
+<text x="911.0" y="246" fill="#006959" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8">Z6  /  DONE</text>
 <text x="911.0" y="275" fill="#123246" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Audit results</text>
 <text x="911.0" y="300" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0">Test forecasts</text>
 </g>
@@ -85,9 +85,9 @@
 <text x="781.0" y="407" fill="#006959" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8">Z7  /  DONE</text>
 <text x="781.0" y="436" fill="#123246" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Correct lab form</text>
 </g>
-<g id="Z8" data-status="planned"><title>Publish verified status · Lead</title>
-<rect x="1073" y="319" width="163" height="104" rx="12" fill="#f0f4f6"/>
-<text x="1154.5" y="346" fill="#405d70" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8">Z8  /  PLANNED</text>
+<g id="Z8" data-status="active"><title>Publish verified status · Lead</title>
+<rect x="1073" y="319" width="163" height="104" rx="12" fill="#e7f1ff"/>
+<text x="1154.5" y="346" fill="#1757a1" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8">Z8  /  ACTIVE</text>
 <text x="1154.5" y="375" fill="#123246" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Publish</text>
 <text x="1154.5" y="400" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0">Checked kit</text>
 </g>
@@ -108,9 +108,18 @@
 <text x="44" y="766" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">22 steps fall to 20 with two cost-free handoffs.</text>
 <path d="M616 610 L616 771" stroke="#cedbe0" stroke-width="1.5"/>
 <text x="655" y="626" fill="#123246" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0">Local benchmark</text>
-<text x="655" y="674" fill="#405d70" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">166 checks per run   /   four trials per setting</text>
-<text x="655" y="714" fill="#405d70" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Two forecasts locked before timing.</text>
-<text x="655" y="751" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Verification time measures software performance.</text>
+<text x="655" y="665" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Workers</text>
+<text x="655" y="700" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Median, s</text>
+<text x="880" y="665" fill="#123246" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="880" y="700" fill="#123246" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0">72.14</text>
+<text x="988" y="665" fill="#123246" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="988" y="700" fill="#123246" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0">39.10</text>
+<text x="1096" y="665" fill="#123246" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="1096" y="700" fill="#123246" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0">26.30</text>
+<text x="1204" y="665" fill="#123246" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="1204" y="700" fill="#006959" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0">20.51</text>
+<text x="655" y="740" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">3.52× speedup on the same 166 software checks.</text>
+<text x="655" y="766" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Four trials per setting. Scheduling changes at four.</text>
 <path d="M44 793 L1236 793" stroke="#cedbe0" stroke-width="1.5"/>
 <text x="44" y="838" fill="#8a4b0d" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">Independent evidence still needed</text>
 <text x="1236" y="838" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" letter-spacing="0">Each question can advance separately.</text>

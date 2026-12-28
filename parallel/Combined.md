@@ -29,6 +29,6 @@ With one specialist per original role and at most k task transfers **across both
 
 ## Scope and replay
 
-Each task uses one worker for one step. Prerequisites finish before the next step. Earlier work is complete. The calculation excludes external evidence gaps and assumes no cost for switching, coordination or acquiring skills. Transfers require that the recipient can perform the timing work. Work per step equals the modeled speedup over 65 serial steps. Research throughput was not measured. The [separate timing experiment](release/Plan.md) concerns local verification commands.
+Each task uses one worker for one step. Prerequisites finish before the next step. Earlier work is complete. The calculation excludes external evidence gaps and assumes no cost for switching, coordination or acquiring skills. Transfers require that the recipient can perform the timing work. Work per step equals the modeled speedup over 65 serial steps. Research throughput was not measured. The [separate timing experiment](release/Results.md) concerns local verification commands.
 
 Run `python -B -S parallel/combined.py --show` from the repository root. Omit `--show` for just the totals. The replay checks the phase boundary, every original dependency within scope, completion of prior prerequisites, coverage, worker capacity, specialist assignments and the lower bounds. A dash indicates an idle worker.

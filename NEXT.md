@@ -17,7 +17,7 @@ If a new release appears, record the version and reuse terms. Read the header, c
 ## A decision before a model
 
 1. Copy the [review form](Review-plan.md) outside the public project. Set one decision, a comparison window, grade thresholds, minimum coverage and what would change the conclusion before reviewing outcomes.
-2. Check original sides and image fields. Compare clear views first. Report structural rises among eyes with and without the specified vitreous decline within that window. Show distinct animals, missing views and unequal starting grades. Do not treat eyes as independent mice.
+2. Check original sides and image fields. For ERG, count [animals with only one observed eye](validation/reference/README.md) and inspect concurrent controls. Compare clear views first. Report structural rises among eyes with and without the specified vitreous decline within that window. Show distinct animals, missing views and unequal starting grades. Do not treat eyes as independent mice.
 3. If a next scheduled image exists, use the [longitudinal form](Longitudinal-plan.md) for persistence and check masked review of the same feature. Show how the conclusion changes with grading uncertainty, exclusions, improved visibility and removal of each animal. Report electrical amplitudes only where a compatible trace or reliable measurement is actually available.
 4. Record the result even if inconclusive. A single exception can refute an absolute claim. A cohort claim needs the original full comparison. If the interpretation is unchanged, stop. If it changes, repeat in a separate experiment before proposing a predictor.
 
@@ -25,7 +25,7 @@ If a new release appears, record the version and reuse terms. Read the header, c
 
 * A new OCT detector needs externally verified labels on the original scans, with negative regions and omitted fields documented. Counting bright foci without that comparison cannot validate cell counts.
 * A molecular signature needs independent experiment-level replication and a linked outcome. The present grade and function checks cannot identify a therapeutic mechanism.
-* Before adding computing capacity, time a fixed workload. The [four-worker benchmark](parallel/kernels/README.md) supports local calculations and shows why a simple extrapolation failed.
+* Before adding computing capacity, time a fixed workload. The [166-command test](parallel/release/Results.md) supports using four local workers. The [handoff calculation](parallel/Cost.md) explains when moving tasks between specialists stops saving time.
 
 ## Continuing the record
 

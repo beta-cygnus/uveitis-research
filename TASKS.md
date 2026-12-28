@@ -1,10 +1,10 @@
 # Bristol · Current work
 
-**2026-12-28 08:45 UTC** · 5/8 release checks complete · 1 active · 2 planned · 57/57 original tasks complete · 3 external questions open.
+**2026-12-28 08:51 UTC** · 7/8 release checks complete · 1 active · 0 planned · 57/57 original tasks complete · 3 external questions open.
 
 ![Release checks and independent evidence requirements](Current.svg)
 
-[Release verification](parallel/release/Receipt.md) · [Dependency register](tasks.csv) · [Four-agent schedule](parallel/Graph.md) · [Updates](UPDATES.md)
+[Current decisions](parallel/Status.md) · [Amdahl test](parallel/release/Results.md) · [Original downloads](parallel/release/Receipt.md) · [Dependency register](tasks.csv) · [Four-agent schedule](parallel/Graph.md) · [Updates](UPDATES.md)
 
 [All 65 tasks](parallel/Combined.md) · [Cost of handoffs](parallel/Cost.md) · [Which records matter](parallel/Readiness.md) · [Kit check](parallel/kit_check.py)
 
@@ -23,14 +23,14 @@ flowchart LR
     Y11 --> Z3
     Z4["Z4 · Check independent gates"]:::done
     Y11 --> Z4
-    Z5["Z5 · Time the released verifier"]:::active
+    Z5["Z5 · Time the released verifier"]:::done
     Z1 --> Z5
     Z3 --> Z5
-    Z6["Z6 · Audit forecast errors"]:::planned
+    Z6["Z6 · Audit forecast errors"]:::done
     Z5 --> Z6
     Z7["Z7 · Correct the compact form"]:::done
     Z4 --> Z7
-    Z8["Z8 · Publish verified status"]:::planned
+    Z8["Z8 · Publish verified status"]:::active
     Z2 --> Z8
     Z6 --> Z8
     Z7 --> Z8
@@ -45,10 +45,10 @@ flowchart LR
 | Z2 | done | **[Specialist capacity](parallel/owners/README.md)** · Prove the minimum number of transfers required to shorten the fixed-role schedule | Y11 | Rodent |
 | Z3 | done | **[Freeze two predictions](parallel/release/Plan.md)** · Derive the two scaling predictions using only earlier trials | Y11 | Evidence |
 | Z4 | done | **[Check independent gates](parallel/Readiness.md)** · Identify which existing records can answer each question independently | Y11 | Animal |
-| Z5 | active | **Time the released verifier** · Run all 166 shipped commands in balanced blocks at one through four workers | Z1 Z3 | Lead |
-| Z6 | planned | **Audit forecast errors** · Check output equality, forecast errors and sensitivity to excluding a block | Z5 | Evidence |
+| Z5 | done | **[Time the released verifier](parallel/release/times.json)** · Run all 166 shipped commands in balanced blocks at one through four workers | Z1 Z3 | Lead |
+| Z6 | done | **[Audit forecast errors](parallel/release/Results.md)** · Check output equality, forecast errors and sensitivity to excluding a block | Z5 | Evidence |
 | Z7 | done | **[Correct the compact form](Review-plan.md)** · Match the two-visit controls, distinguish missing endpoints and retest the handout | Z4 | Animal |
-| Z8 | planned | **Publish verified status** · Reconcile the board, verify the updated kit and publish the evidence and timing decisions | Z2 Z6 Z7 | Lead |
+| Z8 | active | **[Publish verified status](parallel/Status.md)** · Reconcile the board, verify the updated kit and publish the evidence and timing decisions | Z2 Z6 Z7 | Lead |
 
 ## Frozen 57-task phase
 

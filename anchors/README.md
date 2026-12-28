@@ -12,7 +12,7 @@ The source labels give a vitreous count of 64, two disc readings of 1941 and 210
 
 ## What remains unlinked
 
-* [Chu, Figure S3](https://doi.org/10.1371/journal.pone.0063002.s003) specifies longitudinal follow-up of one eye within each column. That wording cannot establish common identity across columns or a link to S4. [Figure 3](https://doi.org/10.1371/journal.pone.0063002.g003) matches vascular features to tissue in an eye. The paper supplies no matched ERG.
+* [Chu, Figure S3](https://doi.org/10.1371/journal.pone.0063002.s003) specifies longitudinal follow-up of one eye within each column. That wording cannot establish common identity across columns or a link to S4. [Figure 3](https://doi.org/10.1371/journal.pone.0063002.g003) matches vascular features to tissue in an eye. The paper supplies no matched ERG. The related [thesis reports repeated ERG in the OCT cohort](../validation/reference/README.md). The group comparison remains unlinked to specific eyes in these figures.
 * [Chen, Figure 3](https://doi.org/10.1371/journal.pone.0063904.g003) follows one eye through changing OCT visibility and later thinning. [Table 1](https://doi.org/10.1371/journal.pone.0063904.t001) summarizes disease stages. [Figure 4](https://doi.org/10.1371/journal.pone.0063904.g004) presents ERG and morphology as means with standard errors for 13 mice. No key assigns an electrical response to the pictured eye.
 
 ## Replay

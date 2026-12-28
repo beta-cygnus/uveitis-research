@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Time the public release and check the ERG denominator
+
+The [prespecified 166-command timing trial](parallel/release/Results.md) ran the public ZIP 17 times. All checks passed with identical output. Medians fell from 72.14 s with one worker to 20.51 s with four, a 3.52× speedup including the change in submission order. The earlier Amdahl fit overpredicted the four-worker time by 41.10%. A new fit to just one and two missed by 10.10%, slightly beyond the specified tolerance. Four was fastest in every block. [The graph](Current.svg) separates those software timings from the equal-duration scheduling proof. The [supplemental checks](parallel/review_checks.py) run separately.
+
+[Chu’s thesis comparison](validation/reference/README.md) uses a reference from three additional mice. Assuming nearest-percent rounding, the direction of the 67% versus 17% threshold comparison survives every grouping of the observed eyes into represented animals for both the “at least one” and “all observed eyes” rules. Restricting the denominator to complete pairs or adding the unobserved fellows can reverse it. The independent enumeration covers 19,291 allocations through 24 eyes. The thesis also reports a similar decline in controls. There is no public eye key connecting the illustrated changes and recordings. The evidence register stays at 62 selected entries. [All three validation questions](parallel/Readiness.md) remain open.
+
 ## 28 December 2026 · Check the full graph and the cost of handoffs
 
 Five of the eight release checks have passed. The [corrected compact form](Review-plan.md) passed a [standalone check](parallel/kit_check.py) with and without ERG, including a comparison with independent SQL counts. The [current graph](Current.svg) shows the timing, audit and publication steps still to finish at this checkpoint.

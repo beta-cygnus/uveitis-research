@@ -21,6 +21,6 @@ Select two consecutive scheduled days in advance. Enter the day numbers in incre
 
 ## Read the result
 
-Reconcile the full eligible roster with the source first. Count clear fields and measured original pairs before interpreting rises. Only comparable clear fields with both masked readers seeing the rise can corroborate it. Check incomplete and mismatched records locally. A qualified ERG comparison requires two accepted numbers at the chosen endpoint and a positive baseline. Counts of distinct animals overlap between categories.
+Reconcile the full eligible roster with the source first. Count clear fields and measured original pairs before interpreting rises. Only comparable clear fields with both masked readers seeing the rise can corroborate it. Check incomplete and mismatched records locally. A qualified ERG comparison requires two accepted numbers at the chosen endpoint and a positive baseline. The per-visit recordability table counts every supplied endpoint together. Use the pair counts for the selected endpoint. Counts of distinct animals overlap between categories.
 
 For more detail see the [full method](https://github.com/beta-cygnus/uveitis-research/blob/main/window/README.md). The separate full-schedule tool uses a different header.

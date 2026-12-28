@@ -1,0 +1,155 @@
+{
+  "format": "shipping-1",
+  "plan_sha256": "c09d77269982f1c7b8e4701f6cd8b356fce9283f4c4397e308f2ee13c5e4004d",
+  "runner_sha256": "b4fa6d545fdd4592544d9b0b64ee020ac74d165405a44976f85fc9465e6d796c",
+  "manifest_sha256": "d3ad9768fef909c55035add9fa708bc537fc41c7f7e0b4089940f34c0a597026",
+  "runtime": {
+    "python": "3.12.14",
+    "system": "Windows",
+    "node": "24.15.0",
+    "playwright": "1.62.1",
+    "chromium": "159.0.8154.113",
+    "explicit_chromium": true
+  },
+  "start": "2026-12-28T08:37:36.956989+00:00",
+  "runs": [
+    {
+      "block": 0,
+      "workers": 4,
+      "elapsed_ns": 21140409900,
+      "output_sha256": "74ce339e400919d4993b68031daa5674473f81f748dab833340ca665510222d4",
+      "commands": 166,
+      "tests": 256
+    },
+    {
+      "block": 1,
+      "workers": 1,
+      "elapsed_ns": 74969419900,
+      "output_sha256": "74ce339e400919d4993b68031daa5674473f81f748dab833340ca665510222d4",
+      "commands": 166,
+      "tests": 256
+    },
+    {
+      "block": 1,
+      "workers": 2,
+      "elapsed_ns": 39585658500,
+      "output_sha256": "74ce339e400919d4993b68031daa5674473f81f748dab833340ca665510222d4",
+      "commands": 166,
+      "tests": 256
+    },
+    {
+      "block": 1,
+      "workers": 4,
+      "elapsed_ns": 19656006000,
+      "output_sha256": "74ce339e400919d4993b68031daa5674473f81f748dab833340ca665510222d4",
+      "commands": 166,
+      "tests": 256
+    },
+    {
+      "block": 1,
+      "workers": 3,
+      "elapsed_ns": 25629028800,
+      "output_sha256": "74ce339e400919d4993b68031daa5674473f81f748dab833340ca665510222d4",
+      "commands": 166,
+      "tests": 256
+    },
+    {
+      "block": 2,
+      "workers": 2,
+      "elapsed_ns": 38616537300,
+      "output_sha256": "74ce339e400919d4993b68031daa5674473f81f748dab833340ca665510222d4",
+      "commands": 166,
+      "tests": 256
+    },
+    {
+      "block": 2,
+      "workers": 3,
+      "elapsed_ns": 30220628100,
+      "output_sha256": "74ce339e400919d4993b68031daa5674473f81f748dab833340ca665510222d4",
+      "commands": 166,
+      "tests": 256
+    },
+    {
+      "block": 2,
+      "workers": 1,
+      "elapsed_ns": 80493020600,
+      "output_sha256": "74ce339e400919d4993b68031daa5674473f81f748dab833340ca665510222d4",
+      "commands": 166,
+      "tests": 256
+    },
+    {
+      "block": 2,
+      "workers": 4,
+      "elapsed_ns": 18703906500,
+      "output_sha256": "74ce339e400919d4993b68031daa5674473f81f748dab833340ca665510222d4",
+      "commands": 166,
+      "tests": 256
+    },
+    {
+      "block": 3,
+      "workers": 3,
+      "elapsed_ns": 25395648400,
+      "output_sha256": "74ce339e400919d4993b68031daa5674473f81f748dab833340ca665510222d4",
+      "commands": 166,
+      "tests": 256
+    },
+    {
+      "block": 3,
+      "workers": 4,
+      "elapsed_ns": 22728623600,
+      "output_sha256": "74ce339e400919d4993b68031daa5674473f81f748dab833340ca665510222d4",
+      "commands": 166,
+      "tests": 256
+    },
+    {
+      "block": 3,
+      "workers": 2,
+      "elapsed_ns": 38214095100,
+      "output_sha256": "74ce339e400919d4993b68031daa5674473f81f748dab833340ca665510222d4",
+      "commands": 166,
+      "tests": 256
+    },
+    {
+      "block": 3,
+      "workers": 1,
+      "elapsed_ns": 69309308900,
+      "output_sha256": "74ce339e400919d4993b68031daa5674473f81f748dab833340ca665510222d4",
+      "commands": 166,
+      "tests": 256
+    },
+    {
+      "block": 4,
+      "workers": 4,
+      "elapsed_ns": 21364198100,
+      "output_sha256": "74ce339e400919d4993b68031daa5674473f81f748dab833340ca665510222d4",
+      "commands": 166,
+      "tests": 256
+    },
+    {
+      "block": 4,
+      "workers": 1,
+      "elapsed_ns": 68905021300,
+      "output_sha256": "74ce339e400919d4993b68031daa5674473f81f748dab833340ca665510222d4",
+      "commands": 166,
+      "tests": 256
+    },
+    {
+      "block": 4,
+      "workers": 3,
+      "elapsed_ns": 26969980300,
+      "output_sha256": "74ce339e400919d4993b68031daa5674473f81f748dab833340ca665510222d4",
+      "commands": 166,
+      "tests": 256
+    },
+    {
+      "block": 4,
+      "workers": 2,
+      "elapsed_ns": 40357774300,
+      "output_sha256": "74ce339e400919d4993b68031daa5674473f81f748dab833340ca665510222d4",
+      "commands": 166,
+      "tests": 256
+    }
+  ],
+  "end": "2026-12-28T08:48:39.248510+00:00",
+  "digest": "71cebda199fbcb5ded2d4fa1757265b773aa97417c7f367cb4804cb5c22a6f95"
+}

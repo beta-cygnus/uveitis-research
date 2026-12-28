@@ -10,7 +10,7 @@ Independent computational project for discussion with ocular inflammation resear
 
 Open the saved file and choose **Lab report**. The fictional 16-eye example shows how many eyes can be compared after requiring the same clear field, masked agreement and qualified electrical recordings. An approved [two-visit extract](window/README.md) can be checked locally. No server, cloud account or transfer of records is needed.
 
-[Research updates](UPDATES.md) · [Status and dependencies](TASKS.md) · [Current graph](Current.svg) · [65-task proof](parallel/Combined.md) · [Handoff costs](parallel/Cost.md) · [Original 57 tasks](Task-Graph.svg) · [152-command timing experiment](parallel/kernels/README.md) · [Schedule comparison](parallel/kernels/Dispatch.md) · [Verification](validation/Verification.md) · [Next checks](NEXT.md)
+[Research updates](UPDATES.md) · [Current decisions](parallel/Status.md) · [Status and dependencies](TASKS.md) · [Current graph](Current.svg) · [65-task proof](parallel/Combined.md) · [Handoff costs](parallel/Cost.md) · [Original 57 tasks](Task-Graph.svg) · [166-command Amdahl test](parallel/release/Results.md) · [Prior timing experiment](parallel/kernels/README.md) · [Schedule comparison](parallel/kernels/Dispatch.md) · [Verification](validation/Verification.md) · [Next checks](NEXT.md)
 
 Use the [two-visit form](Review-plan.md) with **Lab report**. For persistence at a third scheduled visit, use the [full-schedule form](Longitudinal-plan.md) with [Explore.html](Explore.html) and its own header. The original release mixed these two workflows. The [correction](parallel/release/Receipt.md) affects the instructions only.
 
@@ -24,7 +24,7 @@ If only bilateral scores are accessible, [which original eye records must be ret
 
 [62 source records](validation/Evidence.md) · [What each archive file could settle](parallel/Readiness.md) · [Four unresolved leads](validation/Rechecks.md) · [Selection before registration](validation/Tian.md) · [Rat side ambiguity](validation/crab/change/audit/README.md) · [Same eye with an obscured earlier view](validation/Chen.md) · [Decision rules](validation/PLAN.md)
 
-No reviewed independent preclinical cohort supplied a testable series for all three outcomes. The evidence needed is separate same-eye inflammation and structural grades over time, independent visibility and masked grading over the same fields, and comparable quality-accepted absolute ERGs. Cross-study controls only test narrower assumptions.
+No reviewed independent preclinical cohort supplied a testable series for all three outcomes. The evidence needed is separate same-eye inflammation and structural grades over time, independent visibility and masked grading over the same fields, and comparable quality-accepted absolute ERGs. Cross-study controls only test narrower assumptions. An [ERG example](validation/reference/README.md) shows why counting only animals with two recorded eyes can reverse a threshold comparison. Record how many animals contributed one eye before dropping incomplete pairs.
 
 ## Methods and earlier material
 
@@ -67,7 +67,7 @@ No reviewed independent preclinical cohort supplied a testable series for all th
 
 ## Reproduce the calculations
 
-From a local copy of this project with Python 3.11 or newer, run `python -B verify.py --python-only`. Add Node 18+ and use `python -B verify.py --jobs 4` for the browser-calculation comparisons. The optional `--browser` also requires Playwright and local Chromium. No study images or new downloads are required for these checks.
+From a local copy of this project with Python 3.11 or newer, run `python -B verify.py --python-only`. Add Node 18+ and use `python -B verify.py --jobs 4` for the browser-calculation comparisons. The optional `--browser` also requires Playwright and local Chromium. No study images or new downloads are required for these checks. Run `python -B -S parallel/review_checks.py` separately to check the current task graph, schedules, saved timing trial, form and additional ERG bounds.
 
 ## Evidence standards
 
