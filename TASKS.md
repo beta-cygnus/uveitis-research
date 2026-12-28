@@ -1,6 +1,6 @@
 # Bristol · Mouse control and sensitivity check
 
-**2026-12-28 10:28 UTC** · 6 of 7 complete · 1 active · 0 planned · three external questions open.
+**2026-12-28 10:31 UTC** · 7 of 7 complete · 0 active · 0 planned · three external questions open.
 
 [Current 23-task graph](Mouse.svg) · [Test plan](validation/profiles/mouse/PLAN.md) · [Previous 16 tasks](Leads.svg) · [Evidence needed](validation/leads/README.md) · [All dependencies](tasks.csv)
 
@@ -24,7 +24,7 @@ flowchart LR
     W3 --> W6
     W4 --> W6
     W5 --> W6
-    W7["W7 · Check and publish"]:::active
+    W7["W7 · Check and publish"]:::done
     W6 --> W7
     classDef done fill:#e3f4ef,color:#0c5049,stroke:#8fc7bb
     classDef active fill:#e4f0ff,color:#12559e,stroke:#90b8e4
@@ -39,7 +39,7 @@ flowchart LR
 | W4 | done | **[Solve independently](validation/profiles/mouse/cross.py)** · Cross-check both input orders and the boundary at equality without the profile solver. | W1 |
 | W5 | done | **[Test the profile solver](validation/profiles/mouse/transfer.py)** · Specify the comparisons, eligible subset, paired outcomes and panels. | W1 |
 | W6 | done | **[Compare measured and simulated peaks](validation/profiles/mouse/README.md)** · Report direction, detection and losses missed under each assumption. | W2 W3 W4 W5 |
-| W7 | active | **Check and publish** · Reproduce on a clean public copy and update the lab decision and task graph. | W6 |
+| W7 | done | **[Check and publish](validation/profiles/mouse/Checks.md)** · Reproduce on a clean public copy and update the lab decision and task graph. | W6 |
 
 The four middle tasks can share one stage. At equal task durations, W1, those four tasks, W6 and W7 take 7, 5, 5 or 4 stages on 1–4 workers. The exact lower bound is 3 + ⌈4/p⌉ for p interchangeable workers. Each required barrier is explicit. Four reach the four-stage chain. The [earlier 16-task proof](parallel/LeadSchedule.md) ends at L12. For the two successive phases the bounds add to 23, 14, 11 and 9 stages. Those are scheduling calculations with no overhead. [Measured performance](validation/profiles/parallel/README.md) refers to a separate software test.
 

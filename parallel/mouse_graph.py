@@ -4,6 +4,10 @@ from collections import Counter
 from datetime import datetime
 from pathlib import Path
 import sys
+import json
+from hashlib import sha256
+from statistics import median
+from itertools import permutations
 import xml.etree.ElementTree as ET
 
 NS = "{http://www.w3.org/2000/svg}"
@@ -67,7 +71,7 @@ def draw(root):
     for child in footer:
         svg.remove(child)
     extra = 553
-    height = str(1120 + extra)
+    height = str(1120 + extra + 170)
     svg.set("height", height)
     svg.set("viewBox", "0 0 1540 " + height)
     svg.find(NS+"rect").set("height", height)
@@ -77,7 +81,7 @@ def draw(root):
         "The previous release Z8 enables the 16 L tasks. After L12, W1 opens four parallel "
         "checks W2 to W5. W6 requires all four and precedes W7. "
         "Equal-step minima with one through four workers are 23, 14, 11 and 9. "
-        "Three evidence questions remain open. The separate L15 batch forecast missed its target.")
+        "Three evidence questions remain open. The separate L15 and W7 timing forecasts missed their targets.")
     for t in svg.findall(NS+"text"):
         if t.get("y") == "39" and t.get("x") == "1494":
             t.text = latest.strftime("%Y-%m-%d   %H:%M UTC")
@@ -157,6 +161,28 @@ def draw(root):
                   graph.TEAL if p==4 else graph.INK,j in (0,3),"middle")
 
     add(svg,"g",transform=f"translate(0 {extra})").extend(footer)
+    wlog = json.loads((root/"validation/profiles/mouse/times.json").read_text(encoding="utf8"))
+    pin = wlog.pop("digest")
+    check(sha256(json.dumps(wlog,sort_keys=True,separators=(",",":")).encode()).hexdigest()==pin,
+          "Check the mouse timing log")
+    runs = wlog["runs"]
+    check([r["workers"] for r in runs]==[n for order in permutations((1,2,4)) for n in order] and
+          len({r["result_sha256"] for r in runs})==1, "Unexpected mouse trial")
+    a,b,c = [median(r["elapsed_ns"] for r in runs if r["workers"]==n)/1e6 for n in (1,2,4)]
+    serial = 2*b/a-1
+    predicted = a*(serial+(1-serial)/4)
+    miss = (predicted-c)/c
+    wins = sum(min(runs[j:j+3],key=lambda r:r["elapsed_ns"])["workers"]==1 for j in range(0,18,3))
+    check(wins==6 and a<c<b and serial>1 and miss>0.1,"Review the mouse timing interpretation")
+    bottom=add(svg,"g",id="mouse-trial")
+    box(bottom,46,1663,1448,147,"#e3f4ef")
+    label(bottom,68,1695,"W7    /    REBUILD THE 800 MOUSE TABLE ROWS",16,graph.TEAL,True,spacing=1.1)
+    label(bottom,68,1736,"One worker won all six rounds",24,graph.INK,True)
+    label(bottom,68,1774,f"Median times for 1, 2 and 4 workers     {a:.1f}  /  {b:.1f}  /  {c:.1f} ms",19,graph.MUTED)
+    add(bottom,"line",x1=730,y1=1686,x2=730,y2=1786,stroke="#a7cfc5",stroke_width=1.5)
+    label(bottom,766,1709,f"Four workers took {c/a:.2f}× as long as one",23,graph.INK,True)
+    label(bottom,766,1747,f"The Amdahl fit gave f = {serial:.3f} and predicted {predicted:.1f} ms, {miss:.1%} too high.",18,graph.MUTED)
+    label(bottom,766,1778,"The offline page reads saved counts. It never starts a worker pool.",18,graph.MUTED)
     output = ET.tostring(svg,encoding="unicode") + "\n"
     parsed = ET.fromstring(output)
     nodes = [g.get("id") for g in parsed.findall(".//*[@data-status]")]

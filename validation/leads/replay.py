@@ -1,10 +1,10 @@
 """Offline supplement for the full repository. Use --list for the exact commands.
 
-28 Python commands cover nine evidence checks, 16 profile checks and three
+38 Python commands cover nine evidence checks, 25 profile checks and four
 graph/review checks. The review command runs its own eight checks separately.
-The default adds two Node parity checks (30 total). --browser adds the local
-Profile.html test (31 total) using installed Playwright and Chromium.
-Uses packaged inputs, the fictional archive and one serial digest replay.
+The default adds two Node parity checks (40 total). --browser adds the local
+Profile.html and Mouse.html tests (42 total) using installed Playwright and Chromium.
+Uses packaged inputs, the fictional archive and serial digest replays.
 Excludes original source files, timing trials and the historical verify.py.
 """
 from argparse import ArgumentParser
@@ -24,6 +24,9 @@ LEADS = (
     "shayan/intervals.py", "zhang/yang.py",
 )
 PROFILES = (
+    "mouse/source.py", "mouse/cross.py", "mouse/transfer.py", "mouse/threshold.py",
+    "mouse/stability.py", "mouse/frontier.py", "mouse/curve.py", "mouse/build.py",
+    "mouse/timing.py",
     "independent.py", "replay_joint.py", "selection/verify_tables.py",
     "simulate.py", "slope.py", "coupled/reverse.py --rabbit", "control.py",
     "direction/direction.py", "frontier/frontier.py", "coupled/rabbit.py",
@@ -61,8 +64,8 @@ def main():
     if not args.python_only:
         commands.extend(["validation/profiles/parity.cjs", "validation/profiles/coupled/parity.cjs"])
     if args.browser:
-        commands.append("validation/profiles/test-page.cjs")
-    commands.extend(["parallel/lead_graph.py", "parallel/lead_schedule.py", f"parallel/review_checks.py --jobs {args.jobs}"])
+        commands.extend(["validation/profiles/test-page.cjs", "validation/profiles/mouse/browser_check.cjs"])
+    commands.extend(["parallel/lead_graph.py", "parallel/lead_schedule.py", "parallel/mouse_graph.py", f"parallel/review_checks.py --jobs {args.jobs}"])
     if args.list:
         for cmd in commands:
             print(("node " if cmd.endswith(".cjs") else "python -B -S ") + cmd)

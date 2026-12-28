@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Complete the 23-task graph and measure parallel overhead in the mouse check
+
+The [schedule proof](validation/profiles/mouse/Timing.md) verifies 23, 14, 11 and 9 stages with one through four interchangeable workers. The critical chain reaches nine with four. Durations are equal in this calculation. The [graph](Mouse.svg) also reports the two separate measurement trials.
+
+Across 18 fresh [mouse batches](validation/profiles/mouse/times.json), median times were 126.44, 275.71 and 239.46 ms with one, two and four workers. One won every round. The fitted Amdahl fraction exceeded one and the four-worker forecast missed by 46.31%. Regenerate these small tables serially. Use parallel workers for independent tasks and the larger verification queue. [The 42-command replay](validation/profiles/mouse/Checks.md) passed locally. The [demonstration](START-HERE.md) reads saved counts. All three independent evidence questions remain open.
+
 ## 28 December 2026 · Publish the interactive mouse control and set the regeneration benchmark
 
 [Mouse.html](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Mouse.html) shows how counts change with the simulated reduction, error allowance and permitted direction of effective input. A [separate browser calculation](validation/profiles/mouse/browser_check.cjs) agreed on 9,600 displayed counts across 800 settings at four error allowances. The presets also passed at four widths without network access. The page runs locally with aggregate counts only.

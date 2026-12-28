@@ -29,6 +29,8 @@ Across [66 selected records](../evidence.csv), 37 are index reports, other setti
 
 **Check the common-gain explanation before interpreting a two-wave difference.** In the [prespecified cross-block comparison](../profiles/coupled/PLAN.md), six of ten eyes failed internal order. Of the four remaining, three from two animals required different scales at 10% tolerance. The one permitting a common gain allowed either direction. In the next comparison all four order-compatible eyes permitted a common gain. [Full results](../profiles/coupled/Rabbit.md) show why order, linkage and error bounds are essential. These rabbit measurements cannot validate a disease phenotype.
 
+**Test the error allowance before crediting extra strengths.** In a [separate mouse measurement check](../profiles/mouse/README.md), a lighter-weight comparison flagged the same 45 of 119 eligible eyes as the lower four-level profile when the error budget matched. A [larger imposed reduction](../profiles/mouse/Frontier.md) let 37 of those 45 fit an unchanged scale again by reversing the input direction. Count this as a limit on interpretation. The simulated perturbation does not reveal a disease mechanism or show that a more complex model improves detection.
+
 ## Lowest-cost decision for Bristol
 
 [Ward’s Bristol thesis, §4.4, pp. 141–143](https://research-information.bris.ac.uk/ws/portalfiles/portal/297442143/Amy_Ward_Thesis_Final_Edits_.pdf#page=166) already explains why high scores can reflect early infiltration or later structural damage. [Ward et al., Figures 4–5](https://doi.org/10.1093/discim/kyaf019) report longitudinal imaging. The useful question is whether an individual exception alters the wording or review of a particular comparison.

@@ -126,7 +126,7 @@ W3,Evidence,Check the endpoint,"Verify intensity labels, peak definition and rec
 W4,Audit,Solve independently,Cross-check both input orders and the boundary at equality without the profile solver.,W1,done,2026-12-28 10:22:14,validation/profiles/mouse/cross.py
 W5,Lead,Test the profile solver,"Specify the comparisons, eligible subset, paired outcomes and panels.",W1,done,2026-12-28 10:22:14,validation/profiles/mouse/transfer.py
 W6,Lead + audit,Compare measured and simulated peaks,"Report direction, detection and losses missed under each assumption.",W2 W3 W4 W5,done,2026-12-28 10:28:21,validation/profiles/mouse/README.md
-W7,Lead,Check and publish,Reproduce on a clean public copy and update the lab decision and task graph.,W6,active,2026-12-28 10:28:21,validation/profiles/mouse/Checks.md
+W7,Lead,Check and publish,Reproduce on a clean public copy and update the lab decision and task graph.,W6,done,2026-12-28 10:31:27,validation/profiles/mouse/Checks.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md
 Q3,External,Functional endpoint,Quality-qualified linked amplitudes with the same measure and units over time,F2 M3,external,2026-12-28 04:16:55,mouse/README.md
