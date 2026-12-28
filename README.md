@@ -18,11 +18,11 @@ Independent computational project for discussion with ocular inflammation resear
 
 If a lab has only bilateral component scores handy, [which original eye records must be retrieved?](bridge/README.md) In one six-mouse dataset, 58 of 72 mouse-weeks suffice to retain every possible same-eye fall in vitreous grade and rise in structural grade, assuming correct sums. [A two-stage check](bridge/adaptive/README.md) can start at 39 and may need all 58. These are coverage bounds. Uncertain visibility can invalidate exclusions. A lab with complete eye-specific grades should use them all.
 
-[Why this could matter in Bristol](bridge/Bristol.md) · [Fixed budget](bridge/budget/README.md) · [Reader changes on unchanged photos](exposure/README.md) · [Rabbit repeat measurements](repeat/README.md) · [Why matching identifiers failed](function-check/README.md) · [Calculator verification](decision/README.md) · [Expanded speed test](parallel/Work.md)
+[Why this could matter in Bristol](bridge/Bristol.md) · [Budget by eye event](bridge/Cost.md) · [Uncertain sums](bridge/quality/README.md) · [One missed category](bridge/adaptive/Stress.md) · [Budget by interval](bridge/budget/README.md) · [Reader changes on unchanged photos](exposure/README.md) · [Rabbit repeat measurements](repeat/README.md) · [Why matching identifiers failed](function-check/README.md) · [Calculator verification](decision/README.md) · [Expanded speed test](parallel/Work.md)
 
 ## Independent validation in progress
 
-[Current graph and assignments](TASKS.md) · [Three evidence tests and timing protocol](validation/PLAN.md). The release above preserves the previous analysis. Updates here examine whether external studies can supply repeated eye identifiers, visibility assessments and comparable ERG amplitudes together.
+[58 source records](validation/Evidence.md) · [A censored same-eye example](validation/Chen.md) · [Current graph and assignments](TASKS.md) · [Three evidence tests and timing protocol](validation/PLAN.md). The release above preserves the previous analysis. Updates here examine whether external studies can supply repeated eye identifiers, visibility assessments and comparable ERG amplitudes together.
 
 [Mouse group estimates](rodent/README.md) · [Primate case with matched images and recordings](animal/README.md) · [Human recurrence, fibrosis and ERG](human-link/README.md) · [Serial amplitudes](human-link/Serial.md) · [69-command timing study](parallel/README.md)
 

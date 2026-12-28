@@ -1,0 +1,16 @@
+# Chen 2013 does show the same eye over time
+
+**Retain this as a qualitative same-eye precedent. The specific joint change in [Q1](PLAN.md) is unresolved.** [Chen et al., Results under longitudinal OCT](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0063904#s3c) explicitly describe following a single eye. The [Figure 3](https://doi.org/10.1371/journal.pone.0063904.g003) caption also links the layers in B. This supports within-figure identity without guessing from order. The display gives no animal identifier or left/right label for joining other panels. Even granting full continuity of that eye, a higher injury grade during a vitreous decline cannot be established.
+
+| Figure 3 | Reported appearance | What the comparison allows |
+| --- | --- | --- |
+| Days 0 and 13, panel A | Normal baseline morphology, then edema and a few infiltrates near the disc | An earlier anatomical reference. This interval does not show clearing. |
+| Day 14, panels A and B | Heavy inflammatory material, poor signal, abnormal architecture and exudation | The authors chose the clearest images. Even here deep layers were poorly resolved. The earlier status of a specific deep lesion is unknown. |
+| Days 18 and 21 | Partial signal recovery, folds, vascular abnormalities and hemorrhage | The caption describes reduced vitreous infiltrates at this stage. Visible folds do not establish that folds or atrophy were absent earlier. |
+| Days 28 and 35 | Late retinal degeneration and atrophy around the disc | The text describes reduced vitreous infiltrates and restored signal by day 28. It does not quantify another decrease from day 21. |
+
+**One conservative check.** Accept the day-28 atrophy description for the illustrated eye and use a binary indicator of any such atrophy. Day 14 permits either absence or presence. Subtracting that unknown status from one gives **0 or +1**. This is a logical range for that selected feature, without assigning a grade. An abnormality visible after clearing could have been present during poor visibility. Normal baseline morphology and later degeneration place a change somewhere in the broader course. They do not date it to the period of clearing. The distinction does not depend on having a numerical grading scale.
+
+**Why the other evidence does not resolve this.** The images share an optic-disc reference. No matched lesion coordinates or independent masked gradability assessments were verified across these dates. [Figure 1](https://doi.org/10.1371/journal.pone.0063904.g001) compares imaging with terminal tissue at individual stages. [Table 1](https://doi.org/10.1371/journal.pone.0063904.t001) summarizes stages. Neither supplies the missing earlier deep-layer assessment in this surviving eye. The authors report comparison across modalities in the same eyes, but [Figure 4](https://doi.org/10.1371/journal.pone.0063904.g004) gives group means and standard errors for 13 mice from two experiments. An individual ERG change and trace quality cannot be assigned to Figure 3.
+
+**Decisive recheck.** Look for two visits with a documented vitreous decrease and an independently readable, corresponding retinal region at both. Keep an unassessable field distinct from a normal finding. A single confirmed pair would address possibility. Estimating frequency requires a complete roster.

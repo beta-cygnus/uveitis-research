@@ -1,6 +1,6 @@
 # Bristol · Same-eye validation
 
-**2026-12-28 07:24 UTC** · 39 of 45 new tasks complete · 3 active · 3 planned · 40 earlier tasks complete · 3 evidence questions open.
+**2026-12-28 07:32 UTC** · 42 of 45 new tasks complete · 2 active · 1 planned · 40 earlier tasks complete · 3 evidence questions open.
 
 ![Four parallel assignments inform the lab decision and tool. Three external evidence questions remain open.](Task-Graph.svg)
 
@@ -49,12 +49,12 @@ Vertical arrows show each agent’s work sequence. The register gives cross-colu
 | Y40 | done | **[Ties and visit budgets](bridge/budget/README.md)** · Compute exact interval coverage with and without representation of every mouse | Y38 Y24 | Evidence |
 | Y41 | done | **[Two-stage retrieval](bridge/adaptive/README.md)** · Verify the smallest attainable first-pass workload and maximum follow-up burden | Y33 Y24 | Rodent |
 | Y42 | done | **[Selection rules](bridge/README.md)** · Bound the missed same-eye changes and the cost of interval selection | Y36 Y24 | Lead |
-| Y43 | active | **Budget by eye events** · Optimize the worst-case number of missed eye events separately from the number of missed intervals | Y40 Y42 | Lead |
-| Y44 | active | **Under-reading stress** · Recheck the review burden when a single structural category might be missed | Y41 | Rodent |
+| Y43 | done | **[Budget by eye events](bridge/Cost.md)** · Optimize the worst-case number of missed eye events separately from the number of missed intervals | Y40 Y42 | Lead |
+| Y44 | done | **[Under-reading stress](bridge/adaptive/Stress.md)** · Recheck the review burden when a single structural category might be missed | Y41 | Rodent |
 | Y45 | done | **[Independent calculator checks](decision/README.md)** · Compare grade allocations and amplitude decisions against an independent exhaustive calculation | Y39 | Animal |
-| Y29 | planned | **Offline decision aid** · Explore score and side assumptions with no server or uploads and verify offline use | Y24 Y26 Y28 Y36 Y43 Y45 | Lead |
-| Y08 | active | **Cross-check linkage** · Verify best candidates, population independence, endpoint keys and exclusions | Y02 Y03 Y04 Y05 Y07 Y12 Y13 Y14 Y15 Y16 Y17 Y18 Y19 Y20 Y21 Y22 Y23 Y24 Y25 Y26 Y27 Y28 Y30 Y31 Y32 Y33 Y34 Y35 Y36 Y37 Y38 Y39 Y40 Y41 Y42 | Evidence |
-| Y09 | planned | **Decide lab value** · State which external questions changed and specify the next test capable of changing a lab conclusion | Y08 Y43 Y44 | Lead |
+| Y29 | active | **Offline decision aid** · Explore score and side assumptions with no server or uploads and verify offline use | Y24 Y26 Y28 Y36 Y43 Y45 | Lead |
+| Y08 | done | **[Cross-check linkage](validation/evidence.csv)** · Verify best candidates, population independence, endpoint keys and exclusions | Y02 Y03 Y04 Y05 Y07 Y12 Y13 Y14 Y15 Y16 Y17 Y18 Y19 Y20 Y21 Y22 Y23 Y24 Y25 Y26 Y27 Y28 Y30 Y31 Y32 Y33 Y34 Y35 Y36 Y37 Y38 Y39 Y40 Y41 Y42 | Evidence |
+| Y09 | active | **Decide lab value** · State which external questions changed and specify the next test capable of changing a lab conclusion | Y08 Y43 Y44 | Lead |
 | Y10 | done | **[Audit parallel work](parallel/Work.md)** · Separate observed agent overlap from numerical speedup and identify serial dependencies | Y06 | Lead |
 | Y11 | planned | **Verify and release** · Check calculations, public package, summaries and task dependencies | Y09 Y10 Y29 | Lead |
 

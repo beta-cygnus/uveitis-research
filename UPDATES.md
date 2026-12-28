@@ -2,6 +2,14 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · What can a limited archive review guarantee?
+
+[All 264 fixed schedules](bridge/Cost.md) matched a [second calculation](bridge/proof/README.md). Fourteen visits can cover 12 candidate intervals in two mice, or eight across all six while retaining all seven bilateral examples. The worst-case missed eye counts are 38 and 42 respectively. These limits concern the original six mice only.
+
+One hypothetical [missed category](bridge/adaptive/Stress.md) raises the fixed list from 58 to 65 of 72 visits. Two uncertain [recorded totals](bridge/quality/README.md) can raise it to 71. A full review is preferable if checking the sums would use the saving.
+
+The [source register](validation/Evidence.md) distinguishes 58 source records from independent cohorts. [Chen’s serial mouse images](validation/Chen.md) support a same-eye comparison. Poor earlier visibility prevents dating the structural change. All three external questions remain open.
+
 ## 28 December 2026 · Calculated which original visits a lab can prioritize
 
 The [screen](bridge/README.md) identifies 50 of 66 weekly intervals that could contain a vitreous decrease and structural rise in the same eye. Retrieving both endpoints takes 58 of 72 visits. One feasible history contains such a change in all 50 and another contains it in just one. The [two-stage alternative](bridge/adaptive/README.md) needs 39–58 visits. The [budget check](bridge/budget/README.md) shows how maximizing coverage can concentrate a small sample in two mice. The bounds require accurate sums. Current work challenges that premise.
