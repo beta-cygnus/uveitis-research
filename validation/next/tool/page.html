@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-__HASH__'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Same-eye evidence | Bristol archive review</title>
+<style>__CSS__</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow"><span>Uveitis research &nbsp; / &nbsp; Preclinical methods</span><span class="local">Offline · independent project</span></div>
+<h1>What can one eye tell us?</h1>
+<p>Test what changes when a record loses its baseline, its position or its measurement scale.</p>
+</div></header>
+<div class="strip"><nav class="wrap" aria-label="Analysis">
+<button type="button" aria-pressed="true" aria-controls="selection">01 &nbsp;Shayan</button>
+<button type="button" aria-pressed="false" aria-controls="detection">02 &nbsp;Detection</button>
+<button type="button" aria-pressed="false" aria-controls="spatial">03 &nbsp;Bristol scans</button>
+<button type="button" aria-pressed="false" aria-controls="repeat">04 &nbsp;Repeat ERG</button>
+<button type="button" aria-pressed="false" aria-controls="light">05 &nbsp;Light &amp; gain</button>
+<button type="button" aria-pressed="false" aria-controls="pilot">06 &nbsp;Review</button>
+</nav></div>
+<main class="wrap">
+<noscript>This offline calculation needs JavaScript in a current browser. The accompanying notes include the primary results.</noscript>
+<div id="failure" role="alert" hidden></div>
+<section id="selection">
+<div class="intro">
+<div class="tag">Mouse uveitis &nbsp; / &nbsp; Anonymous markers · 5 mice, 10 eyes per series</div>
+<h2>Which electrical changes could a thickness screen miss?</h2>
+<p>Suppose eyes close to baseline thickness at week 12 were set aside. Count how many of them must have a negative plotted dark-adapted b-wave change at every selected visit.</p>
+</div>
+<div class="analysis"><aside>
+<h3>Screen settings</h3>
+<label>Display<select id="series"><option>Reg-2.3</option><option>Vit_D-15</option></select></label>
+<div class="pair"><label>Band, ±µm<select id="band"><option>3</option><option>4</option><option selected>5</option><option>6</option></select></label>
+<label>Plot error, ±px<select id="pixels"><option>0</option><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label></div>
+<label>Required b-wave loss<select id="margin"><option value="0">Any negative change</option><option value="25">At least 25 µV</option><option value="50">At least 50 µV</option></select></label>
+<label>Weeks below baseline<select id="weeks"><option value="8+12">8 and 12</option><option value="8+10+12">8, 10 and 12</option></select></label>
+<p>Two readings of the figures. Pixel allowances move both markers and axis ticks. The cutoffs are illustrative.</p>
+</aside><article>
+<div class="kicker">Omitted eyes meeting the electrical rule</div>
+<div class="metric" aria-live="polite" id="omitted"></div>
+<div class="legend"><span>Minimum supported count</span><span>Possible additional eyes</span></div>
+<div id="bars"></div>
+<p class="body" id="lost"></p>
+<div class="note"><b>Keep the baseline key.</b> The plots identify no shared eye across panels. This bound assumes the same ten eyes. A decline in an eye’s own signal also requires its own starting value.</div>
+</article></div>
+<details open><summary>What if the reference was the mouse’s two-eye mean?</summary>
+<div class="explain"><label>Hypothetical maximum initial difference between eyes <output for="gap" id="gapval"></output><input type="range" min="0" max="200" step="5" value="100" id="gap"></label>
+<p id="strength" aria-live="polite"></p></div>
+<p>Subtracting the two-eye average instead of the eye’s own starting value can shift the apparent loss by half the starting difference. This alternative is hypothetical. Each eye’s own baseline is the natural reading. In a separate Reg-2.3 example at ±5 µm, allowing a 140 µV initial gap in four pairs changes the number of six in-band eyes below their own starting value at weeks 8 and 12 from three to zero while preserving the plotted changes. It does not recover any actual assignments.</p>
+</details>
+<p class="source">Adapted numerical bounds from <a href="https://doi.org/10.1016/j.exer.2026.111312">Shayan et al., Figs. 3B and 4B</a>. The limits describe compatibility with the plots. They do not measure sampling uncertainty. Any omitted set of the same size can face this lower bound. Thickness does not grade structural injury.</p>
+</section>
+<section id="detection" hidden>
+<div class="intro"><div class="tag">Mouse EAU &nbsp; / &nbsp; Gutowski · 4 right eyes, days 15 and 21</div>
+<h2>Could better detection explain the increase?</h2>
+<p>Two right eyes have numeric OCT counts. Each figure is a mean across three scans. Two further eyes are marked 0/0 at both visits and remain unresolved.</p></div>
+<div class="analysis"><aside>
+<h3>Stress test</h3>
+<label>Eye<select id="eau"><option value="EAU2">EAU 2 · 4 to 62</option><option value="EAU1">EAU 1 · 38 to 47</option></select></label>
+<label>Maximum field increase <output for="field" id="fieldval"></output><input type="range" id="field" min="1" max="4" step="0.25" value="1"></label>
+<label>Maximum detection increase <output id="detval" for="detect"></output><input type="range" id="detect" min="1" max="16" step="0.25" value="2"></label>
+<p>Field describes how much underlying burden the sampled region contains. Neither improvement has been measured.</p>
+</aside><article>
+<div class="kicker">Detection ratio required if burden stays fixed</div>
+<div id="need" class="metric" aria-live="polite"></div>
+<div id="eauBars"></div>
+<p id="missed"></p>
+<div class="note" id="eauNote"></div>
+</article></div>
+<details open><summary>Separate the observation from the model</summary>
+<p>Count = burden × field factor × detected fraction. This assumes no false positives and uses printed means. At fixed field and early burden, doubling detection moves 4 to 8. If burden could also change, there is no unique way to divide the observed increase between those explanations. Rounding or a shifted scan can change the threshold.</p>
+<p>The numeric counts rise. These records do not show inflammation subsiding while injury increases. There is only one terminal tissue assessment, with no linked electroretinogram (ERG).</p></details>
+<p class="source">Table adapted from <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5361579/">Gutowski, Wilson, Van Gelder &amp; Pepple (2017)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Only the EAU subset is used.</p>
+</section>
+<section id="spatial" hidden>
+<div class="intro"><div class="tag">Bristol OCT archive &nbsp; / &nbsp; 15 primary eyes and 11 related fellow eyes</div>
+<h2>Do three scans agree with the rest of the sample?</h2>
+<p>Compare changes in compact optical peaks across three file positions and 18 separate positions in two volumes of one eye. The peaks have no expert cell labels.</p></div>
+<div class="analysis"><aside>
+<h3>Archived positions</h3>
+<label>Archive key<select id="eye"></select></label>
+<label>Three file indices<select id="layout"><option value="256">Center · 255 to 257</option><option value="136">135 to 137</option><option value="376">375 to 377</option><option value="spaced">136, 256 and 376</option></select></label>
+<p>TX12 compares days 0 and 6. TX13 compares days 0 and 7. Indices do not guarantee anatomical registration. All positions are retained here.</p>
+</aside><article>
+<div class="kicker">Direction of change across the two sets</div>
+<div class="metric" id="spatialHeadline" aria-live="polite"></div>
+<div id="scanTable"></div>
+<p id="scanNote"></p>
+<div class="note">Of ten central increases in the primary eyes that persisted after deleting any one index pair, four ran opposite to the change at the other 18 positions. Neither sample is ground truth.</div>
+</article></div>
+<details open><summary>How to use the result in an archive review</summary>
+<p>Keep the per-position counts, their identifiers and any unavailable views. If a report relies on one line, check a second orientation before making a whole-eye statement. This comparison uses different dates and geometry from the proposed review. It cannot predict the number of additional findings.</p></details>
+<p class="source">Derived from Lindsay Nicholson and Amy Ward (2023), <a href="https://doi.org/10.5523/bris.ypfrg4sz8jwi2ehjqjubbq526">3D OCT Images of Murine Uveitis</a>, University of Bristol. Contains information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/non-commercial-government-licence/version/2/">Non-Commercial Government Licence v2.0</a>. Counts and derived results for non-commercial use. No original scans or endorsement.</p>
+</section>
+<section id="repeat" hidden>
+<div class="intro"><div class="tag">Rat repeat recordings &nbsp; / &nbsp; Tang · 25 left eyes, one week apart</div>
+<h2>How many new flags does a simulated loss add?</h2>
+<p>Reduce the second recorded dark-adapted 10 b-wave by a known fraction. A flag requires a drop of at least 20% from the first measurement. Some recordings already cross this threshold.</p></div>
+<div class="analysis"><aside>
+<h3>Digital perturbation</h3>
+<label>Imposed reduction<select id="loss"><option value="0" >0%</option><option value="10" >10%</option><option value="20" selected>20%</option><option value="25" >25%</option><option value="35" >35%</option><option value="50" >50%</option></select></label>
+<p>Multiply each original second-to-first amplitude ratio by the remaining fraction. Published ranked change markers have ±3 pixels of vertical reading uncertainty.</p>
+</aside><article>
+<div class="kicker">New flags in 25 left eyes</div>
+<div class="metric" aria-live="polite" id="newFlags"></div>
+<div class="legend"><span>Minimum count</span><span>Possible additional eyes</span></div>
+<div id="ratBars"></div><p id="ratText"></p>
+<div class="note">All 25 second measurements receive the same proportional reduction. A response that rose between visits can stay above the threshold. A pre-existing flag cannot count as a new one.</div>
+</article></div>
+<details open><summary>Why the measurement key matters</summary>
+<p>In the separate scatter plot, 24 pairs can be resolved. At the plotted centers, six qualify. Sorting both columns before pairing gives none. Another pairing gives six with entirely different first-session records. Keep the original eye key. Row order cannot supply it.</p></details>
+<p class="source">Digitized changes from <a href="https://doi.org/10.1007/s10633-025-10045-y">Tang, Abbott, Allen &amp; Luu (2025), Fig. 2</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. This is a sensitivity test in ordinarily sighted animals. It cannot estimate a disease threshold or biological loss.</p>
+</section>
+<section id="light" hidden>
+<div class="intro"><div class="tag">Minipig ERGs &nbsp; / &nbsp; 11 right eyes · dark steps 3–6</div>
+<h2>Can effective light and recording gain fit both waves?</h2>
+<p>Find the ratios of later to earlier effective input consistent with the four stimulus levels. One gain multiplies both waves in the later session. An input ratio of 1 means no change.</p></div>
+<div class="analysis"><aside>
+<h3>Model assumptions</h3>
+<label>Profile<select id="pig"></select></label>
+<label>Reciprocal gain limit<select id="gain"><option value="1">Fixed at 1</option><option value="1.1" selected>1/1.10 to 1.10</option><option value="1.15">1/1.15 to 1.15</option><option value="1.25">1/1.25 to 1.25</option><option value="1.5">1/1.50 to 1.50</option><option value="Infinity">Any positive gain</option></select></label>
+<label>Maximum absolute log slope<select id="slope"><option>0.5</option><option selected>1</option><option>2</option><option>4</option><option>8</option></select></label>
+<label>Allowance per value <output for="error" id="errval"></output><input type="range" min="0" max="20" step="1" id="error" value="10"></label>
+<p>Each observation can deviate from the fitted amplitude by this percentage. These are sensitivity choices.</p>
+</aside><article>
+<div class="kicker">Compatible effective input ratios</div>
+<div class="metric" id="qStatus" aria-live="polite"></div>
+<div class="axis" id="qGraph" aria-hidden="true"><div class="track"></div><div class="center"></div><div id="qSegments"></div><span>⅓×</span><span>1×</span><span>3×</span></div>
+<p id="ranges"></p>
+<div id="amplitudes"></div>
+<p class="small" id="profileCaption"></p>
+<div class="note" id="lightNote"></div>
+</article></div>
+<details open><summary>What is held constant?</summary>
+<p>The two response curves stay fixed across visits, apart from an input shift and common gain. The a-wave magnitude cannot decrease as input rises. The b-wave can have one peak. Each curve is bounded in absolute log slope. The solver reports all compatible input ratios between ⅓ and 3, including separated intervals. Printed step order is mapped to 0.1, 0.3, 1 and 3. These are positive magnitudes in µV.</p>
+<p>In a separate calculation with unrestricted positive gains, a 10% allowance and slope limit 1, nine of eleven profiles fit with individual gains. Requiring a common gain within each date pair permits at most six. The dates do not establish shared equipment settings. Only three right eyes have terminal tissue grades. B416 has both atrophy and inflammatory cells at that time. No earlier tissue grade is available.</p>
+<p>To check another profile, select “Local example” and enter four paired amplitudes. Use only non-identifying positive magnitudes under the same step and measurement conventions. The calculator sends nothing and writes no data. Close the file when done.</p></details>
+<p class="source">Adapted printed magnitudes from the Czech Academy of Sciences, Institute of Animal Physiology and Genetics, <a href="https://doi.org/10.5281/zenodo.15130305">Full-field electroretinography data (2025)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://doi.org/10.1167/iovs.66.1.48">Király et al.</a> This ocular safety study is a measurement comparison. An inferred input ratio is not measured clarity or a diagnosis.</p>
+</section>
+<section id="pilot" hidden>
+<div class="intro"><div class="tag">Local archive pilot &nbsp; / &nbsp; Matched horizontal and vertical OCT views</div>
+<h2>Would a second view change the report?</h2>
+<p>Check an apparent disappearance on a horizontal scan against the later vertical view. Count an added finding only if local review confirms that the original interpretation overlooked it. Stop if all views were already reconciled.</p></div>
+<div class="analysis"><aside>
+<h3>One experiment</h3>
+<label>Source<select id="mode"><option value="fiction">Fictional example</option><option value="local">Local coded CSV</option></select></label>
+<div class="pair"><label>Earlier day<input disabled type="number" id="early" value="14" min="0" max="999999" step="1"></label>
+<label>Later day<input disabled type="number" id="late" value="21" min="0" max="999999" step="1"></label></div>
+<div id="filearea" hidden>
+<label>Local file<input type="file" accept=".csv,text/csv" id="csv"></label>
+<div class="actions"><button id="run" type="button">Check file</button><button id="clear" type="button">Clear</button></div></div>
+<p id="privacy">Invented records show the earlier interval. No actual Bristol outcomes are used in this example.</p>
+<div class="downloads"><button id="blank" type="button">Blank CSV ↓</button><button id="example" type="button">Example CSV ↓</button></div>
+</aside><article>
+<div class="kicker" id="caseLabel">Fictional example only</div>
+<div class="metric" id="added" aria-live="polite"></div>
+<div id="reviewError" role="alert"></div>
+<div id="pilotTable"></div>
+<p id="reviewNote"></p>
+<div class="note">The vertical result describes one later view. It need not be new. Missing or unreadable views cannot establish absence. The calculator cannot confirm identity, artifacts or what the original reviewer saw.</div>
+</article></div>
+<details open><summary>Choose the dates before looking at results</summary>
+<p>Prefer days 21 and 35 only with verified same-eye files and both scheduled orientations. The <a href="https://research-information.bris.ac.uk/ws/portalfiles/portal/297442143/Amy_Ward_Thesis_Final_Edits_.pdf#page=149">Ward thesis</a> illustrates different eyes. Its description of residual infiltrate at day 21 and absence at day 35 motivates this question. The <a href="https://doi.org/10.1093/discim/kyaf019">journal OCT schedule</a> includes days 14 and 21. That earlier comparison asks a separate question. Never pool intervals.</p>
+</details>
+<details><summary>CSV fields and review rules</summary>
+<p>Use an authorized, non-identifying mouse file on a local computer. Freeze a roster before inspecting outcomes. Keep every eligible eye and all four rows even if images are missing. Use the downloaded header unchanged, plain ASCII with no quotes, spaces, blank lines or byte order mark. Limit 10,000 eyes and 6 MB. Codes are case sensitive. No names, dates or free text.</p>
+<ul>
+<li><b>study, animal, eye, day, line</b> identify a single experiment, a mouse, L or R, the study day and H or V. Use each combination once. Study, animal, image and region codes use up to 40 letters or digits with underscores or hyphens allowed after the first character.</li>
+<li><b>image, region</b> identify a unique line and its verified field. Repeat the same region code within an orientation only after matching landmarks. Leave an unverified region blank. If the image is missing, leave all eight fields from image through call_b blank.</li>
+<li><b>masked, hyaloid</b> use yes, no or unknown. Two independent readers must be masked to visit, group, prior score and each other. Flag a possible hyaloid remnant. If it cannot be distinguished from infiltrate, record an uncertain call.</li>
+<li><b>view_a, call_a, view_b, call_b</b> use clear with visible, absent or uncertain for vitreous infiltrate. Use inadequate or unread with a blank call otherwise. Preserve partial observations separately.</li>
+<li><b>prior</b> is required only for the later V row. Enter noted if already recognized, limited if wording would not change, pending if still under review or unknown if there is no verifiable original decision. Use missed only after manual confirmation of a previously overlooked exception, including artifact review.</li>
+</ul>
+<p>A horizontal pair needs verified matched regions, clear masked readings and agreement at both visits. A late V exception can still be checked if the earlier V is missing. Counts show distinct mice within each row. Rows can share mice. Keep small counts and the linkage key local.</p></details>
+<details id="coverage"><summary>All coverage and exception counts</summary><div id="detailsReport"></div></details>
+<p class="source">Proposed archive check. No scoring or endorsement by the University of Bristol. This is a coverage and interpretation review. It cannot establish structural progression, recovery of retinal function or diagnostic accuracy.</p>
+</section>
+</main>
+<footer><div class="wrap"><span>Research use only &nbsp; · &nbsp; Separate cohorts &nbsp; · &nbsp; No institutional endorsement</span>
+<a href="https://github.com/beta-cygnus/uveitis-research/tree/main/validation/next">Methods &amp; source files ↗</a></div></footer>
+<script>__SCRIPT__</script>
+</body>
+</html>

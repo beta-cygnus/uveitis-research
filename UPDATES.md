@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Try the same-eye checks locally
+
+Open [SameEye.html](SameEye.html) locally. Its [six views](validation/next/tool/README.md) include a Shayan selection check, detection scenarios, Bristol scan coverage, real repeat ERGs, an editable input and gain model, and a [coded review form](validation/next/pilot/README.md) with a fictional example. Browser and command-line review calculations agreed on 104 test reports and 80 rejections.
+
+The [Bristol decision](validation/next/Impact.md) now prioritizes days 21 and 35 for the disappearance question if matched scans exist. The thesis illustrates different eyes. The earlier day 14 to 21 exercise asks a different question. Stop if the original reviewers already integrated these views.
+
 ## 28 December 2026 · Three assumptions that change the answer
 
 The [Shayan reference check](validation/next/selection/reference/README.md) preserves every plotted change in two hypothetical constructions. A 3/6 count of in-band records down from their own baseline at two visits becomes 0/6 under a different reference. This is a sensitivity check, with no evidence the authors used that alternative.

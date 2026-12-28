@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-GvtkkMupksF/5c9lTglgxAbhCjoN9zaaaLQaAd2rkF8='; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Same-eye evidence | Bristol archive review</title>
+<style>*{box-sizing:border-box}
+#filearea input{display:block;width:100%;max-width:100%;font-size:.95rem;margin:8px 0}
+.actions,.downloads{display:flex;gap:10px;flex-wrap:wrap}
+.actions button,.downloads button{padding:8px 9px;font-size:.9rem;border-radius:6px;border:1px solid var(--line);background:white;color:var(--sea)}
+#run{background:var(--sea);color:white}#run:disabled{opacity:.6}
+#reviewError:not(:empty){color:var(--amber);font-weight:600;padding:10px 0}
+#detailsReport table{margin:5px 0 25px}#detailsReport h3{font-size:1.02rem;margin-top:10px}
+#pilot ul{padding-left:20px;color:var(--body)}li+li{margin-top:8px}
+#filearea{min-width:0}#pilot .pair{grid-column:1/-1}
+@media(max-width:740px){#filearea,.downloads{grid-column:1/-1}}
+
+:root{--ink:#112f43;--body:#314f61;--muted:#4a6676;--sea:#09695f;--tint:#e8f5f0;--line:#d4e1e3;--amber:#8d5012;--paper:#f6f9f9}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.53 "Segoe UI",system-ui,sans-serif}
+.wrap{width:min(1140px,92%);margin-inline:auto}
+header{background:var(--ink);color:white;padding:25px 0 31px}
+header .eyebrow,footer .wrap,.legend{display:flex;align-items:center;justify-content:space-between;gap:.7rem;flex-wrap:wrap}
+header .eyebrow,.tag,.kicker{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.105em}
+header .eyebrow{color:#9fe0cf}
+.local{letter-spacing:.01em;font-weight:500;text-transform:none;color:#dcefed;font-size:.9rem}
+.local:before{content:"";display:inline-block;border-radius:50%;width:.58em;height:.58em;background:#91dac8;margin-right:8px}
+h1,h2,h3,p{margin:0}
+h1,h2,.metric{line-height:1.14;letter-spacing:-.033em;text-wrap:balance}
+h1{font:normal clamp(2.1rem,4.2vw,3.45rem)/1.1 Georgia,serif;margin:.36em 0 .18em}
+header p{color:#d2e0e6;font-size:1.04rem}
+a{color:var(--sea);text-underline-offset:3px}
+.strip{background:white;border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;gap:10px}
+button,select,input{font:inherit;color:var(--ink);accent-color:var(--sea)}
+button{font-weight:600;background:transparent;border:none;border-bottom:3px solid transparent;padding:15px 12px 12px;color:var(--muted);min-height:46px;cursor:pointer}
+button[aria-pressed=true]{border-color:var(--sea);color:var(--sea)}
+button:hover,summary:hover{background:var(--tint)}
+:focus-visible{outline:3px solid #1977c7;outline-offset:3px}
+[hidden]{display:none!important}
+main{padding:32px 0 36px}
+.intro{max-width:960px;margin:0 0 23px}
+h2{font-size:clamp(1.75rem,3.1vw,2.32rem);font-weight:650;margin:.29em 0 .3em}
+.tag,.kicker{color:var(--sea)}
+p{color:var(--body)}
+.analysis{background:white;border:1px solid var(--line);border-radius:15px;display:grid;grid-template-columns:30% 1fr;overflow:hidden}
+aside,article{padding:clamp(20px,2.5vw,32px);min-width:0}
+aside{background:#edf3f4;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:16px}
+h3{font-size:1.15rem;line-height:1.25}
+label{display:block;font-size:.925rem;font-weight:600;min-width:0}
+select,input[type=number]{border-radius:6px;border:1px solid #a8bfc6;padding:7px 9px;background:white;display:block;width:100%;font-size:1rem;font-weight:400;min-height:42px;margin-top:5px}
+input[type=range]{display:block;width:100%;min-height:30px;margin:5px 0}
+output{display:inline-block;color:var(--sea);margin-left:.45em;font-variant-numeric:tabular-nums}
+.pair,.explain{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+article{display:flex;flex-direction:column;justify-content:center}
+.metric{font-size:clamp(1.65rem,3.6vw,2.55rem);margin:.15em 0 .39em;font-weight:650;font-variant-numeric:tabular-nums}
+.metric small{font-size:.55em;color:var(--muted);font-weight:500;letter-spacing:0}
+.legend{justify-content:flex-start;font-size:.84rem;color:var(--body);gap:8px 22px}
+.legend span:before{content:"";display:inline-block;width:13px;height:10px;border-radius:2px;background:var(--sea);margin-right:7px}
+.legend span+span:before,.possible{background:repeating-linear-gradient(125deg,#93cdbf 0 3px,#c6e7de 3px 6px)}
+.bar{margin-top:15px}
+.bar .label{display:flex;gap:10px;justify-content:space-between;margin-bottom:5px;font-size:.95rem}
+.bar .label b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.cells{display:flex;gap:4px}
+.cells i{flex:1;height:22px;border-radius:3px}
+.neutral,.meter{background:#edf1f2}
+.solid,.meter i,.segment{background:var(--sea)}
+.meter{height:15px;border-radius:4px;overflow:hidden}
+.meter i{display:block;height:100%}
+#eauBars .bar:last-child i{background:#497aa1}
+article p{margin-top:16px}
+.note{font-size:.96rem;background:var(--tint);color:#174e47;border-left:4px solid #369b87;padding:13px 16px;border-radius:0 7px 7px 0;margin-top:18px}
+aside p,.small,.source,footer{font-size:.89rem;color:var(--muted)}
+.source{margin-top:18px}
+details{background:white;border-radius:12px;margin:16px 0;border:1px solid var(--line);padding:0 22px}
+summary{padding:15px 0;cursor:pointer;font-weight:650;font-size:1.05rem}
+details p{margin:0 0 15px;max-width:1020px}
+.explain{grid-template-columns:40% 1fr;gap:24px}
+table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums}
+th,td{font-size:.95rem;padding:9px 6px;border-bottom:1px solid #dae3e7}
+th{font-weight:600}
+th:first-child{text-align:left}
+thead th{color:var(--muted);vertical-align:bottom}
+tr.sum{background:var(--tint);color:var(--sea)}
+#amplitudes{margin-top:9px}
+#amplitudes input{padding:5px;font-size:.98rem;text-align:right;min-width:0;appearance:textfield}
+input::-webkit-inner-spin-button{appearance:none}
+.axis{height:60px;margin:2px 12px 0;position:relative;font-size:.9rem;color:var(--body);font-variant-numeric:tabular-nums}
+.axis .track,.segment{top:11px;left:0;position:absolute;width:100%;height:15px;border-radius:4px}
+.axis .track{background:#e2e9ed}
+.segment{min-width:1px}
+.axis .center{position:absolute;top:1px;bottom:25px;left:50%;border-left:2px dashed #ac6020;z-index:1}
+.axis span{position:absolute;top:33px;left:0;transform:translateX(-50%)}
+.axis span:nth-of-type(2){left:50%;font-weight:700}
+.axis span:last-child{left:100%}
+#ranges{margin:1px 0 0;font-weight:600}
+#failure,.warn{color:var(--amber);font-weight:600}
+footer{border-top:1px solid var(--line);padding:22px 0 35px}
+@media(max-width:890px){nav{flex-wrap:wrap;gap:0;justify-content:flex-start}button{padding:12px 10px 9px;font-size:.95rem}.analysis{grid-template-columns:35% 1fr}.pair{gap:6px}.wrap{width:94%}}
+@media(max-width:740px){.wrap{width:91%}header{padding:17px 0 21px}.eyebrow{gap:5px}header p{font-size:.96rem}main{padding-top:23px}.analysis,.explain{grid-template-columns:1fr}.explain{gap:10px}aside{display:grid;grid-template-columns:1fr 1fr;gap:10px 13px;border-right:none;border-bottom:1px solid var(--line)}aside p,aside h3,.pair{grid-column:1/-1}.pair{gap:13px}article{padding:21px 18px}details{padding:0 16px}.cells{gap:2px}th,td{padding:8px 3px}.kicker{font-size:.71rem}}
+@media(max-width:490px){body{font-size:15px}aside{display:flex;gap:13px}button{font-size:.87rem;padding:8px 7px}#amplitudes table{table-layout:fixed}#amplitudes input{padding:3px 0;font-size:16px}th,td{font-size:.82rem;overflow-wrap:anywhere}.cells{gap:2px}.metric{font-size:1.68rem}#amplitudes.edit td,#amplitudes.edit th{padding-inline:1px}#amplitudes.edit table,#amplitudes.edit tbody{display:block}#amplitudes.edit tbody tr{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}#amplitudes.edit th[scope=row]{grid-column:1/-1;padding-top:14px}#amplitudes.edit thead{display:none}#amplitudes.edit td:before{display:block;content:attr(data-label);text-align:left;color:var(--muted)}}
+@media print{header{background:white;color:var(--ink);padding:6px 0}header .eyebrow,header p,.local{color:var(--body)}nav button[aria-pressed=false]{display:none}.analysis{display:block;overflow:visible}aside{display:grid;grid-template-columns:1fr 1fr;padding:10px}article,.intro{break-inside:avoid}details,main{padding:8px}body{font-size:11pt}*{print-color-adjust:exact}}</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow"><span>Uveitis research &nbsp; / &nbsp; Preclinical methods</span><span class="local">Offline · independent project</span></div>
+<h1>What can one eye tell us?</h1>
+<p>Test what changes when a record loses its baseline, its position or its measurement scale.</p>
+</div></header>
+<div class="strip"><nav class="wrap" aria-label="Analysis">
+<button type="button" aria-pressed="true" aria-controls="selection">01 &nbsp;Shayan</button>
+<button type="button" aria-pressed="false" aria-controls="detection">02 &nbsp;Detection</button>
+<button type="button" aria-pressed="false" aria-controls="spatial">03 &nbsp;Bristol scans</button>
+<button type="button" aria-pressed="false" aria-controls="repeat">04 &nbsp;Repeat ERG</button>
+<button type="button" aria-pressed="false" aria-controls="light">05 &nbsp;Light &amp; gain</button>
+<button type="button" aria-pressed="false" aria-controls="pilot">06 &nbsp;Review</button>
+</nav></div>
+<main class="wrap">
+<noscript>This offline calculation needs JavaScript in a current browser. The accompanying notes include the primary results.</noscript>
+<div id="failure" role="alert" hidden></div>
+<section id="selection">
+<div class="intro">
+<div class="tag">Mouse uveitis &nbsp; / &nbsp; Anonymous markers · 5 mice, 10 eyes per series</div>
+<h2>Which electrical changes could a thickness screen miss?</h2>
+<p>Suppose eyes close to baseline thickness at week 12 were set aside. Count how many of them must have a negative plotted dark-adapted b-wave change at every selected visit.</p>
+</div>
+<div class="analysis"><aside>
+<h3>Screen settings</h3>
+<label>Display<select id="series"><option>Reg-2.3</option><option>Vit_D-15</option></select></label>
+<div class="pair"><label>Band, ±µm<select id="band"><option>3</option><option>4</option><option selected>5</option><option>6</option></select></label>
+<label>Plot error, ±px<select id="pixels"><option>0</option><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label></div>
+<label>Required b-wave loss<select id="margin"><option value="0">Any negative change</option><option value="25">At least 25 µV</option><option value="50">At least 50 µV</option></select></label>
+<label>Weeks below baseline<select id="weeks"><option value="8+12">8 and 12</option><option value="8+10+12">8, 10 and 12</option></select></label>
+<p>Two readings of the figures. Pixel allowances move both markers and axis ticks. The cutoffs are illustrative.</p>
+</aside><article>
+<div class="kicker">Omitted eyes meeting the electrical rule</div>
+<div class="metric" aria-live="polite" id="omitted"></div>
+<div class="legend"><span>Minimum supported count</span><span>Possible additional eyes</span></div>
+<div id="bars"></div>
+<p class="body" id="lost"></p>
+<div class="note"><b>Keep the baseline key.</b> The plots identify no shared eye across panels. This bound assumes the same ten eyes. A decline in an eye’s own signal also requires its own starting value.</div>
+</article></div>
+<details open><summary>What if the reference was the mouse’s two-eye mean?</summary>
+<div class="explain"><label>Hypothetical maximum initial difference between eyes <output for="gap" id="gapval"></output><input type="range" min="0" max="200" step="5" value="100" id="gap"></label>
+<p id="strength" aria-live="polite"></p></div>
+<p>Subtracting the two-eye average instead of the eye’s own starting value can shift the apparent loss by half the starting difference. This alternative is hypothetical. Each eye’s own baseline is the natural reading. In a separate Reg-2.3 example at ±5 µm, allowing a 140 µV initial gap in four pairs changes the number of six in-band eyes below their own starting value at weeks 8 and 12 from three to zero while preserving the plotted changes. It does not recover any actual assignments.</p>
+</details>
+<p class="source">Adapted numerical bounds from <a href="https://doi.org/10.1016/j.exer.2026.111312">Shayan et al., Figs. 3B and 4B</a>. The limits describe compatibility with the plots. They do not measure sampling uncertainty. Any omitted set of the same size can face this lower bound. Thickness does not grade structural injury.</p>
+</section>
+<section id="detection" hidden>
+<div class="intro"><div class="tag">Mouse EAU &nbsp; / &nbsp; Gutowski · 4 right eyes, days 15 and 21</div>
+<h2>Could better detection explain the increase?</h2>
+<p>Two right eyes have numeric OCT counts. Each figure is a mean across three scans. Two further eyes are marked 0/0 at both visits and remain unresolved.</p></div>
+<div class="analysis"><aside>
+<h3>Stress test</h3>
+<label>Eye<select id="eau"><option value="EAU2">EAU 2 · 4 to 62</option><option value="EAU1">EAU 1 · 38 to 47</option></select></label>
+<label>Maximum field increase <output for="field" id="fieldval"></output><input type="range" id="field" min="1" max="4" step="0.25" value="1"></label>
+<label>Maximum detection increase <output id="detval" for="detect"></output><input type="range" id="detect" min="1" max="16" step="0.25" value="2"></label>
+<p>Field describes how much underlying burden the sampled region contains. Neither improvement has been measured.</p>
+</aside><article>
+<div class="kicker">Detection ratio required if burden stays fixed</div>
+<div id="need" class="metric" aria-live="polite"></div>
+<div id="eauBars"></div>
+<p id="missed"></p>
+<div class="note" id="eauNote"></div>
+</article></div>
+<details open><summary>Separate the observation from the model</summary>
+<p>Count = burden × field factor × detected fraction. This assumes no false positives and uses printed means. At fixed field and early burden, doubling detection moves 4 to 8. If burden could also change, there is no unique way to divide the observed increase between those explanations. Rounding or a shifted scan can change the threshold.</p>
+<p>The numeric counts rise. These records do not show inflammation subsiding while injury increases. There is only one terminal tissue assessment, with no linked electroretinogram (ERG).</p></details>
+<p class="source">Table adapted from <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5361579/">Gutowski, Wilson, Van Gelder &amp; Pepple (2017)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Only the EAU subset is used.</p>
+</section>
+<section id="spatial" hidden>
+<div class="intro"><div class="tag">Bristol OCT archive &nbsp; / &nbsp; 15 primary eyes and 11 related fellow eyes</div>
+<h2>Do three scans agree with the rest of the sample?</h2>
+<p>Compare changes in compact optical peaks across three file positions and 18 separate positions in two volumes of one eye. The peaks have no expert cell labels.</p></div>
+<div class="analysis"><aside>
+<h3>Archived positions</h3>
+<label>Archive key<select id="eye"></select></label>
+<label>Three file indices<select id="layout"><option value="256">Center · 255 to 257</option><option value="136">135 to 137</option><option value="376">375 to 377</option><option value="spaced">136, 256 and 376</option></select></label>
+<p>TX12 compares days 0 and 6. TX13 compares days 0 and 7. Indices do not guarantee anatomical registration. All positions are retained here.</p>
+</aside><article>
+<div class="kicker">Direction of change across the two sets</div>
+<div class="metric" id="spatialHeadline" aria-live="polite"></div>
+<div id="scanTable"></div>
+<p id="scanNote"></p>
+<div class="note">Of ten central increases in the primary eyes that persisted after deleting any one index pair, four ran opposite to the change at the other 18 positions. Neither sample is ground truth.</div>
+</article></div>
+<details open><summary>How to use the result in an archive review</summary>
+<p>Keep the per-position counts, their identifiers and any unavailable views. If a report relies on one line, check a second orientation before making a whole-eye statement. This comparison uses different dates and geometry from the proposed review. It cannot predict the number of additional findings.</p></details>
+<p class="source">Derived from Lindsay Nicholson and Amy Ward (2023), <a href="https://doi.org/10.5523/bris.ypfrg4sz8jwi2ehjqjubbq526">3D OCT Images of Murine Uveitis</a>, University of Bristol. Contains information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/non-commercial-government-licence/version/2/">Non-Commercial Government Licence v2.0</a>. Counts and derived results for non-commercial use. No original scans or endorsement.</p>
+</section>
+<section id="repeat" hidden>
+<div class="intro"><div class="tag">Rat repeat recordings &nbsp; / &nbsp; Tang · 25 left eyes, one week apart</div>
+<h2>How many new flags does a simulated loss add?</h2>
+<p>Reduce the second recorded dark-adapted 10 b-wave by a known fraction. A flag requires a drop of at least 20% from the first measurement. Some recordings already cross this threshold.</p></div>
+<div class="analysis"><aside>
+<h3>Digital perturbation</h3>
+<label>Imposed reduction<select id="loss"><option value="0" >0%</option><option value="10" >10%</option><option value="20" selected>20%</option><option value="25" >25%</option><option value="35" >35%</option><option value="50" >50%</option></select></label>
+<p>Multiply each original second-to-first amplitude ratio by the remaining fraction. Published ranked change markers have ±3 pixels of vertical reading uncertainty.</p>
+</aside><article>
+<div class="kicker">New flags in 25 left eyes</div>
+<div class="metric" aria-live="polite" id="newFlags"></div>
+<div class="legend"><span>Minimum count</span><span>Possible additional eyes</span></div>
+<div id="ratBars"></div><p id="ratText"></p>
+<div class="note">All 25 second measurements receive the same proportional reduction. A response that rose between visits can stay above the threshold. A pre-existing flag cannot count as a new one.</div>
+</article></div>
+<details open><summary>Why the measurement key matters</summary>
+<p>In the separate scatter plot, 24 pairs can be resolved. At the plotted centers, six qualify. Sorting both columns before pairing gives none. Another pairing gives six with entirely different first-session records. Keep the original eye key. Row order cannot supply it.</p></details>
+<p class="source">Digitized changes from <a href="https://doi.org/10.1007/s10633-025-10045-y">Tang, Abbott, Allen &amp; Luu (2025), Fig. 2</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. This is a sensitivity test in ordinarily sighted animals. It cannot estimate a disease threshold or biological loss.</p>
+</section>
+<section id="light" hidden>
+<div class="intro"><div class="tag">Minipig ERGs &nbsp; / &nbsp; 11 right eyes · dark steps 3–6</div>
+<h2>Can effective light and recording gain fit both waves?</h2>
+<p>Find the ratios of later to earlier effective input consistent with the four stimulus levels. One gain multiplies both waves in the later session. An input ratio of 1 means no change.</p></div>
+<div class="analysis"><aside>
+<h3>Model assumptions</h3>
+<label>Profile<select id="pig"></select></label>
+<label>Reciprocal gain limit<select id="gain"><option value="1">Fixed at 1</option><option value="1.1" selected>1/1.10 to 1.10</option><option value="1.15">1/1.15 to 1.15</option><option value="1.25">1/1.25 to 1.25</option><option value="1.5">1/1.50 to 1.50</option><option value="Infinity">Any positive gain</option></select></label>
+<label>Maximum absolute log slope<select id="slope"><option>0.5</option><option selected>1</option><option>2</option><option>4</option><option>8</option></select></label>
+<label>Allowance per value <output for="error" id="errval"></output><input type="range" min="0" max="20" step="1" id="error" value="10"></label>
+<p>Each observation can deviate from the fitted amplitude by this percentage. These are sensitivity choices.</p>
+</aside><article>
+<div class="kicker">Compatible effective input ratios</div>
+<div class="metric" id="qStatus" aria-live="polite"></div>
+<div class="axis" id="qGraph" aria-hidden="true"><div class="track"></div><div class="center"></div><div id="qSegments"></div><span>⅓×</span><span>1×</span><span>3×</span></div>
+<p id="ranges"></p>
+<div id="amplitudes"></div>
+<p class="small" id="profileCaption"></p>
+<div class="note" id="lightNote"></div>
+</article></div>
+<details open><summary>What is held constant?</summary>
+<p>The two response curves stay fixed across visits, apart from an input shift and common gain. The a-wave magnitude cannot decrease as input rises. The b-wave can have one peak. Each curve is bounded in absolute log slope. The solver reports all compatible input ratios between ⅓ and 3, including separated intervals. Printed step order is mapped to 0.1, 0.3, 1 and 3. These are positive magnitudes in µV.</p>
+<p>In a separate calculation with unrestricted positive gains, a 10% allowance and slope limit 1, nine of eleven profiles fit with individual gains. Requiring a common gain within each date pair permits at most six. The dates do not establish shared equipment settings. Only three right eyes have terminal tissue grades. B416 has both atrophy and inflammatory cells at that time. No earlier tissue grade is available.</p>
+<p>To check another profile, select “Local example” and enter four paired amplitudes. Use only non-identifying positive magnitudes under the same step and measurement conventions. The calculator sends nothing and writes no data. Close the file when done.</p></details>
+<p class="source">Adapted printed magnitudes from the Czech Academy of Sciences, Institute of Animal Physiology and Genetics, <a href="https://doi.org/10.5281/zenodo.15130305">Full-field electroretinography data (2025)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://doi.org/10.1167/iovs.66.1.48">Király et al.</a> This ocular safety study is a measurement comparison. An inferred input ratio is not measured clarity or a diagnosis.</p>
+</section>
+<section id="pilot" hidden>
+<div class="intro"><div class="tag">Local archive pilot &nbsp; / &nbsp; Matched horizontal and vertical OCT views</div>
+<h2>Would a second view change the report?</h2>
+<p>Check an apparent disappearance on a horizontal scan against the later vertical view. Count an added finding only if local review confirms that the original interpretation overlooked it. Stop if all views were already reconciled.</p></div>
+<div class="analysis"><aside>
+<h3>One experiment</h3>
+<label>Source<select id="mode"><option value="fiction">Fictional example</option><option value="local">Local coded CSV</option></select></label>
+<div class="pair"><label>Earlier day<input disabled type="number" id="early" value="14" min="0" max="999999" step="1"></label>
+<label>Later day<input disabled type="number" id="late" value="21" min="0" max="999999" step="1"></label></div>
+<div id="filearea" hidden>
+<label>Local file<input type="file" accept=".csv,text/csv" id="csv"></label>
+<div class="actions"><button id="run" type="button">Check file</button><button id="clear" type="button">Clear</button></div></div>
+<p id="privacy">Invented records show the earlier interval. No actual Bristol outcomes are used in this example.</p>
+<div class="downloads"><button id="blank" type="button">Blank CSV ↓</button><button id="example" type="button">Example CSV ↓</button></div>
+</aside><article>
+<div class="kicker" id="caseLabel">Fictional example only</div>
+<div class="metric" id="added" aria-live="polite"></div>
+<div id="reviewError" role="alert"></div>
+<div id="pilotTable"></div>
+<p id="reviewNote"></p>
+<div class="note">The vertical result describes one later view. It need not be new. Missing or unreadable views cannot establish absence. The calculator cannot confirm identity, artifacts or what the original reviewer saw.</div>
+</article></div>
+<details open><summary>Choose the dates before looking at results</summary>
+<p>Prefer days 21 and 35 only with verified same-eye files and both scheduled orientations. The <a href="https://research-information.bris.ac.uk/ws/portalfiles/portal/297442143/Amy_Ward_Thesis_Final_Edits_.pdf#page=149">Ward thesis</a> illustrates different eyes. Its description of residual infiltrate at day 21 and absence at day 35 motivates this question. The <a href="https://doi.org/10.1093/discim/kyaf019">journal OCT schedule</a> includes days 14 and 21. That earlier comparison asks a separate question. Never pool intervals.</p>
+</details>
+<details><summary>CSV fields and review rules</summary>
+<p>Use an authorized, non-identifying mouse file on a local computer. Freeze a roster before inspecting outcomes. Keep every eligible eye and all four rows even if images are missing. Use the downloaded header unchanged, plain ASCII with no quotes, spaces, blank lines or byte order mark. Limit 10,000 eyes and 6 MB. Codes are case sensitive. No names, dates or free text.</p>
+<ul>
+<li><b>study, animal, eye, day, line</b> identify a single experiment, a mouse, L or R, the study day and H or V. Use each combination once. Study, animal, image and region codes use up to 40 letters or digits with underscores or hyphens allowed after the first character.</li>
+<li><b>image, region</b> identify a unique line and its verified field. Repeat the same region code within an orientation only after matching landmarks. Leave an unverified region blank. If the image is missing, leave all eight fields from image through call_b blank.</li>
+<li><b>masked, hyaloid</b> use yes, no or unknown. Two independent readers must be masked to visit, group, prior score and each other. Flag a possible hyaloid remnant. If it cannot be distinguished from infiltrate, record an uncertain call.</li>
+<li><b>view_a, call_a, view_b, call_b</b> use clear with visible, absent or uncertain for vitreous infiltrate. Use inadequate or unread with a blank call otherwise. Preserve partial observations separately.</li>
+<li><b>prior</b> is required only for the later V row. Enter noted if already recognized, limited if wording would not change, pending if still under review or unknown if there is no verifiable original decision. Use missed only after manual confirmation of a previously overlooked exception, including artifact review.</li>
+</ul>
+<p>A horizontal pair needs verified matched regions, clear masked readings and agreement at both visits. A late V exception can still be checked if the earlier V is missing. Counts show distinct mice within each row. Rows can share mice. Keep small counts and the linkage key local.</p></details>
+<details id="coverage"><summary>All coverage and exception counts</summary><div id="detailsReport"></div></details>
+<p class="source">Proposed archive check. No scoring or endorsement by the University of Bristol. This is a coverage and interpretation review. It cannot establish structural progression, recovery of retinal function or diagnostic accuracy.</p>
+</section>
+</main>
+<footer><div class="wrap"><span>Research use only &nbsp; · &nbsp; Separate cohorts &nbsp; · &nbsp; No institutional endorsement</span>
+<a href="https://github.com/beta-cygnus/uveitis-research/tree/main/validation/next">Methods &amp; source files ↗</a></div></footer>
+<script>/*
+ * Rows in strength order 0.1, 0.3, 1, 3. Each is [a0,b0,a1,b1] in positive
+ * magnitudes. Error is a fraction of the fitted response. Both waves share
+ * the input ratio q and gain g. Output is a union of closed q intervals.
+ * Exact feasibility uses the canonical decimal spelling of each Number.
+ * Only conversion of final endpoints to the display type is approximate.
+ */
+function feasibleLightRatio(rows, error, slope, gainCap) {
+  "use strict";
+  if (!Array.isArray(rows) || rows.length !== 4) throw new TypeError("Expected four strength rows.");
+  for (const row of rows) {
+    if (!Array.isArray(row) || row.length !== 4) throw new TypeError("Expected four readings per row.");
+    for (const v of row) {
+      if (!Number.isFinite(v) || v <= 0) throw new TypeError("Use positive finite magnitudes.");
+    }
+  }
+  if (!Number.isFinite(error) || error < 0 || error > 0.2) throw new RangeError("Error must be a fraction from 0 to 0.2.");
+  if (![0.5, 1, 2, 4, 8].includes(slope)) throw new RangeError("Unsupported slope limit.");
+  if (![1, 1.10, 1.15, 1.25, 1.5, Infinity].includes(gainCap)) throw new RangeError("Unsupported gain limit.");
+
+  // A positive rational is [numerator, denominator]. Avoid logs and epsilon
+  // tests even for equal inputs, singletons and disconnected feasible sets.
+  function decimal(value) {
+    const [mantissa, exponent = "0"] = String(value).split("e");
+    const [whole, part = ""] = mantissa.split(".");
+    const n = BigInt(whole + part);
+    const p = Number(exponent) - part.length;
+    return p < 0 ? [n, 10n ** BigInt(-p)] : [n * 10n ** BigInt(p), 1n];
+  }
+  const mul = (x, y) => [x[0] * y[0], x[1] * y[1]];
+  const invert = x => [x[1], x[0]];
+  const sq = x => mul(x, x);
+  const lt = (x, y) => x[0] * y[1] < x[1] * y[0];
+  const one = [1n, 1n];
+  const k = 2 * slope;  // integer
+  const [e, d] = decimal(error);
+  const ratio = sq([d + e, d - e]);
+  const cap = gainCap === Infinity ? null : sq(decimal(gainCap));
+  const strength = [1n, 3n, 10n, 30n].map(x => x ** BigInt(k));
+  const values = rows.map(row => row.map(v => sq(decimal(v))));
+  const maxPower = [3n ** BigInt(2 * k), 1n];
+
+  // Q = q^k, G = g^2. Store only the tightest Q^a G^b <= r per a,b.
+  // Row and column indices run from -1 to 1 shifted up by one.
+  function tighten(rules, a, b, r) {
+    const line = rules[b + 1];
+    if (!line[a + 1] || lt(r, line[a + 1])) line[a + 1] = r;
+  }
+
+  // A possible squared response interval is bounded by terms r Q^a G^b.
+  // Multiply all lower and upper endpoints by (1+error)^2. Moving along
+  // an increasing segment expands only the upper endpoint. A decreasing
+  // segment expands only the lower. Intersect with the next observation.
+  function chain(order, wave, peak, rules) {
+    const lows = [], highs = [];
+    function compare(lower, upper) {
+      tighten(rules, lower.a - upper.a, lower.b - upper.b,
+              mul(upper.r, invert(lower.r)));
+    }
+    for (let i = 0; i < order.length; i++) {
+      const [j, t] = order[i];
+      if (i) {
+        const [prev, u] = order[i - 1];
+        const rise = i <= peak;
+        const factor = rise ? [strength[j], strength[prev]] : [strength[prev], strength[j]];
+        for (const term of rise ? highs : lows) {
+          term.r = mul(term.r, factor);
+          term.a += rise ? t - u : u - t;
+        }
+      }
+      const h = values[j][wave + 2 * t];
+      const low = {r: h, a: 0, b: -t}, high = {r: mul(h, ratio), a: 0, b: -t};
+      for (const other of highs) compare(low, other);
+      for (const other of lows) compare(other, high);
+      lows.push(low);
+      highs.push(high);
+    }
+  }
+
+  // Combining every gain lower and upper bound leaves Q^a <= r with
+  // |a| <= 2. Thus the interval for W = Q^2 has rational endpoints.
+  function project(rules, bright) {
+    let left = bright ? one : invert(maxPower), right = bright ? maxPower : one;
+    function accept(a, r) {
+      if (a === 0) return !lt(r, one);
+      const edge = Math.abs(a) === 1 ? sq(r) : r;
+      if (a < 0 && lt(left, invert(edge))) left = invert(edge);
+      if (a > 0 && lt(edge, right)) right = edge;
+      return !lt(right, left);
+    }
+    const [inverse, direct, upper] = rules;
+    for (let i = 0; i < 3; i++) {
+      if (direct[i] && !accept(i - 1, direct[i])) return null;
+      if (!inverse[i]) continue;
+      for (let j = 0; j < 3; j++) {
+        if (upper[j] && !accept(i + j - 2, mul(inverse[i], upper[j]))) return null;
+      }
+    }
+    return [left, right];
+  }
+
+  // Adjacent strengths are at least threefold apart. Within [1/3,3],
+  // these two orders suffice. At equal inputs the segment length is zero.
+  const spans = [];
+  for (const bright of [false, true]) {
+    const order = [];
+    for (let j = 0; j < 4; j++) {
+      for (const t of bright ? [0, 1] : [1, 0]) order.push([j, t]);
+    }
+    const base = [[], [], []];
+    if (cap) {
+      tighten(base, 0, -1, cap);
+      tighten(base, 0, 1, cap);
+    }
+    chain(order, 0, 7, base);  // nondecreasing a magnitude
+    for (let peak = 0; peak < 8; peak++) {
+      const rules = base.map(line => line.slice());
+      chain(order, 1, peak, rules);
+      const interval = project(rules, bright);
+      if (interval) spans.push(interval);
+    }
+  }
+
+  spans.sort(([x], [y]) => lt(x, y) ? -1 : lt(y, x) ? 1 : 0);
+  const merged = [];
+  for (const [left, right] of spans) {
+    const last = merged[merged.length - 1];
+    if (!last || lt(last[1], left)) merged.push([left, right]);
+    else if (lt(last[1], right)) last[1] = right;
+  }
+  function endpoint([n, d]) {
+    // W is bounded by 3^±32. Divide at fixed precision before conversion
+    // so even very large or small entered amplitudes cannot overflow.
+    const w = Number(n * 10n ** 36n / d) / 1e36;
+    const q = Math.min(3, Math.max(1 / 3, w ** (1 / (2 * k))));
+    // Preserve the exact unchanged-input decision even for a gap too
+    // narrow to represent as a Number next to 1.
+    if (n === d) return 1;
+    return n < d ? Math.min(q, 1 - Number.EPSILON / 2) : Math.max(q, 1 + Number.EPSILON);
+  }
+  return merged.map(([lo, hi]) => [endpoint(lo), endpoint(hi)]);
+}
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = feasibleLightRatio;
+  module.exports.feasibleLightRatio = feasibleLightRatio;
+}
+// Envelope across both chart readings for one fixed omission rule.
+// Voltage guarantees use any persistent deficit, independently of the margin.
+function omission(data, series, pixels, band, weeks, margin, referenceGap) {
+  "use strict";
+  function numeric(x) {
+    if (typeof x === "string" && /^\d+(?:\.\d+)?$/.test(x)) x = Number(x);
+    if (!Number.isFinite(x) || x < 0) throw new RangeError("Expected a finite nonnegative value.");
+    return x;
+  }
+  if (!Array.isArray(data)) throw new TypeError("Expected chart readings.");
+  pixels = numeric(pixels);
+  band = numeric(band);
+  margin = numeric(margin);
+  const gap = numeric(referenceGap);
+  if (!["Reg-2.3", "Vit_D-15"].includes(series) || ![0,1,2,3,4].includes(pixels) ||
+      ![3,4,5,6].includes(band) || !["8+12","8+10+12"].includes(weeks) ||
+      ![0,25,50].includes(margin)) throw new RangeError("Unknown chart setting.");
+  const rows = data.filter(r => r.series === series && r.weeks === weeks &&
+    numeric(r.pixels) === pixels && numeric(r.band_um) === band && numeric(r.loss_uv) === margin);
+  const ids = new Set(rows.map(r => numeric(r.reading)));
+  if (rows.length !== 2 || !ids.has(1) || !ids.has(2))
+    throw new RangeError("Expected one of each chart reading.");
+
+  function count(x) {
+    const n = numeric(x);
+    if (!Number.isInteger(n) || n > 10) throw new RangeError("Invalid eye count.");
+    return n;
+  }
+  function interval(key) {
+    const pairs = rows.map(r => [count(r[key + "_min"]), count(r[key + "_max"])]);
+    if (pairs.some(([lo, hi]) => lo > hi)) throw new RangeError("Reversed count bounds.");
+    return [Math.min(...pairs.map(p => p[0])), Math.max(...pairs.map(p => p[1]))];
+  }
+  const strength = Math.min(...rows.map(r => numeric(r.guaranteed_one_uv)));
+  // Avoid cancellation when the gap and the table both use hundredths of a µV.
+  const own = gap >= 2 * strength ? 0 :
+    Number(gap.toFixed(2)) === gap && Number(strength.toFixed(2)) === strength
+      ? (2 * Math.round(100 * strength) - Math.round(100 * gap)) / 200
+      : strength - gap / 2;
+  return {
+    inBand: interval("in_band"), persistent: interval("persistent"), omitted: interval("skipped"),
+    oneLost: Math.min(...rows.map(r => count(r.one_link_lost_min))),
+    strength, guaranteedOwn: Math.max(0, own), perReading: rows.length
+  };
+}
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = omission;
+  module.exports.omission = omission;
+}
+// Optical proxy only. See ../planes/README.md for scope and non-commercial data credit.
+function spatial(data, eye, layout) {
+  "use strict";
+  if (!Array.isArray(data) || typeof eye !== "string" ||
+      !["136", "256", "376", "spaced"].includes(layout)) {
+    throw new TypeError("Expected plane counts, eye key and a supported layout");
+  }
+  const rows = data.filter(r => r.mouse + r.eye === eye);
+  const day = eye.startsWith("TX12-") ? 6 : eye.startsWith("TX13-") ? 7 : null;
+  const a = rows.find(r => r.day === "0");
+  const b = rows.find(r => r.day === String(day));
+  if (!day || rows.length !== 2 || !a || !b || a.panel !== b.panel ||
+      a.mouse !== b.mouse || a.eye !== b.eye || !["L", "R"].includes(a.eye)) {
+    throw new Error("Expected two distinct visits of one eye");
+  }
+  const anchors = [136, 256, 376];
+  const indices = layout === "spaced" ? anchors : [-1, 0, 1].map(d => Number(layout) + d);
+  const other = [];
+  for (let i = 56; i <= 456; i += 20) if (!anchors.includes(i)) other.push(i);
+
+  function count(r, i) {
+    const x = r["n" + i];
+    if (typeof x !== "string" || !/^(0|[1-9][0-9]*)$/.test(x) ||
+        Number(x) > Number.MAX_SAFE_INTEGER / 21) {
+      throw new Error("Invalid optical count");
+    }
+    return Number(x);
+  }
+  const bad = new Set();
+  for (const r of rows) {
+    if (typeof r.flagged !== "string") throw new Error("Missing trace screen");
+    for (const item of r.flagged.split(/\s+/).filter(Boolean)) {
+      if (!/^[1-9][0-9]*$/.test(item) ||
+          !(other.includes(+item) || anchors.some(c => Math.abs(c - item) <= 1))) {
+        throw new Error("Invalid trace index");
+      }
+      bad.add(+item);
+    }
+  }
+  const flagged = indices.concat(other).filter(i => bad.has(i)).length;
+  const before = indices.map(i => count(a, i));
+  const after = indices.map(i => count(b, i));
+  const otherBefore = other.reduce((n, i) => n + count(a, i), 0);
+  const otherAfter = other.reduce((n, i) => n + count(b, i), 0);
+  const deltas = after.map((v, i) => v - before[i]);
+  const total = deltas.reduce((n, v) => n + v, 0);
+  const sign = Math.sign(total);
+  const keeps = sign !== 0 && deltas.every(d => Math.sign(total - d) === sign);
+  const opposite = sign * Math.sign(otherAfter - otherBefore) < 0;
+  return {indices, before, after, otherBefore, otherAfter, day, flagged, keeps, opposite};
+}
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = spatial;
+  module.exports.spatial = spatial;
+}
+// Local two-visit, two-orientation audit. No file, network, storage or UI access.
+function review(csvString, earlierNumber, laterNumber) {
+  "use strict";
+  const header = "study,animal,eye,day,line,image,region,masked,hyaloid,view_a,call_a,view_b,call_b,prior";
+  const priorCodes = ["missed", "noted", "limited", "pending", "unknown"];
+  const unresolved = ["missing", "unread", "inadequate", "unverified_region", "unmasked",
+                      "uncertain", "disagreement"];
+  const comparable = ["visible_to_absent", "absent_to_visible", "visible_both", "absent_both"];
+  const slots = ["H0", "H1", "V0", "V1"];
+
+  function requireValid(ok, message) {
+    if (!ok) throw new Error(message);
+  }
+  function code(s) {
+    if (!s.length || s.length > 40) return false;
+    for (let i = 0; i < s.length; i++) {
+      const c = s.charCodeAt(i);
+      if (!(c >= 48 && c <= 57 || c >= 65 && c <= 90 || c >= 97 && c <= 122 ||
+            i > 0 && (c === 45 || c === 95))) return false;
+    }
+    return true;
+  }
+
+  // Numeric arguments represent canonical study days, never inferred from the file.
+  const days = [earlierNumber, laterNumber];
+  requireValid(days.every(d => Number.isInteger(d) && d >= 0 && d <= 999999 && !Object.is(d, -0))
+               && earlierNumber < laterNumber, "Choose two increasing study days.");
+  const clock = days.map(String);
+  const formatError = "File too large or not ASCII.";
+  requireValid(typeof csvString === "string" && csvString.length <= 6000000, formatError);
+  for (let i = 0; i < csvString.length; i++) {
+    if (csvString.charCodeAt(i) > 127) throw new Error(formatError);
+  }
+  // Avoid RegExp static capture of the last matched input. Allow one final LF or CRLF.
+  let csv = csvString.replaceAll("\r\n", "\n");
+  if (csv.endsWith("\n")) csv = csv.slice(0, -1);
+  const lines = csv.split("\n", 40002);
+  requireValid(lines[0] === header, "Incorrect header.");
+  requireValid(lines.length > 1 && lines.length <= 40001, "Need 1 to 10000 eyes and four rows per eye.");
+  const images = new Set();
+  const roster = new Map();
+  let study;
+  for (let i = 1; i < lines.length; i++) {
+    const msg = "Row " + (i + 1) + " ";
+    const row = lines[i].split(",", 15);
+    requireValid(row.length === 14, msg + "has the wrong field count.");
+    const [source, animal, eye, day, axis, image, region, mask, hyaloid, a, x, b, y, prior] = row;
+    requireValid(code(source) && code(animal) && ["L", "R"].includes(eye),
+                 msg + "has an invalid study or eye key.");
+    if (i === 1) study = source;
+    requireValid(study === source, msg + "mixes studies.");
+    requireValid(clock.includes(day) && ["H", "V"].includes(axis), msg + "is outside the schedule.");
+    const slot = axis + clock.indexOf(day);
+    const key = animal + "|" + eye;
+    if (!roster.has(key)) roster.set(key, {animal, views: Object.create(null)});
+    const {views} = roster.get(key);
+    requireValid(!views[slot], msg + "duplicates a scheduled view.");
+    requireValid(slot === "V1" ? priorCodes.includes(prior) : !prior, msg + "has an invalid prior status.");
+    let verdict;
+    if (!image) {
+      requireValid(!row.slice(6, 13).some(Boolean), msg + "assigns readings to a missing view.");
+      verdict = "missing";
+    } else {
+      requireValid(code(image) && !images.has(image), msg + "needs a unique image key.");
+      images.add(image);
+      requireValid(!region || code(region), msg + "has an invalid field code.");
+      requireValid([mask, hyaloid].every(v => ["yes", "no", "unknown"].includes(v)),
+                   msg + "needs a mask and hyaloid status.");
+      for (const [view, call] of [[a, x], [b, y]]) {
+        const valid = view === "clear" ? ["visible", "absent", "uncertain"].includes(call)
+                                        : ["inadequate", "unread"].includes(view) && !call;
+        requireValid(valid, msg + "has inconsistent readability and call.");
+      }
+      if (a === "unread" || b === "unread") verdict = "unread";
+      else if (a === "inadequate" || b === "inadequate") verdict = "inadequate";
+      else if (!region) verdict = "unverified_region";
+      else if (mask !== "yes") verdict = "unmasked";
+      else if (x === "uncertain" || y === "uncertain") verdict = "uncertain";
+      else if (x !== y) verdict = "disagreement";
+      else verdict = x;
+    }
+    views[slot] = {verdict, region, hyaloid, prior};
+  }
+  for (const {views} of roster.values()) {
+    requireValid(slots.every(slot => views[slot]), "Incomplete schedule. Include absent views.");
+  }
+
+  function transition(first, last) {
+    const x = first.verdict, y = last.verdict;
+    for (const reason of unresolved) if (x === reason || y === reason) return reason;
+    if (first.region !== last.region) return "different_region";
+    return x === y ? x + "_both" : x + "_to_" + y;
+  }
+  function group(names) {
+    return Object.fromEntries(names.map(name => [name, {eyes: 0, mice: new Set()}]));
+  }
+  const result = {
+    coverage: group(["roster", "comparable_H", "comparable_V", "both_comparable"]),
+    missing_images: group(slots),
+    horizontal: group([...unresolved, "different_region", ...comparable]),
+    late_V_after_H_loss: group([...unresolved, "visible", "absent"]),
+    exceptions: group(["all", "comparable_V_pair", "hyaloid_flagged", "hyaloid_unknown", "no_hyaloid_flag"]),
+    prior_among_exceptions: group(priorCodes)
+  };
+  for (const {animal, views} of roster.values()) {
+    const add = counter => { counter.eyes++; counter.mice.add(animal); };
+    for (const slot of slots) {
+      if (views[slot].verdict === "missing") add(result.missing_images[slot]);
+    }
+    const {H0, H1, V0, V1} = views;
+    const h = transition(H0, H1), v = transition(V0, V1);
+    add(result.coverage.roster);
+    if (comparable.includes(h)) add(result.coverage.comparable_H);
+    if (comparable.includes(v)) add(result.coverage.comparable_V);
+    if (comparable.includes(h) && comparable.includes(v)) add(result.coverage.both_comparable);
+    add(result.horizontal[h]);
+    if (h === "visible_to_absent") add(result.late_V_after_H_loss[V1.verdict]);
+    if (h !== "visible_to_absent" || V1.verdict !== "visible") {
+      requireValid(V1.prior !== "missed", "A confirmed miss needs a qualifying two-view exception.");
+      continue;
+    }
+    add(result.exceptions.all);
+    if (comparable.includes(v)) add(result.exceptions.comparable_V_pair);
+    const flags = [H0.hyaloid, H1.hyaloid, V1.hyaloid];
+    const label = flags.includes("yes") ? "hyaloid_flagged"
+                  : flags.includes("unknown") ? "hyaloid_unknown" : "no_hyaloid_flag";
+    add(result.exceptions[label]);
+    add(result.prior_among_exceptions[V1.prior]);
+  }
+  for (const group of Object.values(result)) {
+    for (const counter of Object.values(group)) counter.mice = counter.mice.size;
+  }
+  return result;
+}
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = review;
+  module.exports.review = review;
+}
+const DATA={"example":"study,animal,eye,day,line,image,region,masked,hyaloid,view_a,call_a,view_b,call_b,prior\nFICTION_ONLY,FAKE1,L,14,H,EX01,DISC,yes,no,clear,visible,clear,visible,\nFICTION_ONLY,FAKE1,L,21,H,EX02,DISC,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE1,L,14,V,EX03,DISC,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE1,L,21,V,EX04,DISC,yes,no,clear,visible,clear,visible,missed\nFICTION_ONLY,FAKE1,R,14,H,EX05,DISC,yes,no,clear,visible,clear,visible,\nFICTION_ONLY,FAKE1,R,21,H,EX06,DISC,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE1,R,14,V,,,,,,,,,\nFICTION_ONLY,FAKE1,R,21,V,EX08,DISC,yes,no,clear,visible,clear,visible,noted\nFICTION_ONLY,FAKE2,L,14,H,EX09,DISC,yes,no,clear,visible,clear,visible,\nFICTION_ONLY,FAKE2,L,21,H,EX10,DISC,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE2,L,14,V,EX11,DISC,yes,no,clear,visible,clear,visible,\nFICTION_ONLY,FAKE2,L,21,V,EX12,DISC,yes,yes,clear,visible,clear,visible,unknown\nFICTION_ONLY,FAKE2,R,14,H,EX13,DISC,yes,no,clear,visible,clear,visible,\nFICTION_ONLY,FAKE2,R,21,H,EX14,DISC,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE2,R,14,V,EX15,DISC,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE2,R,21,V,EX16,DISC,yes,no,clear,absent,clear,absent,limited\nFICTION_ONLY,FAKE3,L,14,H,EX17,DISC,yes,no,clear,visible,clear,visible,\nFICTION_ONLY,FAKE3,L,21,H,EX18,DISC,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE3,L,14,V,EX19,DISC,yes,no,clear,visible,clear,visible,\nFICTION_ONLY,FAKE3,L,21,V,EX20,DISC,yes,no,clear,visible,clear,absent,unknown\nFICTION_ONLY,FAKE3,R,14,H,EX21,DISC,yes,no,clear,visible,clear,visible,\nFICTION_ONLY,FAKE3,R,21,H,EX22,DISC,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE3,R,14,V,EX23,DISC,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE3,R,21,V,EX24,DISC,yes,no,clear,visible,clear,uncertain,unknown\nFICTION_ONLY,FAKE4,L,14,H,EX25,DISC,yes,no,clear,visible,clear,visible,\nFICTION_ONLY,FAKE4,L,21,H,EX26,DISC,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE4,L,14,V,EX27,DISC,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE4,L,21,V,,,,,,,,,unknown\nFICTION_ONLY,FAKE4,R,14,H,EX29,DISC,yes,no,clear,visible,clear,visible,\nFICTION_ONLY,FAKE4,R,21,H,EX30,DISC,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE4,R,14,V,EX31,DISC,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE4,R,21,V,EX32,DISC,yes,no,inadequate,,inadequate,,unknown\nFICTION_ONLY,FAKE5,L,14,H,EX33,DISC,yes,no,clear,visible,clear,visible,\nFICTION_ONLY,FAKE5,L,21,H,EX34,DISC,yes,no,clear,visible,clear,visible,\nFICTION_ONLY,FAKE5,L,14,V,EX35,DISC,yes,no,clear,visible,clear,visible,\nFICTION_ONLY,FAKE5,L,21,V,EX36,DISC,yes,no,clear,absent,clear,absent,limited\nFICTION_ONLY,FAKE5,R,14,H,EX37,DISC,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE5,R,21,H,EX38,DISC,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE5,R,14,V,EX39,DISC,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE5,R,21,V,EX40,DISC,yes,no,clear,absent,clear,absent,limited\nFICTION_ONLY,FAKE6,L,14,H,EX41,DISC,yes,no,clear,visible,clear,visible,\nFICTION_ONLY,FAKE6,L,21,H,EX42,SHIFT,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE6,L,14,V,EX43,DISC,yes,no,clear,visible,clear,visible,\nFICTION_ONLY,FAKE6,L,21,V,EX44,DISC,yes,no,clear,visible,clear,visible,noted\nFICTION_ONLY,FAKE6,R,14,H,,,,,,,,,\nFICTION_ONLY,FAKE6,R,21,H,EX46,DISC,yes,no,clear,absent,clear,absent,\nFICTION_ONLY,FAKE6,R,14,V,EX47,DISC,yes,no,clear,visible,clear,visible,\nFICTION_ONLY,FAKE6,R,21,V,EX48,DISC,yes,no,clear,visible,clear,visible,noted\n","blank":"study,animal,eye,day,line,image,region,masked,hyaloid,view_a,call_a,view_b,call_b,prior\n","omissions":[["series","reading","pixels","band_um","weeks","loss_uv","in_band_min","in_band_max","persistent_min","persistent_max","skipped_min","skipped_max","one_link_lost_min","guaranteed_one_uv"],[["Reg-2.3","1","0","3","8+12","0","3","5","7","8","0","5","0","0.00"],["Reg-2.3","1","0","3","8+12","25","3","5","6","7","0","5","0","0.00"],["Reg-2.3","1","0","3","8+12","50","3","5","6","7","0","5","0","0.00"],["Reg-2.3","1","0","3","8+10+12","0","3","5","7","8","0","5","0","0.00"],["Reg-2.3","1","0","3","8+10+12","25","3","5","3","7","0","5","0","0.00"],["Reg-2.3","1","0","3","8+10+12","50","3","5","2","6","0","5","0","0.00"],["Reg-2.3","1","0","4","8+12","0","4","6","7","8","1","6","0","20.59"],["Reg-2.3","1","0","4","8+12","25","4","6","6","7","0","6","0","20.59"],["Reg-2.3","1","0","4","8+12","50","4","6","6","7","0","6","0","20.59"],["Reg-2.3","1","0","4","8+10+12","0","4","6","7","8","1","6","0","11.96"],["Reg-2.3","1","0","4","8+10+12","25","4","6","3","7","0","6","0","11.96"],["Reg-2.3","1","0","4","8+10+12","50","4","6","2","6","0","6","0","11.96"],["Reg-2.3","1","0","5","8+12","0","5","7","7","8","2","7","1","59.29"],["Reg-2.3","1","0","5","8+12","25","5","7","6","7","1","7","0","59.29"],["Reg-2.3","1","0","5","8+12","50","5","7","6","7","1","7","0","59.29"],["Reg-2.3","1","0","5","8+10+12","0","5","7","7","8","2","7","1","14.37"],["Reg-2.3","1","0","5","8+10+12","25","5","7","3","7","0","7","0","14.37"],["Reg-2.3","1","0","5","8+10+12","50","5","7","2","6","0","6","0","14.37"],["Reg-2.3","1","0","6","8+12","0","6","8","7","8","3","8","2","67.71"],["Reg-2.3","1","0","6","8+12","25","6","8","6","7","2","7","1","67.71"],["Reg-2.3","1","0","6","8+12","50","6","8","6","7","2","7","1","67.71"],["Reg-2.3","1","0","6","8+10+12","0","6","8","7","8","3","8","2","19.21"],["Reg-2.3","1","0","6","8+10+12","25","6","8","3","7","0","7","0","19.21"],["Reg-2.3","1","0","6","8+10+12","50","6","8","2","6","0","6","0","19.21"],["Reg-2.3","1","1","3","8+12","0","3","6","7","8","0","6","0","0.00"],["Reg-2.3","1","1","3","8+12","25","3","6","6","7","0","6","0","0.00"],["Reg-2.3","1","1","3","8+12","50","3","6","6","7","0","6","0","0.00"],["Reg-2.3","1","1","3","8+10+12","0","3","6","7","8","0","6","0","0.00"],["Reg-2.3","1","1","3","8+10+12","25","3","6","3","7","0","6","0","0.00"],["Reg-2.3","1","1","3","8+10+12","50","3","6","1","6","0","6","0","0.00"],["Reg-2.3","1","1","4","8+12","0","4","6","7","8","1","6","0","17.37"],["Reg-2.3","1","1","4","8+12","25","4","6","6","7","0","6","0","17.37"],["Reg-2.3","1","1","4","8+12","50","4","6","6","7","0","6","0","17.37"],["Reg-2.3","1","1","4","8+10+12","0","4","6","7","8","1","6","0","7.12"],["Reg-2.3","1","1","4","8+10+12","25","4","6","3","7","0","6","0","7.12"],["Reg-2.3","1","1","4","8+10+12","50","4","6","1","6","0","6","0","7.12"],["Reg-2.3","1","1","5","8+12","0","5","7","7","8","2","7","1","56.06"],["Reg-2.3","1","1","5","8+12","25","5","7","6","7","1","7","0","56.06"],["Reg-2.3","1","1","5","8+12","50","5","7","6","7","1","7","0","56.06"],["Reg-2.3","1","1","5","8+10+12","0","5","7","7","8","2","7","1","9.54"],["Reg-2.3","1","1","5","8+10+12","25","5","7","3","7","0","7","0","9.54"],["Reg-2.3","1","1","5","8+10+12","50","5","7","1","6","0","6","0","9.54"],["Reg-2.3","1","1","6","8+12","0","6","8","7","8","3","8","2","63.41"],["Reg-2.3","1","1","6","8+12","25","6","8","6","7","2","7","1","63.41"],["Reg-2.3","1","1","6","8+12","50","6","8","6","7","2","7","1","63.41"],["Reg-2.3","1","1","6","8+10+12","0","6","8","7","8","3","8","2","14.37"],["Reg-2.3","1","1","6","8+10+12","25","6","8","3","7","0","7","0","14.37"],["Reg-2.3","1","1","6","8+10+12","50","6","8","1","6","0","6","0","14.37"],["Reg-2.3","1","2","3","8+12","0","3","6","7","9","0","6","0","0.00"],["Reg-2.3","1","2","3","8+12","25","3","6","6","8","0","6","0","0.00"],["Reg-2.3","1","2","3","8+12","50","3","6","6","7","0","6","0","0.00"],["Reg-2.3","1","2","3","8+10+12","0","3","6","7","9","0","6","0","0.00"],["Reg-2.3","1","2","3","8+10+12","25","3","6","3","8","0","6","0","0.00"],["Reg-2.3","1","2","3","8+10+12","50","3","6","1","6","0","6","0","0.00"],["Reg-2.3","1","2","4","8+12","0","4","7","7","9","1","7","0","14.14"],["Reg-2.3","1","2","4","8+12","25","4","7","6","8","0","7","0","14.14"],["Reg-2.3","1","2","4","8+12","50","4","7","6","7","0","7","0","14.14"],["Reg-2.3","1","2","4","8+10+12","0","4","7","7","9","1","7","0","2.29"],["Reg-2.3","1","2","4","8+10+12","25","4","7","3","8","0","7","0","2.29"],["Reg-2.3","1","2","4","8+10+12","50","4","7","1","6","0","6","0","2.29"],["Reg-2.3","1","2","5","8+12","0","5","8","7","9","2","8","1","52.84"],["Reg-2.3","1","2","5","8+12","25","5","8","6","8","1","8","0","52.84"],["Reg-2.3","1","2","5","8+12","50","5","8","6","7","1","7","0","52.84"],["Reg-2.3","1","2","5","8+10+12","0","5","8","7","9","2","8","1","4.71"],["Reg-2.3","1","2","5","8+10+12","25","5","8","3","8","0","8","0","4.71"],["Reg-2.3","1","2","5","8+10+12","50","5","8","1","6","0","6","0","4.71"],["Reg-2.3","1","2","6","8+12","0","6","9","7","9","3","9","2","59.12"],["Reg-2.3","1","2","6","8+12","25","6","9","6","8","2","8","1","59.12"],["Reg-2.3","1","2","6","8+12","50","6","9","6","7","2","7","1","59.12"],["Reg-2.3","1","2","6","8+10+12","0","6","9","7","9","3","9","2","9.54"],["Reg-2.3","1","2","6","8+10+12","25","6","9","3","8","0","8","0","9.54"],["Reg-2.3","1","2","6","8+10+12","50","6","9","1","6","0","6","0","9.54"],["Reg-2.3","1","3","3","8+12","0","3","6","7","9","0","6","0","0.00"],["Reg-2.3","1","3","3","8+12","25","3","6","6","8","0","6","0","0.00"],["Reg-2.3","1","3","3","8+12","50","3","6","5","7","0","6","0","0.00"],["Reg-2.3","1","3","3","8+10+12","0","3","6","5","9","0","6","0","0.00"],["Reg-2.3","1","3","3","8+10+12","25","3","6","2","8","0","6","0","0.00"],["Reg-2.3","1","3","3","8+10+12","50","3","6","0","7","0","6","0","0.00"],["Reg-2.3","1","3","4","8+12","0","4","7","7","9","1","7","0","10.92"],["Reg-2.3","1","3","4","8+12","25","4","7","6","8","0","7","0","10.92"],["Reg-2.3","1","3","4","8+12","50","4","7","5","7","0","7","0","10.92"],["Reg-2.3","1","3","4","8+10+12","0","4","7","5","9","0","7","0","0.00"],["Reg-2.3","1","3","4","8+10+12","25","4","7","2","8","0","7","0","0.00"],["Reg-2.3","1","3","4","8+10+12","50","4","7","0","7","0","7","0","0.00"],["Reg-2.3","1","3","5","8+12","0","4","8","7","9","1","8","0","10.92"],["Reg-2.3","1","3","5","8+12","25","4","8","6","8","0","8","0","10.92"],["Reg-2.3","1","3","5","8+12","50","4","8","5","7","0","7","0","10.92"],["Reg-2.3","1","3","5","8+10+12","0","4","8","5","9","0","8","0","0.00"],["Reg-2.3","1","3","5","8+10+12","25","4","8","2","8","0","8","0","0.00"],["Reg-2.3","1","3","5","8+10+12","50","4","8","0","7","0","7","0","0.00"],["Reg-2.3","1","3","6","8+12","0","5","9","7","9","2","9","1","49.61"],["Reg-2.3","1","3","6","8+12","25","5","9","6","8","1","8","0","49.61"],["Reg-2.3","1","3","6","8+12","50","5","9","5","7","0","7","0","49.61"],["Reg-2.3","1","3","6","8+10+12","0","5","9","5","9","0","9","0","0.00"],["Reg-2.3","1","3","6","8+10+12","25","5","9","2","8","0","8","0","0.00"],["Reg-2.3","1","3","6","8+10+12","50","5","9","0","7","0","7","0","0.00"],["Reg-2.3","1","4","3","8+12","0","2","6","7","9","0","6","0","0.00"],["Reg-2.3","1","4","3","8+12","25","2","6","6","8","0","6","0","0.00"],["Reg-2.3","1","4","3","8+12","50","2","6","5","7","0","6","0","0.00"],["Reg-2.3","1","4","3","8+10+12","0","2","6","4","9","0","6","0","0.00"],["Reg-2.3","1","4","3","8+10+12","25","2","6","2","8","0","6","0","0.00"],["Reg-2.3","1","4","3","8+10+12","50","2","6","0","7","0","6","0","0.00"],["Reg-2.3","1","4","4","8+12","0","3","7","7","9","0","7","0","0.00"],["Reg-2.3","1","4","4","8+12","25","3","7","6","8","0","7","0","0.00"],["Reg-2.3","1","4","4","8+12","50","3","7","5","7","0","7","0","0.00"],["Reg-2.3","1","4","4","8+10+12","0","3","7","4","9","0","7","0","0.00"],["Reg-2.3","1","4","4","8+10+12","25","3","7","2","8","0","7","0","0.00"],["Reg-2.3","1","4","4","8+10+12","50","3","7","0","7","0","7","0","0.00"],["Reg-2.3","1","4","5","8+12","0","4","8","7","9","1","8","0","7.69"],["Reg-2.3","1","4","5","8+12","25","4","8","6","8","0","8","0","7.69"],["Reg-2.3","1","4","5","8+12","50","4","8","5","7","0","7","0","7.69"],["Reg-2.3","1","4","5","8+10+12","0","4","8","4","9","0","8","0","0.00"],["Reg-2.3","1","4","5","8+10+12","25","4","8","2","8","0","8","0","0.00"],["Reg-2.3","1","4","5","8+10+12","50","4","8","0","7","0","7","0","0.00"],["Reg-2.3","1","4","6","8+12","0","5","9","7","9","2","9","1","46.39"],["Reg-2.3","1","4","6","8+12","25","5","9","6","8","1","8","0","46.39"],["Reg-2.3","1","4","6","8+12","50","5","9","5","7","0","7","0","46.39"],["Reg-2.3","1","4","6","8+10+12","0","5","9","4","9","0","9","0","0.00"],["Reg-2.3","1","4","6","8+10+12","25","5","9","2","8","0","8","0","0.00"],["Reg-2.3","1","4","6","8+10+12","50","5","9","0","7","0","7","0","0.00"],["Reg-2.3","2","0","3","8+12","0","4","6","7","8","1","6","0","20.59"],["Reg-2.3","2","0","3","8+12","25","4","6","6","7","0","6","0","20.59"],["Reg-2.3","2","0","3","8+12","50","4","6","6","7","0","6","0","20.59"],["Reg-2.3","2","0","3","8+10+12","0","4","6","7","8","1","6","0","9.54"],["Reg-2.3","2","0","3","8+10+12","25","4","6","3","7","0","6","0","9.54"],["Reg-2.3","2","0","3","8+10+12","50","4","6","2","6","0","6","0","9.54"],["Reg-2.3","2","0","4","8+12","0","4","6","7","8","1","6","0","20.59"],["Reg-2.3","2","0","4","8+12","25","4","6","6","7","0","6","0","20.59"],["Reg-2.3","2","0","4","8+12","50","4","6","6","7","0","6","0","20.59"],["Reg-2.3","2","0","4","8+10+12","0","4","6","7","8","1","6","0","9.54"],["Reg-2.3","2","0","4","8+10+12","25","4","6","3","7","0","6","0","9.54"],["Reg-2.3","2","0","4","8+10+12","50","4","6","2","6","0","6","0","9.54"],["Reg-2.3","2","0","5","8+12","0","5","7","7","8","2","7","1","59.29"],["Reg-2.3","2","0","5","8+12","25","5","7","6","7","1","7","0","59.29"],["Reg-2.3","2","0","5","8+12","50","5","7","6","7","1","7","0","59.29"],["Reg-2.3","2","0","5","8+10+12","0","5","7","7","8","2","7","1","14.37"],["Reg-2.3","2","0","5","8+10+12","25","5","7","3","7","0","7","0","14.37"],["Reg-2.3","2","0","5","8+10+12","50","5","7","2","6","0","6","0","14.37"],["Reg-2.3","2","0","6","8+12","0","6","8","7","8","3","8","2","67.71"],["Reg-2.3","2","0","6","8+12","25","6","8","6","7","2","7","1","67.71"],["Reg-2.3","2","0","6","8+12","50","6","8","6","7","2","7","1","67.71"],["Reg-2.3","2","0","6","8+10+12","0","6","8","7","8","3","8","2","19.21"],["Reg-2.3","2","0","6","8+10+12","25","6","8","3","7","0","7","0","19.21"],["Reg-2.3","2","0","6","8+10+12","50","6","8","2","6","0","6","0","19.21"],["Reg-2.3","2","1","3","8+12","0","3","6","7","8","0","6","0","0.00"],["Reg-2.3","2","1","3","8+12","25","3","6","6","7","0","6","0","0.00"],["Reg-2.3","2","1","3","8+12","50","3","6","6","7","0","6","0","0.00"],["Reg-2.3","2","1","3","8+10+12","0","3","6","7","8","0","6","0","0.00"],["Reg-2.3","2","1","3","8+10+12","25","3","6","3","7","0","6","0","0.00"],["Reg-2.3","2","1","3","8+10+12","50","3","6","1","6","0","6","0","0.00"],["Reg-2.3","2","1","4","8+12","0","4","6","7","8","1","6","0","17.37"],["Reg-2.3","2","1","4","8+12","25","4","6","6","7","0","6","0","17.37"],["Reg-2.3","2","1","4","8+12","50","4","6","6","7","0","6","0","17.37"],["Reg-2.3","2","1","4","8+10+12","0","4","6","7","8","1","6","0","4.71"],["Reg-2.3","2","1","4","8+10+12","25","4","6","3","7","0","6","0","4.71"],["Reg-2.3","2","1","4","8+10+12","50","4","6","1","6","0","6","0","4.71"],["Reg-2.3","2","1","5","8+12","0","5","7","7","8","2","7","1","56.06"],["Reg-2.3","2","1","5","8+12","25","5","7","6","7","1","7","0","56.06"],["Reg-2.3","2","1","5","8+12","50","5","7","6","7","1","7","0","56.06"],["Reg-2.3","2","1","5","8+10+12","0","5","7","7","8","2","7","1","9.54"],["Reg-2.3","2","1","5","8+10+12","25","5","7","3","7","0","7","0","9.54"],["Reg-2.3","2","1","5","8+10+12","50","5","7","1","6","0","6","0","9.54"],["Reg-2.3","2","1","6","8+12","0","6","9","7","8","3","8","2","63.41"],["Reg-2.3","2","1","6","8+12","25","6","9","6","7","2","7","1","63.41"],["Reg-2.3","2","1","6","8+12","50","6","9","6","7","2","7","1","63.41"],["Reg-2.3","2","1","6","8+10+12","0","6","9","7","8","3","8","2","14.37"],["Reg-2.3","2","1","6","8+10+12","25","6","9","3","7","0","7","0","14.37"],["Reg-2.3","2","1","6","8+10+12","50","6","9","1","6","0","6","0","14.37"],["Reg-2.3","2","2","3","8+12","0","3","6","7","9","0","6","0","0.00"],["Reg-2.3","2","2","3","8+12","25","3","6","6","8","0","6","0","0.00"],["Reg-2.3","2","2","3","8+12","50","3","6","6","7","0","6","0","0.00"],["Reg-2.3","2","2","3","8+10+12","0","3","6","6","9","0","6","0","0.00"],["Reg-2.3","2","2","3","8+10+12","25","3","6","3","8","0","6","0","0.00"],["Reg-2.3","2","2","3","8+10+12","50","3","6","1","6","0","6","0","0.00"],["Reg-2.3","2","2","4","8+12","0","4","7","7","9","1","7","0","14.14"],["Reg-2.3","2","2","4","8+12","25","4","7","6","8","0","7","0","14.14"],["Reg-2.3","2","2","4","8+12","50","4","7","6","7","0","7","0","14.14"],["Reg-2.3","2","2","4","8+10+12","0","4","7","6","9","0","7","0","0.00"],["Reg-2.3","2","2","4","8+10+12","25","4","7","3","8","0","7","0","0.00"],["Reg-2.3","2","2","4","8+10+12","50","4","7","1","6","0","6","0","0.00"],["Reg-2.3","2","2","5","8+12","0","5","8","7","9","2","8","1","52.84"],["Reg-2.3","2","2","5","8+12","25","5","8","6","8","1","8","0","52.84"],["Reg-2.3","2","2","5","8+12","50","5","8","6","7","1","7","0","52.84"],["Reg-2.3","2","2","5","8+10+12","0","5","8","6","9","1","8","0","4.71"],["Reg-2.3","2","2","5","8+10+12","25","5","8","3","8","0","8","0","4.71"],["Reg-2.3","2","2","5","8+10+12","50","5","8","1","6","0","6","0","4.71"],["Reg-2.3","2","2","6","8+12","0","6","9","7","9","3","9","2","59.12"],["Reg-2.3","2","2","6","8+12","25","6","9","6","8","2","8","1","59.12"],["Reg-2.3","2","2","6","8+12","50","6","9","6","7","2","7","1","59.12"],["Reg-2.3","2","2","6","8+10+12","0","6","9","6","9","2","9","1","9.54"],["Reg-2.3","2","2","6","8+10+12","25","6","9","3","8","0","8","0","9.54"],["Reg-2.3","2","2","6","8+10+12","50","6","9","1","6","0","6","0","9.54"],["Reg-2.3","2","3","3","8+12","0","3","6","7","9","0","6","0","0.00"],["Reg-2.3","2","3","3","8+12","25","3","6","6","8","0","6","0","0.00"],["Reg-2.3","2","3","3","8+12","50","3","6","5","7","0","6","0","0.00"],["Reg-2.3","2","3","3","8+10+12","0","3","6","5","9","0","6","0","0.00"],["Reg-2.3","2","3","3","8+10+12","25","3","6","2","8","0","6","0","0.00"],["Reg-2.3","2","3","3","8+10+12","50","3","6","0","7","0","6","0","0.00"],["Reg-2.3","2","3","4","8+12","0","4","7","7","9","1","7","0","10.92"],["Reg-2.3","2","3","4","8+12","25","4","7","6","8","0","7","0","10.92"],["Reg-2.3","2","3","4","8+12","50","4","7","5","7","0","7","0","10.92"],["Reg-2.3","2","3","4","8+10+12","0","4","7","5","9","0","7","0","0.00"],["Reg-2.3","2","3","4","8+10+12","25","4","7","2","8","0","7","0","0.00"],["Reg-2.3","2","3","4","8+10+12","50","4","7","0","7","0","7","0","0.00"],["Reg-2.3","2","3","5","8+12","0","4","8","7","9","1","8","0","10.92"],["Reg-2.3","2","3","5","8+12","25","4","8","6","8","0","8","0","10.92"],["Reg-2.3","2","3","5","8+12","50","4","8","5","7","0","7","0","10.92"],["Reg-2.3","2","3","5","8+10+12","0","4","8","5","9","0","8","0","0.00"],["Reg-2.3","2","3","5","8+10+12","25","4","8","2","8","0","8","0","0.00"],["Reg-2.3","2","3","5","8+10+12","50","4","8","0","7","0","7","0","0.00"],["Reg-2.3","2","3","6","8+12","0","5","9","7","9","2","9","1","49.61"],["Reg-2.3","2","3","6","8+12","25","5","9","6","8","1","8","0","49.61"],["Reg-2.3","2","3","6","8+12","50","5","9","5","7","0","7","0","49.61"],["Reg-2.3","2","3","6","8+10+12","0","5","9","5","9","0","9","0","0.00"],["Reg-2.3","2","3","6","8+10+12","25","5","9","2","8","0","8","0","0.00"],["Reg-2.3","2","3","6","8+10+12","50","5","9","0","7","0","7","0","0.00"],["Reg-2.3","2","4","3","8+12","0","2","6","7","9","0","6","0","0.00"],["Reg-2.3","2","4","3","8+12","25","2","6","6","8","0","6","0","0.00"],["Reg-2.3","2","4","3","8+12","50","2","6","5","7","0","6","0","0.00"],["Reg-2.3","2","4","3","8+10+12","0","2","6","4","9","0","6","0","0.00"],["Reg-2.3","2","4","3","8+10+12","25","2","6","2","8","0","6","0","0.00"],["Reg-2.3","2","4","3","8+10+12","50","2","6","0","7","0","6","0","0.00"],["Reg-2.3","2","4","4","8+12","0","4","7","7","9","1","7","0","7.69"],["Reg-2.3","2","4","4","8+12","25","4","7","6","8","0","7","0","7.69"],["Reg-2.3","2","4","4","8+12","50","4","7","5","7","0","7","0","7.69"],["Reg-2.3","2","4","4","8+10+12","0","4","7","4","9","0","7","0","0.00"],["Reg-2.3","2","4","4","8+10+12","25","4","7","2","8","0","7","0","0.00"],["Reg-2.3","2","4","4","8+10+12","50","4","7","0","7","0","7","0","0.00"],["Reg-2.3","2","4","5","8+12","0","4","8","7","9","1","8","0","7.69"],["Reg-2.3","2","4","5","8+12","25","4","8","6","8","0","8","0","7.69"],["Reg-2.3","2","4","5","8+12","50","4","8","5","7","0","7","0","7.69"],["Reg-2.3","2","4","5","8+10+12","0","4","8","4","9","0","8","0","0.00"],["Reg-2.3","2","4","5","8+10+12","25","4","8","2","8","0","8","0","0.00"],["Reg-2.3","2","4","5","8+10+12","50","4","8","0","7","0","7","0","0.00"],["Reg-2.3","2","4","6","8+12","0","5","9","7","9","2","9","1","46.39"],["Reg-2.3","2","4","6","8+12","25","5","9","6","8","1","8","0","46.39"],["Reg-2.3","2","4","6","8+12","50","5","9","5","7","0","7","0","46.39"],["Reg-2.3","2","4","6","8+10+12","0","5","9","4","9","0","9","0","0.00"],["Reg-2.3","2","4","6","8+10+12","25","5","9","2","8","0","8","0","0.00"],["Reg-2.3","2","4","6","8+10+12","50","5","9","0","7","0","7","0","0.00"],["Vit_D-15","1","0","3","8+12","0","0","1","0","4","0","1","0","0.00"],["Vit_D-15","1","0","3","8+12","25","0","1","0","3","0","1","0","0.00"],["Vit_D-15","1","0","3","8+12","50","0","1","0","3","0","1","0","0.00"],["Vit_D-15","1","0","3","8+10+12","0","0","1","0","4","0","1","0","0.00"],["Vit_D-15","1","0","3","8+10+12","25","0","1","0","3","0","1","0","0.00"],["Vit_D-15","1","0","3","8+10+12","50","0","1","0","3","0","1","0","0.00"],["Vit_D-15","1","0","4","8+12","0","3","4","0","4","0","4","0","0.00"],["Vit_D-15","1","0","4","8+12","25","3","4","0","3","0","3","0","0.00"],["Vit_D-15","1","0","4","8+12","50","3","4","0","3","0","3","0","0.00"],["Vit_D-15","1","0","4","8+10+12","0","3","4","0","4","0","4","0","0.00"],["Vit_D-15","1","0","4","8+10+12","25","3","4","0","3","0","3","0","0.00"],["Vit_D-15","1","0","4","8+10+12","50","3","4","0","3","0","3","0","0.00"],["Vit_D-15","1","0","5","8+12","0","3","4","0","4","0","4","0","0.00"],["Vit_D-15","1","0","5","8+12","25","3","4","0","3","0","3","0","0.00"],["Vit_D-15","1","0","5","8+12","50","3","4","0","3","0","3","0","0.00"],["Vit_D-15","1","0","5","8+10+12","0","3","4","0","4","0","4","0","0.00"],["Vit_D-15","1","0","5","8+10+12","25","3","4","0","3","0","3","0","0.00"],["Vit_D-15","1","0","5","8+10+12","50","3","4","0","3","0","3","0","0.00"],["Vit_D-15","1","0","6","8+12","0","5","6","0","4","0","4","0","0.00"],["Vit_D-15","1","0","6","8+12","25","5","6","0","3","0","3","0","0.00"],["Vit_D-15","1","0","6","8+12","50","5","6","0","3","0","3","0","0.00"],["Vit_D-15","1","0","6","8+10+12","0","5","6","0","4","0","4","0","0.00"],["Vit_D-15","1","0","6","8+10+12","25","5","6","0","3","0","3","0","0.00"],["Vit_D-15","1","0","6","8+10+12","50","5","6","0","3","0","3","0","0.00"],["Vit_D-15","1","1","3","8+12","0","0","1","0","4","0","1","0","0.00"],["Vit_D-15","1","1","3","8+12","25","0","1","0","3","0","1","0","0.00"],["Vit_D-15","1","1","3","8+12","50","0","1","0","3","0","1","0","0.00"],["Vit_D-15","1","1","3","8+10+12","0","0","1","0","4","0","1","0","0.00"],["Vit_D-15","1","1","3","8+10+12","25","0","1","0","3","0","1","0","0.00"],["Vit_D-15","1","1","3","8+10+12","50","0","1","0","3","0","1","0","0.00"],["Vit_D-15","1","1","4","8+12","0","1","4","0","4","0","4","0","0.00"],["Vit_D-15","1","1","4","8+12","25","1","4","0","3","0","3","0","0.00"],["Vit_D-15","1","1","4","8+12","50","1","4","0","3","0","3","0","0.00"],["Vit_D-15","1","1","4","8+10+12","0","1","4","0","4","0","4","0","0.00"],["Vit_D-15","1","1","4","8+10+12","25","1","4","0","3","0","3","0","0.00"],["Vit_D-15","1","1","4","8+10+12","50","1","4","0","3","0","3","0","0.00"],["Vit_D-15","1","1","5","8+12","0","3","4","0","4","0","4","0","0.00"],["Vit_D-15","1","1","5","8+12","25","3","4","0","3","0","3","0","0.00"],["Vit_D-15","1","1","5","8+12","50","3","4","0","3","0","3","0","0.00"],["Vit_D-15","1","1","5","8+10+12","0","3","4","0","4","0","4","0","0.00"],["Vit_D-15","1","1","5","8+10+12","25","3","4","0","3","0","3","0","0.00"],["Vit_D-15","1","1","5","8+10+12","50","3","4","0","3","0","3","0","0.00"],["Vit_D-15","1","1","6","8+12","0","5","7","0","4","0","4","0","0.00"],["Vit_D-15","1","1","6","8+12","25","5","7","0","3","0","3","0","0.00"],["Vit_D-15","1","1","6","8+12","50","5","7","0","3","0","3","0","0.00"],["Vit_D-15","1","1","6","8+10+12","0","5","7","0","4","0","4","0","0.00"],["Vit_D-15","1","1","6","8+10+12","25","5","7","0","3","0","3","0","0.00"],["Vit_D-15","1","1","6","8+10+12","50","5","7","0","3","0","3","0","0.00"],["Vit_D-15","1","2","3","8+12","0","0","2","0","6","0","2","0","0.00"],["Vit_D-15","1","2","3","8+12","25","0","2","0","4","0","2","0","0.00"],["Vit_D-15","1","2","3","8+12","50","0","2","0","3","0","2","0","0.00"],["Vit_D-15","1","2","3","8+10+12","0","0","2","0","4","0","2","0","0.00"],["Vit_D-15","1","2","3","8+10+12","25","0","2","0","3","0","2","0","0.00"],["Vit_D-15","1","2","3","8+10+12","50","0","2","0","3","0","2","0","0.00"],["Vit_D-15","1","2","4","8+12","0","1","4","0","6","0","4","0","0.00"],["Vit_D-15","1","2","4","8+12","25","1","4","0","4","0","4","0","0.00"],["Vit_D-15","1","2","4","8+12","50","1","4","0","3","0","3","0","0.00"],["Vit_D-15","1","2","4","8+10+12","0","1","4","0","4","0","4","0","0.00"],["Vit_D-15","1","2","4","8+10+12","25","1","4","0","3","0","3","0","0.00"],["Vit_D-15","1","2","4","8+10+12","50","1","4","0","3","0","3","0","0.00"],["Vit_D-15","1","2","5","8+12","0","3","6","0","6","0","6","0","0.00"],["Vit_D-15","1","2","5","8+12","25","3","6","0","4","0","4","0","0.00"],["Vit_D-15","1","2","5","8+12","50","3","6","0","3","0","3","0","0.00"],["Vit_D-15","1","2","5","8+10+12","0","3","6","0","4","0","4","0","0.00"],["Vit_D-15","1","2","5","8+10+12","25","3","6","0","3","0","3","0","0.00"],["Vit_D-15","1","2","5","8+10+12","50","3","6","0","3","0","3","0","0.00"],["Vit_D-15","1","2","6","8+12","0","5","7","0","6","0","6","0","0.00"],["Vit_D-15","1","2","6","8+12","25","5","7","0","4","0","4","0","0.00"],["Vit_D-15","1","2","6","8+12","50","5","7","0","3","0","3","0","0.00"],["Vit_D-15","1","2","6","8+10+12","0","5","7","0","4","0","4","0","0.00"],["Vit_D-15","1","2","6","8+10+12","25","5","7","0","3","0","3","0","0.00"],["Vit_D-15","1","2","6","8+10+12","50","5","7","0","3","0","3","0","0.00"],["Vit_D-15","1","3","3","8+12","0","0","2","0","6","0","2","0","0.00"],["Vit_D-15","1","3","3","8+12","25","0","2","0","4","0","2","0","0.00"],["Vit_D-15","1","3","3","8+12","50","0","2","0","3","0","2","0","0.00"],["Vit_D-15","1","3","3","8+10+12","0","0","2","0","4","0","2","0","0.00"],["Vit_D-15","1","3","3","8+10+12","25","0","2","0","3","0","2","0","0.00"],["Vit_D-15","1","3","3","8+10+12","50","0","2","0","3","0","2","0","0.00"],["Vit_D-15","1","3","4","8+12","0","0","4","0","6","0","4","0","0.00"],["Vit_D-15","1","3","4","8+12","25","0","4","0","4","0","4","0","0.00"],["Vit_D-15","1","3","4","8+12","50","0","4","0","3","0","3","0","0.00"],["Vit_D-15","1","3","4","8+10+12","0","0","4","0","4","0","4","0","0.00"],["Vit_D-15","1","3","4","8+10+12","25","0","4","0","3","0","3","0","0.00"],["Vit_D-15","1","3","4","8+10+12","50","0","4","0","3","0","3","0","0.00"],["Vit_D-15","1","3","5","8+12","0","3","6","0","6","0","6","0","0.00"],["Vit_D-15","1","3","5","8+12","25","3","6","0","4","0","4","0","0.00"],["Vit_D-15","1","3","5","8+12","50","3","6","0","3","0","3","0","0.00"],["Vit_D-15","1","3","5","8+10+12","0","3","6","0","4","0","4","0","0.00"],["Vit_D-15","1","3","5","8+10+12","25","3","6","0","3","0","3","0","0.00"],["Vit_D-15","1","3","5","8+10+12","50","3","6","0","3","0","3","0","0.00"],["Vit_D-15","1","3","6","8+12","0","3","7","0","6","0","6","0","0.00"],["Vit_D-15","1","3","6","8+12","25","3","7","0","4","0","4","0","0.00"],["Vit_D-15","1","3","6","8+12","50","3","7","0","3","0","3","0","0.00"],["Vit_D-15","1","3","6","8+10+12","0","3","7","0","4","0","4","0","0.00"],["Vit_D-15","1","3","6","8+10+12","25","3","7","0","3","0","3","0","0.00"],["Vit_D-15","1","3","6","8+10+12","50","3","7","0","3","0","3","0","0.00"],["Vit_D-15","1","4","3","8+12","0","0","4","0","6","0","4","0","0.00"],["Vit_D-15","1","4","3","8+12","25","0","4","0","4","0","4","0","0.00"],["Vit_D-15","1","4","3","8+12","50","0","4","0","3","0","3","0","0.00"],["Vit_D-15","1","4","3","8+10+12","0","0","4","0","4","0","4","0","0.00"],["Vit_D-15","1","4","3","8+10+12","25","0","4","0","4","0","4","0","0.00"],["Vit_D-15","1","4","3","8+10+12","50","0","4","0","3","0","3","0","0.00"],["Vit_D-15","1","4","4","8+12","0","0","4","0","6","0","4","0","0.00"],["Vit_D-15","1","4","4","8+12","25","0","4","0","4","0","4","0","0.00"],["Vit_D-15","1","4","4","8+12","50","0","4","0","3","0","3","0","0.00"],["Vit_D-15","1","4","4","8+10+12","0","0","4","0","4","0","4","0","0.00"],["Vit_D-15","1","4","4","8+10+12","25","0","4","0","4","0","4","0","0.00"],["Vit_D-15","1","4","4","8+10+12","50","0","4","0","3","0","3","0","0.00"],["Vit_D-15","1","4","5","8+12","0","3","6","0","6","0","6","0","0.00"],["Vit_D-15","1","4","5","8+12","25","3","6","0","4","0","4","0","0.00"],["Vit_D-15","1","4","5","8+12","50","3","6","0","3","0","3","0","0.00"],["Vit_D-15","1","4","5","8+10+12","0","3","6","0","4","0","4","0","0.00"],["Vit_D-15","1","4","5","8+10+12","25","3","6","0","4","0","4","0","0.00"],["Vit_D-15","1","4","5","8+10+12","50","3","6","0","3","0","3","0","0.00"],["Vit_D-15","1","4","6","8+12","0","3","8","0","6","0","6","0","0.00"],["Vit_D-15","1","4","6","8+12","25","3","8","0","4","0","4","0","0.00"],["Vit_D-15","1","4","6","8+12","50","3","8","0","3","0","3","0","0.00"],["Vit_D-15","1","4","6","8+10+12","0","3","8","0","4","0","4","0","0.00"],["Vit_D-15","1","4","6","8+10+12","25","3","8","0","4","0","4","0","0.00"],["Vit_D-15","1","4","6","8+10+12","50","3","8","0","3","0","3","0","0.00"],["Vit_D-15","2","0","3","8+12","0","0","1","0","4","0","1","0","0.00"],["Vit_D-15","2","0","3","8+12","25","0","1","0","3","0","1","0","0.00"],["Vit_D-15","2","0","3","8+12","50","0","1","0","3","0","1","0","0.00"],["Vit_D-15","2","0","3","8+10+12","0","0","1","0","4","0","1","0","0.00"],["Vit_D-15","2","0","3","8+10+12","25","0","1","0","3","0","1","0","0.00"],["Vit_D-15","2","0","3","8+10+12","50","0","1","0","3","0","1","0","0.00"],["Vit_D-15","2","0","4","8+12","0","3","4","0","4","0","4","0","0.00"],["Vit_D-15","2","0","4","8+12","25","3","4","0","3","0","3","0","0.00"],["Vit_D-15","2","0","4","8+12","50","3","4","0","3","0","3","0","0.00"],["Vit_D-15","2","0","4","8+10+12","0","3","4","0","4","0","4","0","0.00"],["Vit_D-15","2","0","4","8+10+12","25","3","4","0","3","0","3","0","0.00"],["Vit_D-15","2","0","4","8+10+12","50","3","4","0","3","0","3","0","0.00"],["Vit_D-15","2","0","5","8+12","0","3","4","0","4","0","4","0","0.00"],["Vit_D-15","2","0","5","8+12","25","3","4","0","3","0","3","0","0.00"],["Vit_D-15","2","0","5","8+12","50","3","4","0","3","0","3","0","0.00"],["Vit_D-15","2","0","5","8+10+12","0","3","4","0","4","0","4","0","0.00"],["Vit_D-15","2","0","5","8+10+12","25","3","4","0","3","0","3","0","0.00"],["Vit_D-15","2","0","5","8+10+12","50","3","4","0","3","0","3","0","0.00"],["Vit_D-15","2","0","6","8+12","0","5","6","0","4","0","4","0","0.00"],["Vit_D-15","2","0","6","8+12","25","5","6","0","3","0","3","0","0.00"],["Vit_D-15","2","0","6","8+12","50","5","6","0","3","0","3","0","0.00"],["Vit_D-15","2","0","6","8+10+12","0","5","6","0","4","0","4","0","0.00"],["Vit_D-15","2","0","6","8+10+12","25","5","6","0","3","0","3","0","0.00"],["Vit_D-15","2","0","6","8+10+12","50","5","6","0","3","0","3","0","0.00"],["Vit_D-15","2","1","3","8+12","0","0","1","0","4","0","1","0","0.00"],["Vit_D-15","2","1","3","8+12","25","0","1","0","3","0","1","0","0.00"],["Vit_D-15","2","1","3","8+12","50","0","1","0","3","0","1","0","0.00"],["Vit_D-15","2","1","3","8+10+12","0","0","1","0","4","0","1","0","0.00"],["Vit_D-15","2","1","3","8+10+12","25","0","1","0","3","0","1","0","0.00"],["Vit_D-15","2","1","3","8+10+12","50","0","1","0","3","0","1","0","0.00"],["Vit_D-15","2","1","4","8+12","0","1","4","0","4","0","4","0","0.00"],["Vit_D-15","2","1","4","8+12","25","1","4","0","3","0","3","0","0.00"],["Vit_D-15","2","1","4","8+12","50","1","4","0","3","0","3","0","0.00"],["Vit_D-15","2","1","4","8+10+12","0","1","4","0","4","0","4","0","0.00"],["Vit_D-15","2","1","4","8+10+12","25","1","4","0","3","0","3","0","0.00"],["Vit_D-15","2","1","4","8+10+12","50","1","4","0","3","0","3","0","0.00"],["Vit_D-15","2","1","5","8+12","0","3","4","0","4","0","4","0","0.00"],["Vit_D-15","2","1","5","8+12","25","3","4","0","3","0","3","0","0.00"],["Vit_D-15","2","1","5","8+12","50","3","4","0","3","0","3","0","0.00"],["Vit_D-15","2","1","5","8+10+12","0","3","4","0","4","0","4","0","0.00"],["Vit_D-15","2","1","5","8+10+12","25","3","4","0","3","0","3","0","0.00"],["Vit_D-15","2","1","5","8+10+12","50","3","4","0","3","0","3","0","0.00"],["Vit_D-15","2","1","6","8+12","0","5","7","0","4","0","4","0","0.00"],["Vit_D-15","2","1","6","8+12","25","5","7","0","3","0","3","0","0.00"],["Vit_D-15","2","1","6","8+12","50","5","7","0","3","0","3","0","0.00"],["Vit_D-15","2","1","6","8+10+12","0","5","7","0","4","0","4","0","0.00"],["Vit_D-15","2","1","6","8+10+12","25","5","7","0","3","0","3","0","0.00"],["Vit_D-15","2","1","6","8+10+12","50","5","7","0","3","0","3","0","0.00"],["Vit_D-15","2","2","3","8+12","0","0","2","0","6","0","2","0","0.00"],["Vit_D-15","2","2","3","8+12","25","0","2","0","3","0","2","0","0.00"],["Vit_D-15","2","2","3","8+12","50","0","2","0","3","0","2","0","0.00"],["Vit_D-15","2","2","3","8+10+12","0","0","2","0","4","0","2","0","0.00"],["Vit_D-15","2","2","3","8+10+12","25","0","2","0","3","0","2","0","0.00"],["Vit_D-15","2","2","3","8+10+12","50","0","2","0","3","0","2","0","0.00"],["Vit_D-15","2","2","4","8+12","0","1","4","0","6","0","4","0","0.00"],["Vit_D-15","2","2","4","8+12","25","1","4","0","3","0","3","0","0.00"],["Vit_D-15","2","2","4","8+12","50","1","4","0","3","0","3","0","0.00"],["Vit_D-15","2","2","4","8+10+12","0","1","4","0","4","0","4","0","0.00"],["Vit_D-15","2","2","4","8+10+12","25","1","4","0","3","0","3","0","0.00"],["Vit_D-15","2","2","4","8+10+12","50","1","4","0","3","0","3","0","0.00"],["Vit_D-15","2","2","5","8+12","0","3","6","0","6","0","6","0","0.00"],["Vit_D-15","2","2","5","8+12","25","3","6","0","3","0","3","0","0.00"],["Vit_D-15","2","2","5","8+12","50","3","6","0","3","0","3","0","0.00"],["Vit_D-15","2","2","5","8+10+12","0","3","6","0","4","0","4","0","0.00"],["Vit_D-15","2","2","5","8+10+12","25","3","6","0","3","0","3","0","0.00"],["Vit_D-15","2","2","5","8+10+12","50","3","6","0","3","0","3","0","0.00"],["Vit_D-15","2","2","6","8+12","0","5","7","0","6","0","6","0","0.00"],["Vit_D-15","2","2","6","8+12","25","5","7","0","3","0","3","0","0.00"],["Vit_D-15","2","2","6","8+12","50","5","7","0","3","0","3","0","0.00"],["Vit_D-15","2","2","6","8+10+12","0","5","7","0","4","0","4","0","0.00"],["Vit_D-15","2","2","6","8+10+12","25","5","7","0","3","0","3","0","0.00"],["Vit_D-15","2","2","6","8+10+12","50","5","7","0","3","0","3","0","0.00"],["Vit_D-15","2","3","3","8+12","0","0","2","0","6","0","2","0","0.00"],["Vit_D-15","2","3","3","8+12","25","0","2","0","4","0","2","0","0.00"],["Vit_D-15","2","3","3","8+12","50","0","2","0","3","0","2","0","0.00"],["Vit_D-15","2","3","3","8+10+12","0","0","2","0","4","0","2","0","0.00"],["Vit_D-15","2","3","3","8+10+12","25","0","2","0","3","0","2","0","0.00"],["Vit_D-15","2","3","3","8+10+12","50","0","2","0","3","0","2","0","0.00"],["Vit_D-15","2","3","4","8+12","0","0","4","0","6","0","4","0","0.00"],["Vit_D-15","2","3","4","8+12","25","0","4","0","4","0","4","0","0.00"],["Vit_D-15","2","3","4","8+12","50","0","4","0","3","0","3","0","0.00"],["Vit_D-15","2","3","4","8+10+12","0","0","4","0","4","0","4","0","0.00"],["Vit_D-15","2","3","4","8+10+12","25","0","4","0","3","0","3","0","0.00"],["Vit_D-15","2","3","4","8+10+12","50","0","4","0","3","0","3","0","0.00"],["Vit_D-15","2","3","5","8+12","0","3","6","0","6","0","6","0","0.00"],["Vit_D-15","2","3","5","8+12","25","3","6","0","4","0","4","0","0.00"],["Vit_D-15","2","3","5","8+12","50","3","6","0","3","0","3","0","0.00"],["Vit_D-15","2","3","5","8+10+12","0","3","6","0","4","0","4","0","0.00"],["Vit_D-15","2","3","5","8+10+12","25","3","6","0","3","0","3","0","0.00"],["Vit_D-15","2","3","5","8+10+12","50","3","6","0","3","0","3","0","0.00"],["Vit_D-15","2","3","6","8+12","0","3","7","0","6","0","6","0","0.00"],["Vit_D-15","2","3","6","8+12","25","3","7","0","4","0","4","0","0.00"],["Vit_D-15","2","3","6","8+12","50","3","7","0","3","0","3","0","0.00"],["Vit_D-15","2","3","6","8+10+12","0","3","7","0","4","0","4","0","0.00"],["Vit_D-15","2","3","6","8+10+12","25","3","7","0","3","0","3","0","0.00"],["Vit_D-15","2","3","6","8+10+12","50","3","7","0","3","0","3","0","0.00"],["Vit_D-15","2","4","3","8+12","0","0","4","0","6","0","4","0","0.00"],["Vit_D-15","2","4","3","8+12","25","0","4","0","4","0","4","0","0.00"],["Vit_D-15","2","4","3","8+12","50","0","4","0","3","0","3","0","0.00"],["Vit_D-15","2","4","3","8+10+12","0","0","4","0","4","0","4","0","0.00"],["Vit_D-15","2","4","3","8+10+12","25","0","4","0","4","0","4","0","0.00"],["Vit_D-15","2","4","3","8+10+12","50","0","4","0","3","0","3","0","0.00"],["Vit_D-15","2","4","4","8+12","0","0","4","0","6","0","4","0","0.00"],["Vit_D-15","2","4","4","8+12","25","0","4","0","4","0","4","0","0.00"],["Vit_D-15","2","4","4","8+12","50","0","4","0","3","0","3","0","0.00"],["Vit_D-15","2","4","4","8+10+12","0","0","4","0","4","0","4","0","0.00"],["Vit_D-15","2","4","4","8+10+12","25","0","4","0","4","0","4","0","0.00"],["Vit_D-15","2","4","4","8+10+12","50","0","4","0","3","0","3","0","0.00"],["Vit_D-15","2","4","5","8+12","0","3","6","0","6","0","6","0","0.00"],["Vit_D-15","2","4","5","8+12","25","3","6","0","4","0","4","0","0.00"],["Vit_D-15","2","4","5","8+12","50","3","6","0","3","0","3","0","0.00"],["Vit_D-15","2","4","5","8+10+12","0","3","6","0","4","0","4","0","0.00"],["Vit_D-15","2","4","5","8+10+12","25","3","6","0","4","0","4","0","0.00"],["Vit_D-15","2","4","5","8+10+12","50","3","6","0","3","0","3","0","0.00"],["Vit_D-15","2","4","6","8+12","0","3","8","0","6","0","6","0","0.00"],["Vit_D-15","2","4","6","8+12","25","3","8","0","4","0","4","0","0.00"],["Vit_D-15","2","4","6","8+12","50","3","8","0","3","0","3","0","0.00"],["Vit_D-15","2","4","6","8+10+12","0","3","8","0","4","0","4","0","0.00"],["Vit_D-15","2","4","6","8+10+12","25","3","8","0","4","0","4","0","0.00"],["Vit_D-15","2","4","6","8+10+12","50","3","8","0","3","0","3","0","0.00"]]],"flags":[["wave","source","rule","loss_pct","n","flag_lo","flag_center","flag_hi","new_lo","new_center","new_hi"],[["DA10_b","ranks","screen","0","25","4","5","6","0","0","0"],["DA10_b","ranks","screen","10","25","8","10","10","2","5","6"],["DA10_b","ranks","screen","20","25","10","10","11","4","5","7"],["DA10_b","ranks","screen","25","25","13","13","13","7","8","9"],["DA10_b","ranks","screen","35","25","16","17","19","10","12","15"],["DA10_b","ranks","screen","50","25","22","22","22","16","17","18"]]],"obs":[["animal","side","day","oct_vitreous","consolidation","hist_vitreous","hist_grade"],[["EAU1","R","15","38","absent","",""],["EAU1","R","21","47","present","178","1"],["EAU2","R","15","4","absent","",""],["EAU2","R","21","62","absent","56","0.5"],["EAU3","R","15","slash_zero","absent","",""],["EAU3","R","21","slash_zero","absent","2","0"],["EAU4","R","15","slash_zero","absent","",""],["EAU4","R","21","slash_zero","absent","1","0"]]],"counts":[["panel","mouse","eye","day","n56","n76","n96","n116","n135","n136","n137","n156","n176","n196","n216","n236","n255","n256","n257","n276","n296","n316","n336","n356","n375","n376","n377","n396","n416","n436","n456","flagged"],[["fellow","TX12-B1","R","0","2","0","0","2","0","0","0","0","2","0","3","1","2","3","3","0","1","2","0","0","1","2","1","1","0","2","0","76 176 196 236 255 256 257"],["fellow","TX12-B1","R","6","1","1","0","0","1","0","1","0","0","0","0","0","2","1","0","0","0","3","0","1","0","0","0","0","0","1","0","56 176 196 216 236 255 256 257 276 296 316 336 356 375 376 377"],["fellow","TX12-B3","R","0","0","0","0","0","0","0","1","0","0","0","1","3","3","3","2","3","9","2","1","0","0","1","0","1","0","0","0",""],["fellow","TX12-B3","R","6","1","0","4","2","2","2","3","12","6","6","6","10","7","3","4","7","9","4","3","4","2","2","4","2","1","2","3",""],["fellow","TX12-E1","R","0","0","0","0","0","0","0","0","0","0","1","0","1","12","9","7","0","0","0","0","0","0","0","0","0","0","0","2",""],["fellow","TX12-E1","R","6","8","10","12","4","5","6","1","6","1","6","10","9","7","5","9","4","16","13","15","16","9","8","9","10","15","4","9","116 135 137 156 176 236 296"],["fellow","TX12-E2","R","0","1","0","0","1","0","0","1","2","0","1","3","0","0","1","4","9","0","0","0","1","0","0","0","0","0","0","0",""],["fellow","TX12-E2","R","6","5","4","1","2","2","1","1","1","0","1","1","0","2","2","1","2","0","1","0","0","0","1","0","0","0","0","1","176 255 256 257"],["fellow","TX12-E3","R","0","0","0","0","0","0","0","0","2","0","2","1","2","3","2","2","8","0","1","1","0","1","1","1","1","0","1","1",""],["fellow","TX12-E3","R","6","0","0","1","0","1","0","1","3","6","8","4","10","12","11","14","9","8","21","14","10","6","5","6","4","5","3","5",""],["fellow","TX12-E5","R","0","0","0","0","0","0","1","0","5","1","3","2","2","5","9","9","6","1","0","2","1","0","1","1","2","1","0","0",""],["fellow","TX12-E5","R","6","3","4","3","11","16","14","12","22","23","29","15","17","22","24","16","21","14","20","18","10","8","6","5","8","7","10","11",""],["fellow","TX12-G1","R","0","0","0","0","0","0","0","0","0","1","2","0","0","2","2","0","3","1","2","1","1","5","2","1","0","1","0","0","255 256 257 276 296 316 336 356 396 416"],["fellow","TX12-G1","R","6","1","0","0","1","2","1","1","3","10","5","0","1","0","2","1","0","2","1","2","5","2","4","2","0","3","2","0",""],["fellow","TX13-A1","R","0","0","0","1","0","1","0","2","1","0","1","3","3","5","8","5","0","0","0","0","0","0","1","1","0","0","1","1",""],["fellow","TX13-A1","R","7","0","0","0","0","1","0","0","0","0","0","0","1","3","3","6","2","2","0","1","0","0","0","0","1","1","0","1",""],["fellow","TX13-A2","R","0","0","0","1","0","1","2","3","3","5","2","3","5","3","4","6","5","1","0","0","0","0","0","0","0","0","0","0",""],["fellow","TX13-A2","R","7","0","0","0","1","2","0","0","1","1","1","5","1","14","9","15","4","0","2","0","0","1","2","0","0","0","0","0",""],["fellow","TX13-B1","R","0","4","2","2","1","1","0","1","2","0","0","0","0","6","4","5","2","0","0","0","0","0","0","0","1","0","0","0","56"],["fellow","TX13-B1","R","7","4","2","3","1","2","2","2","2","4","2","5","5","7","7","7","15","7","14","2","8","3","3","2","4","1","2","2","56"],["fellow","TX13-B2","R","0","0","1","1","1","0","1","1","3","0","2","2","1","6","7","7","8","0","0","0","0","0","0","0","0","0","0","0",""],["fellow","TX13-B2","R","7","1","3","4","0","1","3","4","2","2","7","4","7","8","8","8","5","9","3","2","1","3","3","4","4","2","3","1",""],["primary","TX12-B1","L","0","2","1","0","2","0","1","0","0","1","2","0","2","1","4","2","7","0","0","3","1","0","0","0","1","1","2","0","296"],["primary","TX12-B1","L","6","1","2","0","0","0","0","1","0","1","1","4","11","1","2","1","1","0","2","2","1","1","1","3","3","3","3","7",""],["primary","TX12-B2","R","0","1","1","1","2","0","1","0","0","2","2","0","0","2","1","0","7","0","0","2","1","0","0","2","0","0","0","0",""],["primary","TX12-B2","R","6","1","2","2","2","4","5","4","6","7","6","7","11","19","18","19","10","7","9","9","8","5","2","1","3","2","2","3",""],["primary","TX12-B3","L","0","2","3","1","1","3","2","4","2","5","3","5","3","2","4","4","1","0","3","1","1","0","0","1","0","0","0","0",""],["primary","TX12-B3","L","6","0","2","0","0","2","4","2","0","0","1","3","1","6","4","4","1","1","0","0","0","0","0","0","0","0","0","0",""],["primary","TX12-B4","L","0","0","0","0","0","0","0","1","1","2","3","2","2","1","1","0","5","3","1","1","3","1","0","1","0","0","0","0",""],["primary","TX12-B4","L","6","0","0","1","0","1","0","1","1","0","1","3","4","3","5","2","6","3","3","0","0","1","1","0","1","0","0","1",""],["primary","TX12-E1","L","0","0","0","0","1","0","0","0","0","0","2","0","1","3","1","5","4","0","0","0","1","0","0","0","0","0","0","0",""],["primary","TX12-E1","L","6","0","2","9","6","8","5","6","15","9","8","17","16","9","11","13","16","14","14","6","2","8","7","4","3","5","3","7",""],["primary","TX12-E2","L","0","0","1","0","0","0","0","0","0","0","1","1","6","5","5","5","1","0","1","2","0","0","1","0","1","1","0","0",""],["primary","TX12-E2","L","6","0","0","1","0","0","0","1","0","1","0","6","0","0","0","0","0","0","0","0","0","1","0","0","0","0","0","0",""],["primary","TX12-E3","L","0","0","1","2","0","2","1","1","4","0","1","0","0","2","1","0","2","7","4","0","0","0","0","0","0","1","0","0",""],["primary","TX12-E3","L","6","0","0","0","0","0","0","0","1","1","1","0","1","5","6","5","0","0","0","1","0","1","2","2","3","2","1","0","375 376 377 396 416 436"],["primary","TX12-E5","L","0","0","0","0","0","0","0","0","1","1","1","2","5","6","7","5","3","1","1","1","0","1","0","1","0","0","0","0",""],["primary","TX12-E5","L","6","2","5","4","10","3","1","3","3","10","12","1","7","2","6","6","3","5","3","3","3","3","2","1","5","5","1","3","116 135 136 137 156 176 196 216 236 255 256 257 276 296 316 336 356 375 376 377 396 416 436 456"],["primary","TX12-G1","L","0","0","0","1","1","0","0","0","1","0","0","2","1","1","3","2","6","1","0","0","0","1","1","2","0","0","0","0",""],["primary","TX12-G1","L","6","0","0","1","0","3","2","2","1","2","6","4","13","1","2","4","0","1","0","1","1","0","0","0","0","0","1","2",""],["primary","TX13-A1","L","0","1","0","0","0","1","0","1","0","0","0","0","6","0","0","0","1","0","1","0","0","0","0","0","0","1","0","0","255 256 257"],["primary","TX13-A1","L","7","0","0","0","0","0","0","0","0","0","0","0","1","0","1","1","1","2","1","0","2","0","1","0","1","1","0","0",""],["primary","TX13-A2","L","0","1","1","3","2","0","1","0","0","1","3","3","1","0","1","0","6","6","0","0","1","1","0","0","1","0","0","1",""],["primary","TX13-A2","L","7","2","0","1","1","0","2","0","2","0","1","0","2","6","8","7","1","0","0","0","0","0","1","0","1","0","0","0",""],["primary","TX13-A3","L","0","0","0","0","1","0","0","0","0","0","1","1","0","1","2","2","5","6","1","0","3","0","1","0","0","0","3","0",""],["primary","TX13-A3","L","7","1","2","0","1","0","3","0","0","2","1","0","2","8","10","8","1","0","0","0","1","0","0","0","0","0","1","0",""],["primary","TX13-B1","L","0","0","0","0","0","0","1","1","0","0","0","0","3","0","4","1","7","5","0","1","1","0","1","0","0","0","0","0",""],["primary","TX13-B1","L","7","3","1","1","0","5","1","1","2","3","11","3","9","6","7","8","8","3","4","5","8","5","0","1","0","2","4","3",""],["primary","TX13-B2","L","0","0","0","0","0","0","0","1","0","1","3","3","4","3","5","3","5","2","1","2","1","3","3","2","1","0","0","2",""],["primary","TX13-B2","L","7","0","2","1","2","1","2","3","2","3","5","5","1","7","4","7","6","5","2","11","1","3","6","2","4","5","3","1",""],["primary","TX13-B4","R","0","0","0","0","1","1","0","1","0","1","2","0","1","1","3","2","9","1","3","1","0","0","0","0","1","1","0","0",""],["primary","TX13-B4","R","7","2","3","3","1","4","4","2","2","9","3","3","5","5","5","5","3","5","3","2","1","1","1","1","3","3","3","4",""]]],"profiles":{"B416":[[24.73,178.97,25.35,204.99],[41.99,221.87,45.81,289.11],[68.2,170.31,75.09,228.47],[90.81,153.29,98.8,215.44]],"B417":[[24.16,121.03,29.24,196.48],[43.68,193.67,52.77,269.79],[72.97,170.92,82.81,222.36],[91.3,142.72,100.29,194.3]],"B426":[[20.51,174.57,34.61,208.84],[21.14,325.58,64.2,281.9],[33.69,220.02,101.77,232.48],[52.43,202.72,122.5,211.9]],"B428":[[40.58,197.27,30.85,198.05],[64.03,247.6,63.07,253.32],[123.89,238.35,99.53,224.48],[139.98,235.71,123.85,211.79]],"B433":[[33.6,247.64,31.9,177.53],[64.61,321.55,52.75,246.91],[112.07,288.36,92.43,237.05],[135.95,258.06,113.38,213.72]],"B434":[[25.85,162.41,31.29,219.12],[48.96,265.23,56.69,268.47],[90.05,211.61,86.19,210.24],[113.55,166.08,111.94,193.48]],"B435":[[8.86,29.4,47.18,235.95],[32.77,102.06,93.72,307.08],[78.65,211.7,158.13,278.19],[134.59,178.71,186.65,252.96]],"B438":[[28.17,168.49,21.02,128.62],[50.95,259.01,50.7,224.6],[99.99,220.91,92.2,252.38],[135.36,196.15,121.6,238.05]],"B439":[[24.6,145.29,42.85,226.95],[49.19,212.73,78.11,282.39],[79.23,171.99,125.34,238.48],[73.1,131.53,153.76,233.03]],"B449":[[25.67,141.86,22.05,153.77],[43.88,220.87,42.92,175.6],[74.0,197.74,67.2,135.82],[116.4,187.45,81.39,133.66]],"B450":[[31.35,191.97,35.48,173.94],[58.18,279.57,62.24,252.71],[113.11,235.41,100.79,227.06],[149.66,222.24,127.23,206.97]]}};
+"use strict";
+(()=>{
+ const el=id=>document.getElementById(id), value=id=>el(id).value;
+ const say=(id,msg)=>{el(id).textContent=msg};
+ const format=(a,b)=>a===b?String(a):a+"–"+b;
+ const round=(x,n=2)=>Number(x).toFixed(n);
+ const sum=a=>a.reduce((v,x)=>v+x,0);
+ const signed=n=>n>0?"+"+n:String(n).replace("-","−");
+ function metric(id,main,unit=""){
+   const more=document.createElement("small");
+   more.textContent=unit?" "+unit:"";
+   el(id).replaceChildren(document.createTextNode(main),more);
+ }
+ function cells(title,lo,hi,n=10){
+   let html='<div class="bar"><div class="label"><span>'+title+'</span><b>'+format(lo,hi)+' / '+n+'</b></div><div class="cells" aria-hidden="true">';
+   for(let i=0;i<n;i++) html+='<i class="'+(i<lo?'solid':i<hi?'possible':'neutral')+'"></i>';
+   return html+'</div></div>';
+ }
+ function meter(title,x,n){
+   return '<div class="bar"><div class="label"><span>'+title+'</span><b>'+Number(x.toFixed(2))+'</b></div><div class="meter"><i style="width:'+Math.min(100,100*x/n)+'%"></i></div></div>';
+ }
+ function fill(id,values){
+   for(const [label,key] of values) el(id).add(new Option(label,key));
+ }
+ function on(ids,fn){for(const id of ids.split(" "))el(id).addEventListener("input",fn)}
+ function shayan(){
+   const g=+value('gap');
+   const r=omission(DATA.omissions,value('series'),+value('pixels'),+value('band'),value('weeks'),+value('margin'),g);
+   metric("omitted",r.omitted[0]?"At least "+r.omitted[0]:"No positive minimum","of 10 eyes");
+   el("bars").innerHTML=cells("In the thickness band",...r.inBand)+cells("Meet the electrical rule",...r.persistent)+cells("Meet both conditions",...r.omitted);
+   say("lost","With one unreliable eye link the lower bound is "+r.oneLost+". Rows show counts only. The blocks are not eye identifiers.");
+   say("gapval",g+" µV");
+   say("strength",r.strength>0?
+    "Across the chosen weeks, at least one in-band eye has a plotted loss of at least "+round(r.strength)+" µV at each visit. "+(r.guaranteedOwn>0?"Under this gap limit, at least "+round(r.guaranteedOwn)+" µV remains below its own baseline.":"This gap limit gives no positive own-eye guarantee.")+" This calculation is independent of the chosen loss cutoff.":
+    "No strictly positive loss is guaranteed for an in-band eye across these weeks, even before allowing a difference between starting values.");
+ }
+ function detection(){
+   const d=+value('detect'),f=+value('field'), rows=DATA.obs.filter(r=>r.animal===value("eau")).sort((a,b)=>a.day-b.day);
+   const a=+rows[0].oct_vitreous,b=+rows[1].oct_vitreous,q=b/a/f,max=a*f*d,scale=Math.max(b,max);
+   say("fieldval",round(f)+"×");say("detval",round(d)+"×");
+   metric("need",round(q)+"×","later / earlier at the field limit");
+   el("eauBars").innerHTML=meter("Earlier mean",a,scale)+meter("Later mean",b,scale)+meter("Stable-burden ceiling",max,scale);
+   say("missed",(q>1?"The minimum initially undetected share is approximately "+round(100*(1-1/q),1)+"% at the first visit if burden stayed fixed. ":"The field limit alone allows this rise. ")+(max<b?"At the chosen limits, burden must exceed its earlier level if the model holds. The minimum ratio is approximately "+round(b/max,b/max<1.05?4:2)+"×.":"The limits allow unchanged burden. This is a possibility, not evidence that burden was stable."));
+   say("eauNote",rows[1].consolidation==="present"?"The later scan carries a consolidation warning. The counts may not be comparable.":"This is the only numeric pair without a consolidation flag. Unrestricted variation in the sampled field could explain the entire rise.");
+ }
+ function positions(){
+   const r=spatial(DATA.counts,value('eye'),value('layout'));
+   const a=sum(r.before),b=sum(r.after),diff=b-a,other=r.otherAfter-r.otherBefore;
+   metric("spatialHeadline",r.opposite?"Opposite directions":diff===0||other===0?"At least one tie":"Same direction");
+   function row(k,x,y,cls=""){
+    return '<tr class="'+cls+'"><th scope="row">'+k+'</th><td>'+x+'</td><td>'+y+'</td><td>'+signed(y-x)+'</td></tr>';
+   }
+   el("scanTable").innerHTML='<table><thead><tr><th>Position</th><th>Day 0</th><th>Day '+r.day+'</th><th>Change</th></tr></thead><tbody>'+
+     r.indices.map((k,i)=>row(k,r.before[i],r.after[i])).join("")+row("Three total",a,b,"sum")+row("Other 18 total",r.otherBefore,r.otherAfter,"sum")+'</tbody></table>';
+   say("scanNote",(diff===0?"The three-position sum does not change.":r.keeps?"The three-position direction persists after deleting any one matched index.":"Removing a matched index can erase or reverse the three-position change.")+" "+r.flagged+" of 21 positions fail the trace screen at one or both visits.");
+ }
+ function repeats(){
+   const get=d=>DATA.flags.find(r=>+r.loss_pct===d), r=get(+value("loss")), orig=get(0);
+   metric("newFlags",format(+r.new_lo,+r.new_hi),"of 25 eyes");
+   el("ratBars").innerHTML=cells("Already flagged",+orig.flag_lo,+orig.flag_hi,25)+cells("All flags after reduction",+r.flag_lo,+r.flag_hi,25)+cells("Newly flagged",+r.new_lo,+r.new_hi,25);
+   say("ratText","At the plotted centers, "+orig.flag_center+" eyes already qualify. "+r.new_center+" additional eyes qualify under the selected reduction. The ranges allow the markers to move within the chart reading limits.");
+ }
+ function table(){
+   const local=value("pig")==="local", id=local?"B416":value("pig");
+   el("amplitudes").classList.toggle("edit",local);
+   const cols=["Earlier a","Earlier b","Later a","Later b"];
+   const body=DATA.profiles[id].map((row,i)=>{
+     const level=[0.1,0.3,1,3][i];
+     return '<tr><th scope="row">'+level+'</th>'+row.map((x,j)=>'<td data-label="'+cols[j]+'">'+(local?
+      '<input type="number" inputmode="decimal" autocomplete="off" step="any" min="0" value="'+round(x)+'" aria-label="Step '+level+', '+cols[j]+' in microvolts">':round(x))+'</td>').join("")+'</tr>';
+   }).join("");
+   el("amplitudes").innerHTML='<table><thead><tr><th>Step</th>'+cols.map(s=>'<th>'+s+'</th>').join("")+'</tr></thead><tbody>'+body+'</tbody></table>';
+   say("profileCaption",local?"Local, editable µV. Initialized to B416. Switching profiles resets these inputs.":"Printed magnitudes in µV. Right eye at the two recorded visits.");
+   light();
+ }
+ function light(){
+   const err=+value("error")/100,slope=+value("slope"),cap=+value("gain"),id=value("pig");
+   const rows=id==="local"?Array.from(el("amplitudes").querySelectorAll("tbody tr"),r=>Array.from(r.querySelectorAll("input"),v=>v.valueAsNumber)):DATA.profiles[id];
+   say("errval",value("error")+"%");
+   el("qSegments").replaceChildren();
+   if(rows.flat().some(v=>!(Number.isFinite(v)&&v>0))){
+     metric("qStatus","Check the inputs");
+     say("ranges","Each amplitude must be a positive, finite number.");
+     say("lightNote","One or more values are missing or invalid. No result is shown.");
+     return;
+   }
+   const parts=feasibleLightRatio(rows,err,slope,cap);
+   const one=parts.some(([a,b])=>a<=1&&b>=1);
+   const point=x=>50+50*Math.log(x)/Math.log(3);
+   for(const [lo,hi] of parts){
+     const segment=document.createElement("i");
+     segment.className="segment";
+     segment.style.left=Math.max(0,point(lo))+"%";
+     segment.style.width=Math.max(0,point(hi)-point(lo))+"%";
+     el("qSegments").append(segment);
+   }
+   metric("qStatus",parts.length?(one?"Unchanged input fits":"A shift is required"):"No compatible input");
+   const endpoint=x=>x===1?"1.000":round(x,3)==="1.000"?(x<1?"just below 1":"just above 1"):round(x,3);
+   say("ranges",parts.length?parts.map(([a,b])=>a===b?endpoint(a):endpoint(a)+" to "+endpoint(b)).join("  or  ")+" · log scale, rounded":"No ratio fits both waves with these constraints.");
+   let msg=!parts.length?"The model fails at these settings. Check assumptions, measurement conventions and the original traces before interpreting disease.":one?"A shift in effective light is unnecessary under these assumptions. Other explanations can still fit.":"This is conditional on the assumed response shapes and error limits. It does not identify the cause.";
+   if(id==="B416"&&slope===1&&err===.1&&(cap===1.1||cap===1.15)){
+     msg=cap===1.1?"Try widening the gain limit to 1.15. With the same observations, unchanged effective input then fits.":"A gain limit of 1.10 excludes unchanged input for this eye. At 1.15 that conclusion disappears.";
+   }
+   say("lightNote",msg);
+ }
+ function fail(){
+   el("failure").hidden=false;
+   say("failure","This calculation could not be verified. Reload the original file in a current browser before using the results.");
+   for(const section of document.querySelectorAll("main section"))section.hidden=true;
+   for(const b of document.querySelectorAll('nav button'))b.disabled=true;
+ }
+ window.addEventListener("error",fail);
+ for(const k of ["omissions","flags","obs","counts"]){
+   const [names,rows]=DATA[k];
+   DATA[k]=rows.map(r=>Object.fromEntries(names.map((n,i)=>[n,r[i]])));
+ }
+ const keys=Object.keys(DATA.profiles).sort();
+ fill('pig',keys.map(k=>[k+" · OD",k]).concat([["Local example","local"]]));
+ const pos=DATA.counts.filter(r=>r.day==="0").map(r=>[r.mouse+r.eye+" · "+r.panel,r.mouse+r.eye]).sort((a,b)=>a[0].localeCompare(b[0]));
+ fill("eye",pos);
+ el("eye").value="TX13-A2L";el("pig").value="B416";
+ for(const b of document.querySelectorAll('nav button'))b.addEventListener("click",()=>{
+   for(const btn of document.querySelectorAll('nav button')){
+     btn.setAttribute("aria-pressed",String(btn===b));
+     el(btn.getAttribute("aria-controls")).hidden=btn!==b;
+   }
+ });
+ on("series pixels band weeks margin gap",shayan);
+ on("field detect eau",detection);
+ on("layout eye",positions);
+ on("loss",repeats);
+ on("pig",table);
+ on("gain slope error amplitudes",light);
+ shayan();detection();positions();repeats();table();
+ // Only packaged synthetic data can be downloaded. An opened CSV stays in this call.
+ let revision=0;
+ const labelMap={
+   coverage:"Coverage",roster:"All eligible eyes",comparable_H:"Comparable horizontal pair",comparable_V:"Comparable vertical pair",both_comparable:"Both pairs comparable",
+   missing_images:"Missing lines",H0:"Earlier horizontal",H1:"Later horizontal",V0:"Earlier vertical",V1:"Later vertical",
+   horizontal:"Horizontal change",missing:"Missing image",unread:"Not read",inadequate:"Inadequate view",unverified_region:"Unverified field",unmasked:"Masking not verified",uncertain:"Uncertain reading",disagreement:"Readers disagree",different_region:"Different fields",
+   visible_to_absent:"Horizontal visible to absent",absent_to_visible:"Absent to visible",visible_both:"Visible both dates",absent_both:"Absent both dates",
+   late_V_after_H_loss:"Later vertical call after horizontal disappearance",visible:"Visible",absent:"Absent",exceptions:"Later vertical exceptions",all:"Later vertical positive",comparable_V_pair:"Also has a comparable vertical pair",hyaloid_flagged:"Remnant flagged",hyaloid_unknown:"Remnant status unknown",no_hyaloid_flag:"No remnant flag",
+   prior_among_exceptions:"Original decision for exceptions",missed:"Manually confirmed oversight",noted:"Already noted",limited:"No wording change",pending:"Pending",unknown:"No verified decision"
+ };
+ function totals(rows){
+   return '<table><thead><tr><th scope="col">Review step</th><th scope="col">Eyes</th><th scope="col">Mice</th></tr></thead><tbody>'+
+    Object.entries(rows).map(([k,r])=>'<tr class="'+(k==="missed"?"sum":"")+'"><th scope="row">'+labelMap[k]+'</th><td>'+r.eyes+'</td><td>'+r.mice+'</td></tr>').join("")+"</tbody></table>";
+ }
+ function report(r,fake,a,b){
+   say("caseLabel",(fake?"Fictional example only":"Local aggregate")+" · days "+a+" and "+b);
+   const n=r.prior_among_exceptions.missed.eyes;
+   metric("added",String(n),n===1?"confirmed oversight":"confirmed oversights");
+   el("pilotTable").innerHTML=totals({roster:r.coverage.roster,comparable_H:r.coverage.comparable_H,
+     visible_to_absent:r.horizontal.visible_to_absent,all:r.exceptions.all,...r.prior_among_exceptions});
+   el("detailsReport").innerHTML=Object.entries(r).map(([name,rows])=>'<h3>'+labelMap[name]+'</h3>'+totals(rows)).join("");
+   el("coverage").hidden=false;
+   say("reviewNote",(fake?"Invented example. ":"")+"Rows can share mice. Only the later vertical positives are classified by original decision. Zero verified oversights does not establish absence.");
+ }
+ function invalidate(){
+   revision++;
+   el("run").disabled=false;
+   say("caseLabel","Local review");
+   say("added","No local result");
+   for(const id of ["pilotTable","reviewError","reviewNote","detailsReport"])el(id).replaceChildren();
+   el("coverage").hidden=true;el("coverage").open=false;
+ }
+ function mode(){
+   const fake=value("mode")==="fiction";
+   invalidate();
+   el("csv").value="";
+   el("filearea").hidden=fake;
+   el("early").disabled=el("late").disabled=fake;
+   el("early").value=fake?"14":"21";el("late").value=fake?"21":"35";
+   say("privacy",fake?"Invented records show the earlier interval. No actual Bristol outcomes are used in this example.":"Use only authorized, coded animal data. The file is checked locally. The page displays counts only. Keep small counts private.");
+   if(fake)report(review(DATA.example,14,21),true,14,21);
+ }
+ el("run").addEventListener("click",async()=>{
+   invalidate();
+   const token=revision;
+   const file=el("csv").files[0];
+   if(!file||file.size>6000000){
+     say("reviewError","Choose a coded CSV up to 6 MB.");return;
+   }
+   const days=[value("early"),value("late")];
+   if(!days.every(s=>/^(0|[1-9]\d{0,5})$/.test(s))||+days[0]>=+days[1]){
+     say("reviewError","Choose two increasing integer days without leading zeros.");return;
+   }
+   el("run").disabled=true;
+   try{
+     const bytes=new Uint8Array(await file.arrayBuffer());
+     if(token!==revision)return;
+     if(bytes.some(n=>n>127)){
+       say("reviewError","Use plain ASCII without a byte order mark.");return;
+     }
+     const text=new TextDecoder("utf-8").decode(bytes);
+     const a=+days[0], b=+days[1];
+     let out;
+     try{out=review(text,a,b)}catch(e){
+       say("reviewError","Check the CSV. "+e.message);return;
+     }
+     report(out,text.includes("\nFICTION_ONLY,"),a,b);
+   }catch(e){
+     say("reviewError","The file could not be checked. Use the blank header and verify the format.");
+   }finally{
+     if(token===revision)el("run").disabled=false;
+   }
+ });
+ for(const id of ["blank","example"])el(id).addEventListener("click",()=>{
+   const blob=new Blob([DATA[id]],{type:"text/csv;charset=us-ascii"});
+   const url=URL.createObjectURL(blob),link=document.createElement("a");
+   link.href=url;link.download=id==="blank"?"review-blank.csv":"review-fiction.csv";
+   link.click();setTimeout(()=>URL.revokeObjectURL(url),500);
+ });
+ el("clear").addEventListener("click",()=>{el("csv").value="";invalidate()});
+ on("early late csv",invalidate);on("mode",mode);
+ window.addEventListener("pagehide",()=>{el("csv").value="";invalidate();if(value("pig")==="local"){el("pig").value="B416";table()}});
+ window.addEventListener("pageshow",e=>{if(e.persisted)mode()});
+ el("mode").value="fiction";mode();
+ document.body.dataset.ready="yes";
+})();</script>
+</body>
+</html>
