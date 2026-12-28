@@ -1,5 +1,7 @@
 # Bristol status and next decision
 
+**The 57 research tasks and eight release checks are complete.** The three external validation questions remain open. [Download the corrected reviewer kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-validation.1/Bristol-Review-Kit.zip) or see [what passed](../validation/Verification.md).
+
 **All four available agent roles contributed.** The lead coordinated integration, timed the public software and checked the release. Independent work covered source verification and forecast arithmetic, the dependency schedule and handoff costs, and the lab form and eye-pair calculations. [Current status](../TASKS.md) · [Register](../tasks.csv) · [Graph](../Current.svg) · [Individual updates](../UPDATES.md)
 
 ## What can run in parallel?

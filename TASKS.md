@@ -1,6 +1,6 @@
 # Bristol · Current work
 
-**2026-12-28 08:51 UTC** · 7/8 release checks complete · 1 active · 0 planned · 57/57 original tasks complete · 3 external questions open.
+**2026-12-28 08:53 UTC** · 8/8 release checks complete · 0 active · 0 planned · 57/57 original tasks complete · 3 external questions open.
 
 ![Release checks and independent evidence requirements](Current.svg)
 
@@ -30,7 +30,7 @@ flowchart LR
     Z5 --> Z6
     Z7["Z7 · Correct the compact form"]:::done
     Z4 --> Z7
-    Z8["Z8 · Publish verified status"]:::active
+    Z8["Z8 · Publish verified status"]:::done
     Z2 --> Z8
     Z6 --> Z8
     Z7 --> Z8
@@ -48,7 +48,7 @@ flowchart LR
 | Z5 | done | **[Time the released verifier](parallel/release/times.json)** · Run all 166 shipped commands in balanced blocks at one through four workers | Z1 Z3 | Lead |
 | Z6 | done | **[Audit forecast errors](parallel/release/Results.md)** · Check output equality, forecast errors and sensitivity to excluding a block | Z5 | Evidence |
 | Z7 | done | **[Correct the compact form](Review-plan.md)** · Match the two-visit controls, distinguish missing endpoints and retest the handout | Z4 | Animal |
-| Z8 | active | **[Publish verified status](parallel/Status.md)** · Reconcile the board, verify the updated kit and publish the evidence and timing decisions | Z2 Z6 Z7 | Lead |
+| Z8 | done | **[Publish verified status](parallel/Status.md)** · Reconcile the board, verify the updated kit and publish the evidence and timing decisions | Z2 Z6 Z7 | Lead |
 
 ## Frozen 57-task phase
 

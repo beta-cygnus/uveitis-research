@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Complete all eight release checks
+
+The [clean preflight build](https://github.com/beta-cygnus/uveitis-research/tree/1f934c76a3a0aad16ef3786aabfc5d0e40e071a9) matched all 580 tracked files. The extracted project passed 166 commands and 256 tests. The [supplemental checks](parallel/review_checks.py) verified the graph, handoff schedules, forecasts, eye-pair bounds and the standalone kit. The [corrected kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-validation.1) ran offline across four widths with and without ERGs. The earlier release remains available for timing replication.
+
+The [public register](TASKS.md) has 40 prior tasks, 57 research tasks and eight release checks complete. The [three external questions](parallel/Readiness.md) still need linked original records. Next, check one report’s complete roster and separate grades first. Coverage and ERG quality can be checked independently. Stop if the result would change no report or review decision.
+
 ## 28 December 2026 · Time the public release and check the ERG denominator
 
 The [prespecified 166-command timing trial](parallel/release/Results.md) ran the public ZIP 17 times. All checks passed with identical output. Medians fell from 72.14 s with one worker to 20.51 s with four, a 3.52× speedup including the change in submission order. The earlier Amdahl fit overpredicted the four-worker time by 41.10%. A new fit to just one and two missed by 10.10%, slightly beyond the specified tolerance. Four was fastest in every block. [The graph](Current.svg) separates those software timings from the equal-duration scheduling proof. The [supplemental checks](parallel/review_checks.py) run separately.

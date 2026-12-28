@@ -103,7 +103,7 @@ Z4,Animal,Check independent gates,Identify which existing records can answer eac
 Z5,Lead,Time the released verifier,Run all 166 shipped commands in balanced blocks at one through four workers,Z1 Z3,done,2026-12-28 08:48:51,parallel/release/times.json
 Z6,Evidence,Audit forecast errors,"Check output equality, forecast errors and sensitivity to excluding a block",Z5,done,2026-12-28 08:50:20,parallel/release/Results.md
 Z7,Animal,Correct the compact form,"Match the two-visit controls, distinguish missing endpoints and retest the handout",Z4,done,2026-12-28 08:44:03,Review-plan.md
-Z8,Lead,Publish verified status,"Reconcile the board, verify the updated kit and publish the evidence and timing decisions",Z2 Z6 Z7,active,2026-12-28 08:50:20,parallel/Status.md
+Z8,Lead,Publish verified status,"Reconcile the board, verify the updated kit and publish the evidence and timing decisions",Z2 Z6 Z7,done,2026-12-28 08:53:00,parallel/Status.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md
 Q3,External,Functional endpoint,Quality-qualified linked amplitudes with the same measure and units over time,F2 M3,external,2026-12-28 04:16:55,mouse/README.md

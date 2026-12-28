@@ -2,6 +2,14 @@
 
 **28 December 2026 UTC.** Use [the two-visit form](../Review-plan.md) with the compact kit. The [full-schedule form](../Longitudinal-plan.md) belongs with Explore.html. The [current register](../TASKS.md) and [latest check instructions](../parallel/Status.md) cover the correction and [166-command trial](../parallel/release/Results.md). Run `python -B -S parallel/review_checks.py` separately to verify the current graph and eight additional commands. With `--kit PATH` it checks the separately extracted reviewer kit too. These supplemental commands are outside the timed queue.
 
+## Corrected package
+
+In a [clean public preflight copy](https://github.com/beta-cygnus/uveitis-research/tree/1f934c76a3a0aad16ef3786aabfc5d0e40e071a9), all 580 files matched the tracked source. Both ZIPs passed independent manifest and content comparison. An extracted copy passed 166 commands with 256 unit tests. The graph and all eight supplemental commands passed, as did a further test of the separately extracted compact kit. With the network disabled, the kit showed the expected fictional outcomes at four widths. The files could be selected from disk, checked with or without ERGs, and cleared. No network requests were observed.
+
+The day-60 [ERG denominator check](reference/README.md) is an analysis of reported percentages. The [two-visit form](../Review-plan.md) now matches the compact report. The [lab instructions](../Review.md) distinguish per-visit trace counts across all endpoints from accepted pairs at the chosen endpoint. The HTML and its calculations are unchanged from the original validation release. No new independent eye key was identified.
+
+[Corrected release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-validation.1) · [Compact kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-validation.1/Bristol-Review-Kit.zip) · [Full archive](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-validation.1/Bristol-Validation.zip)
+
 ## Original validation release
 
 The [public preflight snapshot](https://github.com/beta-cygnus/uveitis-research/tree/f3628fae4c01f2126e25a6c2f36d576bf17fea32) matched all 557 tracked files. Clean copies passed each of the three modes below, including all 166 commands and 256 unit tests for the full browser replay. The [discussion note](../Review.pdf) and [offline tool](../Validation.html) use the [evidence review](README.md) and [fictional demonstration](../window/README.md). Independent replication of the three preclinical evidence requirements remains open. Software checks do not confer scientific validity.
