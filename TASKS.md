@@ -1,4 +1,68 @@
-# Bristol · How much could recording changes explain?
+# Bristol · Would a recording change alter the research conclusion?
+
+**2026-12-28 22:38 UTC** · 2 of 12 complete · 4 active · 6 planned. Three external validation questions remain open.
+
+[Current analysis](validation/next/limits/PLAN.md) · [Complete task table](tasks.csv) · [Archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) · [Data requirements](validation/PLAN.md)
+
+```mermaid
+flowchart LR
+    K09["K09 · Recording analysis"]:::done
+    U01["U01 · Set the decision criteria"]:::done
+    K09 --> U01
+    U02["U02 · Check the Shayan records"]:::done
+    U01 --> U02
+    U03["U03 · Look for measured gain"]:::active
+    U01 --> U03
+    U04["U04 · Measure trough sensitivity"]:::active
+    U01 --> U04
+    U05["U05 · Revisit the three gaps"]:::active
+    U01 --> U05
+    U06["U06 · Test the published comparison"]:::active
+    U01 --> U06
+    U07["U07 · Test independent recordings"]:::planned
+    U03 --> U07
+    U08["U08 · Stress the gain assumptions"]:::planned
+    U06 --> U08
+    U03 --> U08
+    U09["U09 · Verify numerical claims"]:::planned
+    U04 --> U09
+    U07 --> U09
+    U08 --> U09
+    U02 --> U09
+    U10["U10 · Evaluate value for Bristol"]:::planned
+    U05 --> U10
+    U08 --> U10
+    U04 --> U10
+    U02 --> U10
+    U11["U11 · Check the schedule"]:::planned
+    U06 --> U11
+    U12["U12 · Verify the public package"]:::planned
+    U09 --> U12
+    U10 --> U12
+    U11 --> U12
+    classDef done fill:#e3f4ef,color:#0c5049,stroke:#8fc7bb
+    classDef active fill:#e4f0ff,color:#12559e,stroke:#90b8e4
+    classDef planned fill:#ffffff,color:#415a6d,stroke:#bdcfdc
+```
+
+| Task | Status | Evidence | Prerequisites |
+|---|---|---|---|
+| U01 | done | **[Set the decision criteria](validation/next/limits/PLAN.md)** · Name the reported outcome and the conditions that would change a lab decision. | K09 |
+| U02 | done | **[Check the Shayan records](validation/next/limits/shayan/README.md)** · Verify public files, marker definitions and limits on the examples. | U01 |
+| U03 | active | **Look for measured gain** · Distinguish electrical calibration from contact and biological variability. | U01 |
+| U04 | active | **Measure trough sensitivity** · Compare readings of an independent stored waveform and check units. | U01 |
+| U05 | active | **Revisit the three gaps** · Check the other leads and independent series against the criteria. | U01 |
+| U06 | active | **Test the published comparison** · Bound the dark response contrast after removing a shared trough. | U01 |
+| U07 | planned | **Test independent recordings** · Show what actual repeat measurements can constrain. | U03 |
+| U08 | planned | **Stress the gain assumptions** · Find recording differences needed to erase the group comparison. | U06 U03 |
+| U09 | planned | **Verify numerical claims** · Reproduce the bounds and challenge the assumptions. | U04 U07 U08 U02 |
+| U10 | planned | **Evaluate value for Bristol** · Show an actionable use and when to stop. | U05 U08 U04 U02 |
+| U11 | planned | **Check the schedule** · Prove a feasible allocation and compare predicted and actual run times. | U06 |
+| U12 | planned | **Verify the public package** · Check the release against the public commit. | U09 U10 U11 |
+
+Four researchers can cover the source, gain, waveform and evidence searches at once. The lead can also start the group comparison without waiting for the source searches. The unit-time path U01 → U03 → U07 → U09 → U12 needs at least five stages. A measured software speedup applies only to the timed calculation.
+
+## Previous recording analysis
 
 **2026-12-28 22:22 UTC** · 9 of 9 complete · 0 active · 0 planned. The archived 20 tasks are complete. Three external validation questions remain open.
 

@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Narrow the Bristol and Shayan decisions
+
+[Practical relevance checkpoint](validation/next/limits/Relevance.md) · [Source check](validation/next/limits/shayan/README.md) · [Analysis plan](validation/next/limits/PLAN.md) · [Current graph](TASKS.md). Existing Bristol work already documents differences in recovery. Quantify whether another archived view changes an original call. For Shayan, test the reported b-wave comparison. A one-pixel difference in reading allowance can reverse a limit inferred from the representative traces, whose eye links are unconfirmed. All three external questions remain open.
+
 ## 28 December 2026 · Published the Bristol recording kit and verified the downloads
 
 [Download the 305 KB kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-recording/Bristol-Recording-Kit.zip) or the [full research package](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-recording/Bristol-Recording-Research.zip). All seven [release assets](validation/next/calibration/Release.md) matched on anonymous download. Both manifests and 33 kit payloads and 944 source payloads matched the tagged project. The downloaded copies passed 28 recording checks, 48 archive checks, 48 recording browser layouts and 35 earlier browser layouts. All three independent evidence questions remain open.
