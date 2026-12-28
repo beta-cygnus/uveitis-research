@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Check what an uncertain eye match can change
+
+The [comparison plan](pairing/PLAN.md) asks if one unknown left-right correspondence can reverse the comparison even when all unilateral histories are held fixed. It also separates each week's comparison from the pooled and fellow-eye analyses. The first public package at [0a93cd0](https://github.com/beta-cygnus/uveitis-research/commit/0a93cd0e3000a73f335bef32b476355f4f5f3506) matched all 236 tracked files on download. Its clean extraction passed 67 commands, 134 unit tests and a separate compact-kit browser check.
+
 ## 28 December 2026 · A brief and a comparison that can run at the lab
 
 The [four-page brief](Brief.pdf), [local review form](Review-plan.md), [empty CSV header](Columns.csv) and [short walkthrough](Start.md) are ready. In Check records, select one scheduled interval and visibility group. Compare structural rises among eyes meeting the vitreous fall criterion and those below it. Both groups get their own distinct-animal counts. Enter the original study schedule when selecting local data.
