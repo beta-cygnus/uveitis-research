@@ -4,7 +4,7 @@
 
 ![Release checks and independent evidence requirements](Current.svg)
 
-[Current decisions](parallel/Status.md) · [Amdahl test](parallel/release/Results.md) · [Original downloads](parallel/release/Receipt.md) · [Dependency register](tasks.csv) · [Four-agent schedule](parallel/Graph.md) · [Updates](UPDATES.md)
+[Verified release](validation/Verification.md) · [Current decisions](parallel/Status.md) · [Amdahl test](parallel/release/Results.md) · [Original downloads](parallel/release/Receipt.md) · [Dependency register](tasks.csv) · [Four-agent schedule](parallel/Graph.md) · [Updates](UPDATES.md)
 
 [All 65 tasks](parallel/Combined.md) · [Cost of handoffs](parallel/Cost.md) · [Which records matter](parallel/Readiness.md) · [Kit check](parallel/kit_check.py)
 

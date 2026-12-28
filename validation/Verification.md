@@ -2,6 +2,22 @@
 
 **28 December 2026 UTC.** Use [the two-visit form](../Review-plan.md) with the compact kit. The [full-schedule form](../Longitudinal-plan.md) belongs with Explore.html. The [current register](../TASKS.md) and [latest check instructions](../parallel/Status.md) cover the correction and [166-command trial](../parallel/release/Results.md). Run `python -B -S parallel/review_checks.py` separately to verify the current graph and eight additional commands. With `--kit PATH` it checks the separately extracted reviewer kit too. These supplemental commands are outside the timed queue.
 
+## Verified public downloads
+
+[v2026.12.28-validation.1](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-validation.1) was published on 28 December 2026 at 08:54:28 UTC from [b3a2f263](https://github.com/beta-cygnus/uveitis-research/tree/b3a2f2635150862d5b6a47cc01dbaeeed15ee8a1). The release tag, owner, latest-release listing and all five anonymous downloads were verified. Each download matched the local file and the SHA-256 digest in the release notes. The compact kit’s 14 files and the full archive’s 580 files matched their manifests and the published source tree. Both archives include one additional checksum file.
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| [Bristol-Review-Kit.zip](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-validation.1/Bristol-Review-Kit.zip) | 78,488 | `a5c17bca35b1214b49fd25c35ff063420975120e35f804df40e9e9a452d68868` |
+| [Bristol-Task-Graph.png](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-validation.1/Bristol-Task-Graph.png) | 115,273 | `1afbe9eeee5c8b136cbfe56d482c0dc5ac09e3bb2ed19a69c35d6c430aced540` |
+| [Bristol-Validation.zip](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-validation.1/Bristol-Validation.zip) | 1,874,990 | `83cddc4111789ba401de72147eee970a79146e4e2fbd3fb792655be62ff2d841` |
+| [Review.pdf](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-validation.1/Review.pdf) | 49,554 | `97d9bcdbdebf4936d714ac380e6e99dfbfb9c8662351c892cf7b79d078180ddd` |
+| [Validation.html](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-validation.1/Validation.html) | 82,768 | `9e84c1c7e8b5cff38b4abe18570ad90b7b80587d94a9e65d406cbf06c83d8cd8` |
+
+The **downloaded** full project passed 166 of 166 commands with 256 unit tests and zero failures. The saved graph and eight supplemental checks passed. Checking the separate compact kit as a ninth supplemental command also passed. The browser loaded the downloaded kit at four widths, read the fictional files from disk, omitted and restored the ERG file, and cleared the form without a network request. No private source rows were used.
+
+The source export for that release matched all tracked files. Checks covered 143 CSV files, the JSON and SVG files, 108 task artifact paths and 1,217 Markdown, 43 HTML and 20 PDF references to project content. External website availability and biological validity require separate evidence.
+
 ## Corrected package
 
 In a [clean public preflight copy](https://github.com/beta-cygnus/uveitis-research/tree/1f934c76a3a0aad16ef3786aabfc5d0e40e071a9), all 580 files matched the tracked source. Both ZIPs passed independent manifest and content comparison. An extracted copy passed 166 commands with 256 unit tests. The graph and all eight supplemental commands passed, as did a further test of the separately extracted compact kit. With the network disabled, the kit showed the expected fictional outcomes at four widths. The files could be selected from disk, checked with or without ERGs, and cleared. No network requests were observed.

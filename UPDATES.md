@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Verify the corrected release from public downloads
+
+[The corrected release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-validation.1) is public. [All five anonymous downloads](validation/Verification.md) matched their published SHA-256 digests. Both manifests matched the tagged source, with 14 compact and 580 full-project files. The downloaded project passed all 166 commands and 256 unit tests, plus the separate [graph, package and timing checks](parallel/review_checks.py). The compact report ran offline. [65 of 65 tasks](TASKS.md) in the current graph are complete. All three independent validation questions remain open.
+
 ## 28 December 2026 · Complete all eight release checks
 
 The [clean preflight build](https://github.com/beta-cygnus/uveitis-research/tree/1f934c76a3a0aad16ef3786aabfc5d0e40e071a9) matched all 580 tracked files. The extracted project passed 166 commands and 256 tests. The [supplemental checks](parallel/review_checks.py) verified the graph, handoff schedules, forecasts, eye-pair bounds and the standalone kit. The [corrected kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-validation.1) ran offline across four widths with and without ERGs. The earlier release remains available for timing replication.
