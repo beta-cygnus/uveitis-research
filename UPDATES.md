@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Set a transfer test for the larger local queue
+
+The [new comparison](parallel/Expansion.md) freezes 109 Python commands in the preceding commit. It includes a three-worker run and tests whether the previous 3.58% effective serial fraction predicts the expanded workload. This runs alongside four research assignments. No time estimate for literature discovery is implied.
+
 ## 28 December 2026 · Located repeated same-eye recordings and checked which visits could change the score result
 
 In [a historical birdshot series](serial/README.md), across 12 eyes in six people whose bilateral vitreous cells went from detectable to quiet, mean bright scotopic amplitude rose but five values fell. One fell at least 25%. [Independent reading](validation/Overlap.md) confirmed timing differences, cohort overlap and an ambiguous angiography label. No synchronized record of image and trace quality was recovered.
