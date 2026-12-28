@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Measure parallel execution against a held-out prediction
+
+Four workers took a median 1.672 s for eight fixed cases, compared with 4.407 s at one worker. The [measured speedup was 2.636×](replay/README.md). Fitting Amdahl’s law on one and two workers predicted 2.478 s for four, an overestimate of 48.22%. It failed the planned 10% tolerance. The benchmark supports using four workers for this batch on this desktop. It does not measure the speed of research or forecast other machines.
+
 ## 28 December 2026 · Compare each eye through the next scheduled visit
 
 [A Bristol thesis, Fig. 4.3](https://research-information.bris.ac.uk/ws/portalfiles/portal/297442143/Amy_Ward_Thesis_Final_Edits_.pdf#page=149) illustrates late scarring and improved visibility using different eyes. The [new archive analysis](persistence/README.md) keeps the eye and schedule fixed, tracks losses of view and asks whether the grade is still elevated. Verify comparable retinal fields in the original images before interpreting this output.

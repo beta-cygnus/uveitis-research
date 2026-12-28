@@ -21,6 +21,7 @@ Independent computational project for discussion with ocular inflammation resear
 | Could field coverage change a measurement? | [Scar-area model](fields/README.md) tests obscuration, denominator choices and repeated coverage without assigning an anatomical grade. |
 | Can the comparison run locally? | [Offline auditor](archive/README.md) checks scheduled eye visits, grade thresholds, ERG and missingness. The [browser calculation](webcheck/README.md) has a matching interface. The example is fictional. |
 | Does a rise move or persist? | [Linked grade bounds](intervals/README.md) reuse each visit across adjacent windows. [Follow-up](persistence/README.md) checks whether the higher grade persists to the next scheduled visit. The [Bristol and veterinary sources](external/README.md) illustrate why linkage matters. |
+| Does more parallel work help? | [Timing study](replay/README.md) checks the same 80,000 simulations at one, two and four workers. |
 | What has changed? | [Research updates](UPDATES.md) summarize completed work, caveats and current priorities. |
 
 ## Evidence standards
