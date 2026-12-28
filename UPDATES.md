@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Complete the validation package checks
+
+The [preflight source export](https://github.com/beta-cygnus/uveitis-research/tree/f3628fae4c01f2126e25a6c2f36d576bf17fea32) matched all 557 tracked files. The [three verification modes](validation/Verification.md) passed 154, 162 and 166 commands respectively, including 256 unit tests each. Both ZIPs passed manifest checks. The extracted reviewer kit ran offline with and without ERG data. All 57 new tasks and 40 earlier tasks in the [public register](TASKS.md) are complete.
+
+**The research still needs external evidence.** A complete independent same-eye roster, comparable fields with masked assessments, and repeated quality-qualified absolute ERGs are still missing for the [three direct tests](validation/README.md). Additional computation cannot replace the original observations.
+
 ## 28 December 2026 · Adopt the measured schedule and prepare the Bristol package
 
 [The two-page discussion note](Review.pdf) contrasts two constructed assignments of identical totals, reports conditional visibility simulations and walks through an explicitly fictional cohort. [The reviewer guide](Review.md) includes a no-ERG check. Removing the ERG file preserves the four corroborated stable-total rises and leaves all three corresponding vitreous falls without a functional test.

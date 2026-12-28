@@ -95,7 +95,7 @@ Y54,Lead,Retime identical work,Run matched four-worker comparisons and a new Amd
 Y55,Evidence,Bristol cohort check,Test which within-eye conclusions survive changing membership and identical structural grade distributions,Y51,done,2026-12-28 08:16:13,validation/ward/README.md
 Y56,Rodent,Direction of visibility,Separate improving and worsening fields and require original structural pairs in every numeric comparison,Y51,done,2026-12-28 08:22:40,window/Visibility.md
 Y57,Animal,ERG recordability,Keep absent and non-recordable outcomes apart from numeric zero and technical rejection in the local report,Y51,done,2026-12-28 08:22:40,validation/animal/recordability.md
-Y11,Lead,Verify and release,"Check calculations, public package, summaries and task dependencies",Y09 Y10 Y29 Y46 Y47 Y48 Y49 Y51 Y54 Y55 Y56 Y57,active,2026-12-28 08:28:48,validation/Verification.md
+Y11,Lead,Verify and release,"Check calculations, public package, summaries and task dependencies",Y09 Y10 Y29 Y46 Y47 Y48 Y49 Y51 Y54 Y55 Y56 Y57,done,2026-12-28 08:30:58,validation/Verification.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md
 Q3,External,Functional endpoint,Quality-qualified linked amplitudes with the same measure and units over time,F2 M3,external,2026-12-28 04:16:55,mouse/README.md

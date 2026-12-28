@@ -1,6 +1,8 @@
 # Reproduce this Bristol review
 
-**28 December 2026 UTC.** The local release candidate passed all 166 commands and 256 unit tests. The [discussion note](../Review.pdf) and [offline tool](../Validation.html) use the [evidence review](README.md) and [fictional demonstration](../window/README.md). Independent replication of the three preclinical evidence requirements remains open. Software checks do not confer scientific validity.
+**28 December 2026 UTC.** The [public preflight snapshot](https://github.com/beta-cygnus/uveitis-research/tree/f3628fae4c01f2126e25a6c2f36d576bf17fea32) matched all 557 tracked files. Clean copies passed each of the three modes below, including all 166 commands and 256 unit tests for the full browser replay. The [discussion note](../Review.pdf) and [offline tool](../Validation.html) use the [evidence review](README.md) and [fictional demonstration](../window/README.md). Independent replication of the three preclinical evidence requirements remains open. Software checks do not confer scientific validity.
+
+We checked 143 CSVs for row widths, parsed the JSON and SVG files and checked the destinations of 1,070 Markdown, 43 HTML and 20 PDF links to local project files in the preflight snapshot. No unresolved local targets were found. This does not certify availability of external websites. A separate check opened the compact ZIP contents offline, loaded the supplied files from disk, omitted and restored ERG data and cleared the report at four screen widths. No network requests were observed.
 
 ## Pick the least expensive check
 

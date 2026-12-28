@@ -1,6 +1,6 @@
 # Bristol · Same-eye validation
 
-**2026-12-28 08:28 UTC** · 56 of 57 new tasks complete · 1 active · 0 planned · 40 earlier tasks complete · 3 evidence questions open.
+**2026-12-28 08:30 UTC** · 57 of 57 new tasks complete · 0 active · 0 planned · 40 earlier tasks complete · 3 evidence questions open.
 
 ![Four-agent plan, one critical chain and three open evidence questions.](Task-Graph.svg)
 
@@ -145,7 +145,7 @@ flowchart TB
     Y51 --> Y56
     Y57["Y57 · ERG recordability"]:::done
     Y51 --> Y57
-    Y11["Y11 · Verify and release"]:::active
+    Y11["Y11 · Verify and release"]:::done
     Y09 --> Y11
     Y46 --> Y11
     Y48 --> Y11
@@ -220,7 +220,7 @@ flowchart TB
 | Y55 | done | **[Bristol cohort check](validation/ward/README.md)** · Test which within-eye conclusions survive changing membership and identical structural grade distributions | Y51 | Evidence |
 | Y56 | done | **[Direction of visibility](window/Visibility.md)** · Separate improving and worsening fields and require original structural pairs in every numeric comparison | Y51 | Rodent |
 | Y57 | done | **[ERG recordability](validation/animal/recordability.md)** · Keep absent and non-recordable outcomes apart from numeric zero and technical rejection in the local report | Y51 | Animal |
-| Y11 | active | **[Verify and release](validation/Verification.md)** · Check calculations, public package, summaries and task dependencies | Y09 Y10 Y29 Y46 Y47 Y48 Y49 Y51 Y54 Y55 Y56 Y57 | Lead |
+| Y11 | done | **[Verify and release](validation/Verification.md)** · Check calculations, public package, summaries and task dependencies | Y09 Y10 Y29 Y46 Y47 Y48 Y49 Y51 Y54 Y55 Y56 Y57 | Lead |
 
 ## External evidence still needed
 
