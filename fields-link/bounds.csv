@@ -1,0 +1,6 @@
+method,compatible_n,reported_318_compatible,min_full_mismatch,max_full_mismatch,both_invisible_min,both_invisible_max,one_reader_only_min,one_reader_only_max,both_visible_min,both_visible_max
+CFP,337,0,38,40,97,113,7,39,201,217
+swBAF,333,0,21,23,,,,,,
+lwBAF,331,0,24,25,,,,,,
+GAF,331,0,19,20,,,,,,
+IRAF,327,0,19,20,,,,,,

@@ -1,0 +1,11 @@
+label,expert_good,poor_votes_0,poor_votes_1,poor_votes_2,poor_votes_3
+field,1,91,2,0,0
+field,0,0,0,4,3
+contrast,1,68,3,0,0
+contrast,0,0,0,10,19
+illumination,1,87,0,0,0
+illumination,0,0,0,6,7
+artifacts,1,53,0,0,0
+artifacts,0,0,0,13,34
+overall,1,74,0,0,0
+overall,0,0,0,5,21

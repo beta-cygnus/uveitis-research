@@ -1,12 +1,12 @@
 # Bristol · Same-eye validation
 
-**2026-12-28 06:29 UTC** · 6 of 16 new tasks complete · 6 active · 4 planned · 40 earlier tasks complete · 3 evidence questions open.
+**2026-12-28 06:46 UTC** · 16 of 24 new tasks complete · 4 active · 4 planned · 40 earlier tasks complete · 3 evidence questions open.
 
 ![Four parallel assignments converge on one review. Three external evidence questions remain open.](Task-Graph.svg)
 
 [Decision rules](validation/PLAN.md) · [Dependency register](tasks.csv) · [Updates](UPDATES.md) · [Project](README.md)
 
-Assignments can overlap. One agent can supervise a local timing run while examining studies. The task count includes calculations, source checks and delivery. Evidence status changes only when the observations support a test.
+Vertical arrows show each agent’s work sequence. The register gives cross-column dependencies. The lead also supervised a local timing run during the search. The task count includes calculations, source checks and delivery. Evidence status changes only when the observations support a test.
 
 ## Independent validation
 
@@ -15,16 +15,24 @@ Assignments can overlap. One agent can supervise a local timing run while examin
 | Y01 | done | **[Freeze decision rules](validation/PLAN.md)** · Define the three tests, independence and the held-out timing target | H4 | Lead |
 | Y02 | done | **[Rodent sources](rodent/README.md)** · Check independent eye identifiers and repeated ocular observations | F1a M3 | Rodent |
 | Y03 | done | **[Other species](animal/README.md)** · Check retinal findings, opacity, visit timing and absolute ERG | F3 F4 | Animal |
-| Y04 | done | **[Human comparisons](human-link/README.md)** · Test an eye-level implication in a separate population without exporting participant records | F5 F8 | Human |
-| Y05 | active | **Bristol and visibility** · Check accessible primary labels, repeated fields and the effect of losing a view | T3 T4 | Lead |
+| Y04 | done | **[Human comparisons](human-link/README.md)** · Test an eye-level implication in a separate population without exporting participant records | F5 F8 | Evidence |
+| Y05 | done | **[Bristol and visibility](validation/Bristol.md)** · Check accessible primary labels, repeated fields and the effect of losing a view | T3 T4 | Lead |
 | Y06 | done | **[Time the fixed queue](parallel/README.md)** · Measure all 69 checks at 1, 2 and 4 workers and audit the forecast and load balance | Y01 H2 | Lead |
-| Y07 | active | **Independent control** · Test one measurement assumption against externally linked observations | Y01 | Lead |
-| Y12 | active | **Independent graders** · Check whether reported agreement includes invisible or ungradable regions | Y02 | Rodent |
-| Y13 | done | **[Repeated human recordings](human-link/Serial.md)** · Verify paired amplitude changes under uncertain side order and optical exclusions | Y04 | Human |
-| Y14 | active | **Independent control replay** · Recount the locked sample and evaluate directional bias from the same public records | Y03 Y01 | Animal |
-| Y15 | active | **Repeated rat outcomes** · Test the identity, schedule and attrition assumptions in recurrent uveitis records | Y13 | Human |
-| Y16 | active | **Held-out side comparison** · Check a suspected direction effect in animals outside the paired analysis | Y01 | Lead |
-| Y08 | planned | **Cross-check linkage** · Verify best candidates, population independence, endpoint keys and exclusions | Y02 Y03 Y04 Y05 Y07 Y12 Y13 Y14 Y15 Y16 | Lead |
+| Y07 | done | **[Independent control](control/README.md)** · Test one measurement assumption against externally linked observations | Y01 | Lead |
+| Y12 | done | **[Independent graders](fields-link/README.md)** · Check whether reported agreement includes invisible or ungradable regions | Y02 | Rodent |
+| Y13 | done | **[Repeated human recordings](human-link/Serial.md)** · Verify paired amplitude changes under uncertain side order and optical exclusions | Y04 | Evidence |
+| Y14 | done | **[Independent control replay](control/sql/README.md)** · Recount the locked sample and evaluate directional bias from the same public records | Y03 Y01 | Animal |
+| Y15 | done | **[Repeated rat outcomes](rat-link/README.md)** · Test the identity, schedule and attrition assumptions in recurrent uveitis records | Y13 | Evidence |
+| Y16 | done | **[Held-out side comparison](control/Holdout.md)** · Check a suspected direction effect in animals outside the paired analysis | Y01 | Lead |
+| Y17 | done | **[Publication overlap](order-check/README.md)** · Check eye orientation, duplicate sources and date alignment against the original JAX spreadsheets | Y14 | Animal |
+| Y18 | done | **[Time and family checks](side-check/README.md)** · Test date, litter and missingness dependence independently | Y12 Y16 | Rodent |
+| Y19 | active | **Thesis source records** · Check whether a second publication or thesis gives new eye keys | Y18 | Rodent |
+| Y20 | active | **Independent facility** · Challenge the inter-eye asymmetry at another site without assuming transfer between cohorts | Y17 | Animal |
+| Y21 | done | **[Independent reading](validation/Checks.md)** · Test case mapping, reader denominators and changes over calendar time | Y15 Y03 Y12 | Evidence |
+| Y22 | done | **[Six-mouse scenarios](control/Design.md)** · Measure how side assignment affects the same decision using exact sampling without replacement | Y16 | Lead |
+| Y23 | active | **Independent thesis reading** · Check the source of ambiguous grade readings without relying on the first extraction | Y21 | Evidence |
+| Y24 | active | **Separate clinical score components** · Quantify whether one score could obscure a change in a distinct component | Y22 | Lead |
+| Y08 | planned | **Cross-check linkage** · Verify best candidates, population independence, endpoint keys and exclusions | Y02 Y03 Y04 Y05 Y07 Y12 Y13 Y14 Y15 Y16 Y17 Y18 Y19 Y20 Y21 Y22 Y23 Y24 | Lead |
 | Y09 | planned | **Decide lab value** · State which external questions changed and specify the next test capable of changing a lab conclusion | Y08 | Lead |
 | Y10 | planned | **Audit parallel work** · Separate observed agent overlap from numerical speedup and identify serial dependencies | Y06 Y08 | Lead |
 | Y11 | planned | **Verify and release** · Check calculations, public package, summaries and task dependencies | Y09 Y10 | Lead |

@@ -2,7 +2,7 @@
 
 **One published primate eye had a blurred but imageable vitreous on day 5, a clear vitreous from day 14, and foveal atrophy on day 28.** At day 28, each of four full-field electroretinogram (ERG) traces had a smaller excursion than its fellow-eye trace. This is an adjacent surgical cohort, separate from spontaneous or autoimmune uveitis. The comparison is between eyes at one visit. It cannot establish a decline from baseline, a new injury, or the reason for the difference.
 
-[Liu et al. (2021), Additional file 1, Table S2](https://pmc-oa-opendata.s3.amazonaws.com/PMC8314642.1/13287_2021_2395_MOESM1_ESM.docx) labels its clarity observations as postoperative inflammation. **The entries describe visibility.** There is no separate graded cell series here. The report describes lens clouding and foveal trauma during the procedure in this case. We found no corresponding day-28 lens grade. A clear vitreous does not establish clear optics throughout the eye.
+[Liu et al. (2021), Additional file 1, Table S2](https://pmc-oa-opendata.s3.amazonaws.com/PMC8314642.1/13287_2021_2395_MOESM1_ESM.docx) labels its clarity observations as postoperative inflammation. **The entries describe visibility.** There is no separate graded cell series here. The report describes lens clouding and foveal trauma during the procedure in this case. We found no corresponding day-28 lens grade. A clear vitreous does not establish clear optics throughout the eye. The authors also caution that localized foveal injury alone would be unlikely to account for a full-field abnormality.
 
 ## What is linked
 

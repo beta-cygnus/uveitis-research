@@ -1,0 +1,7 @@
+# Linkage challenge for a published JAX screen
+
+The directional difference in the IMPC analysis was known before this secondary check. Wotton et al. report a side order in a JAX screen. Software and instrument labels coincide, and an initial check found direct mouse identifier overlap with the left-eye observations. These facts motivate checking whether this archive duplicates IMPC measurements, rather than regarding it as a replication.
+
+* Read only the two analysis workbooks in [the published data release](https://zenodo.org/records/16944276). Describe available fields for quality. No inference of trial quality from a positive value, and no mining free-text notes.
+* Join a published mouse identifier to the exact IMPC external sample identifier within each response type on the same calendar day. Require explicit sides and a common IMPC session and specimen. Check whether both b-wave amplitudes agree in the stated orientation and how often they would agree if reversed. Do not align using amplitudes, abbreviate names, replace punctuation or relax the day rule to gain overlap.
+* Compare the fraction with the right side lower and the median right/left ratio in each archive and in linked pairs. Describe the published analysis set outside the exact match separately because earlier exports, quality selection and formatting may overlap. No independent replication claim, causal explanation, inference from raw traces or per-eye ordering claim.

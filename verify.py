@@ -40,6 +40,11 @@ CORE = (
     "parallel/check.py", "parallel/test_bench.py", "rodent/read.py",
     "animal/animal.py", "animal/test_animal.py", "human-link/check.py",
     "human-link/qualification.py", "human-link/serial_grades.py", "human-link/test_check.py",
+    "control/compare.py", "control/heldout.py", "control/test_cases.py",
+    "control/scenario.py", "control/test_scenario.py", "validation/six_dates.py control/mice.csv",
+    "side-check/side_check.py", "side-check/six.py", "order-check/order.py",
+    "validation/check.py", "rat-link/limits.py", "rat-link/test_limits.py",
+    "fields-link/quality.py", "fields-link/readers.py", "fields-link/test_checks.py",
 )
 EXAMPLES = {
     "archive/archive.py": ("same-eye-v1", {"all.joint": [2, 1], "all.joint_upper": [5, 3]}),

@@ -2,6 +2,14 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Tested image visibility, opacity flags and fixed-side comparisons
+
+Of 74 [uveitis photographs](fields-link/README.md) independently passed overall by three readers, eight had low contrast according to all three. A relevant [rat series](rat-link/README.md) illustrates the effect of excluding poor views, conditional on an uncertain denominator. The [Bristol workbook](validation/Bristol.md) contains molecular tables and no extracted eye-grade crosswalk.
+
+In the [mouse measurement control](control/README.md), the lens flag identified the lower dark response in 66/127 cases. Side differences persisted in [4,048 reserved pairs](control/Holdout.md), with important date and missingness limits. A [six-mouse scenario](control/Design.md) crossed the illustrative shortfall rule in 26.15% of all-right assignments versus 6.08% of all-left assignments. The result is specific to this archive and earlier dates dominate. A [duplicate-source audit](order-check/README.md) confirmed thousands of overlapping records. No correction factor or evidence of disease progression follows.
+
+[Independent checks](validation/Checks.md) cover identity, alternative denominators and the allocation calculation. [Current tasks](TASKS.md) include a different recording facility and new source plots for the earlier six-mouse study. None of the three external preclinical questions has yet been settled.
+
 ## 28 December 2026 · Linked individual observations and measured four-worker speed
 
 In [one primate eye](animal/README.md), clear vitreous from day 14 coexisted with day-28 foveal atrophy and smaller responses than the fellow eye in all four printed conditions. The missing baseline and the earlier lens problem matter. In [a human series](human-link/README.md), 9 of 40 eyes without recorded anterior reactivation had both fibrosis and subnormal ERG. A [separate serial check](human-link/Serial.md) found 5 of 12 eyes below an illustrative amplitude threshold despite stable broad fundus grades. Human cohorts may overlap. [Rodent group summaries](rodent/README.md) still lack individual joins. No source passes all three preclinical tests.

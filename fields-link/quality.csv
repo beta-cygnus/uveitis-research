@@ -1,0 +1,11 @@
+screen,overall_good,n,field_fail,contrast_fail,illumination_fail,artifacts_fail,fail_0,fail_1,fail_2,fail_3,fail_4
+expert,1,74,3,10,3,33,33,34,6,1,0
+expert,0,26,4,19,10,14,0,10,11,5,0
+reader1,1,75,2,11,2,32,34,35,6,0,0
+reader1,0,25,2,16,9,11,3,9,10,3,0
+reader2,1,76,4,10,3,31,36,32,8,0,0
+reader2,0,24,3,16,8,12,2,9,9,4,0
+reader3,1,76,4,11,3,31,34,35,7,0,0
+reader3,0,24,4,16,8,11,0,11,11,2,0
+vote,1,74,3,10,3,33,33,34,6,1,0
+vote,0,26,4,19,10,14,0,10,11,5,0

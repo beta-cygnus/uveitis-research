@@ -1,0 +1,10 @@
+dark,light,pairs
+R lower,R lower,1558
+R lower,tie,1
+R lower,L lower,830
+tie,R lower,2
+tie,tie,0
+tie,L lower,3
+L lower,R lower,390
+L lower,tie,0
+L lower,L lower,1251

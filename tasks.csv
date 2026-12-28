@@ -42,16 +42,24 @@ H4,Lead,Release checks,"Check the extracted package, references and public repos
 Y01,Lead,Freeze decision rules,"Define the three tests, independence and the held-out timing target",H4,done,2026-12-28 06:16:41,validation/PLAN.md
 Y02,Rodent,Rodent sources,Check independent eye identifiers and repeated ocular observations,F1a M3,done,2026-12-28 06:26:58,rodent/README.md
 Y03,Animal,Other species,"Check retinal findings, opacity, visit timing and absolute ERG",F3 F4,done,2026-12-28 06:26:58,animal/README.md
-Y04,Human,Human comparisons,Test an eye-level implication in a separate population without exporting participant records,F5 F8,done,2026-12-28 06:26:58,human-link/README.md
-Y05,Lead,Bristol and visibility,"Check accessible primary labels, repeated fields and the effect of losing a view",T3 T4,active,2026-12-28 06:16:41,validation/Bristol.md
+Y04,Evidence,Human comparisons,Test an eye-level implication in a separate population without exporting participant records,F5 F8,done,2026-12-28 06:26:58,human-link/README.md
+Y05,Lead,Bristol and visibility,"Check accessible primary labels, repeated fields and the effect of losing a view",T3 T4,done,2026-12-28 06:43:47,validation/Bristol.md
 Y06,Lead,Time the fixed queue,"Measure all 69 checks at 1, 2 and 4 workers and audit the forecast and load balance",Y01 H2,done,2026-12-28 06:26:58,parallel/README.md
-Y07,Lead,Independent control,Test one measurement assumption against externally linked observations,Y01,active,2026-12-28 06:21:14,control/README.md
-Y12,Rodent,Independent graders,Check whether reported agreement includes invisible or ungradable regions,Y02,active,2026-12-28 06:26:58,fields-link/README.md
-Y13,Human,Repeated human recordings,Verify paired amplitude changes under uncertain side order and optical exclusions,Y04,done,2026-12-28 06:29:02,human-link/Serial.md
-Y14,Animal,Independent control replay,Recount the locked sample and evaluate directional bias from the same public records,Y03 Y01,active,2026-12-28 06:26:58,control/Audit.md
-Y15,Human,Repeated rat outcomes,"Test the identity, schedule and attrition assumptions in recurrent uveitis records",Y13,active,2026-12-28 06:29:02,rat-link/README.md
-Y16,Lead,Held-out side comparison,Check a suspected direction effect in animals outside the paired analysis,Y01,active,2026-12-28 06:29:02,control/Holdout.md
-Y08,Lead,Cross-check linkage,"Verify best candidates, population independence, endpoint keys and exclusions",Y02 Y03 Y04 Y05 Y07 Y12 Y13 Y14 Y15 Y16,planned,2026-12-28 06:16:41,validation/evidence.csv
+Y07,Lead,Independent control,Test one measurement assumption against externally linked observations,Y01,done,2026-12-28 06:43:47,control/README.md
+Y12,Rodent,Independent graders,Check whether reported agreement includes invisible or ungradable regions,Y02,done,2026-12-28 06:43:47,fields-link/README.md
+Y13,Evidence,Repeated human recordings,Verify paired amplitude changes under uncertain side order and optical exclusions,Y04,done,2026-12-28 06:29:02,human-link/Serial.md
+Y14,Animal,Independent control replay,Recount the locked sample and evaluate directional bias from the same public records,Y03 Y01,done,2026-12-28 06:43:47,control/sql/README.md
+Y15,Evidence,Repeated rat outcomes,"Test the identity, schedule and attrition assumptions in recurrent uveitis records",Y13,done,2026-12-28 06:43:47,rat-link/README.md
+Y16,Lead,Held-out side comparison,Check a suspected direction effect in animals outside the paired analysis,Y01,done,2026-12-28 06:43:47,control/Holdout.md
+Y17,Animal,Publication overlap,"Check eye orientation, duplicate sources and date alignment against the original JAX spreadsheets",Y14,done,2026-12-28 06:43:47,order-check/README.md
+Y18,Rodent,Time and family checks,"Test date, litter and missingness dependence independently",Y12 Y16,done,2026-12-28 06:43:47,side-check/README.md
+Y19,Rodent,Thesis source records,Check whether a second publication or thesis gives new eye keys,Y18,active,2026-12-28 06:43:47,theses/README.md
+Y20,Animal,Independent facility,Challenge the inter-eye asymmetry at another site without assuming transfer between cohorts,Y17,active,2026-12-28 06:43:47,outside/README.md
+Y21,Evidence,Independent reading,"Test case mapping, reader denominators and changes over calendar time",Y15 Y03 Y12,done,2026-12-28 06:46:39,validation/Checks.md
+Y22,Lead,Six-mouse scenarios,Measure how side assignment affects the same decision using exact sampling without replacement,Y16,done,2026-12-28 06:46:39,control/Design.md
+Y23,Evidence,Independent thesis reading,Check the source of ambiguous grade readings without relying on the first extraction,Y21,active,2026-12-28 06:46:39,validation/Vector.md
+Y24,Lead,Separate clinical score components,Quantify whether one score could obscure a change in a distinct component,Y22,active,2026-12-28 06:46:39,components/README.md
+Y08,Lead,Cross-check linkage,"Verify best candidates, population independence, endpoint keys and exclusions",Y02 Y03 Y04 Y05 Y07 Y12 Y13 Y14 Y15 Y16 Y17 Y18 Y19 Y20 Y21 Y22 Y23 Y24,planned,2026-12-28 06:16:41,validation/evidence.csv
 Y09,Lead,Decide lab value,State which external questions changed and specify the next test capable of changing a lab conclusion,Y08,planned,2026-12-28 06:16:41,validation/README.md
 Y10,Lead,Audit parallel work,Separate observed agent overlap from numerical speedup and identify serial dependencies,Y06 Y08,planned,2026-12-28 06:16:41,parallel/Work.md
 Y11,Lead,Verify and release,"Check calculations, public package, summaries and task dependencies",Y09 Y10,planned,2026-12-28 06:16:41,validation/Verification.md

@@ -20,6 +20,8 @@ Independent computational project for discussion with ocular inflammation resear
 
 [Mouse group estimates](rodent/README.md) · [Primate case with matched images and recordings](animal/README.md) · [Human recurrence, fibrosis and ERG](human-link/README.md) · [Serial amplitudes](human-link/Serial.md) · [69-command timing study](parallel/README.md)
 
+**New measurement checks** · [Bristol sources](validation/Bristol.md) · [Expert grading of 100 images](fields-link/README.md) · [Rat visibility and ERG](rat-link/README.md) · [Mouse opacity flags](control/README.md) · [Reserved eye pairs](control/Holdout.md) · [Side assignment scenarios](control/Design.md) · [Independent checks](validation/Checks.md)
+
 ## Where to start
 
 | Question | Evidence and next test |

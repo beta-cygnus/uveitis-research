@@ -1,0 +1,5 @@
+proc,type,both_waves,both_lower,opposite,tie_in_either,both_at_most_0.8,both_at_least_1
+IMPC_EYE_001,lens,127,43,41,0,16,43
+IMPC_EYE_001,cornea,63,22,16,0,9,25
+IMPC_EYE_003,lens,16,5,6,0,0,5
+IMPC_EYE_003,cornea,7,1,3,0,1,3
