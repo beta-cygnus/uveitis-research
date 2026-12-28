@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Separate common trough errors from changes in the two measured distances
+
+The [negative control](validation/next/calibration/observed/Interpretation.md) shows that common trough motion cancels from the peak-to-reference distance. None of the eleven minipig profiles fits one gain across dark steps with only such motion. The ten compatible cases at 10% need additional freedom. The minimum independent allowances for the printed profiles span roughly 1.41% to 25.32%. These are model requirements. Instrument precision remains unknown.
+
+Five serial [grid calibration passes](validation/next/calibration/forecast.json) predict an ideal four-worker speedup of 3.95×. The [timing plan](validation/next/calibration/TimingPlan.md) fixes the comparison before the parallel runs.
+
 ## 28 December 2026 · A missing reference can overturn the three-visit test
 
 The [fixed-baseline analysis](validation/next/calibration/Linked.md) tested 5,376 recording scenarios against the Shayan chart. At a hypothetical 20 µV shared offset limit and 300 µV scaling contribution, Reg-2.3 fits at each date separately but fails across the same ten eyes under the positive a-magnitude convention. [One changed eye or reference](validation/next/calibration/Loss.md) or a small extra allowance can remove that conflict. [Eleven paired minipig right eyes](validation/next/calibration/observed/README.md) provide a separate check of the recording model outside uveitis. The [task list](TASKS.md) marks six of nine follow-up tasks complete. All three biological evidence requirements remain open.

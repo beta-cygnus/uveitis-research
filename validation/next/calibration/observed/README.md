@@ -13,6 +13,8 @@ This is a [planned exploratory check](PLAN.md) of existing minipig recordings ou
 
 Counts are out of the same 11 animals. Each gain applies to both waves in an eye. Tolerances are hypothetical independent bounds on each reported magnitude at **both** visits, without a probability model. The last column illustrates a loss of discrimination. At zero allowance every printed B−A is positive, so a separate ratio of later to earlier B−A by step always supplies a gain and then a shift.
 
+[What must vary besides the trough?](Interpretation.md) A shared shift alone preserves B−A. All eleven eyes fail the one-gain test without some separate variation in the two distances. The 10% example permits that extra freedom.
+
 ## Two useful checks
 
 * **B435 fails at 20%.** Even after freely shifting both magnitudes together, step 3 requires g ≥ 8259/1762 (about 4.687), while step 5 requires g ≤ 51831/18745 (about 2.765). A timing concern in step 1 falls outside the four labels used. Allowing step-specific gains alone fits this eye at 20%. This failure concerns a single model of recording change.
