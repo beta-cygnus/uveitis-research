@@ -2,7 +2,7 @@
 
 **2026-12-28 22:22 UTC** · 9 of 9 complete · 0 active · 0 planned. The archived 20 tasks are complete. Three external validation questions remain open.
 
-[Current graph](Calibration.svg) · [Current analysis](validation/next/calibration/README.md) · [Complete task table](tasks.csv) · [Archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) · [Data requirements](validation/PLAN.md)
+[Recording kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-recording/Bristol-Recording-Kit.zip) · [Current graph](Calibration.svg) · [Current analysis](validation/next/calibration/README.md) · [Complete task table](tasks.csv) · [Archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) · [Data requirements](validation/PLAN.md)
 
 ```mermaid
 flowchart LR

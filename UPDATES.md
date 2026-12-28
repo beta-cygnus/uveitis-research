@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Published the Bristol recording kit and verified the downloads
+
+[Download the 305 KB kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-recording/Bristol-Recording-Kit.zip) or the [full research package](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-recording/Bristol-Recording-Research.zip). All seven [release assets](validation/next/calibration/Release.md) matched on anonymous download. Both manifests and 33 kit payloads and 944 source payloads matched the tagged project. The downloaded copies passed 28 recording checks, 48 archive checks, 48 recording browser layouts and 35 earlier browser layouts. All three independent evidence questions remain open.
+
 ## 28 December 2026 · All nine recording tasks completed and reproduced on public source
 
 The [public source replay](validation/next/calibration/Checks.md) verified 943 files and passed the 28 recording commands, 48 archive commands, both earlier suites, 48 recording layouts and 35 archive layouts. A second mathematical implementation agreed on 834 decisions, 1,056 fixed-input settings and 80 peak and input combinations. The [task graph](Calibration.svg) now shows nine of nine follow-up tasks complete, after twenty archive tasks. The three evidence requirements remain external. The [lab note](Calibration.pdf) and [recording check](RECORDINGS.md) summarize what existing records could change.
