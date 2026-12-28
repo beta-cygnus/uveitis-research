@@ -1,0 +1,7 @@
+# Secondary split check
+
+After the stored-time comparison, before computing split contrasts, use the same four DA 1 or 3 recordings and archived a and B times. Define N as the mean of all observed samples with time strictly negative, T at a and P at B. Define A = N − T, B = P − T and D = P − N. Use no rejection, extra filtering or sub-sample interpolation in the point calculation.
+
+Within each recording enumerate all complementary trial partitions of sizes as equal as possible, in both directions. Four trials give six oriented splits of two versus two. Three trials give six of one versus two or two versus one. Compute the effective D ratio g and residual u = A′ − gA each would require under a pure common gain plus a shared additive change. Report the largest reciprocal factor, absolute residual and whether both distances stay positive. Repeat with 0.5 ms earlier a on both means. Repeat at ±0.5 ms around the archived B time to assess marker sensitivity of g. Use continuous piecewise linear voltage envelopes for this latter check.
+
+There is no documented sweep pairing or shared gain across strengths. To test whether this extra assumption could matter, take the Cartesian product of the two sets of six oriented splits per eye. Check if the two exact D ratios can match, and how much the destination D values would need to change proportionally to permit one common g. Include ±0.5 ms peak sensitivity. These are deliberately all formal combinations on reused sweeps. No exchangeability, time sequence or calibration-interval interpretation.

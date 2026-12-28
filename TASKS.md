@@ -1,6 +1,6 @@
 # Bristol · Would a recording change alter the research conclusion?
 
-**2026-12-28 22:38 UTC** · 2 of 12 complete · 4 active · 6 planned. Three external validation questions remain open.
+**2026-12-28 22:43 UTC** · 5 of 12 complete · 2 active · 5 planned. Three external validation questions remain open.
 
 [Current analysis](validation/next/limits/PLAN.md) · [Complete task table](tasks.csv) · [Archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) · [Data requirements](validation/PLAN.md)
 
@@ -11,15 +11,15 @@ flowchart LR
     K09 --> U01
     U02["U02 · Check the Shayan records"]:::done
     U01 --> U02
-    U03["U03 · Look for measured gain"]:::active
+    U03["U03 · Look for measured gain"]:::done
     U01 --> U03
-    U04["U04 · Measure trough sensitivity"]:::active
+    U04["U04 · Measure trough sensitivity"]:::done
     U01 --> U04
-    U05["U05 · Revisit the three gaps"]:::active
+    U05["U05 · Revisit the three gaps"]:::done
     U01 --> U05
     U06["U06 · Test the published comparison"]:::active
     U01 --> U06
-    U07["U07 · Test independent recordings"]:::planned
+    U07["U07 · Test independent recordings"]:::active
     U03 --> U07
     U08["U08 · Stress the gain assumptions"]:::planned
     U06 --> U08
@@ -49,11 +49,11 @@ flowchart LR
 |---|---|---|---|
 | U01 | done | **[Set the decision criteria](validation/next/limits/PLAN.md)** · Name the reported outcome and the conditions that would change a lab decision. | K09 |
 | U02 | done | **[Check the Shayan records](validation/next/limits/shayan/README.md)** · Verify public files, marker definitions and limits on the examples. | U01 |
-| U03 | active | **Look for measured gain** · Distinguish electrical calibration from contact and biological variability. | U01 |
-| U04 | active | **Measure trough sensitivity** · Compare readings of an independent stored waveform and check units. | U01 |
-| U05 | active | **Revisit the three gaps** · Check the other leads and independent series against the criteria. | U01 |
+| U03 | done | **[Look for measured gain](validation/next/limits/Gain.md)** · Distinguish electrical calibration from contact and biological variability. | U01 |
+| U04 | done | **[Measure trough sensitivity](validation/next/limits/markers/README.md)** · Compare readings of an independent stored waveform and check units. | U01 |
+| U05 | done | **[Revisit the three gaps](validation/next/limits/evidence/README.md)** · Check the other leads and independent series against the criteria. | U01 |
 | U06 | active | **Test the published comparison** · Bound the dark response contrast after removing a shared trough. | U01 |
-| U07 | planned | **Test independent recordings** · Show what actual repeat measurements can constrain. | U03 |
+| U07 | active | **Test independent recordings** · Show what actual repeat measurements can constrain. | U03 |
 | U08 | planned | **Stress the gain assumptions** · Find recording differences needed to erase the group comparison. | U06 U03 |
 | U09 | planned | **Verify numerical claims** · Reproduce the bounds and challenge the assumptions. | U04 U07 U08 U02 |
 | U10 | planned | **Evaluate value for Bristol** · Show an actionable use and when to stop. | U05 U08 U04 U02 |

@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Separate actual marking sensitivity from amplifier drift
+
+[Independent stored signals](validation/next/limits/markers/README.md) show that moving the positive peak alone can imply 7.52–9.16 µV of apparent trough movement. [Gain review](validation/next/limits/Gain.md) distinguishes impedance, electrode position, amplitude ratios and voltage checks. [Newly examined chronic mouse results](validation/next/limits/evidence/README.md) supply seven matched light levels at two times. A 20% summary depends on the chosen level. No linked eye key or new external validation.
+
 ## 28 December 2026 · Narrow the Bristol and Shayan decisions
 
 [Practical relevance checkpoint](validation/next/limits/Relevance.md) · [Source check](validation/next/limits/shayan/README.md) · [Analysis plan](validation/next/limits/PLAN.md) · [Current graph](TASKS.md). Existing Bristol work already documents differences in recovery. Quantify whether another archived view changes an original call. For Shayan, test the reported b-wave comparison. A one-pixel difference in reading allowance can reverse a limit inferred from the representative traces, whose eye links are unconfirmed. All three external questions remain open.

@@ -1,0 +1,9 @@
+# Within-record marker check, fixed before comparing voltages
+
+The example exam in [Lindner 2025, supplement 1](https://doi.org/10.1007/s10633-025-10017-2) contains bilateral dark-adapted ERG channels at 0.01, 1 and 3. There are individual trial samples and a single pair of marker times per eye × strength. Use the brighter 1 and 3 pairs as primary. Retain the dim 0.01 as an explicit negative check because the early a-wave may not be distinct. Exclude OP channels. Assess both brighter levels together per eye without any cross-eye or cross-session matching.
+
+At each stored a time on the equal-weight arithmetic mean of the unmodified trial voltages, keep baseline and the b marker fixed. Enumerate moving just the a marker within ±1, 2, 4 or 8 samples (0.5, 1, 2 or 4 ms), including staying in place. Report signed shared-amplitude ranges and compare the recorded time to the deepest point within each window. Separately quantify how much one consistent signed timing change across bright trials can move both wave distances in both strengths of a given eye. Check the maximum effects on leave-one-trial-out means using the same stored marker time. These are constructed timing challenges, not measured reader errors, approved tolerances or the original device's processing.
+
+Retain all trials and report signal polarity and the dim control. Use source data units nV, stored times s and sampled time ms. Verify all source coordinates fall on the grid, B is explicitly relative to a, and B minus A is invariant to movement of that marker. Use a second calculation on voltage differences to check the output. Retain small derived summaries only.
+
+This plan was recorded after inspecting dimensions, units, times and labels. The source was first identified in this project by public targeted search. One exam cannot supply a population bound, establish independence or calibrate Shayan.
