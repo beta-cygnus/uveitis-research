@@ -14,6 +14,10 @@ Extract the kit and open **Validation.html**. Choose **Lab report**. The fiction
 
 Use the [two-visit form](Review-plan.md) with **Lab report**. For persistence at a third scheduled visit, use the [full-schedule form](Longitudinal-plan.md) with [Explore.html](Explore.html) and its own header. The original release mixed these two workflows. The [correction](parallel/release/Receipt.md) affects the instructions only.
 
+## Current work
+
+[Four-lead follow-up and planned simulations](validation/leads/PLAN.md) · [Current task graph](TASKS.md) · [Last checked release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-validation.1)
+
 ## What to bring to a lab
 
 Ask whether a report of stable fundus scores would change if a component rose in the same eye. Verify the whole eligible roster and coverage of the original grading field. Count unresolved views and missing recordings separately. [Bristol’s aggregate scores](validation/ward/README.md) · [Why this could matter in Bristol](bridge/Bristol.md) · [Independent example check](window/Independent.md) · [Uncertain visibility](components/Visibility.md)

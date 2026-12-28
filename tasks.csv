@@ -104,6 +104,18 @@ Z5,Lead,Time the released verifier,Run all 166 shipped commands in balanced bloc
 Z6,Evidence,Audit forecast errors,"Check output equality, forecast errors and sensitivity to excluding a block",Z5,done,2026-12-28 08:50:20,parallel/release/Results.md
 Z7,Animal,Correct the compact form,"Match the two-visit controls, distinguish missing endpoints and retest the handout",Z4,done,2026-12-28 08:44:03,Review-plan.md
 Z8,Lead,Publish verified status,"Reconcile the board, verify the updated kit and publish the evidence and timing decisions",Z2 Z6 Z7,done,2026-12-28 08:53:00,parallel/Status.md
+L01,Lead,Set external tests,Fix inclusion rules and prediction comparison before calculating new control results.,Z8,done,2026-12-28 09:02:46,validation/leads/PLAN.md
+L02,Animal,Shayan,"Check eye correspondence, repeat visits, chart uncertainty and any accessible source table.",Z8,active,2026-12-28 09:02:46,validation/leads/shayan/README.md
+L03,Evidence,Zhang,"Resolve what can be verified across publications, repositories and related cohorts.",Z8,active,2026-12-28 09:02:46,validation/leads/zhang/README.md
+L04,Rodent,Crabtree,"Check analysis side, accessible files and reader requirements.",Z8,active,2026-12-28 09:02:46,validation/leads/crab/README.md
+L05,Lead,Harvard,Compare metadata with published figures. Preserve uncertain dates and units.,Z8,active,2026-12-28 09:02:46,validation/leads/harvard/README.md
+L06,Lead,Response model,Distinguish effective light from vertical response on an ordered curve with bounded error.,L01,active,2026-12-28 09:02:46,validation/profiles/Method.md
+L07,Lead,Test held-out peaks,Predict the middle strength and test linkage and measurement assumptions.,L06,planned,2026-12-28 09:02:46,validation/profiles/Control.md
+L08,Lead,Simulate joint observations,"Test clearing, shared reader error and technical exclusions with known truth.",L06,planned,2026-12-28 09:02:46,validation/profiles/Simulation.md
+L09,Lead,Review tool,Offer an offline example and local sensitivity check with explicit stop conditions.,L06,planned,2026-12-28 09:02:46,Profile.html
+L10,Rodent,Check calculations independently,Compare with an independent solution and check edge cases and examples.,L06,planned,2026-12-28 09:02:46,validation/profiles/Checks.md
+L11,Evidence,Reconcile validation gaps,"Assess source overlap, separate direct from partial evidence and rank the next existing record.",L02 L03 L04 L05,planned,2026-12-28 09:02:46,validation/leads/README.md
+L12,Lead,Verify and publish,Reproduce from a public copy and publish a concise Bristol handoff and research summary.,L07 L08 L09 L10 L11,planned,2026-12-28 09:02:46,validation/leads/Verification.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md
 Q3,External,Functional endpoint,Quality-qualified linked amplitudes with the same measure and units over time,F2 M3,external,2026-12-28 04:16:55,mouse/README.md

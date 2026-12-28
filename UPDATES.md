@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Reopen the four leads and specify a stronger optical test
+
+The [live graph](TASKS.md) now covers twelve tasks, including parallel reviews of Shayan, Zhang, the Harvard deposit and Crabtree. The [analysis plan](validation/leads/PLAN.md) specifies a test of a held-out electrical response, a separate check of how far a change in light delivery can explain a profile, and simulated eye records with known underlying changes. Existing rabbit summaries were already known. These checks can challenge a measurement assumption, while the three independent validation questions still require original source records.
+
 ## 28 December 2026 · Verify the corrected release from public downloads
 
 [The corrected release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-validation.1) is public. [All five anonymous downloads](validation/Verification.md) matched their published SHA-256 digests. Both manifests matched the tagged source, with 14 compact and 580 full-project files. The downloaded project passed all 166 commands and 256 unit tests, plus the separate [graph, package and timing checks](parallel/review_checks.py). The compact report ran offline. [65 of 65 tasks](TASKS.md) in the current graph are complete. All three independent validation questions remain open.
