@@ -42,7 +42,11 @@ def data():
     costs = [int(r['changed']) for r in rows('model/costs.csv')
              if (r['case'],r['cut'],r['cap'])==('free','2','1')]
     assert costs==[0,1,2,3,4,5,7,9]
-    return dict(snapshot=snap, distribution=dist, costs=costs,
+    selected={r['panel']:r['paths'].split('|') for r in rows('source/readings.csv') if r['nominated']=='1'}
+    paths={(r['panel'],r['mouse'],r['path']):[int(r[f'w{w}']) for w in range(1,13)] for r in rows('source/paths.csv')}
+    bilateral=[[paths[p,f'M{i+1}',selected[p][i]] for p in ('A3a','A2d')] for i in range(6)]
+    assert bilateral[0][0][-2:]==[7,6] and bilateral[0][1][-2:]==[4,5]
+    return dict(snapshot=snap, distribution=dist, costs=costs, bilateral=bilateral,
                 example={k:read(f'{k}/synthetic.csv') for k in ('archive','persistence','intervals','missing')})
 
 
@@ -50,6 +54,7 @@ def build():
     d = json.dumps(data(),ensure_ascii=True,allow_nan=False,separators=(',',':'))
     segments = [read('webcheck/same-eye.js').strip(),
                 "const tables = "+d.replace('<','\\u003c')+";\n"+read('app/main.js').strip().replace('/* REGIONAL */',read('app/region.js').strip())
+                .replace('/* MATCH */',read('app/pairing.js').strip())
                 .replace('/* WINDOW */',read('app/comparison.js').strip())]
     hashes = []
     scripts = []
@@ -60,6 +65,7 @@ def build():
         hashes.append("'sha256-"+sha+"'")
         scripts.append('<script>'+code+'</script>')
     html = (read('app/page.template').replace('@@ARCHIVE@@\n@@GUIDE@@',read('app/records.template'))
+            .replace('@@PAIRS@@',read('app/pairing.template'))
             .replace('@@SPATIAL@@',read('app/spatial.template'))
             .replace('@@SCRIPTS@@','\n'.join(scripts))
             .replace('@@HASHES@@',' '.join(hashes)).replace('@@CSS@@',read('app/style.css'))

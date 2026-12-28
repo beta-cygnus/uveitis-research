@@ -32,6 +32,20 @@ const textAt = async (p,key) => (await p.locator("#"+key).innerText()).replace(/
   assert.match(await textAt(p,"best"),/^7 of 7/);
   await p.keyboard.press("ArrowLeft");await p.keyboard.press("ArrowLeft");await p.keyboard.press("ArrowLeft");
   for(const q of ["balanced","aligned","uniform","together"])await p.selectOption("#law",q);
+  await nav("match");
+  assert.match(await textAt(p,"matchOutput"),/Initial 2\/5 1\/7 \+25\.71 M1 exchanged 1\/5 2\/7 −8\.57/);
+  assert.match(await textAt(p,"matchOutput"),/direction reverses/);
+  await p.locator("#match summary").click();
+  assert.match(await textAt(p,"matchGrades"),/M1 B 4→3 2→3 2→2/);
+  await p.locator("#match summary").click();
+  await p.selectOption("#matchWeek","0");
+  assert.match(await textAt(p,"matchOutput"),/\+1\.17 M1 exchanged 8\/37 23\/95 −2\.59/);
+  await p.selectOption("#matchWeek","1");
+  assert.match(await textAt(p,"matchOutput"),/Unavailable.*group is empty/);
+  await p.selectOption("#matchWeek","7");
+  await p.selectOption("#matchMouse","4");
+  assert.match(await textAt(p,"matchOutput"),/−12\.50 M4 exchanged 1\/4 3\/8 −12\.50/);
+  await p.selectOption("#matchMouse","1");await p.selectOption("#matchWeek","11");
   await nav("thick");
   assert.match(await textAt(p,"bound"),/^3 of 10/);
   await p.selectOption("#loss","50");
@@ -105,7 +119,7 @@ const textAt = async (p,key) => (await p.locator("#"+key).innerText()).replace(/
   await p.selectOption("#fixture","persistence");
   for(const w of [1440,1024,768,390,320]){
    await p.setViewportSize({width:w,height:940});
-   for(const v of ["vis","thick","light","region","audit","guide"]){
+   for(const v of ["vis","match","thick","light","region","audit","guide"]){
     await nav(v);
     const overflow=await p.evaluate(()=>[document.documentElement.scrollWidth,window.innerWidth]);
     assert.ok(overflow[0]<=overflow[1]+1,v+" "+overflow);
@@ -114,6 +128,6 @@ const textAt = async (p,key) => (await p.locator("#"+key).innerText()).replace(/
   }
   assert.deepEqual(errs,[]);
   await p.close();
-  console.log("PASS 6 views at 5 widths, offline controls, 4 fictional examples, local LF/CRLF input, byte checks, label 5, stale result clearing, no outside requests.");
+  console.log("PASS 7 views at 5 widths, offline controls, 4 fictional examples, local LF/CRLF input, byte checks, label 5, stale result clearing, no outside requests.");
  }finally{await b.close();}
 })().catch(e=>{console.error(e);process.exitCode=1});

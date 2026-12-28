@@ -1,0 +1,48 @@
+<section id="match" hidden aria-labelledby="mtitle">
+<p class="eyebrow">Auckland &nbsp; / &nbsp; Constructed eye histories</p>
+<h2 id="mtitle">Can one eye match reverse the result?</h2>
+<p class="lede">The published grades add the two eyes together. Here each total is split as evenly as possible between two hypothetical eyes. Exchange the two complete structural histories for one mouse and keep every grade fixed.</p>
+<div class="layout">
+<aside>
+<label for="matchWeek">Weeks to compare</label>
+<select id="matchWeek">
+<option value="1">1 to 2</option>
+<option value="2">2 to 3</option>
+<option value="3">3 to 4</option>
+<option value="4">4 to 5</option>
+<option value="5">5 to 6</option>
+<option value="6">6 to 7</option>
+<option value="7">7 to 8</option>
+<option value="8">8 to 9</option>
+<option value="9">9 to 10</option>
+<option value="10">10 to 11</option>
+<option value="11" selected>11 to 12</option>
+<option value="0">All weeks pooled</option>
+</select>
+<label for="matchMouse">Exchange structural histories</label>
+<select id="matchMouse">
+<option value="1">Mouse 1</option>
+<option value="2">Mouse 2</option>
+<option value="3">Mouse 3</option>
+<option value="4">Mouse 4</option>
+<option value="5">Mouse 5</option>
+<option value="6">Mouse 6</option>
+<option value="0">No exchange</option>
+</select>
+<p class="note">A and B are possible eyes. Their actual side is unknown. The exchange applies to all 12 visits. Exchanging both measures together would only rename the eyes.</p>
+<div class="limit" id="matchTotals"></div>
+</aside>
+<div class="figure">
+<p class="figtag">Eye match <span>Two possible assignments</span></p>
+<h3>How often did the structural grade rise?</h3>
+<p class="note">Compare eyes with a falling vitreous grade (V) against eyes with stable or rising V. Count changes of at least one category.</p>
+<div id="matchOutput" aria-live="polite" aria-atomic="true"></div>
+<details><summary>Inspect the constructed grades</summary><div id="matchGrades"></div></details>
+</div>
+</div>
+<div class="bottom">
+<div><h3>Why the example works</h3><p>At weeks 11 to 12 only one eye of mouse 1 has a vitreous decline. Only one has a structural rise. Change their correspondence and the rise moves to the other group. This window was chosen to illustrate the ambiguity.</p></div>
+<div><h3>Why another week differs</h3><p>At weeks 7 to 8, both eyes of mouse 4 must decline in vitreous grade and one must rise in structure. Exchanging the two structural histories cannot remove that event. It says nothing about when damage occurred.</p></div>
+</div>
+<p class="refs">These possibilities give no evidence of a labelling error. Six animals contribute repeatedly to the pooled result. The example assumes no visibility correction and has no electrical or quality measurements. Read the <a href="@@REPO@@pairing/README.md">exact bounds</a>, <a href="@@REPO@@pairing/Fellow.md">fellow-eye analysis</a> and <a href="@@REPO@@source/README.md">source record</a>.</p>
+</section>

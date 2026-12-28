@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Try the matching example offline
+
+[Explore.html](Explore.html) now includes **Eye match**. Change the week or the mouse whose complete structural histories are exchanged. Expand the constructed grades to see which rise changed groups. This exercise never guesses the correspondence in an actual archive. The [brief](Brief.pdf) and [tour](Start.md) show how it affects the proposed review.
+
+The calculator matched all 84 Python reference settings. The browser test exercised seven views at five widths, including an empty comparison, a reversal and a week where the match leaves the comparison unchanged.
+
 ## 28 December 2026 · One eye match can reverse a weekly comparison
 
 In a [constructed example](pairing/README.md) for weeks 11–12, exchanging one mouse’s two structural histories changes the structural rise fractions from 2/5 versus 1/7 to 1/5 versus 2/7. The first group has a vitreous decline. Every reported total remains fixed. This illustrates a linkage requirement and gives no evidence of error in the source.

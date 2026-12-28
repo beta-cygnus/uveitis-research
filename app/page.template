@@ -19,6 +19,7 @@
 </div>
 <nav aria-label="Choose a question">
 <button data-view="vis" aria-pressed="true">Visibility</button>
+<button data-view="match" aria-pressed="false">Eye match</button>
 <button data-view="thick" aria-pressed="false">Thickness &amp; ERG</button>
 <button data-view="light" aria-pressed="false">Optics</button>
 <button data-view="region" aria-pressed="false">Local function</button>
@@ -56,6 +57,7 @@
 </div>
 <p class="refs">Read the <a href="@@REPO@@model/Simulation.md">simulation</a>, <a href="@@REPO@@model/README.md">exact bounds</a> and <a href="@@REPO@@joint/README.md">two-measure check</a>. The <a href="https://doi.org/10.3390/biomedicines11072022">study</a> gives bilateral totals. Eye assignments, missed grades and visibility histories are hypothetical.</p>
 </section>
+@@PAIRS@@
 <section id="thick" hidden aria-labelledby="ttitle">
 <p class="eyebrow">Independent mouse study &nbsp; / &nbsp; Week&nbsp;12</p>
 <h2 id="ttitle">How much overlap is unavoidable?</h2>

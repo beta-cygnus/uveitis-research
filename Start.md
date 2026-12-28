@@ -4,11 +4,12 @@
 
 Read **Brief.pdf** for the argument and open **Explore.html** in a modern browser for the calculations. Both work offline. No local records are needed to try the examples. Source links open online. This independent project is for discussion with ocular inflammation researchers. There is no affiliation with Bristol, access to its private records or claim of biological validation.
 
-## Three examples to try
+## Four examples to try
 
 1. **Visibility.** Leave nine missed readings selected. The same number of missed categories has very different consequences depending on where they occur. Compare the model averages with the optimized ceiling. A possible explanation has no measured frequency.
-2. **Local function.** Choose a 10% starting contribution, up to 25% more effective light, 50% earlier saturation and exponent 1. Set recording error and change elsewhere to zero. A flat recording can coincide with loss of the entire regional contribution in this model. No image area alone can set the contribution.
-3. **Check records.** The fictional next-visit example shows three clear pairs meeting both grade criteria in two animals. One remains high, one falls below criterion and one has an unreadable follow-up. Try “Fictional · lost views” to see how the denominator changes.
+2. **Eye match.** Keep weeks 11 to 12 and mouse 1 selected. The same three structural rises lead to opposite comparisons in two compatible matches. Expand the table of constructed grades. Change to weeks 7 to 8 to see an example where the match cannot remove the event in mouse 4.
+3. **Local function.** Choose a 10% starting contribution, up to 25% more effective light, 50% earlier saturation and exponent 1. Set recording error and change elsewhere to zero. A flat recording can coincide with loss of the entire regional contribution in this model. No image area alone can set the contribution.
+4. **Check records.** The fictional next-visit example shows three clear pairs meeting both grade criteria in two animals. One remains high, one falls below criterion and one has an unreadable follow-up. Try “Fictional · lost views” to see how the denominator changes.
 
 ## If there is an existing study worth checking
 

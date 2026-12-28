@@ -42,7 +42,7 @@ for (const [,tag,id] of page.matchAll(/<(\w+)\b[^>]*?\sid="([^"]+)"/g)) {
 }
 const get = id => items.get(id);
 const assign = values => Object.entries(values).forEach(([id,v]) => { get(id).value = String(v); });
-assign({budget:9, law:"together", band:5, loss:0, px:2, fund:"none",
+assign({budget:9, matchWeek:11, matchMouse:1, law:"together", band:5, loss:0, px:2, fund:"none",
         ratio:"repeat", sat:50, slope:1, err:0, share:25, increase:25, startSat:50, power:1, noise:5, other:0});
 const document = {
   createElement: tag => new Item(tag),
@@ -74,6 +74,26 @@ function bars(id, fractions) {
   });
 }
 
+const matchRows=rows("pairing/relink.csv");
+assert.equal(matchRows.length,84);
+for(const row of matchRows) {
+  render({matchWeek:row.start,matchMouse:row.swap});
+  const out=get("matchOutput");
+  const cells=out.find("td").map(c=>c.textContent);
+  assert.equal(cells.length,6);
+  const ratio=(x,y)=>+y?x+"/"+y:"—";
+  assert.equal(cells[3],ratio(row.both,row.drops));
+  assert.equal(cells[4],ratio(row.rise_without_drop,row.without_drop));
+  if(row.difference==="") assert.equal(cells[5],"Unavailable");
+  else {
+    const [top,bottom=1]=row.difference.split("/").map(Number);
+    assert.ok(Math.abs(Number(cells[5].replace("−","-"))-100*top/bottom)<0.005001);
+  }
+  assert.equal(get("matchTotals").find("strong")[0].textContent,row.rises+" of "+row.intervals);
+  const baseline=matchRows.find(r=>r.swap==="0"&&r.start===row.start);
+  assert.equal(cells[0],ratio(baseline.both,baseline.drops));
+  assert.equal(cells[1],ratio(baseline.rise_without_drop,baseline.without_drop));
+}
 const cases = rows("model/placement.csv");
 const costs = rows("model/costs.csv").filter(r => r.case === "free" && r.cap === "1" && r.cut === "2");
 for (const law of ["uniform","together","aligned","balanced"]) {
@@ -166,4 +186,4 @@ for (const row of regionalRows) {
   assert.equal(get("graphic").find("circle").length,1);
 }
 assert.equal(regionalRows.length,555);
-console.log("PASS 208 placement rows, 1080 overlap choices, 720 optical cases including 108 reference intervals, 555 regional settings.");
+console.log("PASS 84 eye matches, 208 placement rows, 1080 overlap choices, 720 optical cases including 108 reference intervals, 555 regional settings.");

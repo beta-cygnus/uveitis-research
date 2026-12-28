@@ -124,6 +124,7 @@
         percent((1-r)/(1+r))+" per reading. The ranges show compatibility only.");
   }
 
+  /* MATCH */
   /* REGIONAL */
   /* WINDOW */
 
@@ -250,7 +251,7 @@
     if(next==="audit"&&first){first=false;checkRecords();}
   }
   for(const b of document.querySelectorAll("nav button")) b.addEventListener("click",()=>activate(b.dataset.view));
-  for(const [ids,fn] of [[["budget","law"],visible],[["band","loss","px","fund"],thickness],
+  for(const [ids,fn] of [[["budget","law"],visible],[["matchWeek","matchMouse"],eyeMatch],[["band","loss","px","fund"],thickness],
                          [["ratio","sat","slope","err"],light],
                          [["share","increase","startSat","power","noise","other"],regional]]){
     for(const id of ids) el(id).addEventListener("input",fn);
