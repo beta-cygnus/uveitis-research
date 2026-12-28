@@ -43,7 +43,7 @@ def data():
              if (r['case'],r['cut'],r['cap'])==('free','2','1')]
     assert costs==[0,1,2,3,4,5,7,9]
     return dict(snapshot=snap, distribution=dist, costs=costs,
-                example={k:read(f'{k}/synthetic.csv') for k in ('archive','persistence','intervals')})
+                example={k:read(f'{k}/synthetic.csv') for k in ('archive','persistence','intervals','missing')})
 
 
 def build():

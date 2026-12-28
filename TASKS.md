@@ -1,6 +1,6 @@
 # Same-eye research tasks
 
-**2026-12-28 UTC** · 31 of 37 project tasks complete · 4 active · 2 planned · 3 independent evidence needs.
+**2026-12-28 UTC** · 33 of 37 project tasks complete · 2 active · 2 planned · 3 independent evidence needs.
 
 All four available workers contributed. The diagram groups related tasks. The register gives the specific dependencies, including cross-links. A completed calculation can rule out a proposed inference. External questions are separate from the completion count.
 
@@ -57,8 +57,8 @@ All four available workers contributed. The diagram groups related tasks. The re
 | T5 | done | **[Next scheduled visit](persistence/README.md)** · Check persistence without skipping unavailable follow-up | T1 | Evidence |
 | T6 | done | **[Laterality check](side/README.md)** · Test whether within-mouse orientation predicts later histology beyond tied outcomes | T1 | Evidence |
 | T7 | done | **[Fixed review budget](reread/README.md)** · Compare dates under a fixed review budget with all feasible ties | T6 | Evidence |
-| T8 | active | **Lost structural views** · Account for all measured vitreous falls even when the structural image is ungradable | T1 | Methods |
-| T9 | active | **Unknown V and S** · Bound the rate of joint change when the number of eligible windows itself is unknown | T1 | Evidence |
+| T8 | done | **[Lost structural views](missing/README.md)** · Account for all measured vitreous falls even when the structural image is ungradable | T1 | Methods |
+| T9 | done | **[Unknown V and S](denominator/README.md)** · Bound the rate of joint change when the number of eligible windows itself is unknown | T1 | Evidence |
 
 ## Integration
 

@@ -1,10 +1,12 @@
 # Uveitis research · Same-eye outcomes
 
-**When inflammatory signs fall, does damage in the same eye stop increasing?** A clearer view could reveal old lesions. A quieter eye could still have poor retinal function. We are testing how much of that distinction can be resolved using existing measurements alone.
+**When the vitreous grade falls, can the same eye receive a higher structural grade?** In [one published mouse interval](source/README.md) the reported totals require exactly that, if the reconstructed grades and animal labels are correct. A single missed category on the earlier image can erase the discrepancy. The available evidence cannot establish new damage or a corresponding decline in electrical function.
+
+The [question for a lab](value/README.md) is whether a report based on inflammation alone should also show structure and function. Existing work already distinguishes these outcomes. The contribution here is a way to recheck original records, test whether improved visibility could account for changes and identify what still requires individual eye data.
 
 Independent computational project for discussion with ocular inflammation researchers, including groups in Bristol. No institutional affiliation or endorsement is implied. Exploratory preclinical research only. No clinical decisions, treatment effects or new animal work.
 
-**[Download the offline workbench](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Explore.html)** and open the saved HTML file. [Instructions and checks](app/README.md) cover the three invented datasets and approved local animal records. No server or cloud subscription is required.
+**[Download the offline workbench](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Explore.html)** and open the saved HTML file. [Instructions and checks](app/README.md) cover four invented datasets and approved local animal records. No server or cloud subscription is required.
 
 [Task graph](Task-Graph.svg) · [Dependency register](TASKS.md) · [Update log](UPDATES.md)
 
@@ -22,9 +24,10 @@ Independent computational project for discussion with ocular inflammation resear
 | Could a clearer eye change the recorded ERG? | [Optical sensitivity](optics/README.md) shows why the response curve and recording error can matter as much as light loss. |
 | Could field coverage change a measurement? | [Scar-area model](fields/README.md) tests obscuration, denominator choices and repeated coverage without assigning an anatomical grade. |
 | Can the comparison run locally? | [Offline auditor](archive/README.md) checks scheduled eye visits, grade thresholds, ERG and missingness. The [browser calculation](webcheck/README.md) has a matching interface. The example is fictional. |
+| Which declines are absent from complete cases? | [Measured vitreous falls](missing/README.md) keep lost structural views. A separate [joint calculation](denominator/README.md) varies missing grades when the total number of declines is itself uncertain. |
 | Does a rise move or persist? | [Linked grade bounds](intervals/README.md) reuse each visit across adjacent windows. [Follow-up](persistence/README.md) checks whether the higher grade persists to the next scheduled visit. The [Bristol and veterinary sources](external/README.md) illustrate why linkage matters. |
 | Why retain the side and the original grade? | [Single-grade changes](read/README.md) test the crucial boundary. [Paired histology](side/README.md) distinguishes informative from tied mice. [Value to Bristol](value/README.md) sets a practical stopping rule. |
-| Are the endpoints independent? | [A Bristol example](anchors/README.md) uses some of the same marked regions in two domains. [Same-eye human observations](linked/README.md) separate global recovery and local function. A [fixed review budget](reread/README.md) tests whether earlier mouse grades add value. |
+| Are the endpoints independent? | [A Bristol example](anchors/README.md) uses some of the same marked regions in two domains. [Same-eye human observations](linked/README.md) separate global recovery and local function. An [equal-slot comparison](reread/README.md) tests whether earlier mouse grades add value. |
 | Does more parallel work help? | [Timing study](replay/README.md) checks the same 80,000 simulations at one, two and four workers. |
 | What has changed? | [Research updates](UPDATES.md) summarize completed work, caveats and current priorities. |
 

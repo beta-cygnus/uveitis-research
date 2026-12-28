@@ -2,13 +2,19 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Keep measured vitreous declines when structural views are lost
+
+The [fourth browser example](app/README.md) starts with zero rises in one completely graded window. Retaining [all five measured vitreous declines](missing/README.md) permits one or two structural rises. Allowing vitreous grades to be missing too changes the denominator. The [full-schedule sensitivity](denominator/README.md) optimizes numerator and denominator together. This example is fictional. If a lost view has no meaningful 0–4 structural grade, report only measured counts and exclusions.
+
+The updated [browser checks](webcheck/README.md) compared 576 complete reports and 628 rejection decisions with the offline Python calculations.
+
 ## 28 December 2026 · Test what a global response or combined score can hide
 
 In [one Bristol scoring example](anchors/README.md), ten of 40 abnormal structural sectors also contain the ten marked abnormal vessels. Overlap does not prove which finding caused a sector to be counted. Do not subtract it or call the structural and vascular terms independent.
 
 [Individually followed human eyes](linked/README.md) demonstrate residual field defects despite recovery of the full-field electrical response. The repeat inflammatory grade needed to test the whole sequence was unavailable. This motivates an explicit local-versus-global sensitivity calculation.
 
-We also tested a [fixed budget for rereading mouse images](reread/README.md). Where earlier grades appeared informative, resolving ties differently or removing a single mouse could remove the advantage. We stopped before fitting a predictor.
+We also [compared two ways of selecting mouse images](reread/README.md). Within each comparison the earlier-grade rule determined the number of available slots. The study did not measure the results of rereading. Where earlier grades appeared informative, resolving ties differently or removing a single mouse could remove the advantage. We stopped before fitting a predictor.
 
 ## 28 December 2026 · An offline tool for the first lab discussion
 

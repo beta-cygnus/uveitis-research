@@ -51,6 +51,9 @@ const textAt = async (p,key) => (await p.locator("#"+key).innerText()).replace(/
   assert.match(await textAt(p,"answer"),/Across all V falls 6 4 2–4/);
   await p.selectOption("#fixture","archive");
   assert.match(await textAt(p,"answer"),/Both changes and ERG fell 2 \/ 1/);
+  await p.selectOption("#fixture","missing");
+  assert.match(await textAt(p,"answer"),/Every measured V fall 5 1–2/);
+  assert.match(await textAt(p,"answer"),/With measured ERG fall 2 1/);
   await p.selectOption("#fixture","own");
   const header="animal,eye,visit,vitreous,structure,visibility,reason,erg,erg_quality";
   const csv=header+"\nSYNTH_TEST,L,0,2,1,clear,none,100,good\nSYNTH_TEST,L,7,1,2,clear,none,80,good\nSYNTH_TEST,L,14,0,3,clear,none,80,good\n";
@@ -94,6 +97,6 @@ const textAt = async (p,key) => (await p.locator("#"+key).innerText()).replace(/
   }
   assert.deepEqual(errs,[]);
   await p.close();
-  console.log("PASS 5 views at 5 widths, offline controls, 3 fictional examples, local LF/CRLF input, byte checks, label 5, stale result clearing, no outside requests.");
+  console.log("PASS 5 views at 5 widths, offline controls, 4 fictional examples, local LF/CRLF input, byte checks, label 5, stale result clearing, no outside requests.");
  }finally{await b.close();}
 })().catch(e=>{console.error(e);process.exitCode=1});

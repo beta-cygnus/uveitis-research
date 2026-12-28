@@ -6,9 +6,9 @@ const readline = require("node:readline");
 const realm = {window: Object.create(null), console: undefined};
 vm.runInNewContext(fs.readFileSync(process.argv[2], "utf8"), realm);
 const keys = Object.keys(realm.window);
-const intended = ["sameEyeAudit", "sameEyeUncertainty", "sameEyePersistence"];
+const intended = ["sameEyeAudit", "sameEyeUncertainty", "sameEyePersistence", "sameEyeMissing"];
 if (keys.length !== intended.length || intended.some(k => !keys.includes(k) || typeof realm.window[k] !== "function"))
-  throw new Error("Expected exactly the three same-eye calculator functions.");
+  throw new Error("Expected exactly the four same-eye calculator functions.");
 const audit = realm.window.sameEyeAudit;
 const input = readline.createInterface({input: process.stdin, crlfDelay: Infinity});
 input.on("line", line => {

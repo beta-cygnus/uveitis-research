@@ -1,0 +1,7 @@
+animal,eye,visit,vitreous,structure,visibility,reason,erg,erg_quality
+FICTION_A,L,0,2,0,clear,none,,missing
+FICTION_A,L,7,,1,clear,none,,missing
+FICTION_A,L,14,0,2,clear,none,,missing
+FICTION_B,R,0,2,0,clear,none,,missing
+FICTION_B,R,7,1,0,clear,none,,missing
+FICTION_B,R,14,1,0,clear,none,,missing

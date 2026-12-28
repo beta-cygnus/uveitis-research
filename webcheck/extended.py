@@ -1,4 +1,4 @@
-"""Compare the two companion browser analyses with linked.py and persist.py."""
+"""Compare three browser analyses with linked.py, persist.py and missing.py."""
 import argparse
 import importlib.util
 import itertools
@@ -17,7 +17,7 @@ def load(path):
     return module
 
 
-def fixtures(a, parity, root):
+def fixtures(a, parity, root, missing_folder):
     rng = random.Random(9341)
 
     def example(folder):
@@ -60,8 +60,25 @@ def fixtures(a, parity, root):
             args[slot] = bad
             yield (False, True), args
 
+    text = (missing_folder / "synthetic.csv").read_bytes().decode("ascii")
+    yield (True, True), [text, "0,7,14", 1, "1", 20, 1, 0]
+    # Every three-visit path through 0..4 and ungradable, including both missing
+    # endpoints, shared interior grades and different functional eligibility.
+    rows = []
+    for n, path in enumerate(itertools.product("01234_", repeat=3)):
+        for i, grade in enumerate(path):
+            fields = ",ungradable,detachment" if grade == "_" else grade + ",clear,none"
+            erg = ("0.000005,good", "0.000004,good", "0,good")[i]
+            if i == 2 and n % 2:
+                erg = ",missing"
+            rows.append(f"SYNTH_{n//2},{'LR'[n%2]},{7*i},{4-2*i},{fields},{erg}")
+    rng.shuffle(rows)
+    text = "\n".join([a.HEADER, *rows])
+    for rise, pct in itertools.product(range(1, 5), (20, 100)):
+        yield (True, True), [text, "0,7,14", "2", rise, str(pct), 1, 0]
 
-def reference(linked, persist, args, index):
+
+def reference(linked, persist, missing, args, index):
     a = linked.a
     text, schedule, *raw = args
     limits = [(1, 4), (1, 4), (1, 100)]
@@ -73,6 +90,8 @@ def reference(linked, persist, args, index):
         data = text.encode("utf-8")
         if index == 0:
             return linked.run(data, schedule, *values)
+        if index == 2:
+            return missing.run(data, schedule, *values, archive=a)
         return persist.audit(data, schedule, *values, archive=a)
     except a.Invalid:
         return None
@@ -82,19 +101,23 @@ def run(options):
     root = options.root.resolve()
     linked = load(root / "intervals" / "linked.py")
     persist = load(root / "persistence" / "persist.py")
+    missing_folder = options.missing or root / "missing"
+    missing = load(missing_folder / "missing.py")
     parity = load(options.audit_parity)
-    accepted = [0, 0]
+    accepted = [0, 0, 0]
     cmd = [options.node, str(HERE / "extended.cjs"), str(options.library)]
     with subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE) as node:
         try:
-            for n, (valid, args) in enumerate(fixtures(linked.a, parity, root), 1):
+            cases = fixtures(linked.a, parity, root, missing_folder)
+            for n, ((uncertainty_ok, base_ok), args) in enumerate(cases, 1):
+                valid = [uncertainty_ok, base_ok, base_ok]
                 node.stdin.write((json.dumps(args, ensure_ascii=True) + "\n").encode("ascii"))
                 node.stdin.flush()
                 outputs = json.loads(node.stdout.readline())
-                if len(outputs) != 2 or parity.TOKEN in json.dumps(outputs):
+                if len(outputs) != 3 or parity.TOKEN in json.dumps(outputs):
                     raise AssertionError(f"Response or privacy mismatch in fixture {n}")
                 for i, response in enumerate(outputs):
-                    expected = reference(linked, persist, args, i)
+                    expected = reference(linked, persist, missing, args, i)
                     if valid[i] != (expected is not None) or response["ok"] != valid[i]:
                         raise AssertionError(f"Acceptance mismatch in fixture {n}, method {i}")
                     if valid[i]:
@@ -105,14 +128,15 @@ def run(options):
             node.stdin.close()
         if node.wait(timeout=10):
             raise RuntimeError("Node helper failed.")
-    for name, count in zip(("Uncertainty", "Persistence"), accepted):
+    for name, count in zip(("Uncertainty", "Persistence", "Missing structural grades"), accepted):
         print(f"PASS {name}: {count} complete aggregates and {n-count} rejections.")
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--root", type=Path, default=HERE.parent,
-                   help="trusted project folder containing archive, intervals and persistence")
+                   help="trusted project folder containing archive, intervals, persistence and missing")
+    p.add_argument("--missing", type=Path, help="optional separate folder with missing.py and synthetic.csv")
     p.add_argument("--audit-parity", type=Path, default=HERE / "parity.py")
     p.add_argument("--node", default="node")
     p.add_argument("--library", type=Path, default=HERE / "same-eye.js")

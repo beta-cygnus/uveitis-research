@@ -124,7 +124,7 @@
         percent((1-r)/(1+r))+" per reading. The ranges show compatibility only.");
   }
 
-  function drawAudit(report, bounds, later, source){
+  function drawAudit(report, bounds, later, missing, source){
     const host=el("answer"), x=report.all, z=report.by_visibility.clear, l=later.all;
     host.replaceChildren();
     set("dataBadge",source==="own"?"Local input":"Fictional example");
@@ -153,7 +153,22 @@
       x.erg_missing[0]+" have missing ERG, "+x.erg_poor[0]+" poor ERG and "+x.erg_zero[0]+" an earlier zero. Categories use this priority order.");
     table(detail,["Visit labels","Paired","Both","Triple"],report.by_interval.map(row=>[
       row.start+" → "+row.end,pair(row.counts.paired),pair(row.counts.both),pair(row.counts.joint)]));
-    att(host,"h4","2. Next scheduled view");
+    att(host,"h4","2. Include measured declines behind lost views");
+    const m=missing.all, b=missing.bounds;
+    const complete=m.gradable[0], drops=m.v_drop[0];
+    note(host,"Of "+m.scheduled[0]+" windows, "+m.v_unavailable[0]+" lack at least one vitreous grade. "+
+      drops+" have a measured V fall, including "+m.ungradable[0]+" without a gradable structural pair.");
+    if(drops){
+      table(host,["Structural rises","Eligible","Result"],[
+        ["Both structural grades recorded",complete,complete?m.observed_rise[0]:"Unavailable"],
+        ["Every measured V fall",drops,minmax(b.rise.min_windows,b.rise.max_windows)],
+        ["With measured ERG fall",m.erg_drop[0],m.erg_drop[0]?minmax(b.joint.min_windows,b.joint.max_windows):"Unavailable"],
+        ["With unusable ERG",m.erg_unknown[0],m.erg_unknown[0]?minmax(b.unknown.min_windows,b.unknown.max_windows):"Unavailable"]
+      ],"Eye-windows. Only the first row requires two observed structural grades. Each range is separate.");
+      note(host,"Allow any single grade from 0 to 4 at an unreadable structural visit. All observed grades stay fixed. If the field or scale is no longer comparable, ignore these ranges. Unusable ERG does not establish a fall.");
+      if(m.ungradable_detachment[0]) att(host,"p","At least one lost view involves detachment. The hypothetical grade scale may no longer apply.","warning");
+    }else note(host,"No measured V declines. These data give no denominator for this comparison.");
+    att(host,"h4","3. Next scheduled view");
     note(host,"Start with clear pairs showing both grade changes. Require the structural grade to remain above its original value by the selected amount at the very next scheduled visit.");
     table(host,["Follow-up after a clear pair","Windows / animals"],[
       ["No later visit scheduled",pair(l.no_next)],["Next visit scheduled",pair(l.eligible)],
@@ -161,7 +176,7 @@
       ["Below criterion",pair(l.below)],["Still elevated with initial ERG fall",pair(l.retained_joint)]
     ]);
     note(host,l.eligible[0]?"Next views missing "+l.next_missing[0]+", ungradable "+l.next_ungradable[0]+", partial "+l.next_partial[0]+". Counting all uncertain next views first negative and then positive gives "+minmax(l.retained[0],l.retained_upper[0])+" of "+l.eligible[0]+" windows. The ERG criterion refers to the first two visits.":"No eligible follow-up. A final-window rise cannot establish persistence.");
-    att(host,"h4","3. Reread uncertain grades");
+    att(host,"h4","4. Reread uncertain grades");
     note(host,"Keep V and ERG fixed. Allow each partial view to conceal up to "+bounds.hidden+" structural categories, with a separate ±"+bounds.reader+" allowance on every recorded structural grade. Reuse one value per visit across adjacent windows.");
     const labels=[["any_rise","Across all V falls"],["retained_rise","At original rises"],["with_erg_drop","V and ERG falls"],["retained_with_erg_drop","At original triples"]];
     table(host,["Scope","Eligible","Seen","Possible"],labels.map(([key,label])=>{
@@ -205,7 +220,8 @@
       const bounds=window.sameEyeUncertainty(text,...params,get("hd"),get("rg"));
       const follow=window.sameEyePersistence(text,...params);
       if(ticket!==serial) return;
-      drawAudit(report,bounds,follow,source);
+      const missing=window.sameEyeMissing(text,...params);
+      drawAudit(report,bounds,follow,missing,source);
       set("msg","Checked locally. No file sent.");
     }catch(e){
       if(ticket!==serial) return;

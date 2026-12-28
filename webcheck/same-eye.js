@@ -1,4 +1,4 @@
-/* Offline aggregate-only mirrors of archive.py, linked.py and persist.py. */
+/* Offline aggregate-only mirrors of archive.py, linked.py, persist.py and missing.py. */
 (function () {
   "use strict";
   const header = "animal,eye,visit,vitreous,structure,visibility,reason,erg,erg_quality";
@@ -317,5 +317,67 @@
       animals: animals.size, eyes, rows: eyes * schedule.length, all: all.data,
       by_interval: intervals.map((item, i) => ({start: schedule[i], end: schedule[i + 1],
         next: i + 2 < schedule.length ? schedule[i + 2] : null, counts: item.data}))};
+  };
+  const missingKeys = ("scheduled v_unavailable v_measured v_drop gradable ungradable " +
+    "ungradable_detachment erg_assessable erg_drop erg_unknown " +
+    "observed_rise observed_joint observed_unknown").split(" ");
+
+  function missingTags(x, y, v, s, percent) {
+    if (x.v === null || y.v === null) return ["scheduled", "v_unavailable"];
+    const flags = ["scheduled", "v_measured"];
+    if (x.v - y.v < v) return flags;
+    const graded = x.s !== null && y.s !== null;
+    flags.push("v_drop", graded ? "gradable" : "ungradable");
+    if ([x, y].some(z => z.view === "ungradable" && z.reason === "detachment")) {
+      flags.push("ungradable_detachment");
+    }
+    const usable = x.quality === "good" && y.quality === "good" && x.erg > 0n;
+    const loss = usable && 100n * (x.erg - y.erg) >= percent * x.erg;
+    flags.push(usable ? "erg_assessable" : "erg_unknown");
+    if (loss) flags.push("erg_drop");
+    if (graded && y.s - x.s >= s) {
+      flags.push("observed_rise");
+      if (loss) flags.push("observed_joint");
+      else if (!usable) flags.push("observed_unknown");
+    }
+    return flags;
+  }
+
+  window.sameEyeMissing = function sameEyeMissing(text, scheduleStr, vDrop, sRise, ergDrop) {
+    const v = threshold(vDrop, 4), s = threshold(sRise, 4), e = threshold(ergDrop, 100);
+    const percent = BigInt(e);
+    const schedule = parseSchedule(scheduleStr);
+    const {animals, eyes} = parse(text, schedule);
+    const all = counts(missingKeys), bounds = {};
+    const targets = [["rise", "v_drop"], ["joint", "erg_drop"], ["unknown", "erg_unknown"]];
+    for (const [name] of targets) {
+      bounds[name] = {min_windows:0, max_windows:0, min_eyes:0, max_eyes:0,
+        min_animals:0, max_animals:0};
+    }
+    for (const [animal, sides] of animals) {
+      const required = new Set(), possible = new Set();
+      for (const timeline of sides.values()) {
+        const seq = schedule.map(t => timeline.get(t));
+        const flags = seq.slice(1).map((y, i) => missingTags(seq[i], y, v, s, percent));
+        for (const f of flags) all.add(animal, f);
+        // Only an ungradable visit ranges over 0..4. Missing imaging has no V.
+        const choices = seq.map(x => x.view === "ungradable" ? [0, 1, 2, 3, 4] : [x.s]);
+        for (const [name, flag] of targets) {
+          const include = flags.map(f => f.includes(flag));
+          if (!include.some(Boolean)) continue;
+          const [lo, , hi] = optimize(seq, choices, include, s);
+          const m = bounds[name];
+          m.min_windows += lo;
+          m.max_windows += hi;
+          if (lo) { m.min_eyes++; required.add(name); }
+          if (hi) { m.max_eyes++; possible.add(name); }
+        }
+      }
+      for (const name of required) bounds[name].min_animals++;
+      for (const name of possible) bounds[name].max_animals++;
+    }
+    return {schema:"same-eye-missing-v1", schedule,
+      thresholds:{v_drop:v, s_rise:s, erg_drop:e},
+      animals:animals.size, eyes, rows:eyes * schedule.length, all:all.data, bounds};
   };
 }());

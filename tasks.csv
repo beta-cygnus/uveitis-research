@@ -26,9 +26,9 @@ V7,Anatomy,Vitreous grade sensitivity,Test how local grading errors affect the t
 F7,Evidence,Decision and prior work,Challenge novelty and define a decision worth changing,F1 T4,done,2026-12-28 04:32:12,value/README.md
 T6,Evidence,Laterality check,Test whether within-mouse orientation predicts later histology beyond tied outcomes,T1,done,2026-12-28 04:32:12,side/README.md
 T7,Evidence,Fixed review budget,Compare dates under a fixed review budget with all feasible ties,T6,done,2026-12-28 04:35:39,reread/README.md
-T8,Methods,Lost structural views,Account for all measured vitreous falls even when the structural image is ungradable,T1,active,2026-12-28 04:32:12,missing/README.md
+T8,Methods,Lost structural views,Account for all measured vitreous falls even when the structural image is ungradable,T1,done,2026-12-28 04:39:27,missing/README.md
 M7,Anatomy,Shared score components,Identify whether the same features enter two nominally separate measurements,F1,done,2026-12-28 04:35:39,anchors/README.md
-T9,Evidence,Unknown V and S,Bound the rate of joint change when the number of eligible windows itself is unknown,T1,active,2026-12-28 04:35:39,denominator/README.md
+T9,Evidence,Unknown V and S,Bound the rate of joint change when the number of eligible windows itself is unknown,T1,done,2026-12-28 04:39:27,denominator/README.md
 F8,Evidence,Local versus global function,Verify explicitly linked formal fields and full-field electrical follow-up in human reports,F5,done,2026-12-28 04:35:39,linked/README.md
 F9,Lead,Spatial response model,Quantify when an unchanged global measurement can hide a local change,F6 F8,active,2026-12-28 04:35:39,spatial/README.md
 H1,Lead,Offline workbench,Exercise assumptions and a fictional archive offline on desktop and mobile,M4 V4 V6 F6 T2 T5,done,2026-12-28 04:33:31,Explore.html

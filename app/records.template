@@ -5,7 +5,7 @@
 <div class="layout archive">
 <aside>
 <label for="fixture">Input</label>
-<select id="fixture"><option value="persistence">Fictional · next visit</option><option value="intervals">Fictional · hidden grades</option><option value="archive">Fictional · missing data</option><option value="own">Your local CSV</option></select>
+<select id="fixture"><option value="persistence">Fictional · next visit</option><option value="intervals">Fictional · hidden grades</option><option value="archive">Fictional · missing data</option><option value="missing">Fictional · lost views</option><option value="own">Your local CSV</option></select>
 <div id="local" hidden><label for="csv">Approved animal records only</label><input type="file" accept=".csv,text/csv" id="csv">
 <p class="note">Up to 5 MB. Select an approved, pseudonymous export with no personal details. No uploads. Close or clear after use.</p></div>
 <label for="schedule">Scheduled visits</label>
@@ -40,7 +40,7 @@
 </ul>
 <p>Fictional row with a lost structural view and a missing electrical measurement</p>
 <code>DEMO_4,L,7,2,,ungradable,whiteout,,missing</code>
-<p>Verify reported counts against the schedule. No records are transmitted, saved or placed in links by this page. Keep small group summaries private. The original <a href="@@REPO@@archive/README.md">input rules</a>, <a href="@@REPO@@intervals/README.md">linked bounds</a> and <a href="@@REPO@@persistence/README.md">persistence definition</a> include reproducible checks.</p>
+<p>Verify reported counts against the schedule. No records are transmitted, saved or placed in links by this page. Keep small group summaries private. The original <a href="@@REPO@@archive/README.md">input rules</a>, <a href="@@REPO@@intervals/README.md">linked bounds</a>, <a href="@@REPO@@missing/README.md">lost structural views</a> and <a href="@@REPO@@persistence/README.md">persistence definition</a> include reproducible checks. If a vitreous grade is also missing, the separate <a href="@@REPO@@denominator/README.md">Python analysis</a> can vary the denominator.</p>
 </details>
 <p class="refs">These are descriptive counts for repeated observations. Thresholds are illustrative. Decide eligibility, cutoffs, comparable fields and stopping rules before examining a real archive. An ERG response is a separate functional measure.</p>
 </section>
