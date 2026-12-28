@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Check the full graph and the cost of handoffs
+
+Five of the eight release checks have passed. The [corrected compact form](Review-plan.md) passed a [standalone check](parallel/kit_check.py) with and without ERG, including a comparison with independent SQL counts. The [current graph](Current.svg) shows the timing, audit and publication steps still to finish at this checkpoint.
+
+The [65-task schedules](parallel/Combined.md) attain 65, 34, 24 and 20 equal steps with one, two, three and four interchangeable workers. The chain of 20 rules out a faster schedule even with extra workers under these assumptions. The [handoff calculation](parallel/Cost.md) changes the operating choice. If the recipient needs one setup step, moving just one timing task saves a step. If the lead also spends a step on the handoff, neither transfer saves time. These are model results. Actual research speed was not measured.
+
 ## 28 December 2026 · Separate the review forms and check what specialists can take on
 
 [The two-visit form](Review-plan.md) now asks for counts the compact report actually shows. Its original third-visit instruction belongs in the [longitudinal form](Longitudinal-plan.md). The [source checklist](parallel/Readiness.md) separates which archive records can advance the grading, visibility and electrical questions. All three remain open.

@@ -1,8 +1,12 @@
 # Bristol · Current work
 
-**2026-12-28 08:41 UTC** · 4/8 release checks complete · 2 active · 2 planned · 57/57 original tasks complete · 3 external questions open.
+**2026-12-28 08:45 UTC** · 5/8 release checks complete · 1 active · 2 planned · 57/57 original tasks complete · 3 external questions open.
+
+![Release checks and independent evidence requirements](Current.svg)
 
 [Release verification](parallel/release/Receipt.md) · [Dependency register](tasks.csv) · [Four-agent schedule](parallel/Graph.md) · [Updates](UPDATES.md)
+
+[All 65 tasks](parallel/Combined.md) · [Cost of handoffs](parallel/Cost.md) · [Which records matter](parallel/Readiness.md) · [Kit check](parallel/kit_check.py)
 
 ## Post-release checks
 
@@ -24,7 +28,7 @@ flowchart LR
     Z3 --> Z5
     Z6["Z6 · Audit forecast errors"]:::planned
     Z5 --> Z6
-    Z7["Z7 · Correct the compact form"]:::active
+    Z7["Z7 · Correct the compact form"]:::done
     Z4 --> Z7
     Z8["Z8 · Publish verified status"]:::planned
     Z2 --> Z8
@@ -43,7 +47,7 @@ flowchart LR
 | Z4 | done | **[Check independent gates](parallel/Readiness.md)** · Identify which existing records can answer each question independently | Y11 | Animal |
 | Z5 | active | **Time the released verifier** · Run all 166 shipped commands in balanced blocks at one through four workers | Z1 Z3 | Lead |
 | Z6 | planned | **Audit forecast errors** · Check output equality, forecast errors and sensitivity to excluding a block | Z5 | Evidence |
-| Z7 | active | **[Correct the compact form](Review-plan.md)** · Match the two-visit controls, distinguish missing endpoints and retest the handout | Z4 | Animal |
+| Z7 | done | **[Correct the compact form](Review-plan.md)** · Match the two-visit controls, distinguish missing endpoints and retest the handout | Z4 | Animal |
 | Z8 | planned | **Publish verified status** · Reconcile the board, verify the updated kit and publish the evidence and timing decisions | Z2 Z6 Z7 | Lead |
 
 ## Frozen 57-task phase

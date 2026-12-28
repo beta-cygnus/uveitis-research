@@ -1,6 +1,6 @@
 # Which file could change a Bristol report?
 
-**Start with the original eye-level grading sheet and eligibility log, before rereading any images.** Fix one sentence, one experiment, its complete eye roster and two consecutive scheduled visits in the [review form](../Review-plan.md). Stop if existing review already answers the question or the result could not change the report. Keep files and results on site.
+**Start with the original eye-level grading sheet and eligibility log, before rereading any images.** Fix one sentence, one experiment, its complete eye roster and two consecutive scheduled visits in the [review form](../Review-plan.md). Stop if existing review already answers the question or the result could not change the report. Keep files and results on site. The [offline kit check](kit_check.py) replays the fictional example with and without ERGs and checks the new form against the actual controls.
 
 | Priority | Existing record to check | Decision it can change | What can proceed in parallel |
 |---|---|---|---|

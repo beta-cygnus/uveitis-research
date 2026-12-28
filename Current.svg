@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1000" viewBox="0 0 1280 1000" role="img" aria-labelledby="title desc">
+<title id="title">Bristol research task dependencies and validation status</title>
+<desc id="desc">The original 57 tasks end at Y11. Four branches start there. Z1 and Z3 precede Z5 then Z6. Z4 precedes Z7. Z6, Z7 and Z2 precede Z8. Three external data questions remain open.</desc>
+<defs><marker id="tip" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#607d8d"/></marker></defs>
+<rect width="1280" height="1000" x="0" y="0" fill="white"/>
+<text x="44" y="44" fill="#006959" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" letter-spacing="1.8">BRISTOL    /    SAME-EYE UVEITIS</text>
+<text x="1236" y="44" fill="#405d70" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="end" letter-spacing="1.3">28 DEC 2026   ·   UTC</text>
+<text x="43" y="95" fill="#123246" font-family="Arial, sans-serif" font-size="42" font-weight="700" text-anchor="start" letter-spacing="0">Research tasks and validation status</text>
+<text x="44" y="133" fill="#006959" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="0">62 of 65 complete     /     1 active     /     2 planned</text>
+<text x="1236" y="133" fill="#8a4b0d" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="end" letter-spacing="0">3 external questions open</text>
+<path d="M44 157 L1236 157" stroke="#cedbe0" stroke-width="1.5"/>
+<g data-from="Y11" data-to="Z1">
+<path fill="none" stroke="#607d8d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)" d="M210 359 H248 V222 H281"/>
+</g>
+<g data-from="Y11" data-to="Z3">
+<path fill="none" stroke="#607d8d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)" d="M210 359 H248 V320 H281"/>
+</g>
+<g data-from="Y11" data-to="Z4">
+<path fill="none" stroke="#607d8d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)" d="M210 359 H248 V418 H281"/>
+</g>
+<g data-from="Y11" data-to="Z2">
+<path fill="none" stroke="#607d8d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)" d="M210 359 H248 V516 H281"/>
+</g>
+<g data-from="Z1" data-to="Z5">
+<path fill="none" stroke="#607d8d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)" d="M505 222 H546 V255 H583"/>
+</g>
+<g data-from="Z3" data-to="Z5">
+<path fill="none" stroke="#607d8d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)" d="M505 320 H546 V287 H583"/>
+</g>
+<g data-from="Z5" data-to="Z6">
+<path fill="none" stroke="#607d8d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)" d="M765 271 H818"/>
+</g>
+<g data-from="Z4" data-to="Z7">
+<path fill="none" stroke="#607d8d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)" d="M505 418 H646"/>
+</g>
+<g data-from="Z6" data-to="Z8">
+<path fill="none" stroke="#607d8d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)" d="M1000 271 H1036 V342 H1069"/>
+</g>
+<g data-from="Z7" data-to="Z8">
+<path fill="none" stroke="#607d8d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)" d="M912 418 H976 V371 H1069"/>
+</g>
+<g data-from="Z2" data-to="Z8">
+<path fill="none" stroke="#607d8d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#tip)" d="M505 516 H1036 V400 H1069"/>
+</g>
+<g id="Y11" data-status="done"><title>Verify and release · Lead</title>
+<rect x="44" y="307" width="166" height="104" rx="12" fill="#e3f3ee"/>
+<text x="127.0" y="334" fill="#006959" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8">Y11  /  DONE</text>
+<text x="127.0" y="363" fill="#123246" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">First release</text>
+<text x="127.0" y="388" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0">57 tasks</text>
+</g>
+<g id="Z1" data-status="done"><title>Verify public downloads · Lead</title>
+<rect x="285" y="184" width="220" height="76" rx="12" fill="#e3f3ee"/>
+<text x="395.0" y="211" fill="#006959" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8">Z1  /  DONE</text>
+<text x="395.0" y="240" fill="#123246" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Verify downloads</text>
+</g>
+<g id="Z3" data-status="done"><title>Freeze two predictions · Evidence</title>
+<rect x="285" y="282" width="220" height="76" rx="12" fill="#e3f3ee"/>
+<text x="395.0" y="309" fill="#006959" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8">Z3  /  DONE</text>
+<text x="395.0" y="338" fill="#123246" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Lock forecasts</text>
+</g>
+<g id="Z4" data-status="done"><title>Check independent gates · Animal</title>
+<rect x="285" y="380" width="220" height="76" rx="12" fill="#e3f3ee"/>
+<text x="395.0" y="407" fill="#006959" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8">Z4  /  DONE</text>
+<text x="395.0" y="436" fill="#123246" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Check evidence</text>
+</g>
+<g id="Z2" data-status="done"><title>Specialist capacity · Rodent</title>
+<rect x="285" y="478" width="220" height="76" rx="12" fill="#e3f3ee"/>
+<text x="395.0" y="505" fill="#006959" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8">Z2  /  DONE</text>
+<text x="395.0" y="534" fill="#123246" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Test handoffs</text>
+</g>
+<g id="Z5" data-status="active"><title>Time the released verifier · Lead</title>
+<rect x="587" y="219" width="178" height="104" rx="12" fill="#e7f1ff"/>
+<text x="676.0" y="246" fill="#1757a1" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8">Z5  /  ACTIVE</text>
+<text x="676.0" y="275" fill="#123246" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Time verifier</text>
+<text x="676.0" y="300" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0">1 to 4 workers</text>
+</g>
+<g id="Z6" data-status="planned"><title>Audit forecast errors · Evidence</title>
+<rect x="822" y="219" width="178" height="104" rx="12" fill="#f0f4f6"/>
+<text x="911.0" y="246" fill="#405d70" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8">Z6  /  PLANNED</text>
+<text x="911.0" y="275" fill="#123246" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Audit results</text>
+<text x="911.0" y="300" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0">Test forecasts</text>
+</g>
+<g id="Z7" data-status="done"><title>Correct the compact form · Animal</title>
+<rect x="650" y="380" width="262" height="76" rx="12" fill="#e3f3ee"/>
+<text x="781.0" y="407" fill="#006959" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8">Z7  /  DONE</text>
+<text x="781.0" y="436" fill="#123246" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Correct lab form</text>
+</g>
+<g id="Z8" data-status="planned"><title>Publish verified status · Lead</title>
+<rect x="1073" y="319" width="163" height="104" rx="12" fill="#f0f4f6"/>
+<text x="1154.5" y="346" fill="#405d70" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8">Z8  /  PLANNED</text>
+<text x="1154.5" y="375" fill="#123246" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="0">Publish</text>
+<text x="1154.5" y="400" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" letter-spacing="0">Checked kit</text>
+</g>
+<text x="1236" y="564" fill="#405d70" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="end" letter-spacing="0">Arrows show prerequisites.</text>
+<path d="M44 585 L1236 585" stroke="#cedbe0" stroke-width="1.5"/>
+<text x="44" y="626" fill="#123246" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0">Schedule model</text>
+<text x="44" y="665" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Agents</text>
+<text x="44" y="700" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Minimum steps</text>
+<text x="259" y="665" fill="#123246" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="0">1</text>
+<text x="259" y="700" fill="#123246" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0">65</text>
+<text x="351" y="665" fill="#123246" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="351" y="700" fill="#123246" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0">34</text>
+<text x="443" y="665" fill="#123246" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="0">3</text>
+<text x="443" y="700" fill="#123246" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0">24</text>
+<text x="535" y="665" fill="#123246" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="535" y="700" fill="#006959" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" letter-spacing="0">20</text>
+<text x="44" y="740" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">20 dependent tasks set the minimum. With fixed roles,</text>
+<text x="44" y="766" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">22 steps fall to 20 with two cost-free handoffs.</text>
+<path d="M616 610 L616 771" stroke="#cedbe0" stroke-width="1.5"/>
+<text x="655" y="626" fill="#123246" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0">Local benchmark</text>
+<text x="655" y="674" fill="#405d70" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">166 checks per run   /   four trials per setting</text>
+<text x="655" y="714" fill="#405d70" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0">Two forecasts locked before timing.</text>
+<text x="655" y="751" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Verification time measures software performance.</text>
+<path d="M44 793 L1236 793" stroke="#cedbe0" stroke-width="1.5"/>
+<text x="44" y="838" fill="#8a4b0d" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="0">Independent evidence still needed</text>
+<text x="1236" y="838" fill="#405d70" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" letter-spacing="0">Each question can advance separately.</text>
+<g id="Q1" data-status="external">
+<rect x="44" y="858" width="384" height="112" rx="12" fill="#fff4df"/>
+<text x="62" y="888" fill="#8a4b0d" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">Q1   /   Original grades</text>
+<text x="62" y="921" fill="#123246" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Same animal, eye and visits</text>
+<text x="62" y="946" fill="#123246" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">for inflammation and structure.</text>
+</g>
+<g id="Q2" data-status="external">
+<rect x="448" y="858" width="384" height="112" rx="12" fill="#fff4df"/>
+<text x="466" y="888" fill="#8a4b0d" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">Q2   /   Visibility</text>
+<text x="466" y="921" fill="#123246" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Matching fields, visibility checks</text>
+<text x="466" y="946" fill="#123246" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">and independent masked readings.</text>
+</g>
+<g id="Q3" data-status="external">
+<rect x="852" y="858" width="384" height="112" rx="12" fill="#fff4df"/>
+<text x="870" y="888" fill="#8a4b0d" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" letter-spacing="0">Q3   /   Retinal function</text>
+<text x="870" y="921" fill="#123246" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Comparable absolute ERGs, with</text>
+<text x="870" y="946" fill="#123246" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">trace quality at both visits.</text>
+</g>
+</svg>

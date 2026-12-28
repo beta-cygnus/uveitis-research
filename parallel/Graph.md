@@ -1,5 +1,7 @@
 # Can four agents finish the dependency graph in fewer steps?
 
+For the complete 65-task graph, see [the combined proof](Combined.md) and [transfer costs](Cost.md).
+
 **Sixteen steps is optimal for this one scheduling model.** The [diagram](../Task-Graph.svg) shows all 57 new tasks. Read each row as a simultaneous batch. The first column follows one longest chain. The numbers under a task are the earlier tasks that enable it, omitting repeated paths. The [full register](../tasks.csv) retains the original edges, and [the detailed graph](../TASKS.md) includes all 81 edges after those repeated paths are removed.
 
 This calculation assumes each task takes one equal step on any available agent, with no switching costs or resource conflicts. Earlier completed tasks are available at the outset. The three unresolved evidence questions depend on observations outside this schedule. The model excludes them. Real tasks vary in length, some were defined during the research and some require specific expertise. This calculation is a reproducible capacity check, separate from the observed timing of code.

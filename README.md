@@ -10,7 +10,7 @@ Independent computational project for discussion with ocular inflammation resear
 
 Open the saved file and choose **Lab report**. The fictional 16-eye example shows how many eyes can be compared after requiring the same clear field, masked agreement and qualified electrical recordings. An approved [two-visit extract](window/README.md) can be checked locally. No server, cloud account or transfer of records is needed.
 
-[Research updates](UPDATES.md) · [Live task graph and checks](TASKS.md) · [57-task diagram](Task-Graph.svg) · [Four-agent schedule and proof](parallel/Graph.md) · [152-command timing experiment](parallel/kernels/README.md) · [Schedule comparison](parallel/kernels/Dispatch.md) · [Verification](validation/Verification.md) · [Next checks](NEXT.md)
+[Research updates](UPDATES.md) · [Status and dependencies](TASKS.md) · [Current graph](Current.svg) · [65-task proof](parallel/Combined.md) · [Handoff costs](parallel/Cost.md) · [Original 57 tasks](Task-Graph.svg) · [152-command timing experiment](parallel/kernels/README.md) · [Schedule comparison](parallel/kernels/Dispatch.md) · [Verification](validation/Verification.md) · [Next checks](NEXT.md)
 
 Use the [two-visit form](Review-plan.md) with **Lab report**. For persistence at a third scheduled visit, use the [full-schedule form](Longitudinal-plan.md) with [Explore.html](Explore.html) and its own header. The original release mixed these two workflows. The [correction](parallel/release/Receipt.md) affects the instructions only.
 
