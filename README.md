@@ -1,6 +1,6 @@
 # Uveitis research · Same-eye outcomes
 
-**[Save the offline ERG tool](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Profile.html) · [Five-minute walkthrough](Profiles.md) · [Evidence and decisions](validation/leads/README.md) · [Task graph](Leads.svg)**
+**[Save the offline ERG tool](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Profile.html) · [Two-page handout](Profiles.pdf) · [Five-minute walkthrough](Profiles.md) · [Evidence and decisions](validation/leads/README.md) · [Task graph](Leads.svg)**
 
 In a [constructed profile](validation/profiles/Simulation.md), the middle peak stays at 231 µV. All three pairs of readings fit a 25% smaller response with more effective input or a 40% larger response with less. The new [two-wave check](validation/profiles/coupled/README.md) asks whether one recording gain can account for both waves. [Real rabbit controls](validation/profiles/coupled/Rabbit.md) show why failure can reflect a measurement assumption. Open **Profile.html** locally to try both checks and the visibility simulation. No source records leave the browser.
 
@@ -16,7 +16,7 @@ Independent computational project for discussion with ocular inflammation resear
 
 For a roster and component check, open [Validation.html](Validation.html) locally. Choose **Lab report**. The fictional 16-eye example shows how many eyes can be compared after requiring the same clear field, masked agreement and qualified electrical recordings. An approved [two-visit extract](window/README.md) can be checked locally. No server, cloud account or transfer of records is needed.
 
-[Research updates](UPDATES.md) · [Current decisions](parallel/Status.md) · [Status and dependencies](TASKS.md) · [Prior 65-task graph](Current.svg) · [65-task proof](parallel/Combined.md) · [Handoff costs](parallel/Cost.md) · [Original 57 tasks](Task-Graph.svg) · [166-command Amdahl test](parallel/release/Results.md) · [Prior timing experiment](parallel/kernels/README.md) · [Schedule comparison](parallel/kernels/Dispatch.md) · [Verification](validation/Verification.md) · [Next checks](NEXT.md)
+[Research updates](UPDATES.md) · [Current decisions](parallel/Status.md) · [Status and dependencies](TASKS.md) · [Prior 65-task graph](Current.svg) · [65-task proof](parallel/Combined.md) · [Handoff costs](parallel/Cost.md) · [Original 57 tasks](Task-Graph.svg) · [166-command Amdahl test](parallel/release/Results.md) · [Prior timing experiment](parallel/kernels/README.md) · [Schedule comparison](parallel/kernels/Dispatch.md) · [Current checks](validation/leads/Verification.md) · [Earlier verification](validation/Verification.md) · [Next checks](NEXT.md)
 
 Use the [two-visit form](Review-plan.md) with **Lab report**. For persistence at a third scheduled visit, use the [full-schedule form](Longitudinal-plan.md) with [Explore.html](Explore.html) and its own header. The original release mixed these two workflows. The [correction](parallel/release/Receipt.md) affects the instructions only.
 
@@ -24,7 +24,7 @@ Use the [two-visit form](Review-plan.md) with **Lab report**. For persistence at
 
 **[Why a stable peak can hide opposite response changes](validation/profiles/Simulation.md)** · [Check existing archive files locally](validation/profiles/archive/README.md) · [When a second strength helps](validation/profiles/frontier/README.md) · [Real wave control](validation/profiles/direction/README.md) · [Two-wave plan](validation/profiles/coupled/PLAN.md) · [Independent model check](validation/profiles/coupled/Reverse.md) · [What two readers cannot establish](validation/profiles/selection/README.md) · [Check filled scores](validation/leads/provenance/README.md)
 
-[Analysis plan](validation/leads/PLAN.md) · [Shayan](validation/leads/shayan/README.md) · [Zhang](validation/leads/zhang/README.md) · [Crabtree](validation/leads/crab/README.md) · [Harvard](validation/leads/harvard/README.md) · [Independent primate series](validation/leads/primate/README.md) · [Optical test](validation/profiles/Method.md) · [Failed prediction](validation/profiles/Control.md) · [Current task graph](TASKS.md) · [New Amdahl test](validation/profiles/parallel/README.md) · [Last checked release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-validation.1)
+[Analysis plan](validation/leads/PLAN.md) · [Shayan](validation/leads/shayan/README.md) · [Zhang](validation/leads/zhang/README.md) · [Crabtree](validation/leads/crab/README.md) · [Harvard](validation/leads/harvard/README.md) · [Independent primate series](validation/leads/primate/README.md) · [Optical test](validation/profiles/Method.md) · [Failed prediction](validation/profiles/Control.md) · [Current task graph](TASKS.md) · [Optimal four-worker schedule](parallel/LeadSchedule.md) · [New Amdahl test](validation/profiles/parallel/README.md) · [Previous release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-validation.1)
 
 ## What to bring to a lab
 
@@ -79,7 +79,7 @@ No reviewed independent preclinical cohort supplied a testable series for all th
 
 ## Reproduce the calculations
 
-From a local copy of this project with Python 3.11 or newer, run `python -B verify.py --python-only`. Add Node 18+ and use `python -B verify.py --jobs 4` for the browser-calculation comparisons. The optional `--browser` also requires Playwright and local Chromium. No study images or new downloads are required for these checks. Run `python -B -S parallel/review_checks.py` separately to check the current task graph, schedules, saved timing trial, form and additional ERG bounds.
+From the full project with Python 3.11 or later, run `python -B -S validation/leads/replay.py --python-only` for the current profile calculations and evidence checks, then `python -B -S verify.py --python-only` for the core analyses. With Node 18+, remove `--python-only` to include JavaScript checks. Add `--browser` for offline browser checks using Playwright and Chromium. See [reproduction instructions](validation/leads/Verification.md) for scope, optional files and test counts.
 
 ## Evidence standards
 

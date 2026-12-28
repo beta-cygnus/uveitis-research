@@ -2,7 +2,7 @@
 
 **Offer a small review of one existing report.** The most defensible contribution is a way to test whether a recorded structural rise and a functional change survive different measurement explanations. The strongest demonstration is that an unchanged ERG peak can coexist with opposite response-scale changes. A falling vitreous score alone cannot settle that ambiguity.
 
-[Offline walkthrough](../../Profiles.md) · [Original scope](PLAN.md) · [Source register](../Evidence.md) · [Decision criteria](../PLAN.md) · [Current tasks](../../TASKS.md)
+[Two-page note](../../Profiles.pdf) · [Offline walkthrough](../../Profiles.md) · [Original scope](PLAN.md) · [Source register](../Evidence.md) · [Decision criteria](../PLAN.md) · [Current tasks](../../TASKS.md)
 
 ## Three questions remain open
 
@@ -30,6 +30,10 @@ Across [66 selected records](../evidence.csv), 37 are index reports, other setti
 **Check the common-gain explanation before interpreting a two-wave difference.** In the [prespecified cross-block comparison](../profiles/coupled/PLAN.md), six of ten eyes failed internal order. Of the four remaining, three from two animals required different scales at 10% tolerance. The one permitting a common gain allowed either direction. In the next comparison all four order-compatible eyes permitted a common gain. [Full results](../profiles/coupled/Rabbit.md) show why order, linkage and error bounds are essential. These rabbit measurements cannot validate a disease phenotype.
 
 ## Lowest-cost decision for Bristol
+
+[Ward’s Bristol thesis, §4.4, pp. 141–143](https://research-information.bris.ac.uk/ws/portalfiles/portal/297442143/Amy_Ward_Thesis_Final_Edits_.pdf#page=166) already explains why high scores can reflect early infiltration or later structural damage. [Ward et al., Figures 4–5](https://doi.org/10.1093/discim/kyaf019) report longitudinal imaging. The useful question is whether an individual exception alters the wording or review of a particular comparison.
+
+A separate Bristol-linked [Chu et al. study, Fig. 1K and methods](https://research-information.bris.ac.uk/ws/files/75082887/473.full.pdf) reports eight scotopic strengths and both waves in an acute model. The displayed b-wave comparison at 18 hours supplies no individual paired visits. The [three-strength counterexample](chu/README.md) explains why a rising group curve cannot certify the eligibility of any individual profile. It is a contextual check outside the 66-entry register. Nothing here shows the studies share animals or that an archive is available.
 
 Start with the [site-held component sheets](../../bridge/Bristol.md) and a complete roster. Verify one experiment, original observation flags and a matching field before requesting any reread. If accepted ERGs are absent, the structural review remains useful. If available, compare like with like without sending records elsewhere. Ask whether any candidate would change a specific sentence or trigger a previously missed review, and count distinct contributing animals.
 

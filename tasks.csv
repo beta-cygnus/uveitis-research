@@ -119,7 +119,7 @@ L14,Animal,Check an independent primate series,Verify printed eye labels and exa
 L15,Audit,Time the profile workload,"Compare one, two and four workers with the prespecified Amdahl prediction.",L10,done,2026-12-28 09:38:06,validation/profiles/parallel/README.md
 L16,Audit,Link existing records locally,Test recording keys and coverage in a local batch using fictional records.,L06,done,2026-12-28 09:46:42,validation/profiles/archive/README.md
 L11,Evidence + lead,Reconcile validation gaps,"Assess source overlap, separate direct from partial evidence and rank the next existing record.",L02 L03 L04 L05 L13 L14,done,2026-12-28 10:03:58,validation/leads/README.md
-L12,Lead,Verify and publish,Reproduce from a public copy and publish a concise Bristol handoff and research summary.,L07 L08 L09 L10 L11 L15 L16,active,2026-12-28 10:03:58,validation/leads/Verification.md
+L12,Lead,Verify and publish,Reproduce from a public copy and publish a concise Bristol handoff and research summary.,L07 L08 L09 L10 L11 L15 L16,done,2026-12-28 10:12:21,validation/leads/Verification.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md
 Q3,External,Functional endpoint,Quality-qualified linked amplitudes with the same measure and units over time,F2 M3,external,2026-12-28 04:16:55,mouse/README.md

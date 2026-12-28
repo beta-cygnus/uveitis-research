@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Test what a Bristol group curve can show and complete the 16-task schedule
+
+In a [Bristol-linked 18-hour ERG plot](validation/leads/chu/README.md), all or none of the constructed records in either series can pass the ordering check at the three strongest levels. Both constructions preserve the estimated means and sample SDs. The comparison assumes complete records and 10% tolerance. It cannot identify what happened in the original eyes. [Ward’s earlier work](validation/leads/README.md) already addresses the distinction between inflammatory and structural contributions. Test whether an exception changes the wording of one report.
+
+The [handout](Profiles.pdf), [walkthrough](Profiles.md), [verification commands](validation/leads/Verification.md) and [task graph](Leads.svg) are ready. The [schedule proof](parallel/LeadSchedule.md) shows 16, 9, 6 and 5 equal-length stages at one to four workers. The [timed profile batch](validation/profiles/parallel/README.md) showed 1.224× speedup with four workers. The fitted Amdahl estimate missed the measured time by 45.3%. All 31 new top-level checks passed locally. The 16 tasks are complete. All three external questions still require direct evidence.
+
 ## 28 December 2026 · Release the offline profile workbench and test two recorded waves together
 
 [Profile.html](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Profile.html) has three offline views for one wave, two waves and a fictional visibility review. The [walkthrough](Profiles.md) starts with the same peak pairs fitting opposite scale changes. [Two waves together](validation/profiles/coupled/README.md) can expose an incompatibility that fitting each separately misses. [A second calculation](validation/profiles/coupled/Reverse.md) tests the constraints in reverse order. All 972 selection settings, five browser widths, invalid entries and local-only operation passed the [page test](validation/profiles/test-page.cjs).

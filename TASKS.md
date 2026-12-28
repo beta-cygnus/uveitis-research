@@ -1,8 +1,8 @@
 # Bristol · External validation and simulations
 
-**2026-12-28 10:03 UTC** · 15 of 16 complete · 1 active · 0 planned · three external questions open.
+**2026-12-28 10:12 UTC** · 16 of 16 complete · 0 active · 0 planned · three external questions open.
 
-[View the current 16-task graph](Leads.svg) · [See the nested two-wave tests](validation/profiles/coupled/PLAN.md) · [Four-source decisions](validation/leads/README.md)
+[View the current 16-task graph](Leads.svg) · [Optimal schedule](parallel/LeadSchedule.md) · [See the nested two-wave tests](validation/profiles/coupled/PLAN.md) · [Four-source decisions](validation/leads/README.md)
 
 Four follow-up tasks (L13–L16) test heterogeneous input, dates and retinal regions, computation time and archive linkage. The [analysis plan](validation/leads/PLAN.md) distinguishes original same-eye evidence from control datasets and simulations. The [register](tasks.csv) includes earlier work. The 65-task diagram below covers a completed phase.
 
@@ -44,7 +44,7 @@ flowchart LR
     L05 --> L11
     L13 --> L11
     L14 --> L11
-    L12["L12 · Verify and publish"]:::active
+    L12["L12 · Verify and publish"]:::done
     L07 --> L12
     L08 --> L12
     L09 --> L12
@@ -74,7 +74,7 @@ flowchart LR
 | L15 | done | **[Time the profile workload](validation/profiles/parallel/README.md)** · Compare one, two and four workers with the prespecified Amdahl prediction. | L10 | Audit |
 | L16 | done | **[Link existing records locally](validation/profiles/archive/README.md)** · Test recording keys and coverage in a local batch using fictional records. | L06 | Audit |
 | L11 | done | **[Reconcile validation gaps](validation/leads/README.md)** · Assess source overlap, separate direct from partial evidence and rank the next existing record. | L02 L03 L04 L05 L13 L14 | Evidence + lead |
-| L12 | active | **Verify and publish** · Reproduce from a public copy and publish a concise Bristol handoff and research summary. | L07 L08 L09 L10 L11 L15 L16 | Lead |
+| L12 | done | **[Verify and publish](validation/leads/Verification.md)** · Reproduce from a public copy and publish a concise Bristol handoff and research summary. | L07 L08 L09 L10 L11 L15 L16 | Lead |
 
 [Source assessment](validation/Evidence.md) · [Updates](UPDATES.md) · [Independent questions](parallel/Readiness.md) · [New Amdahl test](validation/profiles/parallel/README.md)
 

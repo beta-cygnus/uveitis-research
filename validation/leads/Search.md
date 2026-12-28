@@ -9,4 +9,6 @@ Other targeted leads did not establish those links. These are checks of the indi
 * [Canine OCT case, 2026, publisher abstract](https://doi.org/10.1111/vop.70183). Fundus and OCT abnormalities are described with later clinical follow-up. No dated per-side series with the required grades and electrical measurements was verified at abstract level.
 * [Gomes, 2013, University of São Paulo, indexed thesis abstract](https://doi.org/10.11606/D.10.2013.tde-19082014-101647). The 24-dog cataract study reports repeated ERG and eye examinations in a different setting. No linked uveitis and injury series was established from the abstract. A request for the repository page timed out. Do not infer the contents of unseen appendices.
 
+A supplementary [Bristol methods check](chu/README.md) uses [Chu et al., 2016, Figure 1K](https://doi.org/10.1242/dmm.022475) to ask what an 18-hour group curve reveals about individual profile eligibility. This separate acute study has no linked two-visit profile in the panel. It is outside the 66-record review and distinct from the 2013 Chu study and thesis.
+
 No records were merged, no scope-wide absence is claimed, and none of these secondary leads is counted as a successful validation.
