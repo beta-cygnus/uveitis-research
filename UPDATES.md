@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · A mouse comparison without guessing which dots match
+
+In [one published mouse series](https://doi.org/10.1016/j.exer.2026.111312), five distinct week-12 marks fall within 5 µm of baseline total thickness and eight electrical responses are below the same eye's baseline. If the two plots come from a common set of ten eyes, [at least three eyes must meet both conditions](thickness/README.md). This uses a two-pixel chart-reading allowance. Three pixels still leaves at least two eyes but [removes the guarantee of a deficit above 50 µV](critique/README.md). A narrower ±2 µm band forces no overlap. Neither band defines recovery.
+
+The [activity plot and printed mean disagree](mouse/README.md). We retained both readings and checked the [source record](mouse/Follow-up.md). Positive plotted fundus scores in all ten eyes add no discrimination. No eye-specific links, change in scar burden or treatment effects are inferred. The [independent thickness read](thickqa/README.md) and [fellow-eye analysis](errors/README.md) test distinct sources of uncertainty.
+
 ## 28 December 2026 · Placement changes the visibility result
 
 Holding the number of hypothetical one-grade misses at nine, the expected number of strictly explained intervals out of seven is 0.19 with unrestricted placement, 0.27 among elevated grades and 0.91 just before a same-eye vitreous fall under one reference eye distribution. The previously reported maximum of seven requires very particular placement. [Full simulations](model/Simulation.md) include four eye distributions and an [independent check of persistence](sensitivity/README.md). A [seven-horse series](vet/README.md) adds real eye-level comparisons but only two explicit anatomical findings and no verified structural negatives. The [browser and Python calculations](webcheck/README.md) were cross-checked on synthetic inputs.
