@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · What keeping the eye key changes
+
+The [current graph](SameEye.svg) has 17 of 20 tasks complete. [Four workers](validation/next/parallel/README.md) reached 3.11× with reuse and 1.49× with startup, against 3.79× ideal across the same 660 numerical settings. The [schedule proof](validation/next/parallel/Schedule.md) separately gives seven equal stages.
+
+The [78-record review](validation/Evidence.md) and [new searches](validation/next/Search.md) leave three validation questions open. Hiding [real eye identifiers](validation/next/linkage/README.md) can preserve a total while replacing every flagged observation. The [light-shift result](validation/next/pig/smooth/README.md) in one minipig changes when allowable gain increases from 1.10 to 1.15. These controls motivate a [Bristol archive pilot](validation/next/Impact.md). No new animal work is needed.
+
 ## 28 December 2026 · Four mouse eye records and a test of input changes
 
 [Gutowski’s four right eyes](validation/next/eyes/README.md) bring the inflammation comparison into an actual EAU table. The one numeric pair without a consolidation flag rose from 4 to 62 visible cells per scan. With constant burden and comparable sampling, [detection alone](validation/next/eyes/Detection.md) would have to rise 15.5-fold. [Changing one scan position](validation/next/eyes/Evidence.md) could still produce that average. The early structural grades and ERGs are missing. A [separate veterinary series](validation/next/equine/README.md) warns against selecting records by clinical recurrence alone.

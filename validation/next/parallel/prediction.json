@@ -1,0 +1,48 @@
+{
+  "python": "3.12.14",
+  "system": "Windows",
+  "serial_fraction": 0.0182176505063261,
+  "ideal": {
+    "1": 1.0,
+    "2": 1.964216588668902,
+    "3": 2.8945366846042786,
+    "4": 3.7927168309148
+  },
+  "serial": [
+    {
+      "pre_ns": 1768800,
+      "solve_ns": 507313400,
+      "post_ns": 7125600,
+      "total_ns": 516207800,
+      "exact_sha256": "66b4464c25ccca4f6429eddd2a228c55fa3ba825eec190d50738bf06fb22cb09"
+    },
+    {
+      "pre_ns": 1597400,
+      "solve_ns": 511194600,
+      "post_ns": 7199000,
+      "total_ns": 519991000,
+      "exact_sha256": "66b4464c25ccca4f6429eddd2a228c55fa3ba825eec190d50738bf06fb22cb09"
+    },
+    {
+      "pre_ns": 1698900,
+      "solve_ns": 593955600,
+      "post_ns": 9412000,
+      "total_ns": 605066500,
+      "exact_sha256": "66b4464c25ccca4f6429eddd2a228c55fa3ba825eec190d50738bf06fb22cb09"
+    },
+    {
+      "pre_ns": 2419200,
+      "solve_ns": 519641100,
+      "post_ns": 7223100,
+      "total_ns": 529283400,
+      "exact_sha256": "66b4464c25ccca4f6429eddd2a228c55fa3ba825eec190d50738bf06fb22cb09"
+    },
+    {
+      "pre_ns": 1788400,
+      "solve_ns": 516778200,
+      "post_ns": 10831500,
+      "total_ns": 529398100,
+      "exact_sha256": "66b4464c25ccca4f6429eddd2a228c55fa3ba825eec190d50738bf06fb22cb09"
+    }
+  ]
+}

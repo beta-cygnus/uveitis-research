@@ -1,0 +1,704 @@
+hit,record,queries,prior_ledger
+D1,10.5281/zenodo.25489541,repeats,0
+D2,10.5281/zenodo.25489542,repeats,0
+D3,10.6084/m9.figshare.32918926.v2,repeats,0
+D4,10.6084/m9.figshare.32918926.v3,repeats,0
+D5,10.6084/m9.figshare.32918926,repeats,0
+D6,10.6084/m9.figshare.34477358,repeats,0
+D7,10.6084/m9.figshare.34477358.v1,repeats,0
+D8,10.6084/m9.figshare.30442831,repeats,0
+D9,10.6084/m9.figshare.30442831.v1,repeats,0
+D10,10.6084/m9.figshare.35185692,repeats paired,1
+D11,10.6084/m9.figshare.35185692.v1,repeats paired,1
+D12,10.5281/zenodo.24470234,repeats paired,0
+D13,10.5281/zenodo.24497907,repeats paired,0
+D14,10.6084/m9.figshare.30070597.v3,repeats,0
+D15,10.6084/m9.figshare.30070597.v4,repeats,0
+D16,10.6084/m9.figshare.30070597,repeats,0
+D17,10.5281/zenodo.24470235,repeats paired,0
+D18,10.5061/dryad.cjsxksnpv,repeats paired,0
+D19,10.6084/m9.figshare.35048343,repeats,0
+D20,10.6084/m9.figshare.35048343.v1,repeats,0
+D21,10.17632/ms96v3frrz.1,repeats,0
+D22,10.17632/ms96v3frrz,repeats,0
+D23,10.25345/c56m33j61,repeats,0
+D24,10.25345/c5ks6jk45,repeats,0
+D25,10.25345/c5qj78c9s,repeats,0
+D26,10.25345/c5v98065h,repeats,0
+D27,10.25345/c5028pv0q,repeats,0
+D28,10.5281/zenodo.23999031,repeats,0
+D29,10.5281/zenodo.23999032,repeats,0
+D30,10.3886/e260932v1,repeats,0
+D31,10.3886/e260932,repeats,0
+D32,10.5061/dryad.2rbnzs7jm,repeats paired,0
+D33,10.5061/dryad.c2fqz61pc,repeats paired,0
+D34,10.6084/m9.figshare.32061365.v1,repeats,0
+D35,10.6084/m9.figshare.32061365,repeats,0
+D36,10.5061/dryad.wdbrv15kp,repeats,0
+D37,10.5281/zenodo.21840312,repeats,0
+D38,10.5281/zenodo.21811429,repeats,0
+D39,10.5281/zenodo.21811430,repeats,0
+D40,10.26030/fsge-rk47,repeats,0
+D41,10.6084/m9.figshare.30070597.v2,repeats,0
+D42,10.6084/m9.figshare.32625636.v1,repeats,0
+D43,10.6084/m9.figshare.32625636,repeats,0
+D44,10.6084/m9.figshare.32346366.v1,repeats,0
+D45,10.6084/m9.figshare.32346366,repeats,0
+D46,10.34945/f53k6n,repeats,0
+D47,10.17632/8xzybwyd2z.1,repeats paired,0
+D48,10.17632/8xzybwyd2z,repeats paired,0
+D49,10.5061/dryad.rjdfn2zqz,repeats paired,0
+D50,10.7910/dvn/joswtd,repeats,0
+D51,10.17632/w3yx7hdds7.1,repeats,0
+D52,10.17632/w3yx7hdds7,repeats,0
+D53,10.6084/m9.figshare.31113080,repeats,0
+D54,10.6084/m9.figshare.31113080.v1,repeats,0
+D55,10.6084/m9.figshare.31970802.v1,repeats,0
+D56,10.6084/m9.figshare.31970802,repeats,0
+D57,10.5061/dryad.3r2280gxj,repeats,0
+D58,10.6084/m9.figshare.31817110,repeats,0
+D59,10.6084/m9.figshare.31817110.v1,repeats,0
+D60,10.5061/dryad.280gb5mtf,repeats paired,0
+D61,10.6084/m9.figshare.30135337.v1,repeats paired,0
+D62,10.6084/m9.figshare.30135337,repeats paired,0
+D63,10.12751/g-node.91g71z,repeats paired,0
+D64,10.5061/dryad.d51c5b0hd,repeats,0
+D65,10.5061/dryad.c2fqz61q6,repeats,0
+D66,10.5061/dryad.gf1vhhn2x,repeats paired,0
+D67,10.5061/dryad.tht76hfc8,repeats paired,0
+D68,10.5061/dryad.tqjq2bwbj,repeats paired,0
+D69,10.5061/dryad.sj3tx96h3,repeats paired,0
+D70,10.5061/dryad.bk3j9kdps,repeats paired,0
+D71,10.5061/dryad.dbrv15fbk,repeats,0
+D72,10.5061/dryad.12jm63z62,repeats,0
+D73,10.5061/dryad.8gtht76ts,repeats paired,0
+D74,10.5061/dryad.wdbrv15rj,repeats,0
+D75,10.6084/m9.figshare.30134530.v1,repeats,0
+D76,10.6084/m9.figshare.30134530,repeats,0
+D77,10.5061/dryad.9kd51c5g5,repeats,0
+D78,10.5061/dryad.jh9w0vt88,repeats,0
+D79,10.5061/dryad.3vv31qq,repeats paired,0
+D80,10.5061/dryad.6v834,repeats paired,0
+D81,10.5061/dryad.3cp54,repeats,0
+D82,10.6084/m9.figshare.30474251,repeats,0
+D83,10.6084/m9.figshare.30474251.v1,repeats,0
+D84,10.5281/zenodo.17432714,repeats,0
+D85,10.5281/zenodo.17432713,repeats,0
+D86,10.6084/m9.figshare.27217083,repeats,0
+D87,10.6084/m9.figshare.27217083.v2,repeats,0
+D88,10.34810/data542,repeats,0
+D89,10.6084/m9.figshare.24235114.v1,repeats,0
+D90,10.17632/7n2h8w3464,repeats,0
+D91,10.6084/m9.figshare.14431412.v1,repeats,0
+D92,10.6084/m9.figshare.24138879.v1,repeats,0
+D93,10.6084/m9.figshare.4246982.v1,repeats,0
+D94,10.6084/m9.figshare.27301512.v1,repeats,0
+D95,10.6084/m9.figshare.24598788.v1,repeats,0
+D96,10.6084/m9.figshare.27230874.v1,repeats,0
+D97,10.6084/m9.figshare.14518392.v1,repeats fields,0
+D98,10.6084/m9.figshare.28428956.v1,repeats,0
+D99,10.17632/tzfyx575m6,repeats,0
+D100,10.5281/zenodo.15130305,repeats,0
+D101,10.5281/zenodo.15130304,repeats,0
+D102,10.6084/m9.figshare.28382100,repeats,0
+D103,10.6084/m9.figshare.28382100.v1,repeats,0
+D104,10.6084/m9.figshare.28428956,repeats,0
+D105,10.6084/m9.figshare.28217309.v1,repeats,0
+D106,10.6084/m9.figshare.28217309,repeats,0
+D107,10.6084/m9.figshare.c.3620675_d1.v1,repeats,0
+D108,10.6084/m9.figshare.3406606.v3,repeats,0
+D109,10.6084/m9.figshare.c.3620675_d1,repeats,0
+D110,10.6084/m9.figshare.3406606,repeats,0
+D111,10.6084/m9.figshare.27230874,repeats,0
+D112,10.6084/m9.figshare.27301512,repeats,0
+D113,10.20350/digitalcsic/12555,repeats,0
+D114,10.6069/f21w-n347,repeats,0
+D115,10.6069/jzc1-p738,repeats,0
+D116,10.6084/m9.figshare.25697884,repeats,0
+D117,10.6084/m9.figshare.25697884.v1,repeats,0
+D118,10.6084/m9.figshare.16998284.v1,repeats,0
+D119,10.6084/m9.figshare.16998284,repeats,0
+D120,10.21227/npv7-8063,repeats,0
+D121,10.6084/m9.figshare.6807518.v1,repeats,0
+D122,10.6084/m9.figshare.6807518.v2,repeats,0
+D123,10.6084/m9.figshare.6807518,repeats,0
+D124,10.6084/m9.figshare.12851417,repeats,0
+D125,10.6084/m9.figshare.12851417.v1,repeats,0
+D126,10.25444/nhlbi.25146251,repeats paired,0
+D127,10.25444/nhlbi.25146251.v1,repeats paired,0
+D128,10.6084/m9.figshare.19925859.v1,repeats,0
+D129,10.6084/m9.figshare.19925859,repeats,0
+D130,10.6084/m9.figshare.24935997.v1,repeats,0
+D131,10.6084/m9.figshare.24935997,repeats,0
+D132,10.6084/m9.figshare.24598788,repeats,0
+D133,10.26188/24138420.v1,repeats,0
+D134,10.26188/24138420.v2,repeats,0
+D135,10.26188/24138420,repeats,0
+D136,10.17632/tzfyx575m6.2,repeats,0
+D137,10.17632/tzfyx575m6.1,repeats,0
+D138,10.6084/m9.figshare.24235114,repeats,0
+D139,10.6084/m9.figshare.24138879,repeats,0
+D140,10.5258/soton/d2608,repeats paired,0
+D141,10.6084/m9.figshare.22721915,repeats,0
+D142,10.6084/m9.figshare.22721915.v1,repeats,0
+D143,10.17632/7n2h8w3464.2,repeats,0
+D144,10.17632/7n2h8w3464.1,repeats,0
+D145,10.6084/m9.figshare.20190541.v1,repeats,0
+D146,10.6084/m9.figshare.20190541,repeats,0
+D147,10.6084/m9.figshare.21803253.v1,repeats,0
+D148,10.6084/m9.figshare.21803253,repeats,0
+D149,10.6084/m9.figshare.19222958,repeats,0
+D150,10.6084/m9.figshare.19222958.v1,repeats,0
+D151,10.21227/r1wb-pg25,repeats,0
+D152,10.6084/m9.figshare.20324316.v1,repeats,0
+D153,10.6084/m9.figshare.20324316,repeats,0
+D154,10.6084/m9.figshare.16850994.v1,repeats,0
+D155,10.6084/m9.figshare.16850994,repeats,0
+D156,10.6084/m9.figshare.19961872.v1,repeats,0
+D157,10.6084/m9.figshare.19961872,repeats,0
+D158,10.6084/m9.figshare.19926533,repeats,0
+D159,10.6084/m9.figshare.19926533.v1,repeats,0
+D160,10.25442/hku.19336520.v1,repeats,0
+D161,10.25442/hku.19336520,repeats,0
+D162,10.6084/m9.figshare.1598222.v3,repeats,0
+D163,10.6084/m9.figshare.1598222,repeats,0
+D164,10.6084/m9.figshare.1598222.v4,repeats,0
+D165,10.6084/m9.figshare.14540611.v1,repeats,0
+D166,10.6084/m9.figshare.14540611,repeats,0
+D167,10.6084/m9.figshare.14540611.v2,repeats,0
+D168,10.6084/m9.figshare.12865583.v1,repeats,0
+D169,10.6084/m9.figshare.12865583,repeats,0
+D170,10.6084/m9.figshare.14518392,repeats fields,0
+D171,10.6084/m9.figshare.14431412,repeats,0
+D172,10.6084/m9.figshare.11966169.v1,repeats,0
+D173,10.6084/m9.figshare.11966169,repeats,0
+D174,10.6084/m9.figshare.14287418.v1,repeats,0
+D175,10.6084/m9.figshare.14287418,repeats,0
+D176,10.6084/m9.figshare.650553.v1,repeats,0
+D177,10.6084/m9.figshare.650553,repeats,0
+D178,10.6084/m9.figshare.1598222.v2,repeats,0
+D179,10.6084/m9.figshare.1598222.v1,repeats,0
+D180,10.6084/m9.figshare.4246982,repeats,0
+D181,10.6084/m9.figshare.4256576.v1,repeats paired,0
+D182,10.6084/m9.figshare.4256576,repeats paired,0
+D183,10.6084/m9.figshare.4597912.v1,repeats,0
+D184,10.6084/m9.figshare.4597912,repeats,0
+D185,10.6084/m9.figshare.5067742.v1,repeats,0
+D186,10.6084/m9.figshare.5067742,repeats,0
+D187,10.6084/m9.figshare.5120758.v1,repeats paired,0
+D188,10.6084/m9.figshare.5120758,repeats paired,0
+D189,10.6084/m9.figshare.5241283.v1,repeats,0
+D190,10.6084/m9.figshare.5241283,repeats,0
+D191,10.6084/m9.figshare.6605753.v2,repeats,0
+D192,10.6084/m9.figshare.6605753,repeats,0
+D193,10.6084/m9.figshare.7075595,repeats,0
+D194,10.6084/m9.figshare.7075595.v1,repeats,0
+D195,10.6084/m9.figshare.7102997,repeats,0
+D196,10.6084/m9.figshare.7102997.v1,repeats,0
+D197,10.6084/m9.figshare.7187240.v1,repeats,0
+D198,10.6084/m9.figshare.7187240,repeats,0
+D199,10.6084/m9.figshare.7418327.v1,repeats,0
+D200,10.6084/m9.figshare.7418327,repeats,0
+D201,10.6084/m9.figshare.7482896.v1,repeats,0
+D202,10.6084/m9.figshare.7482896,repeats,0
+D203,10.6084/m9.figshare.7725092.v1,repeats,0
+D204,10.6084/m9.figshare.7725092,repeats,0
+D205,10.6084/m9.figshare.8226887.v1,repeats,0
+D206,10.6084/m9.figshare.8226887,repeats,0
+D207,10.6084/m9.figshare.8987075.v1,repeats,0
+D208,10.6084/m9.figshare.8987075,repeats,0
+D209,10.6084/m9.figshare.9796280.v1,repeats,0
+D210,10.6084/m9.figshare.9796280,repeats,0
+D211,10.6084/m9.figshare.32461618,paired,0
+D212,10.6084/m9.figshare.32461618.v1,paired,0
+D213,10.6084/m9.figshare.c.8720115,paired,0
+D214,10.6084/m9.figshare.c.8720115.v1,paired,0
+D215,10.6084/m9.figshare.c.8624370,paired,0
+D216,10.6084/m9.figshare.c.8624370.v1,paired,0
+D217,10.5167/uzh-290693,paired,0
+D218,10.6084/m9.figshare.c.8419260.v1,paired,0
+D219,10.6084/m9.figshare.c.8419260,paired,0
+D220,10.17632/37wxt2ybvj.1,paired,0
+D221,10.17632/37wxt2ybvj,paired,0
+D222,10.5061/dryad.6v834/1,paired,0
+D223,10.5167/uzh-64494,paired,0
+D224,10.6084/m9.figshare.5801874,paired,0
+D225,10.6084/m9.figshare.5801874.v1,paired,0
+D226,10.6084/m9.figshare.28938779,paired,0
+D227,10.6084/m9.figshare.7996808.v1,paired,0
+D228,10.6084/m9.figshare.7996808,paired,0
+D229,10.6084/m9.figshare.24223768.v1,paired,0
+D230,10.6084/m9.figshare.24223768,paired,0
+D231,10.6084/m9.figshare.25322825.v1,paired,0
+D232,10.6084/m9.figshare.25322825,paired,0
+D233,10.5061/dryad.zs7h44jf6,paired,0
+D234,10.5287/ora-g7pmgqq2k,paired,0
+D235,10.3205/oc000084,paired,0
+D236,10.3205/oc000243,paired,0
+D237,10.6084/m9.figshare.c.7945118.v1,paired,0
+D238,10.6084/m9.figshare.c.7945118,paired,0
+D239,10.6084/m9.figshare.19886627.v1,paired,0
+D240,10.17863/cam.73260,paired,0
+D241,10.6084/m9.figshare.c.6859717,paired,0
+D242,10.6084/m9.figshare.c.6859717.v1,paired,0
+D243,10.6084/m9.figshare.c.3716083.v1,paired,0
+D244,10.6084/m9.figshare.c.3716083,paired,0
+D245,10.6084/m9.figshare.7755902.v1,paired,0
+D246,10.6084/m9.figshare.7755902,paired,0
+D247,10.22029/jlupub-13699,paired,0
+D248,10.5281/zenodo.7825637,paired,0
+D249,10.5281/zenodo.7825638,paired,0
+D250,10.25451/flinders.21546210,paired,0
+D251,10.25451/flinders.21546210.v1,paired,0
+D252,10.6084/m9.figshare.19886627,paired,0
+D253,10.6084/m9.figshare.16486572,paired,0
+D254,10.6084/m9.figshare.16486572.v1,paired,0
+D255,10.25451/flinders.17712347.v2,paired,0
+D256,10.25451/flinders.17712347.v3,paired,0
+D257,10.25451/flinders.17712347,paired,0
+D258,10.25451/flinders.17712347.v1,paired,0
+D259,10.48780/publications.aston.ac.uk.00015345,paired,0
+D260,10.6084/m9.figshare.c.5654525.v1,paired,0
+D261,10.6084/m9.figshare.c.5654525,paired,0
+D262,10.6084/m9.figshare.c.5531479.v1,paired,0
+D263,10.6084/m9.figshare.c.5531479,paired,0
+D264,10.6084/m9.figshare.13280845,paired,0
+D265,10.6084/m9.figshare.13280845.v1,paired,0
+D266,10.18452/14696,paired,0
+D267,10.6084/m9.figshare.c.5022539,paired,0
+D268,10.6084/m9.figshare.c.5022539.v1,paired,0
+D269,10.5281/zenodo.22738265,fields,0
+D270,10.5281/zenodo.22738608,fields,0
+D271,10.5281/zenodo.20297587,fields,0
+D272,10.5281/zenodo.20297588,fields,0
+D273,10.5167/uzh-255615,fields,0
+D274,10.5167/uzh-437882,fields,0
+D275,10.6084/m9.figshare.32969170,fields,0
+D276,10.6084/m9.figshare.32969170.v1,fields,0
+D277,10.48620/102406,fields,0
+D278,10.5167/uzh-51094,fields,0
+D279,10.6084/m9.figshare.34706267,fields,0
+D280,10.6084/m9.figshare.34706267.v1,fields,0
+D281,10.7892/boris.122602,fields,0
+D282,10.48620/85212,fields,1
+D283,10.48350/23985,fields,0
+D284,10.5281/zenodo.20040112,fields,0
+D285,10.5281/zenodo.21777224,fields,0
+D286,10.5281/zenodo.21777225,fields,0
+D287,10.17605/osf.io/utqs5,fields,0
+D288,10.5281/zenodo.21898529,fields,0
+D289,10.5281/zenodo.21898530,fields,0
+D290,10.6084/m9.figshare.7937144.v1,fields,1
+D291,10.6084/m9.figshare.7937144.v2,fields,1
+D292,10.6084/m9.figshare.7937144,fields,1
+D293,10.17605/osf.io/mbt7e,fields,0
+D294,10.6084/m9.figshare.11998917.v1,fields,1
+D295,10.6084/m9.figshare.11998917,fields,1
+D296,10.6084/m9.figshare.31554637.v1,fields,0
+D297,10.6084/m9.figshare.31554637,fields,0
+D298,10.5061/dryad.h44j0zpnp,fields,0
+D299,10.6084/m9.figshare.29621091,fields,1
+D300,10.6084/m9.figshare.29621091.v1,fields,1
+D301,10.3205/oc000230,fields,0
+D302,10.6084/m9.figshare.28787252,fields,0
+D303,10.6084/m9.figshare.28787252.v1,fields,0
+D304,10.6084/m9.figshare.27307760.v1,fields,0
+D305,10.6084/m9.figshare.27307760,fields,0
+D306,10.6084/m9.figshare.c.3953836.v1,fields,0
+D307,10.6084/m9.figshare.c.3953836,fields,0
+D308,10.6084/m9.figshare.c.3635012.v1,fields,0
+D309,10.71612/pist-aipt-189528,fields,0
+D310,10.6084/m9.figshare.c.3635012,fields,0
+D311,10.6084/m9.figshare.27330291,fields,0
+D312,10.6084/m9.figshare.27330291.v1,fields,0
+D313,10.5523/bris.1hvd8aw0g6l6g28fnub18hgse4,fields,1
+D314,10.17023/dwct-0b52,fields,0
+D315,10.17023/3mpr-k179,fields,0
+D316,10.5523/bris.ypfrg4sz8jwi2ehjqjubbq526,fields,1
+D317,10.25384/sage.c.4218719,fields,1
+D318,10.25384/sage.c.4218719.v1,fields,1
+D319,10.6084/m9.figshare.c.6707819.v1,fields,1
+D320,10.6084/m9.figshare.c.6707819,fields,1
+D321,10.6084/m9.figshare.c.3619970.v1,fields,0
+D322,10.6084/m9.figshare.c.3619970,fields,0
+D323,10.6084/m9.figshare.24988272,fields,0
+D324,10.6084/m9.figshare.24988272.v1,fields,0
+D325,10.5281/zenodo.8405354,fields,0
+D326,10.5281/zenodo.8405355,fields,0
+D327,10.6084/m9.figshare.14079711,fields,1
+D328,10.6084/m9.figshare.14079711.v1,fields,1
+D329,10.6084/m9.figshare.c.5908158.v1,fields,1
+D330,10.6084/m9.figshare.c.5908158,fields,1
+D331,10.6084/m9.figshare.12850934.v1,fields,0
+D332,10.6084/m9.figshare.12850934,fields,0
+D333,10.6084/m9.figshare.16651738.v1,fields,0
+D334,10.6084/m9.figshare.16651738,fields,0
+D335,10.6084/m9.figshare.c.5578919.v1,fields,0
+D336,10.6084/m9.figshare.c.5578919,fields,0
+D337,10.6084/m9.figshare.83777.v1,fields,0
+D338,10.6084/m9.figshare.83777,fields,0
+D339,10.6084/m9.figshare.7471277.v1,fields,0
+D340,10.6084/m9.figshare.7471277,fields,0
+D341,10.17169/refubium-5998,fields,0
+D342,10.17169/refubium-10284,fields,0
+D343,10.6084/m9.figshare.c.4333856,fields,0
+D344,10.6084/m9.figshare.c.4333856.v1,fields,0
+E345,PMC13592601,eyes quality,0
+E346,PMC12941338,eyes,0
+E347,PMC13822113,eyes,1
+E348,PMC13399068,eyes quality,0
+E349,PMC12411532,eyes,1
+E350,PMC12313274,eyes,0
+E351,PMC12147046,eyes quality,0
+E352,PMC13370167,eyes,1
+E353,PMC12751244,eyes,0
+E354,PMC11641703,eyes quality,1
+E355,PMC11724373,eyes,0
+E356,PMC12868682,eyes,1
+E357,PMC13545224,eyes,0
+E358,PMC12025074,eyes quality,0
+E359,PMC10064916,eyes,0
+E360,PMC11419989,eyes,1
+E361,PMC13842756,eyes,1
+E362,PMC8250853,eyes quality,1
+E363,PMC11441539,eyes,0
+E364,PMC10999176,eyes,1
+E365,PMC9612960,eyes quality,1
+E366,PMC12352516,eyes,0
+E367,PMC13769326,eyes quality,1
+E368,PMC10587853,eyes quality,0
+E369,PMC9816839,eyes,0
+E370,PMC12524149,eyes quality,0
+E371,PMC11047625,eyes quality,0
+E372,PMC9196886,eyes,0
+E373,PMC11140448,eyes,0
+E374,PMC11743373,eyes,0
+E375,PMC6754184,eyes repeatanimal,1
+E376,PMC9414351,eyes,0
+E377,PMC8766412,eyes,0
+E378,PMC13522096,eyes,0
+E379,PMC9570500,eyes,0
+E380,PMC11009280,eyes quality,0
+E381,PMC8745287,eyes,1
+E382,PMC7893745,eyes,0
+E383,PMC13154287,eyes quality,0
+E384,PMC7664198,eyes,0
+E385,PMC6934797,eyes quality,1
+E386,PMC12488539,eyes,0
+E387,PMC11118772,eyes,1
+E388,PMC9289776,eyes quality,1
+E389,PMC7272665,eyes repeatanimal,1
+E390,PMC9404367,eyes quality,0
+E391,PMC5361579,eyes quality,0
+E392,PMC8896353,eyes,0
+E393,PMC6476551,eyes,1
+E394,PMC7498671,eyes quality,0
+E395,PMC3653843,eyes quality repeatanimal,1
+E396,PMC3756070,eyes quality repeatanimal,1
+E397,PMC8318874,eyes,1
+E398,PMC8174453,eyes,0
+E399,PMC10563350,eyes,0
+E400,PMC6068235,eyes,0
+E401,PMC7076950,eyes,1
+E402,PMC9599513,eyes quality,1
+E403,PMC6525481,eyes,0
+E404,PMC10188102,eyes,0
+E405,PMC10754463,eyes,0
+E406,PMC8988856,eyes quality,0
+E407,PMC9300120,eyes,0
+E408,PMC10240933,eyes quality,0
+E409,PMC6335700,eyes,0
+E410,PMC7529787,eyes,1
+E411,PMC11047816,eyes,0
+E412,PMC7347586,eyes quality,0
+E413,PMC9130091,eyes quality,1
+E414,PMC7064344,eyes,1
+E415,PMC9621317,eyes quality,1
+E416,PMC12643494,eyes,1
+E417,PMC13144134,eyes,0
+E418,PMC6947576,eyes,1
+E419,PMC4997264,eyes,1
+E420,PMC9863942,eyes quality repeatanimal,1
+E421,PMC4306382,eyes,0
+E422,PMC6528831,eyes repeatanimal,1
+E423,PMC5846334,eyes quality,0
+E424,PMC6189330,eyes,0
+E425,PMC6639964,eyes,0
+E426,PMC5075650,eyes quality repeatanimal,1
+E427,PMC4004425,eyes,0
+E428,PMC9398016,eyes,0
+E429,PMC5543459,eyes,1
+E430,PMC4886056,eyes,0
+E431,PMC12358612,eyes,1
+E432,PMC3958152,eyes,0
+E433,PMC3680004,eyes,0
+E434,PMC5040805,eyes quality,0
+E435,PMC3392008,eyes,0
+E436,PMC3653962,eyes quality,0
+E437,PMC4334221,eyes,0
+E438,PMC4488339,eyes,0
+E439,PMC3763891,eyes,0
+E440,PMC3633904,eyes quality,0
+E441,PMC5648521,eyes,0
+E442,PMC9694680,eyes quality,1
+E443,PMC6936593,eyes,1
+E444,PMC3317420,eyes,0
+E445,PMC8409505,eyes quality,0
+E446,PMC3369876,eyes,0
+E447,PMC5678559,eyes,0
+E448,PMC4799727,eyes,0
+E449,PMC7910624,eyes,0
+E450,PMC8127065,eyes,0
+E451,PMC2775913,eyes,0
+E452,PMC4336748,eyes,0
+E453,PMC3433114,eyes,0
+E454,PMC10461646,eyes,1
+E455,PMC2889253,eyes quality,1
+E456,PMC10272713,eyes,0
+E457,PMC6971964,eyes quality,0
+E458,PMC5179567,eyes quality,1
+E459,PMC7484259,eyes,0
+E460,PMC10029893,eyes quality,0
+E461,PMC5919899,eyes quality,0
+E462,PMC5655720,eyes,0
+E463,PMC3358269,eyes,0
+E464,PMC3062768,eyes,0
+E465,PMC2893878,eyes,0
+E466,PMC3115744,eyes quality,0
+E467,PMC4048323,eyes,0
+E468,PMC3317433,eyes,0
+E469,PMC3096632,eyes,0
+E470,PMC3344911,eyes,0
+E471,PMC8870711,eyes,0
+E472,PMC4026472,eyes,0
+E473,PMC7171405,eyes,0
+E474,PMC1867184,eyes,0
+E475,PMC2567874,eyes quality,0
+E476,PMC2567912,eyes,0
+E477,PMC152930,eyes,0
+E478,PMC2750843,eyes quality,0
+E479,PMC7449680,eyes,0
+E480,PMC4567157,eyes,0
+E481,PMC2493072,eyes,0
+E482,PMC5970181,eyes,0
+E483,PMC4942250,eyes,0
+E484,PMC4077214,eyes,0
+E485,PMC3646944,eyes,0
+E486,PMC4044718,eyes,0
+E487,PMC10440041,eyes quality,1
+E488,PMC7445515,eyes,0
+E489,PMC3990166,eyes repeatanimal,1
+E490,PMC4259187,eyes,0
+E491,PMC2192986,eyes,0
+E492,PMC5110262,eyes,1
+E493,PMC4282977,eyes quality,0
+E494,PMC1724018,eyes,0
+E495,PMC2446433,eyes,0
+E496,PMC6423918,eyes,1
+E497,PMC1850781,eyes,1
+E498,PMC6563519,eyes,1
+E499,PMC3743101,eyes,0
+E500,PMC5620058,eyes,1
+E501,PMC3271189,eyes,0
+E502,PMC3304102,eyes quality,1
+E503,PMC3546756,eyes,0
+E504,PMC4067232,eyes,1
+E505,PMC1476223,eyes,0
+E506,PMC1041378,eyes repeatanimal,1
+E507,PMC2040974,eyes,0
+E508,PMC12697703,quality,0
+E509,PMC12463086,quality,0
+E510,PMC13656210,quality,1
+E511,PMC13858470,quality,0
+E512,PMC13715293,quality,0
+E513,PMC12558865,quality,0
+E514,PMC9387812,quality,0
+E515,PMC12757528,quality,0
+E516,PMC10683998,quality,0
+E517,10.64898/2026.07.13.738174,quality,0
+E518,PMC8901606,quality,0
+E519,PMC12715913,quality,0
+E520,PMC8875353,quality,1
+E521,PMC6753974,quality,0
+E522,PMC6180726,quality,0
+E523,PMC5963002,quality,0
+E524,PMC4960998,quality,0
+E525,PMC4539633,quality,0
+E526,PMC4429699,quality,0
+E527,PMC4580152,quality,0
+E528,PMC9962019,quality,0
+E529,PMC8004500,quality,0
+E530,PMC2722800,quality,0
+E531,PMC4966375,quality,0
+E532,PMC4296737,quality,0
+E533,PMC4968924,quality,0
+E534,PMC8309112,quality,0
+E535,PMC3221782,quality,0
+E536,PMC4741101,quality,0
+E537,PMC4512628,quality,1
+E538,PMC504739,quality,0
+E539,PMC1722394,quality,0
+E540,PMC513957,quality,0
+E541,PMC1298780,quality,0
+E542,PMC249812,quality,0
+E543,PMC12663894,repeatanimal,0
+E544,PMC11781330,repeatanimal,0
+E545,PMC12710778,repeatanimal,1
+E546,PMC13234463,repeatanimal,0
+E547,PMC13752084,repeatanimal,0
+E548,PMC12880220,repeatanimal,0
+E549,PMC12516856,repeatanimal,0
+E550,PMC7846953,repeatanimal,1
+E551,PMC11605662,repeatanimal,0
+E552,PMC12471019,repeatanimal,0
+E553,PMC13655677,repeatanimal,0
+E554,PMC12314887,repeatanimal,0
+E555,PMC13370655,repeatanimal,0
+E556,PMC13277265,repeatanimal,0
+E557,PMC12677118,repeatanimal,0
+E558,PMC12918180,repeatanimal,0
+E559,PMC9839638,repeatanimal,1
+E560,PMC12396558,repeatanimal,0
+E561,PMC12212448,repeatanimal,0
+E562,PMC12011038,repeatanimal,0
+E563,PMC13390122,repeatanimal,0
+E564,PMC13170649,repeatanimal,0
+E565,PMC8770175,repeatanimal,0
+E566,PMC10898246,repeatanimal,1
+E567,PMC11165046,repeatanimal,1
+E568,PMC11486597,repeatanimal,0
+E569,PMC10779403,repeatanimal,0
+E570,PMC11887262,repeatanimal,0
+E571,PMC8060718,repeatanimal,0
+E572,PMC10976258,repeatanimal,0
+E573,PMC10079248,repeatanimal,0
+E574,PMC9261958,repeatanimal,0
+E575,PMC11482676,repeatanimal,0
+E576,PMC10577838,repeatanimal,0
+E577,PMC9784630,repeatanimal,0
+E578,PMC12083120,repeatanimal,1
+E579,PMC7745627,repeatanimal,0
+E580,PMC10485584,repeatanimal,0
+E581,PMC13119095,repeatanimal,0
+E582,PMC10469761,repeatanimal,0
+E583,PMC9145127,repeatanimal,0
+E584,PMC10336837,repeatanimal,0
+E585,PMC8235213,repeatanimal,0
+E586,PMC12363253,repeatanimal,1
+E587,PMC9728878,repeatanimal,0
+E588,PMC9454622,repeatanimal,0
+E589,PMC11143937,repeatanimal,1
+E590,PMC7843699,repeatanimal,0
+E591,PMC11518720,repeatanimal,1
+E592,PMC6608042,repeatanimal,1
+E593,PMC7973731,repeatanimal,0
+E594,PMC10313881,repeatanimal,1
+E595,PMC13625567,repeatanimal,0
+E596,PMC9603948,repeatanimal,0
+E597,PMC5601446,repeatanimal,0
+E598,PMC7401888,repeatanimal,0
+E599,PMC6238985,repeatanimal,0
+E600,PMC7810969,repeatanimal,1
+E601,PMC10918886,repeatanimal,0
+E602,PMC9308722,repeatanimal,0
+E603,PMC8727493,repeatanimal,0
+E604,PMC9341346,repeatanimal,0
+E605,PMC7500134,repeatanimal,1
+E606,PMC6277788,repeatanimal,0
+E607,PMC7441375,repeatanimal,0
+E608,PMC9887307,repeatanimal,0
+E609,PMC8423281,repeatanimal,0
+E610,PMC8592597,repeatanimal,0
+E611,PMC4014583,repeatanimal,0
+E612,PMC5363307,repeatanimal,0
+E613,PMC7814459,repeatanimal,0
+E614,PMC7730513,repeatanimal,0
+E615,PMC4520552,repeatanimal,0
+E616,PMC6412726,repeatanimal,1
+E617,PMC5110239,repeatanimal,0
+E618,PMC8818777,repeatanimal,0
+E619,PMC7571288,repeatanimal,0
+E620,PMC5442229,repeatanimal,0
+E621,PMC8287041,repeatanimal,0
+E622,PMC6175213,repeatanimal,0
+E623,PMC4190858,repeatanimal,0
+E624,PMC7849204,repeatanimal,0
+E625,PMC6314309,repeatanimal,0
+E626,PMC10722173,repeatanimal,0
+E627,PMC4367151,repeatanimal,0
+E628,PMC7696075,repeatanimal,0
+E629,PMC8396165,repeatanimal,0
+E630,PMC4136012,repeatanimal,0
+E631,PMC1382166,repeatanimal,0
+E632,PMC3777259,repeatanimal,0
+E633,PMC5955988,repeatanimal,0
+E634,PMC4783793,repeatanimal,1
+E635,PMC4687264,repeatanimal,0
+E636,PMC7843561,repeatanimal,1
+E637,PMC6220594,repeatanimal,0
+E638,PMC5801361,repeatanimal,0
+E639,PMC6901014,repeatanimal,1
+E640,PMC5957545,repeatanimal,0
+E641,PMC4609061,repeatanimal,0
+E642,PMC6002998,repeatanimal,0
+E643,PMC6707757,repeatanimal,0
+E644,PMC8379702,repeatanimal,0
+E645,PMC3398497,repeatanimal,0
+E646,PMC3413433,repeatanimal,0
+E647,PMC4162591,repeatanimal,0
+E648,PMC5841582,repeatanimal,0
+E649,PMC4567343,repeatanimal,0
+E650,PMC4074757,repeatanimal,1
+E651,PMC7893065,repeatanimal,0
+E652,PMC3597194,repeatanimal,0
+E653,PMC5260896,repeatanimal,1
+E654,PMC3747716,repeatanimal,0
+E655,PMC6347245,repeatanimal,0
+E656,PMC6130384,repeatanimal,0
+E657,PMC4329968,repeatanimal,0
+E658,PMC5948313,repeatanimal,0
+E659,PMC5440746,repeatanimal,0
+E660,PMC6646422,repeatanimal,0
+E661,PMC7249480,repeatanimal,0
+E662,PMC3315541,repeatanimal,0
+E663,PMC5056830,repeatanimal,0
+E664,PMC7441298,repeatanimal,0
+E665,PMC6102844,repeatanimal,0
+E666,PMC1772065,repeatanimal,0
+E667,PMC3053094,repeatanimal,0
+E668,PMC4817879,repeatanimal,0
+E669,PMC5263026,repeatanimal,0
+E670,PMC4264554,repeatanimal,0
+E671,PMC4851180,repeatanimal,0
+E672,PMC5022039,repeatanimal,0
+E673,PMC4139113,repeatanimal,0
+E674,PMC2798006,repeatanimal,0
+E675,PMC3989087,repeatanimal,1
+E676,PMC3700386,repeatanimal,0
+E677,PMC116517,repeatanimal,0
+E678,PMC4067647,repeatanimal,1
+E679,PMC3808146,repeatanimal,0
+E680,PMC4493046,repeatanimal,0
+E681,PMC3176016,repeatanimal,0
+E682,PMC2869063,repeatanimal,0
+E683,PMC2646431,repeatanimal,0
+E684,PMC2932784,repeatanimal,0
+E685,PMC3465014,repeatanimal,0
+E686,PMC4065503,repeatanimal,0
+E687,PMC3381842,repeatanimal,0
+E688,PMC2042928,repeatanimal,0
+E689,PMC5722754,repeatanimal,0
+E690,PMC3404893,repeatanimal,0
+E691,PMC4417011,repeatanimal,0
+E692,PMC2648679,repeatanimal,0
+E693,PMC1945015,repeatanimal,0
+E694,PMC2905312,repeatanimal,0
+E695,PMC3053111,repeatanimal,0
+E696,PMC3785414,repeatanimal,0
+E697,PMC2910647,repeatanimal,0
+E698,PMC4059419,repeatanimal,0
+E699,PMC2865831,repeatanimal,0
+E700,PMC3102660,repeatanimal,0
+E701,PMC2976837,repeatanimal,0
+E702,PMC2531288,repeatanimal,0
+E703,PMC6763179,repeatanimal,0

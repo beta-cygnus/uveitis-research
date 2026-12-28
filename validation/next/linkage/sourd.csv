@@ -1,0 +1,5 @@
+endpoint,links,labelled,minimum,maximum,possible_joins,joins_matching_total
+b,same_animal,2,2,2,4,4
+b,unrestricted,2,0,4,24,16
+f,same_animal,2,2,2,4,4
+f,unrestricted,2,0,4,24,16

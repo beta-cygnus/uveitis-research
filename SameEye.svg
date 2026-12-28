@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1240" viewBox="0 0 1600 1240" role="img" aria-labelledby="title desc">
+<title id="title">Bristol same-eye research dependencies</title>
+<desc id="desc">Arrows link prerequisites to tasks. The public research release and three external validation questions have separate conditions.</desc>
+<style>text{font-family:"Segoe UI",Arial,sans-serif}</style>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 0 6 Z" fill="#6c8a99"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1240" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="0" y="0" width="1600" height="150" rx="0" fill="#122f45" stroke="none"/>
+<text x="42" y="39" font-size="17" font-weight="600" fill="#93dfce" text-anchor="start">BRISTOL   /   PRECLINICAL UVEITIS     •     INDEPENDENT PROJECT</text>
+<text x="42" y="85" font-size="40" font-weight="650" fill="#ffffff" text-anchor="start">Which eyes can we follow across visits?</text>
+<text x="43" y="122" font-size="19" font-weight="400" fill="#d1e3ea" text-anchor="start">Arrows show prerequisites. Shared lines carry several arrows. The prior mouse study is marked W7.</text>
+<text x="1554" y="45" font-size="18" font-weight="500" fill="#d1e3ea" text-anchor="end">2026-12-28 21:03 UTC</text>
+<text x="1554" y="86" font-size="32" font-weight="650" fill="#ffffff" text-anchor="end">17 / 20 complete</text>
+<text x="1554" y="121" font-size="18" font-weight="500" fill="#d1e3ea" text-anchor="end">1 active    ·    2 planned    ·    3 external questions open</text>
+<g data-from="N01" data-to="N02"><title>N01 → N02</title><path d="M225 563 H246 V206 H267" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N01" data-to="N03"><title>N01 → N03</title><path d="M225 563 H246 V285 H267" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N01" data-to="N04"><title>N01 → N04</title><path d="M225 563 H246 V364 H267" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N01" data-to="N05"><title>N01 → N05</title><path d="M225 563 H246 V443 H267" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N01" data-to="N06"><title>N01 → N06</title><path d="M225 563 H246 V522 H267" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N01" data-to="N07"><title>N01 → N07</title><path d="M225 563 H246 V917 H267" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N01" data-to="N15"><title>N01 → N15</title><path d="M225 563 H246 V680 H267" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N01" data-to="N16"><title>N01 → N16</title><path d="M225 563 H246 V759 H267" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N01" data-to="N17"><title>N01 → N17</title><path d="M225 563 H246 V838 H267" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N01" data-to="N19"><title>N01 → N19</title><path d="M225 563 H246 V601 H267" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N02" data-to="N12"><title>N02 → N12</title><path d="M518 206 H1119 V306 H1141" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N03" data-to="N12"><title>N03 → N12</title><path d="M518 285 H1119 V306 H1141" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N04" data-to="N12"><title>N04 → N12</title><path d="M518 364 H1119 V306 H1141" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N05" data-to="N08"><title>N05 → N08</title><path d="M518 443 H542 V443 H563" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N06" data-to="N09"><title>N06 → N09</title><path d="M518 522 H542 V522 H563" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N07" data-to="N10"><title>N07 → N10</title><path d="M518 917 H542 V917 H563" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N08" data-to="N11"><title>N08 → N11</title><path d="M836 443 H861 V562 H883" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N09" data-to="N11"><title>N09 → N11</title><path d="M836 522 H861 V562 H883" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N10" data-to="N11"><title>N10 → N11</title><path d="M836 917 H861 V562 H883" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N10" data-to="N13"><title>N10 → N13</title><path d="M836 917 H990 V917 H1141" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N11" data-to="N12"><title>N11 → N12</title><path d="M1104 562 H1119 V306 H1141" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N12" data-to="N14"><title>N12 → N14</title><path d="M1342 306 H1361 V562 H1379" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N13" data-to="N14"><title>N13 → N14</title><path d="M1342 917 H1361 V562 H1379" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N15" data-to="N18"><title>N15 → N18</title><path d="M518 680 H542 V759 H563" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N16" data-to="N18"><title>N16 → N18</title><path d="M518 759 H542 V759 H563" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N17" data-to="N18"><title>N17 → N18</title><path d="M518 838 H542 V759 H563" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N18" data-to="N11"><title>N18 → N11</title><path d="M836 759 H861 V562 H883" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N19" data-to="N20"><title>N19 → N20</title><path d="M518 601 H542 V601 H563" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="N20" data-to="N11"><title>N20 → N11</title><path d="M836 601 H861 V562 H883" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-from="W7" data-to="N01"><title>W7 → N01</title><path d="M133 471 V528" fill="none" stroke="#6c8a99" stroke-width="2.2" marker-end="url(#arrow)"/></g>
+<g data-task="W7" data-status="done"><title>Check and publish</title>
+<rect x="42" y="407" width="183" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="55" y="432" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">W7   /   DONE</text>
+<text x="55" y="457" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Mouse study</text>
+</g>
+<g data-task="N01" data-status="done"><title>Fix the questions</title>
+<rect x="42" y="531" width="183" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="55" y="556" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">N01   /   DONE</text>
+<text x="55" y="581" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Fix questions</text>
+</g>
+<g data-task="N11" data-status="active"><title>Cross-check simulations</title>
+<rect x="886" y="530" width="218" height="64" rx="10" fill="#e0edff" stroke="#6395d9"/>
+<text x="899" y="555" font-size="14" font-weight="700" fill="#124e9b" text-anchor="start">N11   /   ACTIVE</text>
+<text x="899" y="580" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Cross-check results</text>
+</g>
+<g data-task="N12" data-status="planned"><title>Reassess impact</title>
+<rect x="1144" y="274" width="198" height="64" rx="10" fill="#f6f8fb" stroke="#c3d1db"/>
+<text x="1157" y="299" font-size="14" font-weight="700" fill="#445e74" text-anchor="start">N12   /   NEXT</text>
+<text x="1157" y="324" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Reassess impact</text>
+</g>
+<g data-task="N13" data-status="done"><title>Verify parallel speed</title>
+<rect x="1144" y="885" width="198" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="1157" y="910" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">N13   /   DONE</text>
+<text x="1157" y="935" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Verify speedup</text>
+</g>
+<g data-task="N14" data-status="planned"><title>Publish verified kit</title>
+<rect x="1382" y="530" width="176" height="64" rx="10" fill="#f6f8fb" stroke="#c3d1db"/>
+<text x="1395" y="555" font-size="14" font-weight="700" fill="#445e74" text-anchor="start">N14   /   NEXT</text>
+<text x="1395" y="580" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Publish kit</text>
+</g>
+<g data-task="N02" data-status="done"><title>Check Shayan</title>
+<rect x="270" y="174" width="248" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="283" y="199" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">N02   /   DONE</text>
+<text x="283" y="224" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Prioritize Shayan</text>
+</g>
+<g data-task="N03" data-status="done"><title>Inspect two deposits</title>
+<rect x="270" y="253" width="248" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="283" y="278" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">N03   /   DONE</text>
+<text x="283" y="303" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Check two deposits</text>
+</g>
+<g data-task="N04" data-status="done"><title>Resolve Zhang overlap</title>
+<rect x="270" y="332" width="248" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="283" y="357" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">N04   /   DONE</text>
+<text x="283" y="382" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Check Zhang overlap</text>
+</g>
+<g data-task="N05" data-status="done"><title>Find independent eyes</title>
+<rect x="270" y="411" width="248" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="283" y="436" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">N05   /   DONE</text>
+<text x="283" y="461" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Find paired records</text>
+</g>
+<g data-task="N06" data-status="done"><title>Test thickness selection</title>
+<rect x="270" y="490" width="248" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="283" y="515" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">N06   /   DONE</text>
+<text x="283" y="540" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Test OCT selection</text>
+</g>
+<g data-task="N19" data-status="done"><title>Trace four right eyes</title>
+<rect x="270" y="569" width="248" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="283" y="594" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">N19   /   DONE</text>
+<text x="283" y="619" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Trace four EAU eyes</text>
+</g>
+<g data-task="N15" data-status="done"><title>Match terminal tissue</title>
+<rect x="270" y="648" width="248" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="283" y="673" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">N15   /   DONE</text>
+<text x="283" y="698" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Check tissue links</text>
+</g>
+<g data-task="N16" data-status="done"><title>Link recorded eyes</title>
+<rect x="270" y="727" width="248" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="283" y="752" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">N16   /   DONE</text>
+<text x="283" y="777" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Match minipig eyes</text>
+</g>
+<g data-task="N17" data-status="done"><title>Check trace markers</title>
+<rect x="270" y="806" width="248" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="283" y="831" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">N17   /   DONE</text>
+<text x="283" y="856" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Audit trace markers</text>
+</g>
+<g data-task="N07" data-status="done"><title>Read rat repeats</title>
+<rect x="270" y="885" width="248" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="283" y="910" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">N07   /   DONE</text>
+<text x="283" y="935" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Read rat repeats</text>
+</g>
+<g data-task="N08" data-status="done"><title>Hide and restore keys</title>
+<rect x="566" y="411" width="270" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="579" y="436" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">N08   /   DONE</text>
+<text x="579" y="461" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Remove eye identifiers</text>
+</g>
+<g data-task="N09" data-status="done"><title>Challenge thickness bounds</title>
+<rect x="566" y="490" width="270" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="579" y="515" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">N09   /   DONE</text>
+<text x="579" y="540" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Verify selection bounds</text>
+</g>
+<g data-task="N20" data-status="done"><title>Bound changes in detection</title>
+<rect x="566" y="569" width="270" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="579" y="594" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">N20   /   DONE</text>
+<text x="579" y="619" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Test detection changes</text>
+</g>
+<g data-task="N18" data-status="done"><title>Test changes in light</title>
+<rect x="566" y="727" width="270" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="579" y="752" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">N18   /   DONE</text>
+<text x="579" y="777" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Model changes in light</text>
+</g>
+<g data-task="N10" data-status="done"><title>Perturb paired responses</title>
+<rect x="566" y="885" width="270" height="64" rx="10" fill="#e1f3ed" stroke="#acd8c8"/>
+<text x="579" y="910" font-size="14" font-weight="700" fill="#0a6153" text-anchor="start">N10   /   DONE</text>
+<text x="579" y="935" font-size="18" font-weight="600" fill="#122f45" text-anchor="start">Simulate b-wave drops</text>
+</g>
+<rect x="40" y="983" width="1520" height="120" rx="14" fill="#f2f6f9" stroke="none"/>
+<text x="61" y="1013" font-size="16" font-weight="650" fill="#53727e" text-anchor="start">DEPENDENCIES</text>
+<text x="61" y="1052" font-size="25" font-weight="650" fill="#122f45" text-anchor="start">7 stages with 4 workers</text>
+<text x="61" y="1082" font-size="18" font-weight="400" fill="#375767" text-anchor="start">20 equal tasks  ·  2.86× over serial</text>
+<text x="467" y="1013" font-size="16" font-weight="650" fill="#53727e" text-anchor="start">AMDAHL LIMIT</text>
+<text x="467" y="1052" font-size="25" font-weight="650" fill="#122f45" text-anchor="start">3.79× ideal</text>
+<text x="467" y="1082" font-size="18" font-weight="400" fill="#375767" text-anchor="start">1.82% serial  ·  no overhead</text>
+<text x="821" y="1013" font-size="16" font-weight="650" fill="#53727e" text-anchor="start">MEASURED  /  FRESH</text>
+<text x="821" y="1052" font-size="25" font-weight="650" fill="#122f45" text-anchor="start">1.49× faster</text>
+<text x="821" y="1082" font-size="18" font-weight="400" fill="#375767" text-anchor="start">4 workers  ·  660 settings</text>
+<text x="1187" y="1013" font-size="16" font-weight="650" fill="#53727e" text-anchor="start">MEASURED  /  REUSED</text>
+<text x="1187" y="1052" font-size="25" font-weight="650" fill="#122f45" text-anchor="start">3.11× faster</text>
+<text x="1187" y="1082" font-size="18" font-weight="400" fill="#375767" text-anchor="start">4 workers  ·  identical output</text>
+<text x="42" y="1143" font-size="17" font-weight="700" fill="#935511" text-anchor="start">EXTERNAL VALIDATION    /    ALL THREE STILL OPEN</text>
+<text x="42" y="1181" font-size="21" font-weight="600" fill="#122f45" text-anchor="start">Q1   Linked inflammation and injury</text>
+<text x="555" y="1181" font-size="21" font-weight="600" fill="#122f45" text-anchor="start">Q2   Comparable visibility and fields</text>
+<text x="1067" y="1181" font-size="21" font-weight="600" fill="#122f45" text-anchor="start">Q3   Linked quality-checked ERGs</text>
+<text x="42" y="1217" font-size="17" font-weight="400" fill="#375767" text-anchor="start">The measured times cover one numerical simulation. The scheduling bound assumes equal durations and interchangeable workers.</text>
+</svg>

@@ -1,0 +1,10 @@
+# Timing the exact same-eye calculation
+
+Defined after selecting the [660-case verification](../pig/smooth/PLAN.md) and before measuring the worker runs. The code is already written for one worker. The observed serial implementation takes roughly a second here. The old rabbit workload and graph schedules do not define the serial fraction for this check.
+
+Use one pass of the independent rational check. Form 55 tasks, one animal and log-slope per task, each evaluating four tolerances and three vertical gain conditions. Read records, identify eligible eyes, assemble jobs, then validate the combined answer, compare all stored endpoints and hash the exact results. Jobs run in one process for the serial baseline, without a process pool. Other counts use Windows-compatible spawned Python processes. No network or raw PDF processing in this benchmark.
+
+1. Take five initial serial passes. Record the median of the five serial fractions (read/prepare + collect/check/hash divided by total). Freeze Amdahl predictions for p = 1, 2, 3, 4 before any worker comparison.
+2. Time a fresh pool per pass and separately a reused pool with one untimed complete warm-up per size. The fresh measurement includes process startup and shutdown. A one-process pass uses the same serial implementation for either condition. Use four rounds per condition in cyclic worker order, with each count occupying each position exactly once. Include interprocess data transfer. Record Python major/minor, system type, worker counts and elapsed times. Do not capture usernames, machine names or absolute paths.
+3. Verify full numerical identity for every run. Report ratios of the per-condition median times, paired round speedups and variability. The model omits startup, job imbalance, scheduling and shared resources. Do not impute a time saving to evidence discovery, publication or the research team. Prefer a simpler process count when it costs less for a single pass.
+4. Keep the [20-task proof](Schedule.md) separate. Its units are equal-duration tasks and it assumes interchangeable workers. Comparisons with real elapsed values are illustrative only.

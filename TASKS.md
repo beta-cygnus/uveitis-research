@@ -1,10 +1,15 @@
 # Bristol · Shayan and independent repeat measurements
 
-**2026-12-28 20:49 UTC** · 14 of 20 complete · 2 active · 4 planned · three external questions open.
+**2026-12-28 21:05 UTC** · 17 of 20 complete · 1 active · 2 planned · three external questions open.
+[Current task graph](SameEye.svg) · [Performance checks](validation/next/parallel/README.md)
+
+## Current work inside N11
+
+Four contributions can run at once. The lead integrates results in an offline calculator. The other three reviewers challenge the Shayan reference, the assumption of one gain per date pair and spatial coverage in the Bristol archive. These four checks share the N11 decision and are not counted as extra nodes in the timing model. Impact review and release depend on reconciliation.
 
 [Analysis decisions](validation/next/PLAN.md) · [Minipig addition](validation/next/pig/PLAN.md) · [Validation requirements](validation/PLAN.md) · [Prior graph](Mouse.svg) · [All dependencies](tasks.csv)
 
-The four initial checks cover Shayan, the two repository leads, the Zhang reports and independent same-eye records. Each can continue separately as sources are located. The arrows express requirements for the deliverable, not the sequence of exploratory reading. The three evidence questions stay open until an eligible series is verified.
+The four initial checks cover Shayan, the two repository leads, the Zhang reports and independent same-eye records. Each can continue separately as sources are located. The arrows show prerequisites for each deliverable. The three evidence questions stay open until an eligible series is verified.
 
 ```mermaid
 flowchart LR
@@ -17,13 +22,13 @@ flowchart LR
     N01 --> N03
     N04["N04 · Resolve Zhang overlap"]:::done
     N01 --> N04
-    N05["N05 · Find independent eyes"]:::active
+    N05["N05 · Find independent eyes"]:::done
     N01 --> N05
     N06["N06 · Test thickness selection"]:::done
     N01 --> N06
     N07["N07 · Read rat repeats"]:::done
     N01 --> N07
-    N08["N08 · Hide and restore keys"]:::planned
+    N08["N08 · Hide and restore keys"]:::done
     N05 --> N08
     N09["N09 · Challenge thickness bounds"]:::done
     N06 --> N09
@@ -43,7 +48,7 @@ flowchart LR
     N01 --> N19
     N20["N20 · Bound changes in detection"]:::done
     N19 --> N20
-    N11["N11 · Cross-check simulations"]:::planned
+    N11["N11 · Cross-check simulations"]:::active
     N08 --> N11
     N09 --> N11
     N10 --> N11
@@ -54,7 +59,7 @@ flowchart LR
     N03 --> N12
     N04 --> N12
     N11 --> N12
-    N13["N13 · Verify parallel speed"]:::active
+    N13["N13 · Verify parallel speed"]:::done
     N10 --> N13
     N14["N14 · Publish verified kit"]:::planned
     N12 --> N14
@@ -70,10 +75,10 @@ flowchart LR
 | N02 | done | **[Check Shayan](validation/next/shayan/README.md)** · Search the primary data trail and test the common trough and gain explanations. | N01 |
 | N03 | done | **[Inspect two deposits](validation/next/repositories/README.md)** · Reconcile Harvard metadata and the linked Crabtree supplement with both reports. | N01 |
 | N04 | done | **[Resolve Zhang overlap](validation/next/zhang/README.md)** · Check the journal and SPIE records for cohort overlap and accessible original data. | N01 |
-| N05 | active | **Find independent eyes** · Search for actual repeat records and report what the best ones identify. | N01 |
+| N05 | done | **[Find independent eyes](validation/next/Search.md)** · Search for actual repeat records and report what the best ones identify. | N01 |
 | N06 | done | **[Test thickness selection](validation/next/selection/README.md)** · Bound persistent b-wave losses in eyes near baseline thickness. | N01 |
 | N07 | done | **[Read rat repeats](validation/next/tang/README.md)** · Check source, wave conventions, repeat intervals and absolute readings in Tang. | N01 |
-| N08 | planned | **Hide and restore keys** · Measure the consequences of removing labels from real same-eye data. | N05 |
+| N08 | done | **[Hide and restore keys](validation/next/linkage/README.md)** · Measure the consequences of removing labels from real same-eye data. | N05 |
 | N09 | done | **[Challenge thickness bounds](validation/next/selection/check.py)** · Independently challenge the limits and check one missing link. | N06 |
 | N10 | done | **[Perturb paired responses](validation/next/repeat/README.md)** · Compare new and pre-existing flags across imposed decreases and reading errors. | N07 |
 | N15 | done | **[Match terminal tissue](validation/next/pig/Source.md)** · Identify which terminal observations can legitimately be associated with repeated ERGs. | N01 |
@@ -82,9 +87,9 @@ flowchart LR
 | N18 | done | **[Test changes in light](validation/next/pig/README.md)** · Challenge a shift and scale explanation against real repeated six-step responses. | N15 N16 N17 |
 | N19 | done | **[Trace four right eyes](validation/next/eyes/README.md)** · Verify the same-eye EAU table, masked assessments and ambiguities in the paper. | N01 |
 | N20 | done | **[Bound changes in detection](validation/next/eyes/Detection.md)** · Calculate the visibility or field change needed to explain two recorded rises. | N19 |
-| N11 | planned | **Cross-check simulations** · Independently verify arithmetic and source interpretations, including failures. | N08 N09 N10 N18 N20 |
+| N11 | active | **Cross-check simulations** · Independently verify arithmetic and source interpretations, including failures. | N08 N09 N10 N18 N20 |
 | N12 | planned | **Reassess impact** · State separately what an archive review can test and which questions remain open. | N02 N03 N04 N11 |
-| N13 | active | **Verify parallel speed** · Check the schedule and Amdahl prediction against measured numerical work. | N10 |
+| N13 | done | **[Verify parallel speed](validation/next/parallel/README.md)** · Check the schedule and Amdahl prediction against measured numerical work. | N10 |
 | N14 | planned | **Publish verified kit** · Replay clean published code, verify the deliverables and publish the handoff. | N12 N13 |
 
 ## How much parallel work fits?
