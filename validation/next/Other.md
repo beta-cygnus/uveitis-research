@@ -1,0 +1,13 @@
+# Two leads for existing repeat measurements
+
+**Access check, 28 December 2026 UTC.** Neither source provided a verified additional paired series for the [repeat analysis](PLAN.md). Only the sheep dataset describes the needed longitudinal side-level ERG structure. Lack of access here does not imply that a file is unavailable to an authorized researcher.
+
+## Sheep — relevant file description, no independently inspected rows
+
+[Russell et al. (2021), §1 and §2](https://pmc.ncbi.nlm.nih.gov/articles/PMC8187955/) describe two workbooks, *CLN5 Full Dataset* and *CLN6 Full Dataset*, each with six amplitude sheets across three conditions. The report covers 23 animals, 12 clinically normal heterozygous controls and 11 affected by inherited neurodegeneration, at two-month intervals from ages 3 to 17 months. Separate eyes and their bilateral mean are specified. Averages are not extra observations. In §1 the first workbook's control label says CLN6 beside a CLN5 genotype, so the actual cohort labels require a workbook check.
+
+[DataCite](https://api.datacite.org/dois/10.7910/DVN/JOSWTD) lists [Harvard Dataverse](https://doi.org/10.7910/DVN/JOSWTD) as open under CC0. Its public inventory returned HTTP 403 here. The NIH article XML has no attached workbooks. Searches by both file names, [descriptor title](https://api.datacite.org/dois?query=titles.title%3A%22Electroretinography%20data%20from%20ovine%20models%22), [associated study](https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.1016%2Fj.exer.2021.108600%22), authors and institutional records revealed no verified alternate file release. A related [2023 report](https://doi.org/10.3389/fphar.2023.1212235) shows historical comparison means in Figure 2. Its [Supplementary Table 10, p. 11](https://pmc-oa-opendata.s3.amazonaws.com/PMC10628725.1/DataSheet1.PDF#page=11) gives group rates of change. Neither permits recovery of the earlier side-level series. If the originals become available, verify age, side, condition, missing records and shared controls first. Even control animals span development and aging.
+
+## Mouse — different question
+
+[ODC-TBI 1606, v1.0, 14 May 2026](https://odc-tbi.org/data/1606) and the [associated paper](https://doi.org/10.1371/journal.pone.0349124) describe pattern ERG and OCT retinal ganglion cell complex measurements at a four-week endpoint. The repository lists two files and requires login for download. Its [CC BY 4.0 metadata](https://api.datacite.org/dois/10.34945/f53k6n) does not verify side identifiers or paired earlier baselines. Potentially useful for a single-time structure–function comparison given a valid key. No repeated full-field amplitude series, independent visibility or uveitis endpoint was verified.

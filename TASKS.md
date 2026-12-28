@@ -1,6 +1,6 @@
 # Bristol · Shayan and independent repeat measurements
 
-**2026-12-28 20:29 UTC** · 5 of 18 complete · 4 active · 9 planned · three external questions open.
+**2026-12-28 20:37 UTC** · 11 of 20 complete · 3 active · 6 planned · three external questions open.
 
 [Analysis decisions](validation/next/PLAN.md) · [Minipig addition](validation/next/pig/PLAN.md) · [Validation requirements](validation/PLAN.md) · [Prior graph](Mouse.svg) · [All dependencies](tasks.csv)
 
@@ -19,31 +19,36 @@ flowchart LR
     N01 --> N04
     N05["N05 · Find independent eyes"]:::active
     N01 --> N05
-    N06["N06 · Test thickness selection"]:::planned
+    N06["N06 · Test thickness selection"]:::done
     N01 --> N06
     N07["N07 · Read rat repeats"]:::done
     N01 --> N07
     N08["N08 · Hide and restore keys"]:::planned
     N05 --> N08
-    N09["N09 · Challenge thickness bounds"]:::planned
+    N09["N09 · Challenge thickness bounds"]:::done
     N06 --> N09
-    N10["N10 · Perturb paired responses"]:::planned
+    N10["N10 · Perturb paired responses"]:::done
     N07 --> N10
-    N15["N15 · Match terminal tissue"]:::active
+    N15["N15 · Match terminal tissue"]:::done
     N01 --> N15
-    N16["N16 · Link recorded eyes"]:::active
+    N16["N16 · Link recorded eyes"]:::done
     N01 --> N16
-    N17["N17 · Check trace markers"]:::active
+    N17["N17 · Check trace markers"]:::done
     N01 --> N17
-    N18["N18 · Test changes in light"]:::planned
+    N18["N18 · Test changes in light"]:::active
     N15 --> N18
     N16 --> N18
     N17 --> N18
+    N19["N19 · Trace four right eyes"]:::active
+    N01 --> N19
+    N20["N20 · Bound changes in detection"]:::planned
+    N19 --> N20
     N11["N11 · Cross-check simulations"]:::planned
     N08 --> N11
     N09 --> N11
     N10 --> N11
     N18 --> N11
+    N20 --> N11
     N12["N12 · Reassess impact"]:::planned
     N02 --> N12
     N03 --> N12
@@ -66,30 +71,32 @@ flowchart LR
 | N03 | done | **[Inspect two deposits](validation/next/repositories/README.md)** · Reconcile Harvard metadata and the linked Crabtree supplement with both reports. | N01 |
 | N04 | done | **[Resolve Zhang overlap](validation/next/zhang/README.md)** · Check the journal and SPIE records for cohort overlap and accessible original data. | N01 |
 | N05 | active | **Find independent eyes** · Search for actual repeat records and report what the best ones identify. | N01 |
-| N06 | planned | **Test thickness selection** · Bound persistent b-wave losses in eyes near baseline thickness. | N01 |
+| N06 | done | **[Test thickness selection](validation/next/selection/README.md)** · Bound persistent b-wave losses in eyes near baseline thickness. | N01 |
 | N07 | done | **[Read rat repeats](validation/next/tang/README.md)** · Check source, wave conventions, repeat intervals and absolute readings in Tang. | N01 |
 | N08 | planned | **Hide and restore keys** · Measure the consequences of removing labels from real same-eye data. | N05 |
-| N09 | planned | **Challenge thickness bounds** · Independently challenge the limits and check one missing link. | N06 |
-| N10 | planned | **Perturb paired responses** · Compare new and pre-existing flags across imposed decreases and reading errors. | N07 |
-| N15 | active | **Match terminal tissue** · Identify which terminal observations can legitimately be associated with repeated ERGs. | N01 |
-| N16 | active | **Link recorded eyes** · Verify side, time, units and stimulus labels in the minipig report archive. | N01 |
-| N17 | active | **Check trace markers** · Compare tabulated values with visible marker timing and polarity. | N01 |
-| N18 | planned | **Test changes in light** · Challenge a shift and scale explanation against real repeated six-step responses. | N15 N16 N17 |
-| N11 | planned | **Cross-check simulations** · Independently verify arithmetic and source interpretations, including failures. | N08 N09 N10 N18 |
+| N09 | done | **[Challenge thickness bounds](validation/next/selection/check.py)** · Independently challenge the limits and check one missing link. | N06 |
+| N10 | done | **[Perturb paired responses](validation/next/repeat/README.md)** · Compare new and pre-existing flags across imposed decreases and reading errors. | N07 |
+| N15 | done | **[Match terminal tissue](validation/next/pig/Source.md)** · Identify which terminal observations can legitimately be associated with repeated ERGs. | N01 |
+| N16 | done | **[Link recorded eyes](validation/next/pig/extract.py)** · Verify side, time, units and stimulus labels in the minipig report archive. | N01 |
+| N17 | done | **[Check trace markers](validation/next/pig/audit/README.md)** · Compare tabulated values with visible marker timing and polarity. | N01 |
+| N18 | active | **Test changes in light** · Challenge a shift and scale explanation against real repeated six-step responses. | N15 N16 N17 |
+| N19 | active | **Trace four right eyes** · Verify the same-eye EAU table, masked assessments and ambiguities in the paper. | N01 |
+| N20 | planned | **Bound changes in detection** · Calculate the visibility or field change needed to explain two recorded rises. | N19 |
+| N11 | planned | **Cross-check simulations** · Independently verify arithmetic and source interpretations, including failures. | N08 N09 N10 N18 N20 |
 | N12 | planned | **Reassess impact** · State separately what an archive review can test and which questions remain open. | N02 N03 N04 N11 |
 | N13 | planned | **Verify parallel speed** · Check the schedule and Amdahl prediction against measured numerical work. | N10 |
 | N14 | planned | **Publish verified kit** · Replay clean published code, verify the deliverables and publish the handoff. | N12 N13 |
 
 ## How much parallel work fits?
 
-For equal-duration tasks the minimum is **18, 10, 8 and 7 stages** on one through four workers. N01 and N14 each run alone. Two and three workers need at least eight and six stages between them to complete sixteen tasks. With four workers those tasks cannot fit four stages since only N12 and N13 can finish last in that set. Each minimum is attained below. Durations are hypothetical. These are scheduling limits, separate from elapsed work or measurements of the software.
+For equal-duration tasks the minimum is **20, 11, 9 and 7 stages** on one through four workers. N01 and N14 each run alone. Two workers need at least nine stages between them, and four need at least five, to handle eighteen tasks. On three workers six intermediate stages cannot suffice since only N12 and N13 can finish last in that set. Each minimum is attained below. Durations are hypothetical. These are scheduling limits, separate from elapsed work or measurements of the software.
 
 | Workers | Stages between N01 and N14, in order |
 |---|---|
 | 1 | Table order |
-| 2 | 05 06 → 07 15 → 16 17 → 08 09 → 10 18 → 02 03 → 04 11 → 12 13 |
-| 3 | 15 16 17 → 05 06 07 → 08 09 10 → 18 02 03 → 11 04 13 → 12 |
-| 4 | 15 16 17 05 → 06 07 02 08 → 09 10 18 03 → 11 04 13 → 12 |
+| 2 | 05 06 → 07 15 → 16 17 → 08 09 → 10 18 → 02 19 → 03 20 → 04 11 → 12 13 |
+| 3 | 15 16 17 → 05 06 07 → 08 09 10 → 18 02 19 → 20 03 04 → 11 13 → 12 |
+| 4 | 05 06 07 19 → 15 16 17 20 → 08 09 10 18 → 11 02 03 04 → 12 13 |
 
 ## Earlier mouse control and sensitivity check
 

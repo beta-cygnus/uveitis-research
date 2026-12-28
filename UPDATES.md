@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · When selecting eyes by thickness or by a single electrical cutoff can fail
+
+With a common ten-eye roster, both marker readings and a two-pixel allowance, a [5 µm thickness screen](validation/next/selection/README.md) in the first Shayan series would omit at least two eyes with dark b-wave losses at both weeks 8 and 12. At least one is down by 50 µV at both visits. A third pixel removes the magnitude guarantee. In the other series no positive minimum follows.
+
+A [same-eye perturbation](validation/next/repeat/README.md) created only 4–7 additional flags among 25 rat repeats after an imposed 20% reduction. A [separate public archive](validation/next/pig/Source.md) supplies 12 longitudinal right-eye ERG records and three same-side terminal tissue scores. [Trace checks](validation/next/pig/audit/README.md) flag two of the dark profiles. These are measurement tests in other settings. All three [external questions](validation/PLAN.md) remain open.
+
 ## 28 December 2026 · A shared voltage reference and a real repeat check
 
 [Shayan's dark waves](validation/next/shayan/README.md) can be tested for a common reference error. With common traces, ten eyes per display, a positive a-wave magnitude and ±2 pixels, the first week-8 panel requires at least eight falls and one rise in peak relative to baseline. A moving trough alone cannot produce that pattern. Absolute values and trace acceptance are still missing. [Zhang](validation/next/zhang/README.md), [Crabtree and Harvard](validation/next/repositories/README.md) remain unresolved. A second rat summary confirms the interpretation of 36 bars while leaving side ambiguous.
