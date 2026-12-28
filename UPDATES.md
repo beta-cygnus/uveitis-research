@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Check the response model in a second language and fix the timing test
+
+The [offline calculation](validation/profiles/profiles.js) reproduced 960 control comparisons and 15 additional examples against Python and rejected 84 invalid inputs in [both JavaScript entry points](validation/profiles/parity.cjs). Decisions use integer arithmetic before rounding for display. [A separate shape check](validation/profiles/Slope.md) shows how the number of compatible rabbit profiles changes when light input can vary by at most 10%. Allowing steeper curves changes the answer. Neither slope nor light change was measured.
+
+The [new timing plan](validation/profiles/parallel/Plan.md) defines the work, startup costs and four-worker prediction rule before running the comparison. This tests a calculation on five animals’ repeated records. It cannot establish how fast researchers find evidence.
+
 ## 28 December 2026 · Separate changes in individual eyes from mouse averages and test the ERG prediction
 
 [Shayan’s plotted changes](validation/leads/shayan/README.md) require movements in both directions between adjacent visits **if** all ten eyes and their references are the same. All five mouse means can move together anyway. One missing link can remove the guarantee. [The Zhang follow-up](validation/leads/zhang/README.md) found overlapping study descriptions and [a strong cross-group contrast](validation/leads/zhang/Yang.md) that cannot substitute for an earlier measurement. For [Crabtree](validation/leads/crab/README.md), a guarantee of 3–6 positive structural averages alongside a low clinical grade becomes **0–4** if both readers must be positive under whole-grade assumptions. Three pairs of original readings would be particularly informative.
