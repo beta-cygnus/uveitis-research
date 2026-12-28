@@ -1,6 +1,6 @@
 # Bristol · Same-eye validation
 
-**2026-12-28 08:16 UTC** · 53 of 57 new tasks complete · 3 active · 1 planned · 40 earlier tasks complete · 3 evidence questions open.
+**2026-12-28 08:22 UTC** · 55 of 57 new tasks complete · 1 active · 1 planned · 40 earlier tasks complete · 3 evidence questions open.
 
 ![Four-agent plan, one critical chain and three open evidence questions.](Task-Graph.svg)
 
@@ -141,9 +141,9 @@ flowchart TB
     Y53 --> Y54
     Y55["Y55 · Bristol cohort check"]:::done
     Y51 --> Y55
-    Y56["Y56 · Direction of visibility"]:::active
+    Y56["Y56 · Direction of visibility"]:::done
     Y51 --> Y56
-    Y57["Y57 · ERG recordability"]:::active
+    Y57["Y57 · ERG recordability"]:::done
     Y51 --> Y57
     Y11["Y11 · Verify and release"]:::planned
     Y09 --> Y11
@@ -218,8 +218,8 @@ flowchart TB
 | Y53 | done | **[Speed up path search](parallel/kernels/Paths.md)** · Verify feasibility, minimum cost and witness selection with independent tests | Y49 | Evidence |
 | Y54 | active | **Retime identical work** · Run matched four-worker comparisons and a new Amdahl forecast on unchanged commands | Y52 Y53 | Lead |
 | Y55 | done | **[Bristol cohort check](validation/ward/README.md)** · Test which within-eye conclusions survive changing membership and identical structural grade distributions | Y51 | Evidence |
-| Y56 | active | **Direction of visibility** · Separate improving and worsening fields and require original structural pairs in every numeric comparison | Y51 | Rodent |
-| Y57 | active | **[ERG recordability](validation/animal/recordability.md)** · Keep absent and non-recordable outcomes apart from numeric zero and technical rejection in the local report | Y51 | Animal |
+| Y56 | done | **[Direction of visibility](window/Visibility.md)** · Separate improving and worsening fields and require original structural pairs in every numeric comparison | Y51 | Rodent |
+| Y57 | done | **[ERG recordability](validation/animal/recordability.md)** · Keep absent and non-recordable outcomes apart from numeric zero and technical rejection in the local report | Y51 | Animal |
 | Y11 | planned | **Verify and release** · Check calculations, public package, summaries and task dependencies | Y09 Y10 Y29 Y46 Y47 Y48 Y49 Y51 Y54 Y55 Y56 Y57 | Lead |
 
 ## External evidence still needed

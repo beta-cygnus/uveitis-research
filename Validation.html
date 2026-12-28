@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-Dl7tdkPwvxK+bKK4hvrs96/hpvYJtCsHF+NWrDsGlgY='; script-src 'sha256-gCFj9is8WowlOP5rjLjDmm4ovN6Y7rCV0DzY2IKPZBA='; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-Ird6tFq2fCH5UakRol44++pjO5ltFKoBduOT8LbxtKk='; script-src 'sha256-QBaxMOukqrJMpSDOY2+kU8JnoarN1akJb1wbMt9TjDE='; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Same-eye review | Preclinical uveitis</title>
 <style>:root{color-scheme:light;--paper:#fff;--bg:#f6f8f8;--ink:#122f42;--copy:#365165;--soft:#506b78;--accent:#086a61;--tint:#dcefe9;--rule:#cfdddf;--fog:#edf2f3;--amber:#8b490e;--honey:#fff2d8;--bad:#a22826}
@@ -115,6 +115,10 @@ input[type=file]{overflow:hidden;text-overflow:ellipsis}
 #cohortOutput .collapsed th{width:55%}
 #cohortOutput .collapsed td{width:45%;color:var(--accent)}
 #cohortOutput .collapsed tr>*:last-child{width:42%}
+#cohortOutput .wideNumbers tr>*:first-child{width:49%}
+#cohortOutput .wideNumbers tr>*:last-child{width:30%}
+#cohortOutput .wideNumbers tr>*{overflow-wrap:anywhere}
+#cohortOutput details label{display:block;margin-top:16px}
 #cohortOutput .tagline{padding-bottom:10px;border-bottom:1px solid var(--rule);font-weight:600}
 @media(max-width:710px){
  .cohortControls .double,.triple{grid-template-columns:1fr;gap:12px}
@@ -339,7 +343,7 @@ const SameEyeMath = (() => {
 })();
 if(typeof module!=="undefined" && module.exports) module.exports=SameEyeMath;
 
-/* Offline one-window-v1 calculations. Inputs stay in memory. Only aggregates leave report(). */
+/* Offline one-window-v2 calculations. Inputs stay in memory. Only aggregates leave report(). */
 const WindowReport = (() => {
   "use strict";
   const SPEC = {
@@ -352,7 +356,7 @@ const WindowReport = (() => {
   const VIEWS = ["missing", "mismatched_scan", "lost", "unmatched_field",
                  "partial_to_clear", "clear_to_partial", "both_partial", "clear"];
   const READERS = ["not_comparable", "unmasked", "incomplete", "both_rise", "split", "neither"];
-  const ERG = ["missing", "other_endpoint", "poor", "zero_baseline", "drop", "no_drop"];
+  const ERG = ["missing", "other_endpoint", "poor", "quality_unknown", "nonrecordable", "zero_baseline", "drop", "no_drop"];
   const GROUPS = ["fall", "other", "unknown"];
   const DIRECTIONS = ["lower", "stable", "higher", "unknown"];
   const REASONS = ["media", "detachment", "technical", "unknown"];
@@ -384,8 +388,12 @@ const WindowReport = (() => {
             loc+"invalid reader fields.");
       check(visibility !== "lost" || (!reader_a && !reader_b), loc+"lost view cannot have a reread grade.");
     } else {
-      check(token(row.trace) && token(row.endpoint) && /^(0|[1-9][0-9]{0,7})(\.[0-9]{1,6})?$/.test(row.amplitude_uv)
-            && ["good", "poor"].includes(row.quality), loc+"invalid recording.");
+      const state = row.recordability ?? "measured";
+      const number = /^(0|[1-9][0-9]{0,7})(\.[0-9]{1,6})?$/.test(row.amplitude_uv);
+      check(token(row.trace) && token(row.endpoint) && ["good","poor","unknown"].includes(row.quality)
+            && ((state === "measured" && number) || (state === "nonrecordable" && row.amplitude_uv === "") ||
+                (state === "unavailable" && row.amplitude_uv === "" && row.quality !== "good")),
+            loc+"invalid recording.");
     }
   }
 
@@ -406,8 +414,10 @@ const WindowReport = (() => {
       raw = raw.replace(/\r\n/g, "\n");
       check(!/[^\x00-\x7f]|\r/.test(raw), name+" requires ASCII and ordinary line endings.");
       if (raw.endsWith("\n")) raw = raw.slice(0, -1);
-      const lines = raw.split("\n", 2*MAX_EYES+2), keys = spec.split(",");
-      check(lines[0] === spec, name+" header mismatch.");
+      const lines = raw.split("\n", 2*MAX_EYES+2);
+      const header = name === "erg" && lines[0] === spec+",recordability" ? lines[0] : spec;
+      check(lines[0] === header, name+" header mismatch.");
+      const keys = header.split(",");
       check(lines.length <= 2*MAX_EYES+1, name+" row limit exceeded.");
       for (let i=1; i<lines.length; i++) {
         const loc = name+" row "+(i+1)+" ";
@@ -457,6 +467,16 @@ const WindowReport = (() => {
     if (a.visibility === b.visibility) return a.visibility === "clear" ? "clear" : "both_partial";
     return a.visibility === "clear" ? "clear_to_partial" : "partial_to_clear";
   }
+  function comparisonView(views, state) {
+    // Even a "lost" field must be matched by region. Reader eligibility stays separate.
+    if (state === "missing" || state === "mismatched_scan") return null;
+    const [a, b] = views;
+    if (!a.region || a.region !== b.region) return null;
+    if (state === "clear") return "clear";
+    if (a.visibility === "clear") return "clear_to_impaired";
+    if (b.visibility === "clear") return "impaired_to_clear";
+    return null;
+  }
   function readers(views, view, rise) {
     if (view !== "clear") return "not_comparable";
     if (views.some(x => x.masked !== "yes")) return "unmasked";
@@ -467,7 +487,9 @@ const WindowReport = (() => {
   function response(erg, endpoint, pct) {
     if (!erg.every(Boolean)) return "missing";
     if (erg.some(x => x.endpoint !== endpoint)) return "other_endpoint";
-    if (erg.some(x => x.quality !== "good")) return "poor";
+    if (erg.some(x => x.quality === "poor")) return "poor";
+    if (erg.some(x => x.quality === "unknown")) return "quality_unknown";
+    if (erg.some(x => x.recordability === "nonrecordable")) return "nonrecordable";
     const [a, b] = erg.map(x => {
       const [whole, part=""] = x.amplitude_uv.split(".");
       return BigInt(whole+part.padEnd(6, "0"));
@@ -494,7 +516,8 @@ const WindowReport = (() => {
     const drop = recording === "drop" ? true : recording === "no_drop" ? false : null;
     const corroborated = both(rise, agreed);
     return {
-      animal:key.split(",")[0], v, view, reader, recording, rise, corroborated, joint:both(corroborated, drop),
+      animal:key.split(",")[0], v, view, comparisonView:comparisonView(views, view),
+      reader, recording, rise, corroborated, joint:both(corroborated, drop),
       total:trend(scores, DOMAINS), without_s:trend(scores, DOMAINS.slice(0, 3)),
       source_lost:scores.some(r => r && DOMAINS.some(k => r[k] === "5")),
       view_loss:views.some(r => r && r.visibility === "lost"),
@@ -532,10 +555,15 @@ const WindowReport = (() => {
     return object(DIRECTIONS, dir => {
       const block = rows.filter(r => r[key] === dir);
       const rises = block.filter(r => r.rise);
+      const fields = {};
+      for (const kind of ["clear", "impaired_to_clear", "clear_to_impaired"]) {
+        const pairs = block.filter(r => r.comparisonView === kind);
+        fields[kind+"_pairs"] = count(pairs);
+        fields[kind+"_structural_pairs"] = count(pairs, r => r.rise !== null);
+        fields[kind+"_rises"] = count(pairs, r => r.rise === true);
+      }
       return {
-        roster:count(block), recorded_rise:count(rises),
-        clear_pairs:count(block,r => r.view === "clear"),
-        clear_rises:count(rises,r => r.view === "clear"),
+        roster:count(block), recorded_rise:count(rises), ...fields,
         by_reader:tally(rises, "reader", READERS),
         corroborated:count(rises, r => r.corroborated),
         also_v_fall:count(block, r => r.corroborated && r.v === "fall"),
@@ -596,8 +624,13 @@ const WindowReport = (() => {
       const {roster, tables} = load(files, days);
       const rows = Array.from(roster, key => classify(key, tables, days, endpoint, rules));
       const kinds = Object.keys(tables);
+      const trace_status = days.map(() => object(["measured","nonrecordable","unavailable"],
+          () => ({good:0, poor:0, unknown:0})));
+      for (const row of tables.erg.values()) {
+        trace_status[days.indexOf(row.day)][row.recordability ?? "measured"][row.quality]++;
+      }
       return {
-        schema:"one-window-v1", days:days.map(Number), rules, roster:count(rows),
+        schema:"one-window-v2", days:days.map(Number), trace_status, rules, roster:count(rows),
         source_rows:object(kinds, k => tables[k].size),
         absent_rows:object(kinds, k => 2*roster.size-tables[k].size),
         source_code_5:count(rows, r => r.source_lost), independent_view_loss:count(rows, r => r.view_loss),
@@ -921,6 +954,32 @@ const project = {"plans":[{"visits":{"M1":[0,0,1,2,0,2,1,1,1,2,1,1],"M2":[0,1,1,
     else if(!t.corroborated[0] && t.recorded_rise[0])out.append(n("p","No recorded rise in this group has full corroboration. Check which views and readings were unavailable."));
     else if(!t.recorded_rise[0])out.append(n("p","No recorded structural rise reached the threshold among eyes with stable totals."));
     else out.append(n("p","A stable total can coexist with a higher structural grade. Check the original matched fields before changing a report. A grade change alone cannot date an injury."));
+    const coverage = detail("Did the field become easier to grade?",
+      n("p","Compare only matching acquisitions and regions. Impaired means partial or lost. A rise in a newly clear field may reflect improved visibility. A grade on a field independently marked lost needs a source check."));
+    const filter=n("label","Select the total and its direction"), scope=n("select"), target=n("div");
+    filter.htmlFor=scope.id="coverageGroup";
+    for(const [name,label] of [["fundus","Four components"],["without_structure","Without structure"]])
+      for(const dir of ["stable","lower","higher","unknown"])
+        scope.add(new Option(label+" · "+dir, name+" "+dir));
+    target.setAttribute("aria-live","polite");
+    function showCoverage(){
+      const [name,dir]=scope.value.split(" "), g=d[name][dir];
+      const row=(key,label)=>{
+        const all=g[key+"_pairs"][0], known=g[key+"_structural_pairs"][0], higher=g[key+"_rises"][0];
+        return [label, all, known?higher+" / "+known:"—"];
+      };
+      const shown=makeTable("Visibility and structural grades",["Field change","Pairs","Rises / graded"],[
+        row("clear","Clear at both visits"),row("impaired_to_clear","Impaired to clear"),
+        row("clear_to_impaired","Clear to impaired")]);
+      shown.className="wideNumbers";
+      const covered=g.clear_pairs[0]+g.impaired_to_clear_pairs[0]+g.clear_to_impaired_pairs[0];
+      target.replaceChildren(shown,n("p","Of "+g.roster[0]+" eyes in this row, "+(g.roster[0]-covered)+
+        " lack one of these three field comparisons. The last column counts recorded rises among eyes with both structural grades. A dash indicates no graded pair. Only two clear views can support masked corroboration.","help"));
+    }
+    scope.addEventListener("change",showCoverage);
+    filter.append(scope);
+    coverage.append(filter,target);
+    showCoverage();
     const qc=n("section",undefined,"paper"), vER=v.recording_on_corroborated;
     const tested=vER.drop[0]+vER.no_drop[0], all=v.corroboration.yes[0];
     qc.append(n("p","ALL TOTAL DIRECTIONS","eyebrow"),n("h2","How much functional evidence is available?"),
@@ -964,14 +1023,29 @@ const project = {"plans":[{"visits":{"M1":[0,0,1,2,0,2,1,1,1,2,1,1],"M2":[0,1,1,
           incomplete:"Incomplete assessment",not_comparable:"Fields cannot be used"})),
         makeTable("Function assessment",["ERG comparison","Eyes"],qcRows("recordings",{
           drop:"Qualified fall",no_drop:"Below threshold",poor:"Poor recording",other_endpoint:"Other endpoint",
+          quality_unknown:"Quality unknown",nonrecordable:"Non-recordable response",
           zero_baseline:"Zero baseline",missing:"Missing recording"})),
         n("p","Source loss code 5 occurs in "+d.source_code_5[0]+" eyes. The independent view assessment records a loss in "+d.independent_view_loss[0]+". Check the causes in the source. No automatic relabeling is performed."));
+    const traces=detail("Was the ERG measured or non-recordable?",
+      n("p","Each count is one original recording row at a visit, across all endpoints. Technical quality and recordability are separate. A non-recordable response has no numerical amplitude. It cannot establish a 100% fall."));
+    const traceRows=[];
+    for(const [status,caption] of [["measured","Measured"],["nonrecordable","Non-recordable"],["unavailable","No verdict"]]){
+      for(const [q,label] of [["good","accepted"],["poor","poor quality"],["unknown","unknown quality"]]){
+        if(status==="unavailable" && q==="good")continue;
+        traceRows.push([caption+" · "+label, ...d.trace_status.map(v=>v[status][q])]);
+      }
+    }
+    traceRows.push(["No recording row",...d.trace_status.map(v=>d.roster[0]-
+        Object.values(v).flatMap(t=>Object.values(t)).reduce((a,b)=>a+b,0))]);
+    const traceTable=makeTable("Recordability and technical quality",["Recording",...d.days.map(k=>"Day "+k)],traceRows);
+    traceTable.className="wideNumbers";
+    traces.append(traceTable);
     const cross=detail("Compare all totals and exclude the structural component",
         n("p","Each entry gives corroborated structural rises over all eyes in the row. Removing structure from the sum can move an eye between rows. A dash indicates an empty denominator."),
         makeTable("Component sensitivity",["Direction","Four","Other three"],
         ["lower","stable","higher","unknown"].map(k=>[k.charAt(0).toUpperCase()+k.slice(1),...[d.fundus[k],d.without_structure[k]].map(g=>g.roster[0]?g.corroborated[0]+"/"+g.roster[0]:"—")])));
     const info=n("p","Thresholds require vitreous down "+d.rules.v_drop+", structure up "+d.rules.s_rise+" and ERG down "+d.rules.erg_drop+"%. These settings are exploratory. Keep small counts private.","help");
-    result.replaceChildren(out,info,qc,sens,reading,cross);
+    result.replaceChildren(out,info,coverage,qc,sens,reading,traces,cross);
   }
   let ticket=0;
   const isLocal=()=>el("source").value==="local";

@@ -42,6 +42,7 @@ def load_demo(root):
                 db.execute(f"INSERT INTO {name} VALUES ({','.join('?'*len(keys))})",
                            [typed(k, v) for k, v in zip(keys, row, strict=True)])
     assert db.execute("SELECT count(*),count(distinct animal) FROM roster").fetchone() == (16,8)
+    db.execute("ALTER TABLE erg ADD COLUMN recordability DEFAULT 'measured'")
     return db
 
 
@@ -57,6 +58,11 @@ WITH joined AS (
     nullif(b.structure,5)-nullif(a.structure,5) AS delta,
     5 IN (a.disc,b.disc,a.vessel,b.vessel,a.tissue,b.tissue,a.structure,b.structure) AS coded,
     'lost' IN (x.visibility,y.visibility) AS lost, x.reason AS rx, y.reason AS ry,
+    CASE WHEN x.scan=a.scan AND y.scan=b.scan AND x.region=y.region THEN
+         CASE WHEN x.visibility='clear' AND y.visibility IN ('lost','partial') THEN 'clear_to_impaired'
+              WHEN y.visibility='clear' AND x.visibility IN ('lost','partial') THEN 'impaired_to_clear'
+              WHEN x.visibility='clear' AND y.visibility='clear' THEN 'clear' END
+         END AS comparable_view,
     CASE WHEN x.scan IS NULL OR y.scan IS NULL OR a.scan IS NULL OR b.scan IS NULL THEN 'missing'
          WHEN x.scan<>a.scan OR y.scan<>b.scan THEN 'mismatched_scan'
          WHEN 'lost' IN (x.visibility,y.visibility) THEN 'lost'
@@ -68,6 +74,8 @@ WITH joined AS (
     CASE WHEN p.trace IS NULL OR q.trace IS NULL THEN 'missing'
          WHEN p.endpoint<>'DARK_B' OR q.endpoint<>'DARK_B' THEN 'other_endpoint'
          WHEN 'poor' IN (p.quality,q.quality) THEN 'poor'
+         WHEN 'unknown' IN (p.quality,q.quality) THEN 'quality_unknown'
+         WHEN 'nonrecordable' IN (p.recordability,q.recordability) THEN 'nonrecordable'
          WHEN p.amplitude_uv=0 THEN 'zero_baseline'
          WHEN 100*(p.amplitude_uv-q.amplitude_uv)>=:e*p.amplitude_uv THEN 'drop'
          ELSE 'no_drop' END AS recording
@@ -140,14 +148,18 @@ def replay(db, v, s, e):
         return {z:count(f"({where}) AND {col} IS {val}")
                 for z,val in zip(("yes","no","unresolved"),("1","0","NULL"))}
     row_counts = {x:db.execute("SELECT count(*) FROM "+x).fetchone()[0] for x in ("scores","views","erg")}
-    out = dict(schema="one-window-v1",days=[7,14],rules=dict(v_drop=v,s_rise=s,erg_drop=e),
+    statuses = [{k:dict.fromkeys(("good","poor","unknown"),0) for k in ("measured","nonrecordable","unavailable")}
+                for _ in (7,14)]
+    for day,state,quality,n in db.execute("SELECT day,recordability,quality,count(*) FROM erg GROUP BY 1,2,3"):
+        statuses[(7,14).index(day)][state][quality] = n
+    out = dict(schema="one-window-v2",trace_status=statuses,days=[7,14],rules=dict(v_drop=v,s_rise=s,erg_drop=e),
                roster=count(),source_rows=row_counts,absent_rows={x:32-y for x,y in row_counts.items()},
                source_code_5=count("coded"),independent_view_loss=count("lost"),
                impaired_reasons={z:count(f"'{z}' IN (rx,ry)") for z in ("media","detachment","technical","unknown")},
                sensitivity=exhaustive(db),vitreous={})
     readers = "not_comparable unmasked incomplete both_rise split neither"
     fields = "missing mismatched_scan lost unmatched_field partial_to_clear clear_to_partial both_partial clear"
-    recordings = "missing other_endpoint poor zero_baseline drop no_drop"
+    recordings = "missing other_endpoint poor quality_unknown nonrecordable zero_baseline drop no_drop"
     for g in ("fall","other","unknown"):
         w = f"vitreous='{g}'"
         out["vitreous"][g] = dict(
@@ -162,11 +174,15 @@ def replay(db, v, s, e):
         for direction,clause in zip(("lower","stable","higher","unknown"),("<0","=0",">0"," IS NULL")):
             w = col+clause
             out[name][direction] = dict(roster=count(w),recorded_rise=count(w+" AND rise"),
-                clear_pairs=count(w+" AND field='clear'"),clear_rises=count(w+" AND field='clear' AND rise"),
                 by_reader=categories(w+" AND rise","readers",readers),corroborated=count(w+" AND ok"),
                 also_v_fall=count(w+" AND ok AND vitreous='fall'"),
                 qualified_on_v=count(w+" AND ok AND vitreous='fall' AND recording IN ('drop','no_drop')"),
                 all_three=count(w+" AND joint AND vitreous='fall'"))
+            for k in ("clear", "impaired_to_clear", "clear_to_impaired"):
+                selected = w+f" AND comparable_view='{k}'"
+                out[name][direction][k+"_pairs"] = count(selected)
+                out[name][direction][k+"_structural_pairs"] = count(selected+" AND delta IS NOT NULL")
+                out[name][direction][k+"_rises"] = count(selected+" AND rise")
     return out
 
 
@@ -251,8 +267,16 @@ def main():
     assert result["sensitivity"]["omit_animal_envelope"] == ["-17/40","3/4"]
     for thresholds in [(2,1,21),(4,1,100),(1,1,1),(1,2,20)]:
         check(path,path/"fictional",db,thresholds)
+    # Change only the known threshold-crossing trace in the fictional example.
+    db.execute("UPDATE erg SET amplitude_uv=NULL, recordability='nonrecordable' WHERE trace='T1R14'")
+    for quality,state in [("good","nonrecordable"),("unknown","quality_unknown"),("poor","poor")]:
+        db.execute("UPDATE erg SET quality=? WHERE trace='T1R14'",(quality,))
+        mutated = replay(db,1,1,20)
+        assert mutated["trace_status"][1]["nonrecordable"][quality] == 1
+        assert mutated["vitreous"]["fall"]["recording_on_corroborated"][state][0] >= 1
+        assert mutated["fundus"]["stable"]["qualified_on_v"] == [0,0]
     db.close()
-    print("Fictional example: all five complete JSON reports agree.")
+    print("Fictional example: all five complete JSON reports agree. Three recordability cases checked.")
     boundaries(path,result)
 
 

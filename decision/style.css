@@ -107,6 +107,10 @@ input[type=file]{overflow:hidden;text-overflow:ellipsis}
 #cohortOutput .collapsed th{width:55%}
 #cohortOutput .collapsed td{width:45%;color:var(--accent)}
 #cohortOutput .collapsed tr>*:last-child{width:42%}
+#cohortOutput .wideNumbers tr>*:first-child{width:49%}
+#cohortOutput .wideNumbers tr>*:last-child{width:30%}
+#cohortOutput .wideNumbers tr>*{overflow-wrap:anywhere}
+#cohortOutput details label{display:block;margin-top:16px}
 #cohortOutput .tagline{padding-bottom:10px;border-bottom:1px solid var(--rule);font-weight:600}
 @media(max-width:710px){
  .cohortControls .double,.triple{grid-template-columns:1fr;gap:12px}

@@ -26,6 +26,6 @@ Four agents fill 57 of 64 available agent-steps, or 89.1%. Even unlimited capaci
 
 ## What was measured
 
-[Observed assignment overlap](Work.md) supports concurrent research but supplies no matched serial discovery run. The [prespecified Amdahl experiment](schedule/Results.md) measures local verification workers. Its fitted fraction comes from timings. Dividing the length of a dependency chain by the number of tasks would estimate a different quantity. The [new comparison](kernels/PLAN.md) tests faster algorithms independently of worker count.
+[Observed assignment overlap](Work.md) supports concurrent research but supplies no matched serial discovery run. The [prespecified Amdahl experiment](schedule/Results.md) measures local verification workers. Its fitted fraction comes from timings. Dividing the length of a dependency chain by the number of tasks would estimate a different quantity. The [new comparison](kernels/README.md) tests faster algorithms independently of worker count.
 
 Run `python -B -S parallel/dag.py`. It reads the status and prerequisites directly, checks that active and completed tasks have completed parents, verifies the archived file paths and recovers the lower bounds, job coverage and schedules. It also checks the [four-agent assignment](waves.csv). The owner column records the responsibility for the research. A slot in this scenario may be filled by any agent.

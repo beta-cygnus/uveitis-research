@@ -1,6 +1,6 @@
 # Independent arithmetic check of the fictional example
 
-Run `python -B window/independent.py` from the project root. This offline check reads only the invented files in `fictional/`. It builds a separate in-memory SQLite calculation, then compares every field with the command-line report at five sets of thresholds. It does not validate real records, study independence or biological interpretation.
+Run `python -B window/independent.py` from the project root. This offline check reads only the invented files in `fictional/`. It builds a separate in-memory SQLite calculation, then compares every field with the command-line report at five sets of thresholds. It also checks three deliberately altered recording rows in SQL. An explicit non-recordable response stays separate from the technical verdict. It does not validate real records, study independence or biological interpretation.
 
 ## Denominators
 

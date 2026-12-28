@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Separate visibility changes and trace quality, then check fixed-work speed
+
+[The lab report](Review.md) now separates field changes and measured structural pairs. [The extended ERG format](Columns.md) keeps the source response label, numeric amplitude and technical quality distinct. [Cross-engine tests](window/Parity.md) agreed on 45 reports and 49 rejections including the 25,000-eye limit. All 163 current commands and 253 unit tests passed.
+
+[The fixed 152-command workload](parallel/kernels/README.md) took 58.52, 35.16, 23.61 and 18.79 seconds with one to four workers, respectively. All 3,952 command executions passed. The four-worker speedup was 3.115× at 77.88% efficiency. The Amdahl predictions at three and four workers missed the prespecified tolerance by overestimating time by 15.94% and 24.96%. [Independent arithmetic](parallel/kernels/audit.py) shows why extrapolating constant overhead failed. A [final order comparison](parallel/kernels/Order.md) will test whether the extra browser check changes the scheduling decision. The three independent evidence questions remain open.
+
 ## 28 December 2026 · Check Bristol reporting limits and certify the four-agent plan
 
 [Bristol’s aggregate curves](validation/ward/README.md) admit more than one eye count. [Using only 1–4 grades](validation/ward/alt/README.md), five constructed examples match the two plotted means and SEMs to 0.001, preserve every paired total and both structural histograms, yet permit zero to four rises in the four tied eyes. The [local test](validation/ward/alt/demo.py) reproduces all five and withholds corroboration. These are numerical examples. The two dates are neighbors on a plot, with no proof of consecutive scheduled visits. [Three further source records](validation/animal/README.md) bring the targeted review to 62. All direct questions remain open.

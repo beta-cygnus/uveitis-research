@@ -6,11 +6,11 @@ The [question for a lab](value/README.md) is whether a report based on inflammat
 
 Independent computational project for discussion with ocular inflammation researchers, including groups in Bristol. No institutional affiliation or endorsement is implied. Exploratory preclinical research only. No clinical decisions, treatment effects or new animal work.
 
-**[Start with the Bristol decision](validation/README.md)** · [Save the offline tool](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Validation.html) · [Five views](decision/README.md) · [Plan a review](Review-plan.md)
+**[Start with the Bristol decision](validation/README.md)** · [Save the offline tool](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Validation.html) · [Reviewer handout](Review.md) · [Input guide](Columns.md) · [Five views](decision/README.md) · [Plan a review](Review-plan.md)
 
 Open the saved file and choose **Lab report**. The fictional 16-eye example shows how many eyes can be compared after requiring the same clear field, masked agreement and qualified electrical recordings. An approved [two-visit extract](window/README.md) can be checked locally. No server, cloud account or transfer of records is needed.
 
-[Research updates](UPDATES.md) · [Current task graph](Task-Graph.svg) · [Dependencies](TASKS.md) · [Four-agent schedule and proof](parallel/Graph.md) · [Full timing study](parallel/schedule/Results.md) · [Independent timing audit](parallel/schedule/audit/README.md) · [Next checks](NEXT.md)
+[Research updates](UPDATES.md) · [Current task graph](Task-Graph.svg) · [Dependencies](TASKS.md) · [Four-agent schedule and proof](parallel/Graph.md) · [152-command timing experiment](parallel/kernels/README.md) · [Earlier full timing study](parallel/schedule/Results.md) · [Next checks](NEXT.md)
 
 ## What to bring to a lab
 
@@ -28,7 +28,7 @@ No reviewed independent preclinical cohort supplied a testable series for all th
 
 [Review cost](bridge/value/README.md) · [Budget by eye event](bridge/Cost.md) · [Budget by interval](bridge/budget/README.md) · [Reader changes on unchanged photos](exposure/README.md) · [Rabbit repeat measurements](repeat/README.md) · [Matching identifiers](function-check/README.md) · [109-command timing study](parallel/Work.md)
 
-[Earlier release and checksums](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28) · [Earlier brief](Brief.pdf) · [Full schedule tool](Explore.html) · [Start here for that tool](Start.md) · [Its CSV header](Columns.csv) · [Reproduction checks](VERIFICATION.md)
+[Earlier release and checksums](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28) · [Earlier brief](Brief.pdf) · [Full schedule tool](Explore.html) · [Start here for that tool](Start.md) · [Its CSV header](Columns.csv) · [Earlier reproduction checks](VERIFICATION.md)
 
 [Mouse group estimates](rodent/README.md) · [Primate case with matched images and recordings](animal/README.md) · [Human recurrence, fibrosis and ERG](human-link/README.md) · [Serial amplitudes](human-link/Serial.md) · [69-command timing study](parallel/README.md)
 

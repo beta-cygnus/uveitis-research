@@ -1,4 +1,4 @@
-/* Offline one-window-v1 calculations. Inputs stay in memory. Only aggregates leave report(). */
+/* Offline one-window-v2 calculations. Inputs stay in memory. Only aggregates leave report(). */
 const WindowReport = (() => {
   "use strict";
   const SPEC = {
@@ -11,7 +11,7 @@ const WindowReport = (() => {
   const VIEWS = ["missing", "mismatched_scan", "lost", "unmatched_field",
                  "partial_to_clear", "clear_to_partial", "both_partial", "clear"];
   const READERS = ["not_comparable", "unmasked", "incomplete", "both_rise", "split", "neither"];
-  const ERG = ["missing", "other_endpoint", "poor", "zero_baseline", "drop", "no_drop"];
+  const ERG = ["missing", "other_endpoint", "poor", "quality_unknown", "nonrecordable", "zero_baseline", "drop", "no_drop"];
   const GROUPS = ["fall", "other", "unknown"];
   const DIRECTIONS = ["lower", "stable", "higher", "unknown"];
   const REASONS = ["media", "detachment", "technical", "unknown"];
@@ -43,8 +43,12 @@ const WindowReport = (() => {
             loc+"invalid reader fields.");
       check(visibility !== "lost" || (!reader_a && !reader_b), loc+"lost view cannot have a reread grade.");
     } else {
-      check(token(row.trace) && token(row.endpoint) && /^(0|[1-9][0-9]{0,7})(\.[0-9]{1,6})?$/.test(row.amplitude_uv)
-            && ["good", "poor"].includes(row.quality), loc+"invalid recording.");
+      const state = row.recordability ?? "measured";
+      const number = /^(0|[1-9][0-9]{0,7})(\.[0-9]{1,6})?$/.test(row.amplitude_uv);
+      check(token(row.trace) && token(row.endpoint) && ["good","poor","unknown"].includes(row.quality)
+            && ((state === "measured" && number) || (state === "nonrecordable" && row.amplitude_uv === "") ||
+                (state === "unavailable" && row.amplitude_uv === "" && row.quality !== "good")),
+            loc+"invalid recording.");
     }
   }
 
@@ -65,8 +69,10 @@ const WindowReport = (() => {
       raw = raw.replace(/\r\n/g, "\n");
       check(!/[^\x00-\x7f]|\r/.test(raw), name+" requires ASCII and ordinary line endings.");
       if (raw.endsWith("\n")) raw = raw.slice(0, -1);
-      const lines = raw.split("\n", 2*MAX_EYES+2), keys = spec.split(",");
-      check(lines[0] === spec, name+" header mismatch.");
+      const lines = raw.split("\n", 2*MAX_EYES+2);
+      const header = name === "erg" && lines[0] === spec+",recordability" ? lines[0] : spec;
+      check(lines[0] === header, name+" header mismatch.");
+      const keys = header.split(",");
       check(lines.length <= 2*MAX_EYES+1, name+" row limit exceeded.");
       for (let i=1; i<lines.length; i++) {
         const loc = name+" row "+(i+1)+" ";
@@ -116,6 +122,16 @@ const WindowReport = (() => {
     if (a.visibility === b.visibility) return a.visibility === "clear" ? "clear" : "both_partial";
     return a.visibility === "clear" ? "clear_to_partial" : "partial_to_clear";
   }
+  function comparisonView(views, state) {
+    // Even a "lost" field must be matched by region. Reader eligibility stays separate.
+    if (state === "missing" || state === "mismatched_scan") return null;
+    const [a, b] = views;
+    if (!a.region || a.region !== b.region) return null;
+    if (state === "clear") return "clear";
+    if (a.visibility === "clear") return "clear_to_impaired";
+    if (b.visibility === "clear") return "impaired_to_clear";
+    return null;
+  }
   function readers(views, view, rise) {
     if (view !== "clear") return "not_comparable";
     if (views.some(x => x.masked !== "yes")) return "unmasked";
@@ -126,7 +142,9 @@ const WindowReport = (() => {
   function response(erg, endpoint, pct) {
     if (!erg.every(Boolean)) return "missing";
     if (erg.some(x => x.endpoint !== endpoint)) return "other_endpoint";
-    if (erg.some(x => x.quality !== "good")) return "poor";
+    if (erg.some(x => x.quality === "poor")) return "poor";
+    if (erg.some(x => x.quality === "unknown")) return "quality_unknown";
+    if (erg.some(x => x.recordability === "nonrecordable")) return "nonrecordable";
     const [a, b] = erg.map(x => {
       const [whole, part=""] = x.amplitude_uv.split(".");
       return BigInt(whole+part.padEnd(6, "0"));
@@ -153,7 +171,8 @@ const WindowReport = (() => {
     const drop = recording === "drop" ? true : recording === "no_drop" ? false : null;
     const corroborated = both(rise, agreed);
     return {
-      animal:key.split(",")[0], v, view, reader, recording, rise, corroborated, joint:both(corroborated, drop),
+      animal:key.split(",")[0], v, view, comparisonView:comparisonView(views, view),
+      reader, recording, rise, corroborated, joint:both(corroborated, drop),
       total:trend(scores, DOMAINS), without_s:trend(scores, DOMAINS.slice(0, 3)),
       source_lost:scores.some(r => r && DOMAINS.some(k => r[k] === "5")),
       view_loss:views.some(r => r && r.visibility === "lost"),
@@ -191,10 +210,15 @@ const WindowReport = (() => {
     return object(DIRECTIONS, dir => {
       const block = rows.filter(r => r[key] === dir);
       const rises = block.filter(r => r.rise);
+      const fields = {};
+      for (const kind of ["clear", "impaired_to_clear", "clear_to_impaired"]) {
+        const pairs = block.filter(r => r.comparisonView === kind);
+        fields[kind+"_pairs"] = count(pairs);
+        fields[kind+"_structural_pairs"] = count(pairs, r => r.rise !== null);
+        fields[kind+"_rises"] = count(pairs, r => r.rise === true);
+      }
       return {
-        roster:count(block), recorded_rise:count(rises),
-        clear_pairs:count(block,r => r.view === "clear"),
-        clear_rises:count(rises,r => r.view === "clear"),
+        roster:count(block), recorded_rise:count(rises), ...fields,
         by_reader:tally(rises, "reader", READERS),
         corroborated:count(rises, r => r.corroborated),
         also_v_fall:count(block, r => r.corroborated && r.v === "fall"),
@@ -255,8 +279,13 @@ const WindowReport = (() => {
       const {roster, tables} = load(files, days);
       const rows = Array.from(roster, key => classify(key, tables, days, endpoint, rules));
       const kinds = Object.keys(tables);
+      const trace_status = days.map(() => object(["measured","nonrecordable","unavailable"],
+          () => ({good:0, poor:0, unknown:0})));
+      for (const row of tables.erg.values()) {
+        trace_status[days.indexOf(row.day)][row.recordability ?? "measured"][row.quality]++;
+      }
       return {
-        schema:"one-window-v1", days:days.map(Number), rules, roster:count(rows),
+        schema:"one-window-v2", days:days.map(Number), trace_status, rules, roster:count(rows),
         source_rows:object(kinds, k => tables[k].size),
         absent_rows:object(kinds, k => 2*roster.size-tables[k].size),
         source_code_5:count(rows, r => r.source_lost), independent_view_loss:count(rows, r => r.view_loss),

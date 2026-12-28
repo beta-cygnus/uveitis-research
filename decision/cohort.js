@@ -60,6 +60,32 @@
     else if(!t.corroborated[0] && t.recorded_rise[0])out.append(n("p","No recorded rise in this group has full corroboration. Check which views and readings were unavailable."));
     else if(!t.recorded_rise[0])out.append(n("p","No recorded structural rise reached the threshold among eyes with stable totals."));
     else out.append(n("p","A stable total can coexist with a higher structural grade. Check the original matched fields before changing a report. A grade change alone cannot date an injury."));
+    const coverage = detail("Did the field become easier to grade?",
+      n("p","Compare only matching acquisitions and regions. Impaired means partial or lost. A rise in a newly clear field may reflect improved visibility. A grade on a field independently marked lost needs a source check."));
+    const filter=n("label","Select the total and its direction"), scope=n("select"), target=n("div");
+    filter.htmlFor=scope.id="coverageGroup";
+    for(const [name,label] of [["fundus","Four components"],["without_structure","Without structure"]])
+      for(const dir of ["stable","lower","higher","unknown"])
+        scope.add(new Option(label+" · "+dir, name+" "+dir));
+    target.setAttribute("aria-live","polite");
+    function showCoverage(){
+      const [name,dir]=scope.value.split(" "), g=d[name][dir];
+      const row=(key,label)=>{
+        const all=g[key+"_pairs"][0], known=g[key+"_structural_pairs"][0], higher=g[key+"_rises"][0];
+        return [label, all, known?higher+" / "+known:"—"];
+      };
+      const shown=makeTable("Visibility and structural grades",["Field change","Pairs","Rises / graded"],[
+        row("clear","Clear at both visits"),row("impaired_to_clear","Impaired to clear"),
+        row("clear_to_impaired","Clear to impaired")]);
+      shown.className="wideNumbers";
+      const covered=g.clear_pairs[0]+g.impaired_to_clear_pairs[0]+g.clear_to_impaired_pairs[0];
+      target.replaceChildren(shown,n("p","Of "+g.roster[0]+" eyes in this row, "+(g.roster[0]-covered)+
+        " lack one of these three field comparisons. The last column counts recorded rises among eyes with both structural grades. A dash indicates no graded pair. Only two clear views can support masked corroboration.","help"));
+    }
+    scope.addEventListener("change",showCoverage);
+    filter.append(scope);
+    coverage.append(filter,target);
+    showCoverage();
     const qc=n("section",undefined,"paper"), vER=v.recording_on_corroborated;
     const tested=vER.drop[0]+vER.no_drop[0], all=v.corroboration.yes[0];
     qc.append(n("p","ALL TOTAL DIRECTIONS","eyebrow"),n("h2","How much functional evidence is available?"),
@@ -103,14 +129,29 @@
           incomplete:"Incomplete assessment",not_comparable:"Fields cannot be used"})),
         makeTable("Function assessment",["ERG comparison","Eyes"],qcRows("recordings",{
           drop:"Qualified fall",no_drop:"Below threshold",poor:"Poor recording",other_endpoint:"Other endpoint",
+          quality_unknown:"Quality unknown",nonrecordable:"Non-recordable response",
           zero_baseline:"Zero baseline",missing:"Missing recording"})),
         n("p","Source loss code 5 occurs in "+d.source_code_5[0]+" eyes. The independent view assessment records a loss in "+d.independent_view_loss[0]+". Check the causes in the source. No automatic relabeling is performed."));
+    const traces=detail("Was the ERG measured or non-recordable?",
+      n("p","Each count is one original recording row at a visit, across all endpoints. Technical quality and recordability are separate. A non-recordable response has no numerical amplitude. It cannot establish a 100% fall."));
+    const traceRows=[];
+    for(const [status,caption] of [["measured","Measured"],["nonrecordable","Non-recordable"],["unavailable","No verdict"]]){
+      for(const [q,label] of [["good","accepted"],["poor","poor quality"],["unknown","unknown quality"]]){
+        if(status==="unavailable" && q==="good")continue;
+        traceRows.push([caption+" · "+label, ...d.trace_status.map(v=>v[status][q])]);
+      }
+    }
+    traceRows.push(["No recording row",...d.trace_status.map(v=>d.roster[0]-
+        Object.values(v).flatMap(t=>Object.values(t)).reduce((a,b)=>a+b,0))]);
+    const traceTable=makeTable("Recordability and technical quality",["Recording",...d.days.map(k=>"Day "+k)],traceRows);
+    traceTable.className="wideNumbers";
+    traces.append(traceTable);
     const cross=detail("Compare all totals and exclude the structural component",
         n("p","Each entry gives corroborated structural rises over all eyes in the row. Removing structure from the sum can move an eye between rows. A dash indicates an empty denominator."),
         makeTable("Component sensitivity",["Direction","Four","Other three"],
         ["lower","stable","higher","unknown"].map(k=>[k.charAt(0).toUpperCase()+k.slice(1),...[d.fundus[k],d.without_structure[k]].map(g=>g.roster[0]?g.corroborated[0]+"/"+g.roster[0]:"—")])));
     const info=n("p","Thresholds require vitreous down "+d.rules.v_drop+", structure up "+d.rules.s_rise+" and ERG down "+d.rules.erg_drop+"%. These settings are exploratory. Keep small counts private.","help");
-    result.replaceChildren(out,info,qc,sens,reading,cross);
+    result.replaceChildren(out,info,coverage,qc,sens,reading,traces,cross);
   }
   let ticket=0;
   const isLocal=()=>el("source").value==="local";

@@ -142,6 +142,17 @@ function normal() {
   for (const thresholds of [[true,1,10], ["1",1,20], [1,2.5,10], [1,0,10], [1,1,101]])
     cases.push(entry(f, false, thresholds));
   cases.push(entry(f, false, [], "PRIVATE/"), entry(f, false, [], "DARK_B", ["14","7"]));
+  const traced = {...f, erg:f.erg.trimEnd().split("\n").map((row,i)=>
+    row+(i?",measured":",recordability")).join("\n")+"\n"};
+  cases.push(entry(traced));
+  for (const q of ["good","poor","unknown"]) {
+    cases.push(entry(replace(traced,"erg","99999999.999995,good,measured",","+q+",nonrecordable")));
+  }
+  for (const q of ["poor","unknown"])
+    cases.push(entry(replace(traced,"erg","99999999.999995,good,measured",","+q+",unavailable")));
+  cases.push(entry(replace(f,"erg","good","unknown")));
+  for (const bad of ["0,good,nonrecordable",",good,measured",",good,","0,good,absent",",unknown,NR",",good,unavailable","1,poor,unavailable"])
+    cases.push(entry(replace(traced,"erg","99999999.999995,good,measured",bad), false));
   const out = compare(cases);
   assert.deepEqual(out[0], out[1]);
   assert.equal(out[6].sensitivity.risk_difference, null);

@@ -20,7 +20,7 @@ DOMAINS = ("disc", "vessel", "tissue", "structure")
 VIEW_STATES = ("missing", "mismatched_scan", "lost", "unmatched_field",
                "partial_to_clear", "clear_to_partial", "both_partial", "clear")
 READER_STATES = ("not_comparable", "unmasked", "incomplete", "both_rise", "split", "neither")
-ERG_STATES = ("missing", "other_endpoint", "poor", "zero_baseline", "drop", "no_drop")
+ERG_STATES = ("missing", "other_endpoint", "poor", "quality_unknown", "nonrecordable", "zero_baseline", "drop", "no_drop")
 GROUPS = ("fall", "other", "unknown")
 DIRECTIONS = ("lower", "stable", "higher", "unknown")
 MAX_BYTES = 6_000_000
@@ -47,8 +47,11 @@ def read(folder, name):
     raw = raw.replace(b"\r\n",b"\n")
     check(raw.isascii() and b"\r" not in raw, name+" requires ASCII and ordinary line endings.")
     lines = raw.decode().removesuffix("\n").split("\n")
-    header = SPEC[name].split(",")
-    check(lines[0] == SPEC[name], name+" header mismatch.")
+    header = SPEC[name]
+    if name == "erg" and lines[0] == header+",recordability":
+        header += ",recordability"
+    check(lines[0] == header, name+" header mismatch.")
+    header = header.split(",")
     check(len(lines) <= 2*MAX_EYES+1, name+" row limit exceeded.")
     for n,line in enumerate(lines[1:],2):
         parts = line.split(",")
@@ -80,8 +83,12 @@ def valid_row(name, row, loc):
               loc+"invalid reader fields.")
         check(v!="lost" or not (row["reader_a"] or row["reader_b"]),loc+"lost view cannot have a reread grade.")
     else:
-        check(code("trace") and code("endpoint") and AMPLITUDE.fullmatch(row["amplitude_uv"])
-              and row["quality"] in ("good","poor"),loc+"invalid recording.")
+        state = row.get("recordability", "measured")
+        amplitude = row["amplitude_uv"]
+        check(code("trace") and code("endpoint") and row["quality"] in ("good","poor","unknown")
+              and ((state=="measured" and AMPLITUDE.fullmatch(amplitude))
+                   or (state=="nonrecordable" and amplitude=="")
+                   or (state=="unavailable" and amplitude=="" and row["quality"]!="good")),loc+"invalid recording.")
 
 
 def load(folder, days):
@@ -150,6 +157,23 @@ def field(scores, views):
             ("partial","partial"):"both_partial", ("clear","clear"):"clear"}[a["visibility"],b["visibility"]]
 
 
+def comparison_view(views, state):
+    # The original field flag "lost" precedes the region check. Require a
+    # confirmed common region even there. This flag never qualifies a reader.
+    if state in ("missing", "mismatched_scan"):
+        return None
+    a,b = views
+    if not a["region"] or a["region"]!=b["region"]:
+        return None
+    if state=="clear":
+        return "clear"
+    if a["visibility"]=="clear":
+        return "clear_to_impaired"
+    if b["visibility"]=="clear":
+        return "impaired_to_clear"
+    return None
+
+
 def readers(views, state, rise):
     if state!="clear":
         return "not_comparable"
@@ -166,8 +190,12 @@ def response(erg, endpoint, pct):
         return "missing"
     if any(x["endpoint"]!=endpoint for x in erg):
         return "other_endpoint"
-    if any(x["quality"]!="good" for x in erg):
+    if any(x["quality"]=="poor" for x in erg):
         return "poor"
+    if any(x["quality"]=="unknown" for x in erg):
+        return "quality_unknown"
+    if any(x.get("recordability")=="nonrecordable" for x in erg):
+        return "nonrecordable"
     a,b = (Fraction(r["amplitude_uv"]) for r in erg)
     if not a:
         return "zero_baseline"
@@ -204,7 +232,8 @@ def classify(key, days, tables, v_drop, s_rise, erg_drop, endpoint):
     # the conjunction. An unresolved component cannot make a positive by itself.
     corroborated = conjunction(s,a)
     return dict(animal=key[0], v=v, total=trend(scores,DOMAINS), without_s=trend(scores,DOMAINS[:3]),
-                view=f, reader=r, recording=e, measured_rise=s, reread_rise=a, corroborated=corroborated,
+                view=f, comparison_view=comparison_view(views,f),
+                reader=r, recording=e, measured_rise=s, reread_rise=a, corroborated=corroborated,
                 erg_drop=z, joint=conjunction(corroborated,z),
                 source_lost=any(x.get(k)=="5" for x in scores for k in DOMAINS),
                 score_rows=sum(map(bool,scores)), view_rows=sum(map(bool,views)), erg_rows=sum(map(bool,erg)),
@@ -243,9 +272,14 @@ def by_sum(rows, name):
     for category in DIRECTIONS:
         block = [r for r in rows if r[name]==category]
         rises = [r for r in block if r["measured_rise"] is True]
+        fields = {}
+        for kind in ("clear", "impaired_to_clear", "clear_to_impaired"):
+            pairs = [r for r in block if r["comparison_view"]==kind]
+            fields[kind+"_pairs"] = count(pairs)
+            fields[kind+"_structural_pairs"] = count(r for r in pairs if r["measured_rise"] is not None)
+            fields[kind+"_rises"] = count(r for r in pairs if r["measured_rise"] is True)
         out[category] = dict(roster=count(block), recorded_rise=count(rises),
-                             clear_pairs=count(r for r in block if r["view"]=="clear"),
-                             clear_rises=count(r for r in rises if r["view"]=="clear"),
+                             **fields,
                              by_reader=tally(rises,"reader",READER_STATES),
                              corroborated=count(r for r in rises if r["corroborated"]),
                              also_v_fall=count(r for r in block if r["corroborated"] and r["v"]=="fall"),
@@ -296,7 +330,12 @@ def report(folder, days, endpoint, v_drop=1, s_rise=1, erg_drop=20):
         check(type(x) is int and 1<=x<=cap,"Invalid change threshold.")
     roster,tables = load(Path(folder),days)
     rows = [classify(key,days,tables,v_drop,s_rise,erg_drop,endpoint) for key in sorted(roster)]
-    return dict(schema="one-window-v1", days=list(map(int,days)),
+    # Cross-tabulate original ERG rows independently of pair-level exclusions.
+    recorded = Counter((r["day"],r.get("recordability","measured"),r["quality"])
+                       for r in tables["erg"].values())
+    traces = [{state:{quality:recorded[d,state,quality] for quality in ("good","poor","unknown")}
+               for state in ("measured","nonrecordable","unavailable")} for d in days]
+    return dict(schema="one-window-v2", trace_status=traces, days=list(map(int,days)),
                 rules=dict(v_drop=v_drop,s_rise=s_rise,erg_drop=erg_drop),
                 roster=count(rows), source_rows={k:len(t) for k,t in tables.items()},
                 absent_rows={k:2*len(roster)-len(t) for k,t in tables.items()},

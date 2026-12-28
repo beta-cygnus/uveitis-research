@@ -20,16 +20,17 @@ Date and version __________ Outcomes already seen __________ Any later changes a
 | Vitreous grade V and structural grade S, separate 0–4 scales, higher worse. Record modality, rubric and any shared features. | __________ |
 | Minimum changes, each 1–4 points. Justify using prior grading or repeatability evidence. | V(A) − V(B) ≥ ___, S(B) − S(A) ≥ ___, because __________ |
 | Retinal field, landmarks, orientation, coverage and visibility criteria at each visit | __________ |
+| Original ERG recordability flag, numeric zero convention and technical verdict | __________ |
 | Reference comparison in the same window and visibility group. By default, all pairs not meeting the V fall threshold. | __________ |
 | Smallest result that changes the report, minimum coverage and tolerable unresolved cases | __________ |
 
-**Optional electroretinography (ERG)** ☐ Omit ☐ Include. Same-eye amplitude magnitude, units, waveform, adaptation, stimulus and quality rule __________. Minimum fall from A ___% (1–100) justified by __________. Require two comparable good recordings and positive amplitude at A. Track missing, poor and zero-baseline pairs separately. For the full-schedule tool, leave absent amplitudes blank and use quality `missing`. For the separate two-visit report in `window/`, omit each absent recording from `erg.csv` and keep its eye in `roster.csv`. The structural comparison still stands.
+**Optional electroretinography (ERG)** ☐ Omit ☐ Include. Same-eye amplitude magnitude, units, waveform, adaptation, stimulus and quality rule __________. Minimum fall from A ___% (1–100) justified by __________. Require two comparable good recordings and positive amplitude at A. Track missing visits, technical rejections, unknown quality, non-recordable responses and measured zero baselines separately. For the full-schedule tool, leave absent amplitudes blank and use quality `missing`. For the separate two-visit report in `window/`, omit each absent recording from `erg.csv` and keep its eye in `roster.csv`. Use the extended two-visit header when the source distinguishes non-recordable responses. Keep the numeric amplitude blank for them. The structural comparison still stands.
 
 ## 2 · Check the records
 
 - [ ] Reconcile the original roster against one row per mouse, side and scheduled visit. Verify L/R and dates from source keys. Retain both eyes under the same mouse code. Never bridge an absent visit or split a bilateral total.
 - [ ] Verify comparable retinal fields from the source images or coverage records. For a whole-eye grade, verify full rubric-defined coverage. A clear crop alone is insufficient. Record unmatched fields separately. The aggregate checker cannot verify registration or identify lesions.
-- [ ] Record structural visibility independently of V. Clear and partial views require S. Ungradable views have blank S. Keep V only if independently readable. Missing imaging has both grades blank. Keep loss-of-view code 5 separately and never enter it as 0 or 4.
+- [ ] Record structural visibility independently of V. In the full-schedule tool, clear and partial views require S. Ungradable views have blank S. In the two-visit report, retain the original scores and flag disagreements with the field review. Lost views cannot have reread grades. Keep V only if independently readable. Missing imaging has both grades blank. Keep loss-of-view code 5 separately and never enter it as 0 or 4.
 
 Stop if linkage, denominator, fields, visibility or scale cannot be verified. Reason __________
 

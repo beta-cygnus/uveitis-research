@@ -44,6 +44,15 @@ const asFile=(k,s)=>({name:"canary-"+k+".csv",mimeType:"text/csv",buffer:Buffer.
     await p.click('[data-page="cohort"]');
     await success();
     assert.match(await text(),/FICTIONAL EXAMPLE/);
+    const byField=()=>p.locator('[aria-label="Visibility and structural grades"] tbody td').allTextContents();
+    const quality=()=>p.locator('[aria-label="Recordability and technical quality"] tbody td').allTextContents();
+    assert.deepEqual(await byField(),["6","5 / 6","1","1 / 1","0","—"]);
+    await p.locator("#cohortOutput details").first().locator("summary").click();
+    await p.selectOption("#coverageGroup","fundus unknown");
+    assert.deepEqual(await byField(),["0","—","0","—","1","—"]);
+    await p.selectOption("#coverageGroup","without_structure stable");
+    assert.deepEqual(await byField(),["4","2 / 4","0","—","0","—"]);
+    assert.deepEqual((await quality()).slice(-2),["1","2"]);
     await p.selectOption("#minS","2");
     assert.deepEqual((await first()).slice(4),Array(10).fill("0"));
     await p.fill("#minE","0");
@@ -59,6 +68,21 @@ const asFile=(k,s)=>({name:"canary-"+k+".csv",mimeType:"text/csv",buffer:Buffer.
       assert.match(await text(),/Image keys differ.*Readers disagree.*Poor recording/);
       assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
     }
+    const added=samples.erg.trimEnd().split(/\r?\n/).map((line,i)=>line+(i?",measured":",recordability")).join("\n");
+    await file("erg",added.replace("T1R14,DARK_B,80,good,measured","T1R14,DARK_B,,good,nonrecordable"));
+    await run();await p.waitForSelector("#studyResults");
+    assert.deepEqual((await quality()).slice(6,8),["0","1"]);
+    const excluded=label=>p.locator('[aria-label="Function assessment"] tr').filter({hasText:label}).locator("td").textContent();
+    assert.equal(await excluded("Non-recordable response"),"1");
+    await file("erg",added.replace("T1R14,DARK_B,80,good,measured","T1R14,DARK_B,,unknown,unavailable"));
+    await run();await p.waitForSelector("#studyResults");
+    assert.equal(await excluded("Quality unknown"),"1");
+    assert.equal(await excluded("Non-recordable response"),"0");
+    assert.deepEqual((await quality()).slice(14,16),["0","1"]);
+    assert.deepEqual((await first()).slice(-4),["0","0","0","0"]);
+    await file("erg",added.replace("80,good,measured","0,good,nonrecordable"));
+    await run();await rejected();
+    await file("erg");
     await p.fill("#minE","21");
     assert.equal(await text(),"");
     await run();await p.waitForSelector("#studyResults");
