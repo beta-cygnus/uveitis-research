@@ -14,6 +14,10 @@ Independent computational project for discussion with ocular inflammation resear
 
 [Research updates](UPDATES.md) · [Task graph](Task-Graph.svg) · [Dependency register](TASKS.md) · [Reproduction checks](VERIFICATION.md) · [Next evidence checks](NEXT.md)
 
+## Independent validation in progress
+
+[Current graph and assignments](TASKS.md) · [Three evidence tests and timing protocol](validation/PLAN.md). The release above preserves the previous analysis. Updates here examine whether external studies can supply repeated eye identifiers, visibility assessments and comparable ERG amplitudes together.
+
 ## Where to start
 
 | Question | Evidence and next test |

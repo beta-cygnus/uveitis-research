@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Started the independent validation round
+
+The [current task graph](TASKS.md) separates four concurrent searches from the three unresolved evidence questions. The [plan](validation/PLAN.md) defines what would support an independent test, how to handle partial matches and how to time the fixed 69-command release queue. No new replication is claimed. The previous 40 completed tasks and their evidence remain in the register.
+
 ## 28 December 2026 · Published the verified kits and rechecked the earlier software
 
 The [versioned release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28) contains the small lab kit, the full research archive, the standalone tool and the brief. All four downloads matched the reviewed files without signing in. The tag fixes the version used for the [verification record](VERIFICATION.md).
