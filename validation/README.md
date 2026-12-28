@@ -2,7 +2,7 @@
 
 **The most useful next decision is whether a lab should qualify one existing summary of “stable disease.”** A stable fundus total can coexist with a higher structural component. A [constructed example matching a Bristol plot](ward/README.md) shows how even identical paired totals and unchanged distributions of structural grades can conceal different outcomes. An individual exception can justify adding a component breakdown. It cannot overturn the arithmetic of a group mean. It matters whether the same region was visible at both visits, whether independent readers agree and whether any compatible functional record exists. Bristol researchers [already score separate components](../bridge/Bristol.md). The question is whether those components would change a particular conclusion or trigger a review of overlooked images.
 
-[Try the offline report](../decision/README.md) · [Review form](../Review-plan.md) · [Prepare an extract](../window/README.md) · [Exact requirements](PLAN.md) · [Source register](Evidence.md) · [Access and linkage rechecks](Rechecks.md)
+[Try the offline report](../decision/README.md) · [Review form](../Review-plan.md) · [Check which files are needed](../parallel/Readiness.md) · [Prepare an extract](../window/README.md) · [Exact requirements](PLAN.md) · [Source register](Evidence.md) · [Access and linkage rechecks](Rechecks.md)
 
 ## A small retrospective test
 

@@ -1,6 +1,6 @@
 # Does the comparison require a verified match between eyes?
 
-Exploratory extension on 28 December 2026. The same public curves, prior event counts and the M4 and M6 examples are already known. The question concerns the [archive comparison](../Review-plan.md) when aligned records do not exist. This document sets out the analysis and independent checks. It is not a preregistered test.
+Exploratory extension on 28 December 2026. The same public curves, prior event counts and the M4 and M6 examples are already known. The question concerns the [archive comparison](../Longitudinal-plan.md) when aligned records do not exist. This document sets out the analysis and independent checks. It is not a preregistered test.
 
 ## Quantities
 

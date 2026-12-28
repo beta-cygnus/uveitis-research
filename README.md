@@ -12,7 +12,7 @@ Open the saved file and choose **Lab report**. The fictional 16-eye example show
 
 [Research updates](UPDATES.md) · [Live task graph and checks](TASKS.md) · [57-task diagram](Task-Graph.svg) · [Four-agent schedule and proof](parallel/Graph.md) · [152-command timing experiment](parallel/kernels/README.md) · [Schedule comparison](parallel/kernels/Dispatch.md) · [Verification](validation/Verification.md) · [Next checks](NEXT.md)
 
-Use **Lab report** for a single pair of visits. The **Compare one scheduled pair** instruction in the original release form applies only to the separate [full-schedule workbench](Explore.html). Leave third-visit fields unassessed in the two-visit tool.
+Use the [two-visit form](Review-plan.md) with **Lab report**. For persistence at a third scheduled visit, use the [full-schedule form](Longitudinal-plan.md) with [Explore.html](Explore.html) and its own header. The original release mixed these two workflows. The [correction](parallel/release/Receipt.md) affects the instructions only.
 
 ## What to bring to a lab
 
@@ -22,7 +22,7 @@ If only bilateral scores are accessible, [which original eye records must be ret
 
 ## Three open evidence questions
 
-[62 source records](validation/Evidence.md) · [Four unresolved leads](validation/Rechecks.md) · [Selection before registration](validation/Tian.md) · [Rat side ambiguity](validation/crab/change/audit/README.md) · [Same eye with an obscured earlier view](validation/Chen.md) · [Decision rules](validation/PLAN.md)
+[62 source records](validation/Evidence.md) · [What each archive file could settle](parallel/Readiness.md) · [Four unresolved leads](validation/Rechecks.md) · [Selection before registration](validation/Tian.md) · [Rat side ambiguity](validation/crab/change/audit/README.md) · [Same eye with an obscured earlier view](validation/Chen.md) · [Decision rules](validation/PLAN.md)
 
 No reviewed independent preclinical cohort supplied a testable series for all three outcomes. The evidence needed is separate same-eye inflammation and structural grades over time, independent visibility and masked grading over the same fields, and comparable quality-accepted absolute ERGs. Cross-study controls only test narrower assumptions.
 

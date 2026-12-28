@@ -13,7 +13,7 @@ Read **Brief.pdf** for the argument and open **Explore.html** in a modern browse
 
 ## If there is an existing study worth checking
 
-* Agree on the decision, experiment, visit window and thresholds in a separate local copy of **Review-plan.md** before examining results. Confirm the same eye, schedule, retinal region and grading convention. Stop if these are uncertain.
+* Agree on the decision, experiment, visit window and thresholds in a separate local copy of [the full-schedule form](Longitudinal-plan.md) before examining results. Confirm the same eye, schedule, retinal region and grading convention. Stop if these are uncertain.
 * Use **Columns.csv** as a header only. Follow the input instructions under Check records. Keep the file, identifiers, notes and results in an approved workspace outside the public project. Only pseudonymous animal records are supported. The tool never needs a photograph, name or human record.
 * Start with clear views. Compare the number of higher structural grades in eye pairs with and without a qualifying vitreous decline in the **same interval**. Each table reports distinct animals as well as eye counts. Empty or unbalanced groups cannot establish an effect. Review missingness and optical uncertainty.
 * A grade increase cannot date an injury. Check persistence at the next scheduled visit and ask whether the same lesion is visible on masked review of comparable images. If usable ERG amplitudes do not exist, report that function remains unknown.

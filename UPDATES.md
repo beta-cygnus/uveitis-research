@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Separate the review forms and check what specialists can take on
+
+[The two-visit form](Review-plan.md) now asks for counts the compact report actually shows. Its original third-visit instruction belongs in the [longitudinal form](Longitudinal-plan.md). The [source checklist](parallel/Readiness.md) separates which archive records can advance the grading, visibility and electrical questions. All three remain open.
+
+The [specialist schedules](parallel/owners/README.md) verify that the 57 original tasks need 18 equal steps if everyone keeps the original role. Moving two timing tasks to one qualified colleague can reach the 16-step lower bound with zero handoff cost. The [register](TASKS.md) also tracks the new release checks. [The independent timing checker](parallel/release/check.py) passed [six synthetic tests](parallel/release/test_check.py). The full trial is in progress.
+
 ## 28 December 2026 · Verify the downloads and lock a forecast for the shipped package
 
 [All five release downloads](parallel/release/Receipt.md) matched their checksums without a login. The [updated register](TASKS.md) keeps the 57 original tasks intact and adds eight release checks, including a review of the separate two-visit and full-schedule form instructions. [Two predictions](parallel/release/Plan.md) are fixed before measuring the actual 166-command program. At four workers the earlier Amdahl fit predicts 2.49× speedup. Using the earlier measured ratios with a schedule adjustment predicts 3.29×. The difference is large enough to matter for planning.

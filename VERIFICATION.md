@@ -8,7 +8,7 @@ The [earlier release](https://github.com/beta-cygnus/uveitis-research/releases/t
 
 ## Choose the smallest useful check
 
-Open the saved [workbench](Explore.html) directly in a modern browser to try the examples. See [Start](Start.md) and the [review plan](Review-plan.md). No server or installation is needed to use the page. Keep all local animal data outside the public repository and do not enter human records.
+Open the saved [workbench](Explore.html) directly in a modern browser to try the examples. See [Start](Start.md) and the [full-schedule review plan](Longitudinal-plan.md). No server or installation is needed to use the page. Keep all local animal data outside the public repository and do not enter human records.
 
 For the checks below, extract the full archive and open a shell in the folder containing [verify.py](verify.py). Use a trusted copy with assertions enabled. All three runs check the same 148 unit tests. The larger runs add integration checks.
 

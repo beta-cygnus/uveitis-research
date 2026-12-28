@@ -97,12 +97,12 @@ Y56,Rodent,Direction of visibility,Separate improving and worsening fields and r
 Y57,Animal,ERG recordability,Keep absent and non-recordable outcomes apart from numeric zero and technical rejection in the local report,Y51,done,2026-12-28 08:22:40,validation/animal/recordability.md
 Y11,Lead,Verify and release,"Check calculations, public package, summaries and task dependencies",Y09 Y10 Y29 Y46 Y47 Y48 Y49 Y51 Y54 Y55 Y56 Y57,done,2026-12-28 08:30:58,validation/Verification.md
 Z1,Lead,Verify public downloads,Check all five anonymous assets and both manifests,Y11,done,2026-12-28 08:36:58,parallel/release/Receipt.md
-Z2,Rodent,Specialist capacity,Prove the minimum number of transfers required to shorten the fixed-role schedule,Y11,active,2026-12-28 08:36:58,parallel/owners/README.md
+Z2,Rodent,Specialist capacity,Prove the minimum number of transfers required to shorten the fixed-role schedule,Y11,done,2026-12-28 08:41:23,parallel/owners/README.md
 Z3,Evidence,Freeze two predictions,Derive the two scaling predictions using only earlier trials,Y11,done,2026-12-28 08:36:58,parallel/release/Plan.md
-Z4,Animal,Check independent gates,Identify which existing records can answer each question independently,Y11,active,2026-12-28 08:36:58,parallel/Readiness.md
+Z4,Animal,Check independent gates,Identify which existing records can answer each question independently,Y11,done,2026-12-28 08:41:23,parallel/Readiness.md
 Z5,Lead,Time the released verifier,Run all 166 shipped commands in balanced blocks at one through four workers,Z1 Z3,active,2026-12-28 08:36:58,parallel/release/times.json
 Z6,Evidence,Audit forecast errors,"Check output equality, forecast errors and sensitivity to excluding a block",Z5,planned,2026-12-28 08:36:58,parallel/release/Results.md
-Z7,Animal,Correct the compact form,"Match the two-visit controls, distinguish missing endpoints and retest the handout",Z4,planned,2026-12-28 08:36:58,Review-plan.md
+Z7,Animal,Correct the compact form,"Match the two-visit controls, distinguish missing endpoints and retest the handout",Z4,active,2026-12-28 08:41:23,Review-plan.md
 Z8,Lead,Publish verified status,"Reconcile the board, verify the updated kit and publish the evidence and timing decisions",Z2 Z6 Z7,planned,2026-12-28 08:36:58,parallel/Status.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md
