@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Test a known digital reduction on five-level mouse b-wave profiles
+
+The [mouse control comparison](validation/profiles/mouse/README.md) uses 120 eyes in 60 current controls, with six older controls kept separate. The nominal order was compatible with 119 of 120 eyes at 10% tolerance. Reducing alternating peaks by a quarter ruled out an unchanged scale in 45/119 on the lower split and 0/119 on the upper split when input could move either way. Different peaks were reduced in the two splits. The older panel did not reproduce the direction of that difference.
+
+Two exact implementations agreed on the [planned tests](validation/profiles/mouse/PLAN.md). A post hoc check with the same tolerance flagged the identical 45 eyes using a single pair. The apparent advantage over a 20% threshold does not establish better sensitivity. [Source checks](validation/profiles/mouse/Source.md) cover both sides and the original workbook labels. There are no uveitis outcomes or longitudinal records in this control.
+
 ## 28 December 2026 · Fix the independent mouse transfer test before computing outcomes
 
 The [new comparison](validation/profiles/mouse/PLAN.md) uses an existing [mouse control archive](outside/README.md), with all four current panels and a separate older panel. It tests direction at known nominal strength labels and whether a simulated 25% scale reduction can escape detection. Data layout and earlier side results are already known. The [task graph](TASKS.md) shows four parallel checks before the comparison. This is an assay challenge, without repeated visits or uveitis outcomes.

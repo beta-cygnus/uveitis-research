@@ -1,6 +1,6 @@
 # Bristol status and next decision
 
-**All 16 current tasks are complete. The three external validation questions remain open.** [Bristol kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-profiles/Bristol-Optics-Kit.zip) · [Bristol handout](../Profiles.pdf) · [Five-minute demonstration](../Profiles.md) · [Four leads](../validation/leads/README.md) · [Reproduce the results](../validation/leads/Verification.md)
+**The 16 profile release tasks are complete. The [mouse follow-up](../validation/profiles/mouse/README.md) tests a known digital reduction with a separate control species. The three external validation questions remain open.** [Bristol kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-profiles/Bristol-Optics-Kit.zip) · [Bristol handout](../Profiles.pdf) · [Five-minute demonstration](../Profiles.md) · [Four leads](../validation/leads/README.md) · [Reproduce the results](../validation/leads/Verification.md)
 
 **All four available agent roles contributed.** The lead integrated the software and calculations. Parallel work covered source verification, independent mathematical checks, timing trials, the task schedule and a review of the lab workflow. [Current status](../TASKS.md) · [Register](../tasks.csv) · [Graph](../Leads.svg) · [Individual updates](../UPDATES.md)
 
@@ -14,7 +14,7 @@
 | Specialist assignments | [Keeping the owners](owners/README.md) takes 22 steps including release checks. Both timing assignments can move to one qualified specialist for 20 if transfers cost nothing. [Nine schedules with setup](Cost.md) test that assumption. | With one extra recipient step per transfer, move just one for 21. With one lead step per transfer too, keep the assignments. Avoid duplicate reviews that cannot change a decision. |
 | Released verification software | [166-command test](release/Results.md) measured 72.14, 39.10, 26.30 and 20.51 s. Four workers with the staggered browser schedule won every block. | Use four local workers here. Observed speedup was 3.52×. The previously fitted Amdahl fraction missed the four-worker time by +41.10%. The fresh fit missed it by +10.10%. Use observed times for planning. |
 
-The register contains 40 older entries, 65 in the previous schedule and 16 in this one. All 121 are complete. The three questions below need original evidence and are excluded. The observed time is for checking the code. We have no matched serial run of research work. More workers cannot remove a dependency or supply an absent eye key.
+The profile release contains 40 older entries, 65 in the previous schedule and 16 in the profile phase. All 121 are complete. See the [live register](../TASKS.md) for the seven subsequent mouse tasks. The three questions below need original evidence and are excluded. The observed time is for checking the code. We have no matched serial run of research work. More workers cannot remove a dependency or supply an absent eye key.
 
 ## Three evidence questions remain open
 

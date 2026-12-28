@@ -121,11 +121,11 @@ L16,Audit,Link existing records locally,Test recording keys and coverage in a lo
 L11,Evidence + lead,Reconcile validation gaps,"Assess source overlap, separate direct from partial evidence and rank the next existing record.",L02 L03 L04 L05 L13 L14,done,2026-12-28 10:03:58,validation/leads/README.md
 L12,Lead,Verify and publish,Reproduce from a public copy and publish a concise Bristol handoff and research summary.,L07 L08 L09 L10 L11 L15 L16,done,2026-12-28 10:12:21,validation/leads/Verification.md
 W1,Lead,Fix the mouse test,"Set the strength splits, unit of analysis and perturbation before computing outcomes.",L12,done,2026-12-28 10:18:37,validation/profiles/mouse/PLAN.md
-W2,Animal,Recover control profiles,"Check the archive, eye sides, normalized peaks and agreement with the earlier comparison.",W1,active,2026-12-28 10:18:37,validation/profiles/mouse/Source.md
-W3,Evidence,Check the endpoint,"Verify intensity labels, peak definition and recording limits from the paper.",W1,active,2026-12-28 10:18:37,validation/profiles/mouse/Signal.md
-W4,Audit,Solve independently,Cross-check both input orders and the boundary at equality without the profile solver.,W1,active,2026-12-28 10:18:37,validation/profiles/mouse/cross.py
-W5,Lead,Test the profile solver,"Specify the comparisons, eligible subset, paired outcomes and panels.",W1,active,2026-12-28 10:18:37,validation/profiles/mouse/transfer.py
-W6,Lead + audit,Compare measured and simulated peaks,"Report direction, detection and losses missed under each assumption.",W2 W3 W4 W5,planned,2026-12-28 10:18:37,validation/profiles/mouse/README.md
+W2,Animal,Recover control profiles,"Check the archive, eye sides, normalized peaks and agreement with the earlier comparison.",W1,done,2026-12-28 10:22:14,validation/profiles/mouse/Source.md
+W3,Evidence,Check the endpoint,"Verify intensity labels, peak definition and recording limits from the paper.",W1,done,2026-12-28 10:22:14,validation/profiles/mouse/Signal.md
+W4,Audit,Solve independently,Cross-check both input orders and the boundary at equality without the profile solver.,W1,done,2026-12-28 10:22:14,validation/profiles/mouse/cross.py
+W5,Lead,Test the profile solver,"Specify the comparisons, eligible subset, paired outcomes and panels.",W1,done,2026-12-28 10:22:14,validation/profiles/mouse/transfer.py
+W6,Lead + audit,Compare measured and simulated peaks,"Report direction, detection and losses missed under each assumption.",W2 W3 W4 W5,active,2026-12-28 10:22:14,validation/profiles/mouse/README.md
 W7,Lead,Check and publish,Reproduce on a clean public copy and update the lab decision and task graph.,W6,planned,2026-12-28 10:18:37,validation/profiles/mouse/Checks.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md

@@ -1,6 +1,6 @@
 # Bristol · Mouse control and sensitivity check
 
-**2026-12-28 10:18 UTC** · 1 of 7 complete · 4 active · 2 planned · three external questions open.
+**2026-12-28 10:22 UTC** · 5 of 7 complete · 1 active · 1 planned · three external questions open.
 
 [Test plan](validation/profiles/mouse/PLAN.md) · [Previous 16 tasks](Leads.svg) · [Evidence needed](validation/leads/README.md) · [All dependencies](tasks.csv)
 
@@ -11,15 +11,15 @@ flowchart LR
     L12["L12 · Profiles release"]:::done
     W1["W1 · Fix the mouse test"]:::done
     L12 --> W1
-    W2["W2 · Recover control profiles"]:::active
+    W2["W2 · Recover control profiles"]:::done
     W1 --> W2
-    W3["W3 · Check the endpoint"]:::active
+    W3["W3 · Check the endpoint"]:::done
     W1 --> W3
-    W4["W4 · Solve independently"]:::active
+    W4["W4 · Solve independently"]:::done
     W1 --> W4
-    W5["W5 · Test the profile solver"]:::active
+    W5["W5 · Test the profile solver"]:::done
     W1 --> W5
-    W6["W6 · Compare measured and simulated peaks"]:::planned
+    W6["W6 · Compare measured and simulated peaks"]:::active
     W2 --> W6
     W3 --> W6
     W4 --> W6
@@ -34,11 +34,11 @@ flowchart LR
 | Task | Status | Evidence | Prerequisites |
 |---|---|---|---|
 | W1 | done | **[Fix the mouse test](validation/profiles/mouse/PLAN.md)** · Set the strength splits, unit of analysis and perturbation before computing outcomes. | L12 |
-| W2 | active | **Recover control profiles** · Check the archive, eye sides, normalized peaks and agreement with the earlier comparison. | W1 |
-| W3 | active | **Check the endpoint** · Verify intensity labels, peak definition and recording limits from the paper. | W1 |
-| W4 | active | **Solve independently** · Cross-check both input orders and the boundary at equality without the profile solver. | W1 |
-| W5 | active | **Test the profile solver** · Specify the comparisons, eligible subset, paired outcomes and panels. | W1 |
-| W6 | planned | **Compare measured and simulated peaks** · Report direction, detection and losses missed under each assumption. | W2 W3 W4 W5 |
+| W2 | done | **[Recover control profiles](validation/profiles/mouse/Source.md)** · Check the archive, eye sides, normalized peaks and agreement with the earlier comparison. | W1 |
+| W3 | done | **[Check the endpoint](validation/profiles/mouse/Signal.md)** · Verify intensity labels, peak definition and recording limits from the paper. | W1 |
+| W4 | done | **[Solve independently](validation/profiles/mouse/cross.py)** · Cross-check both input orders and the boundary at equality without the profile solver. | W1 |
+| W5 | done | **[Test the profile solver](validation/profiles/mouse/transfer.py)** · Specify the comparisons, eligible subset, paired outcomes and panels. | W1 |
+| W6 | active | **[Compare measured and simulated peaks](validation/profiles/mouse/README.md)** · Report direction, detection and losses missed under each assumption. | W2 W3 W4 W5 |
 | W7 | planned | **Check and publish** · Reproduce on a clean public copy and update the lab decision and task graph. | W6 |
 
 The four middle tasks can share one stage. At equal task durations, W1, those four tasks, W6 and W7 take 7, 5, 5 or 4 stages on 1–4 workers. The exact lower bound is 3 + ⌈4/p⌉ for p interchangeable workers. Each required barrier is explicit. Four reach the four-stage chain. The [earlier 16-task proof](parallel/LeadSchedule.md) ends at L12. For the two successive phases the bounds add to 23, 14, 11 and 9 stages. Those are scheduling calculations with no overhead. [Measured performance](validation/profiles/parallel/README.md) refers to a separate software test.
