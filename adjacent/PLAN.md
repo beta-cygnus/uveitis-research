@@ -1,0 +1,11 @@
+# Retrospective measurement check
+
+The articles, individual ERG labels, conspicuous outlying bars and publication interpretations were visible when this plan was written. This is a secondary analysis of two noninfectious nonhuman primate datasets. No causal model or intervention comparison is intended.
+
+**A. Direct side links.** Include both eyes of both animals reported by Sourd et al. Record the study-wide absence of clinical anterior chamber and vitreous cells as a reported negative, without inventing grades. Separately mark the subretinal infiltrates and focal atrophy explicitly annotated in Figure 2. An unmarked area is unknown. Extract the macular thickness dots at weeks 0, 2, 4, 6, 8, 10 and 12 from Figure S2C. Read printed amplitudes from the two light-adapted ERG panels in S3 and S4 at baseline and week 10, retaining both repetitions and the displayed summaries. Report paired percent changes at week 10 and inspect week 12 thickness as a time sensitivity. Challenge direction and ranking with a ±2 µm figure-reading perturbation and all combinations of ERG repeats. Use only visible labels. The focal OCT observations and later atrophy are distinct from central thickness.
+
+**B. Missing side links.** In Ferla et al. consider the six right eyes with day 57 and 85 follow-up as determined by Table 3, S3–S5 and Figure S6. Compare day 30 and 85 vitreous scores with week 5 and 13 OCT incidence. Report separately day 57 to 85 and require either a strict fall or at least a one-point reduction. Condition on the source blocks of three. For each OCT feature enumerate all possible eye assignments from the marginal counts and report bounds for falls with newly recorded findings. No attrition between the chosen repeated outcomes is assumed within these six. Do not assign anonymous ERG points to eyes. Preserve the explicitly named terminal functional exception separately. Audit half grades, overplotting, possible linkage errors and time ambiguity.
+
+A measured grade, a local OCT annotation, a thickness and a full-field response are different measurements. Keep studies separate. No pooling, regression, tests for significance or performance estimates for uveitis.
+
+**Later timing clarification.** Day 85 here denotes the late scheduled window. The S6 points plot near day 84. S4 labels a different measure on day 85. See [time checks](SOURCE.md).

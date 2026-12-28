@@ -1,0 +1,67 @@
+{
+  "abstract": {
+    "index": "Europe PMC",
+    "count": 167,
+    "query": "(TITLE_ABS:\"uveitis\" OR TITLE_ABS:\"uveoretinitis\" OR TITLE_ABS:\"autoimmune retinitis\" OR TITLE_ABS:\"ocular inflammation\" OR TITLE_ABS:\"intraocular inflammation\") AND (TITLE_ABS:\"rodent\" OR TITLE_ABS:\"rat\" OR TITLE_ABS:\"rats\" OR TITLE_ABS:\"mouse\" OR TITLE_ABS:\"mice\" OR TITLE_ABS:\"murine\" OR TITLE_ABS:\"EAU\") AND (TITLE_ABS:\"electroretinography\" OR TITLE_ABS:\"electroretinogram\" OR TITLE_ABS:\"electroretinograms\" OR TITLE_ABS:\"electroretinographic\" OR TITLE_ABS:\"b-wave\" OR TITLE_ABS:\"ERG\" OR TITLE_ABS:\"optomotor\" OR TITLE_ABS:\"optokinetic\" OR TITLE_ABS:\"visual evoked potential\" OR TITLE_ABS:\"visual evoked potentials\" OR TITLE_ABS:\"vision loss\" OR TITLE_ABS:\"visual function\" OR TITLE_ABS:\"visual acuity\" OR TITLE_ABS:\"contrast sensitivity\" OR TITLE_ABS:\"visual tracking\")"
+  },
+  "body_exact": {
+    "index": "Europe PMC",
+    "count": 543,
+    "query": "(BODY:\"experimental autoimmune uveitis\" OR BODY:\"autoimmune uveoretinitis\" OR BODY:\"spontaneous uveitis\" OR BODY:\"endotoxin induced uveitis\" OR BODY:\"noninfectious uveitis\" OR BODY:\"experimental uveitis\" OR BODY:\"experimental autoimmune posterior uveitis\" OR BODY:\"autoimmune posterior uveitis\" OR BODY:\"experimental autoimmune anterior uveitis\" OR BODY:\"autoimmune uveitis\" OR BODY:\"experimental autoimmune retinitis\") AND (BODY:\"electroretinography\" OR BODY:\"electroretinogram\" OR BODY:\"electroretinograms\" OR BODY:\"electroretinographic\" OR BODY:\"b-wave\" OR BODY:\"ERG amplitude\" OR BODY:\"a-wave\" OR BODY:\"optomotor\" OR BODY:\"optokinetic\" OR BODY:\"visual evoked potential\" OR BODY:\"visual evoked potentials\") AND (BODY:\"rodent\" OR BODY:\"rat\" OR BODY:\"rats\" OR BODY:\"mouse\" OR BODY:\"mice\" OR BODY:\"murine\" OR BODY:\"EAU\")"
+  },
+  "body_index": {
+    "index": "Europe PMC",
+    "count": 157,
+    "query": "(TITLE_ABS:\"uveitis\" OR TITLE_ABS:\"uveoretinitis\" OR TITLE_ABS:\"autoimmune retinitis\" OR TITLE_ABS:\"ocular inflammation\" OR TITLE_ABS:\"intraocular inflammation\") AND (TITLE_ABS:\"rodent\" OR TITLE_ABS:\"rat\" OR TITLE_ABS:\"rats\" OR TITLE_ABS:\"mouse\" OR TITLE_ABS:\"mice\" OR TITLE_ABS:\"murine\" OR TITLE_ABS:\"EAU\") AND (BODY:\"electroretinography\" OR BODY:\"electroretinogram\" OR BODY:\"electroretinograms\" OR BODY:\"electroretinographic\" OR BODY:\"b-wave\" OR BODY:\"ERG amplitude\" OR BODY:\"a-wave\" OR BODY:\"optomotor\" OR BODY:\"optokinetic\" OR BODY:\"visual evoked potential\" OR BODY:\"visual evoked potentials\")"
+  },
+  "supplement_specific": {
+    "index": "Europe PMC",
+    "count": 33,
+    "query": "(BODY:\"experimental autoimmune uveitis\" OR BODY:\"autoimmune uveoretinitis\" OR BODY:\"spontaneous uveitis\" OR BODY:\"endotoxin induced uveitis\" OR BODY:\"noninfectious uveitis\" OR BODY:\"experimental uveitis\" OR BODY:\"experimental autoimmune posterior uveitis\" OR BODY:\"autoimmune posterior uveitis\" OR BODY:\"experimental autoimmune anterior uveitis\" OR BODY:\"autoimmune uveitis\" OR BODY:\"experimental autoimmune retinitis\") AND (SUPPL:\"electroretinography\" OR SUPPL:\"electroretinogram\" OR SUPPL:\"electroretinograms\" OR SUPPL:\"electroretinographic\" OR SUPPL:\"b-wave\" OR SUPPL:\"ERG amplitude\" OR SUPPL:\"a-wave\" OR SUPPL:\"optomotor\" OR SUPPL:\"optokinetic\" OR SUPPL:\"visual evoked potential\" OR SUPPL:\"visual evoked potentials\")"
+  },
+  "motion": {
+    "index": "Europe PMC",
+    "count": 61,
+    "query": "(BODY:\"experimental autoimmune uveitis\" OR BODY:\"autoimmune uveoretinitis\" OR BODY:\"spontaneous uveitis\" OR BODY:\"endotoxin induced uveitis\" OR BODY:\"noninfectious uveitis\" OR BODY:\"experimental uveitis\" OR BODY:\"experimental autoimmune posterior uveitis\" OR BODY:\"autoimmune posterior uveitis\" OR BODY:\"experimental autoimmune anterior uveitis\" OR BODY:\"autoimmune uveitis\" OR BODY:\"experimental autoimmune retinitis\") AND (BODY:\"optomotor\" OR BODY:\"optokinetic\" OR BODY:\"visual tracking\" OR BODY:\"VEP\" OR BODY:\"visual behavior\" OR BODY:\"visual behaviour\" OR BODY:\"grating acuity\") AND (BODY:\"rodent\" OR BODY:\"rat\" OR BODY:\"rats\" OR BODY:\"mouse\" OR BODY:\"mice\" OR BODY:\"murine\" OR BODY:\"EAU\")"
+  },
+  "results": {
+    "index": "Europe PMC",
+    "count": 173,
+    "query": "(TITLE_ABS:\"uveitis\" OR TITLE_ABS:\"uveoretinitis\" OR TITLE_ABS:\"autoimmune retinitis\" OR TITLE_ABS:\"ocular inflammation\" OR TITLE_ABS:\"intraocular inflammation\" OR TITLE_ABS:\"autoimmune uveoretinitis\" OR TITLE_ABS:\"posterior ocular\" OR TITLE_ABS:\"experimental autoimmune uveitis\" OR TITLE_ABS:\"autoimmune retinal\") AND (BODY:\"rodent\" OR BODY:\"rat\" OR BODY:\"rats\" OR BODY:\"mouse\" OR BODY:\"mice\" OR BODY:\"murine\" OR BODY:\"EAU\") AND (RESULTS:\"electroretinography\" OR RESULTS:\"electroretinogram\" OR RESULTS:\"electroretinograms\" OR RESULTS:\"electroretinographic\" OR RESULTS:\"b-wave\" OR RESULTS:\"ERG amplitude\" OR RESULTS:\"a-wave\" OR RESULTS:\"optomotor\" OR RESULTS:\"optokinetic\" OR RESULTS:\"visual evoked potential\" OR RESULTS:\"visual evoked potentials\" OR RESULTS:\"ERG\" OR RESULTS:\"PhNR\" OR RESULTS:\"visual performance\" OR RESULTS:\"ERG responses\" OR RESULTS:\"electroretinographic responses\" OR RESULTS:\"visual evoked responses\" OR RESULTS:\"retinal function\")"
+  },
+  "figures": {
+    "index": "Europe PMC",
+    "count": 160,
+    "query": "(TITLE_ABS:\"uveitis\" OR TITLE_ABS:\"uveoretinitis\" OR TITLE_ABS:\"autoimmune retinitis\" OR TITLE_ABS:\"ocular inflammation\" OR TITLE_ABS:\"intraocular inflammation\" OR TITLE_ABS:\"autoimmune uveoretinitis\" OR TITLE_ABS:\"posterior ocular\" OR TITLE_ABS:\"experimental autoimmune uveitis\" OR TITLE_ABS:\"autoimmune retinal\") AND (BODY:\"rodent\" OR BODY:\"rat\" OR BODY:\"rats\" OR BODY:\"mouse\" OR BODY:\"mice\" OR BODY:\"murine\" OR BODY:\"EAU\") AND (FIGURE:\"electroretinography\" OR FIGURE:\"electroretinogram\" OR FIGURE:\"electroretinograms\" OR FIGURE:\"electroretinographic\" OR FIGURE:\"b-wave\" OR FIGURE:\"ERG amplitude\" OR FIGURE:\"a-wave\" OR FIGURE:\"optomotor\" OR FIGURE:\"optokinetic\" OR FIGURE:\"visual evoked potential\" OR FIGURE:\"visual evoked potentials\" OR FIGURE:\"ERG\" OR FIGURE:\"PhNR\" OR FIGURE:\"visual performance\" OR FIGURE:\"ERG responses\" OR FIGURE:\"electroretinographic responses\" OR FIGURE:\"visual evoked responses\" OR FIGURE:\"retinal function\")"
+  },
+  "joint": {
+    "index": "Europe PMC",
+    "count": 130,
+    "query": "(BODY:\"experimental autoimmune uveitis\" OR BODY:\"autoimmune uveoretinitis\" OR BODY:\"spontaneous uveitis\" OR BODY:\"endotoxin induced uveitis\" OR BODY:\"noninfectious uveitis\" OR BODY:\"experimental uveitis\" OR BODY:\"experimental autoimmune posterior uveitis\" OR BODY:\"autoimmune posterior uveitis\" OR BODY:\"experimental autoimmune anterior uveitis\" OR BODY:\"autoimmune uveitis\" OR BODY:\"experimental autoimmune retinitis\" OR BODY:\"R161H\" OR BODY:\"EAU mouse\" OR BODY:\"EAU mice\" OR BODY:\"EAU model\" OR BODY:\"EAU rat\" OR BODY:\"uveoretinitis\") AND (RESULTS:\"electroretinography\" OR RESULTS:\"electroretinogram\" OR RESULTS:\"electroretinograms\" OR RESULTS:\"electroretinographic\" OR RESULTS:\"b-wave\" OR RESULTS:\"ERG amplitude\" OR RESULTS:\"a-wave\" OR RESULTS:\"optomotor\" OR RESULTS:\"optokinetic\" OR RESULTS:\"visual evoked potential\" OR RESULTS:\"visual evoked potentials\" OR RESULTS:\"ERG\" OR RESULTS:\"PhNR\" OR RESULTS:\"electroretinographic responses\" OR RESULTS:\"visual evoked responses\" OR RESULTS:\"retinal function\") AND (RESULTS:\"inflammatory\" OR RESULTS:\"uveitis\" OR RESULTS:\"uveoretinitis\" OR RESULTS:\"EAU\" OR RESULTS:\"infiltration\") AND (RESULTS:\"thickness\" OR RESULTS:\"thinning\" OR RESULTS:\"histology\" OR RESULTS:\"photoreceptor loss\" OR RESULTS:\"degeneration\" OR RESULTS:\"atrophy\")"
+  },
+  "rodent": {
+    "index": "DataCite",
+    "count": 211,
+    "query": "(titles.title:\"uveitis\" OR titles.title:\"uveoretinitis\" OR titles.title:\"intraocular inflammation\" OR titles.title:\"ocular inflammation\" OR titles.title:\"EAU\") AND ((descriptions.description:\"rodent\" OR descriptions.description:\"rat\" OR descriptions.description:\"rats\" OR descriptions.description:\"mouse\" OR descriptions.description:\"mice\" OR descriptions.description:\"murine\" OR descriptions.description:\"EAU\") OR (titles.title:\"rodent\" OR titles.title:\"rat\" OR titles.title:\"rats\" OR titles.title:\"mouse\" OR titles.title:\"mice\" OR titles.title:\"murine\" OR titles.title:\"EAU\")) AND types.resourceTypeGeneral:Dataset"
+  },
+  "function": {
+    "index": "DataCite",
+    "count": 56,
+    "query": "((titles.title:\"uveitis\" OR titles.title:\"uveoretinitis\" OR titles.title:\"intraocular inflammation\" OR titles.title:\"ocular inflammation\" OR titles.title:\"EAU\") OR (descriptions.description:\"experimental autoimmune uveitis\" OR descriptions.description:\"autoimmune uveoretinitis\" OR descriptions.description:\"spontaneous uveitis\" OR descriptions.description:\"endotoxin induced uveitis\" OR descriptions.description:\"noninfectious uveitis\" OR descriptions.description:\"experimental uveitis\" OR descriptions.description:\"experimental autoimmune posterior uveitis\" OR descriptions.description:\"autoimmune posterior uveitis\" OR descriptions.description:\"experimental autoimmune anterior uveitis\" OR descriptions.description:\"autoimmune uveitis\" OR descriptions.description:\"experimental autoimmune retinitis\")) AND ((descriptions.description:\"electroretinography\" OR descriptions.description:\"electroretinogram\" OR descriptions.description:\"electroretinograms\" OR descriptions.description:\"electroretinographic\" OR descriptions.description:\"b-wave\" OR descriptions.description:\"ERG\" OR descriptions.description:\"optomotor\" OR descriptions.description:\"optokinetic\" OR descriptions.description:\"visual evoked potential\" OR descriptions.description:\"visual evoked potentials\" OR descriptions.description:\"vision loss\" OR descriptions.description:\"visual function\" OR descriptions.description:\"visual acuity\" OR descriptions.description:\"contrast sensitivity\" OR descriptions.description:\"visual tracking\") OR (titles.title:\"electroretinography\" OR titles.title:\"electroretinogram\" OR titles.title:\"electroretinograms\" OR titles.title:\"electroretinographic\" OR titles.title:\"b-wave\" OR titles.title:\"ERG\" OR titles.title:\"optomotor\" OR titles.title:\"optokinetic\" OR titles.title:\"visual evoked potential\" OR titles.title:\"visual evoked potentials\" OR titles.title:\"vision loss\" OR titles.title:\"visual function\" OR titles.title:\"visual acuity\" OR titles.title:\"contrast sensitivity\" OR titles.title:\"visual tracking\")) AND types.resourceTypeGeneral:Dataset"
+  },
+  "keywords": {
+    "index": "DataCite",
+    "count": 16,
+    "query": "((descriptions.description:\"experimental autoimmune uveitis\" OR descriptions.description:\"autoimmune uveoretinitis\" OR descriptions.description:\"spontaneous uveitis\" OR descriptions.description:\"endotoxin induced uveitis\") OR (subjects.subject:\"experimental autoimmune uveitis\" OR subjects.subject:\"autoimmune uveoretinitis\" OR subjects.subject:\"spontaneous uveitis\" OR subjects.subject:\"endotoxin induced uveitis\")) AND types.resourceTypeGeneral:Dataset"
+  },
+  "other_types": {
+    "index": "DataCite",
+    "count": 211,
+    "query": "((titles.title:\"experimental autoimmune uveitis\" OR titles.title:\"autoimmune uveoretinitis\" OR titles.title:\"spontaneous uveitis\" OR titles.title:\"endotoxin induced uveitis\" OR titles.title:\"noninfectious uveitis\" OR titles.title:\"experimental uveitis\" OR titles.title:\"experimental autoimmune posterior uveitis\" OR titles.title:\"autoimmune posterior uveitis\" OR titles.title:\"experimental autoimmune anterior uveitis\" OR titles.title:\"autoimmune uveitis\" OR titles.title:\"experimental autoimmune retinitis\" OR titles.title:\"autoimmune uveoretinitis\" OR titles.title:\"EAU mice\" OR titles.title:\"EAU mouse\" OR titles.title:\"chronic autoimmune uveitis\") OR (descriptions.description:\"experimental autoimmune uveitis\" OR descriptions.description:\"autoimmune uveoretinitis\" OR descriptions.description:\"spontaneous uveitis\")) AND NOT types.resourceTypeGeneral:Dataset"
+  },
+  "body_dc": {
+    "index": "DataCite",
+    "count": 21,
+    "query": "((descriptions.description:\"uveitis\" OR descriptions.description:\"uveoretinitis\" OR descriptions.description:\"autoimmune retinitis\" OR descriptions.description:\"ocular inflammation\" OR descriptions.description:\"intraocular inflammation\") OR (subjects.subject:\"uveitis\" OR subjects.subject:\"uveoretinitis\" OR subjects.subject:\"autoimmune retinitis\" OR subjects.subject:\"ocular inflammation\" OR subjects.subject:\"intraocular inflammation\")) AND ((descriptions.description:\"rodent\" OR descriptions.description:\"rat\" OR descriptions.description:\"rats\" OR descriptions.description:\"mouse\" OR descriptions.description:\"mice\" OR descriptions.description:\"murine\" OR descriptions.description:\"EAU\") OR (titles.title:\"rodent\" OR titles.title:\"rat\" OR titles.title:\"rats\" OR titles.title:\"mouse\" OR titles.title:\"mice\" OR titles.title:\"murine\" OR titles.title:\"EAU\")) AND types.resourceTypeGeneral:Dataset"
+  }
+}

@@ -1,0 +1,17 @@
+day_start,week_start,min_fall,feature,eyes,falls,incident_min,incident_max,fall_incident_min,fall_incident_max,fall_terminal_min,fall_terminal_max
+30,5,0.5,HRM_SHRM,6,4,0,2,0,2,0,2
+30,5,0.5,photoreceptor_thinning_HRF,6,4,0,0,0,0,4,4
+30,5,0.5,EZ_IZ_RPE_disorganisation,6,4,4,4,2,4,3,4
+30,5,0.5,ONL_thinning,6,4,2,2,1,2,1,2
+30,5,1.0,HRM_SHRM,6,2,0,2,0,1,0,1
+30,5,1.0,photoreceptor_thinning_HRF,6,2,0,0,0,0,2,2
+30,5,1.0,EZ_IZ_RPE_disorganisation,6,2,4,4,1,2,2,2
+30,5,1.0,ONL_thinning,6,2,2,2,1,2,1,2
+57,9,0.5,HRM_SHRM,6,3,0,2,0,2,0,2
+57,9,0.5,photoreceptor_thinning_HRF,6,3,0,0,0,0,3,3
+57,9,0.5,EZ_IZ_RPE_disorganisation,6,3,4,4,1,3,2,3
+57,9,0.5,ONL_thinning,6,3,2,2,1,2,1,2
+57,9,1.0,HRM_SHRM,6,2,0,2,0,1,0,1
+57,9,1.0,photoreceptor_thinning_HRF,6,2,0,0,0,0,2,2
+57,9,1.0,EZ_IZ_RPE_disorganisation,6,2,4,4,1,2,2,2
+57,9,1.0,ONL_thinning,6,2,2,2,1,2,1,2

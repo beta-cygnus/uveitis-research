@@ -1,0 +1,6 @@
+series,unit,n,endpoint_day,inflammation,structure,function,source_pages
+I,E1,1,37,Active disease with vitreous cells and perivasculitis,Focal photoreceptor loss,Reduced response during clinical disease,89|90|91|93
+I,E2,1,37,Bilateral disease day 16 then settled,Damaged photoreceptor outer segments with affected and preserved areas via Figure 6,Response improved but remained subnormal,90|91|93
+I,E3,1,37,Earlier vitreous cells,No abnormality reported in terminal description,Falling toward subnormality,89|90|91|93
+III A,early bilateral,3,120,Bilateral disease by day 28 and no continuing inflammation at day 120,Complete photoreceptor loss,Extinct,89|93
+III A,no observed early disease,2,120,No observed disease by day 28 and no continuing inflammation at day 120,Focal photoreceptor destruction,Subnormal,89|93

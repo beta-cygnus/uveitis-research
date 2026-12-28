@@ -1,0 +1,7 @@
+animal,eye,block,v30,v57,vLate,terminal_erg_exception
+P0001,R,1,2,3,3,
+P0002,R,1,1,0,0.5,
+P0003,R,1,0.5,0.5,0,
+P0101,R,2,1,0.5,1,
+P0102,R,2,2,2,0.5,reported
+P0103,R,2,2,2,1,

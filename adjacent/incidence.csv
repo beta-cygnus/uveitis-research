@@ -1,0 +1,9 @@
+feature,block,w5,w9,w13
+HRM_SHRM,1,2,1,1
+HRM_SHRM,2,1,2,1
+photoreceptor_thinning_HRF,1,3,3,3
+photoreceptor_thinning_HRF,2,3,3,3
+EZ_IZ_RPE_disorganisation,1,0,0,2
+EZ_IZ_RPE_disorganisation,2,1,1,3
+ONL_thinning,1,0,0,0
+ONL_thinning,2,0,0,2

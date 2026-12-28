@@ -10,7 +10,9 @@ Independent computational project for discussion with ocular inflammation resear
 |---|---|
 | Does the same eye show both grade changes? | [Auckland reconstruction](source/README.md) documents a forced example and explains why frequency is uncertain. |
 | Could a clearer view explain the structural rise? | [Exact visibility analysis](model/README.md) and [independent check](proof/README.md) give the minimum number of missed eye-visits for a flat score in both eyes. [Optical evidence](clarity/README.md) limits the interpretation. |
-| Is retinal function preserved? | Seek a separate eye-linked measurement of retinal function. Match by side and visit before comparing changes. |
+| Is retinal function preserved? | [Rat evidence](ledger/README.md), [search record](ledger/SEARCH.md) and [eye-linked animal examples](adjacent/README.md) show what the data support. |
+| Could field coverage change a measurement? | [Scar-area model](fields/README.md) tests obscuration, denominator choices and repeated coverage without assigning an anatomical grade. |
+| Can the comparison run locally? | [Offline auditor](archive/README.md) checks scheduled eye visits, grade thresholds, ERG and missingness. The example is fictional. |
 | What has changed? | [Research updates](UPDATES.md) summarize completed work, caveats and current priorities. |
 
 ## Evidence standards
