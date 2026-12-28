@@ -1,0 +1,16 @@
+# Could bounded changes in the recording explain both waves?
+
+Opened 28 December 2026 UTC after the [archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive). The [shared-trough result](../shayan/README.md), both readings, sign conflicts and preliminary unrestricted-scale offset calculations are known. This is a post hoc stress test. The combined finite bounds, joint assignments and matched recording analysis have not yet been assessed together. A measurement explanation should be rejected only if the laboratory can independently justify tighter limits.
+
+## Test
+
+Let x and y be the plotted changes in positive a- and b-wave magnitudes. Can both be explained by multiplying their starting values A and B by the same positive gain g, then adding the same signed trough displacement u to both? Use x = (g−1)A + u and y = (g−1)B + u. This represents a net reference change, not a verified description of the instrument. A and B are fixed, positive and specific to an eye. The gain and offset may change by eye and date. Baseline and follow-up must use comparable eye-specific references, an assumption checked [separately](../selection/reference/README.md).
+
+- Let C bound |g−1| times (A+B), and U bound |u|, in µV. C limits a combined amplitude movement. Without starting values it is not a percentage. First vary C across 0, 25, 50, 75, 100, 125, 150, 175, 200, 250, 300, 400, 600 and 800. Vary U across 0, 5, 10, 20, 25, 40, 50, 75, 100, 125, 150 and 200. Treat these as scenarios, without probabilities. Check categorical conclusions for sensitivity to the grid and describe any subsequent refinements.
+- Preserve both series at weeks 8, 10 and 12, both coordinate readings, primary positive a magnitude with ±2 pixels and sensitivity to reversed sign or ±4 pixels. Fit both unrestricted positive baselines and, separately, B above A. Require the same starting ratio within an eye over the three weeks. Identity and pairing are unknown. Apparent assignments must not be used to identify observations.
+- Independent chart intervals relax the common tick shifts and omit the constraints imposed by published mouse averages, SEMs and other panels. Failure even with those relaxations is informative. Passing a relaxed model cannot prove agreement with the source or reveal the biological mechanism.
+- First check necessary single-visit constraints. Then seek explicit assignments using fixed ratios across weeks. Label any unresolved search honestly. Independently check fitted values, positive baselines, gains and all permutations. Compare to the earlier sign and peak checks. Verify separately on the [real minipig right-eye recordings](../pig/README.md) with one scale per profile and independent offsets by step. Do not transfer any numerical tolerance between studies.
+
+## Decision
+
+Prefer the smallest calculation and data request that can change interpretation. If a common gain, a trough movement or a combination survives, original measured error limits, field quality and trace markers matter. Failure can also reflect unequal reference conventions, response shape or changed input. This test cannot infer tissue injury, treatment effects or close any of the [three evidence questions](../../PLAN.md).

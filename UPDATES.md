@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Verified downloads and a further Shayan question
+
+All eight assets in the [archive release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) were retrieved anonymously and matched. The [download receipt](validation/next/Verification.md) covers all 861 tracked source files, the review kit and the replay from both ZIPs.
+
+A [follow-up analysis](validation/next/calibration/PLAN.md) tests whether the same initial a- and b-wave magnitudes can be retained across all three Shayan visits when both gain and trough movement are bounded. It also checks the model on paired recordings. The [task list](TASKS.md) separates these nine checks from the shipped 20-task kit.
+
 ## 28 December 2026 · Bristol archive kit
 
 [Download the kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-archive/Bristol-Archive-Kit.zip) or just [the offline explorer](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-archive/SameEye.html). The [release candidate](https://github.com/beta-cygnus/uveitis-research/tree/b314d07e9e348a18256f8ac267fd24e86a89d95a) was reproduced from GitHub. [Verification and complete project](validation/next/Verification.md) · [20-task graph](SameEye.svg) · [Evidence still needed](validation/PLAN.md)
