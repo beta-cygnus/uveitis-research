@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Release checks and next decisions
+
+All 40 current project tasks are complete. Three [external evidence requirements](TASKS.md) remain open. The [reproduction record](VERIFICATION.md) covers clean extraction, 74 commands, 148 unit tests and the separate compact-kit browser check. The [next study priorities](NEXT.md) specify when a linked comparison is worth pursuing and when to stop.
+
+The [release downloads](https://github.com/beta-cygnus/uveitis-research/releases) separate a small lab introduction from the full research snapshot. Verifying individual sides, matched retinal fields and recording quality requires the original records. No private records or original study media are included.
+
 ## 28 December 2026 · Lower the priority of one archive for the three-outcome test
 
 All 12 [registered components](ledger/Harvard.md) of the Harvard candidate were identifiable through public file metadata during the outage. Seven point to Figure 7 ERG data. None specifically names the Figure 6 ocular measurements. The paper describes grade averaging by mouse and gives two different follow-up dates for ERG. The files may still support an electrical response check. Matching individual eyes, independent grade components and recording conditions are unverified.
@@ -118,6 +124,14 @@ We preserved the [source trajectories](source/README.md) and [analysis plan](mod
 
 In the [Auckland study](https://doi.org/10.3390/biomedicines11072022) one mouse-week forces opposing eye-level grade changes. Requiring changes of at least two categories removes that guarantee. Different eye assignments are compatible with the same totals. An analysis of the [Dušek study](https://doi.org/10.3390/cells10010023) also found a clinical sum that concealed opposite changes between eyes. That separate record lacks an electrical endpoint.
 
+## 27 December 2026 · Which alternatives earned more work?
+
+An earlier exploratory comparison on the [Auckland series](https://doi.org/10.3390/biomedicines11072022) found that simply carrying a recorded structural grade forward was hard to beat by adding vitreous grade. Removing one mouse changed the ranking of two fitted models. A separate tissue analysis changed interpretation when moving from a mixed retinal sample to a cell-specific signal. We put both predictors and pathway claims on hold pending independent, linked outcomes. These are historical decisions. The current release focuses on the same-eye problem.
+
 ## 26–27 December 2026 · Endpoint selection
 
 An earlier pilot tested OCT bright-focus measurement, region placement and scale conversion. The available labels did not establish independent cell-level accuracy. We shifted priority to a question that can be checked in an existing archive with individual eye grades. [Bristol’s ocular inflammation work](https://research-information.bris.ac.uk/en/persons/david-a-copland/) and [prior same-eye observations](https://doi.org/10.1371/journal.pone.0063002) inform the choice. The proposed contribution is an independent test of endpoint interpretation.
+
+## 26 December 2026 · Endpoint rules before calibration
+
+An earlier software review reproduced four fixed-seed scenarios. A separate simulation allowed failures before the [VISUAL I endpoint window](https://www.nejm.org/doi/full/10.1056/nejmoa1509852), even while matching published summaries. Registry inclusion also depended on how free-text eligibility was interpreted. We retained paired-eye checks and explicit endpoint rules. The clinical simulations are outside this repository and no clinical claims are based on them.

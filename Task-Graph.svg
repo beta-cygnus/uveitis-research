@@ -8,7 +8,7 @@
 <text class="ser" x="49" y="110" font-size="51" font-weight="400" text-anchor="start" fill="#122e3b">When a quieter eye looks more damaged</text>
 <text x="50" y="153" font-size="24" font-weight="400" text-anchor="start" fill="#435f68">Use existing records to separate a clearer view, persistent structural change and a lower electrical response.</text>
 <rect x="49" y="181" width="1312" height="63" rx="8" fill="#122e3b"/>
-<text x="71" y="221" font-size="23" font-weight="600" text-anchor="start" fill="#ffffff">39 / 40 complete      ·      1 active      ·      0 planned</text>
+<text x="71" y="221" font-size="23" font-weight="600" text-anchor="start" fill="#ffffff">40 / 40 complete      ·      0 active      ·      0 planned</text>
 <text x="1338" y="221" font-size="21" font-weight="500" text-anchor="end" fill="#d7efec">4 workers used    /    3 external questions</text>
 <text x="50" y="289" font-size="24" font-weight="600" text-anchor="start" fill="#122e3b">Visibility</text>
 <rect x="49" y="303" width="313" height="3" rx="0" fill="#046d63"/>
@@ -135,7 +135,7 @@
 <rect x="49" y="1017" width="1312" height="89" rx="8" fill="#122e3b"/>
 <text x="72" y="1054" font-size="25" font-weight="600" text-anchor="start" fill="#ffffff">H3   Lab brief     →     H4   Release checks</text>
 <text x="72" y="1086" font-size="20" font-weight="400" text-anchor="start" fill="#d9edeb">Define when to stop. Check the release against its source and publish the summary.</text>
-<text x="1339" y="1053" font-size="17" font-weight="650" text-anchor="end" fill="#d9edeb">ACTIVE</text>
+<text x="1339" y="1053" font-size="17" font-weight="650" text-anchor="end" fill="#d9edeb">DONE</text>
 <text x="49" y="1150" font-size="23" font-weight="650" text-anchor="start" fill="#046d63">Independent validation still needs</text>
 <text x="49" y="1186" font-size="21" font-weight="600" text-anchor="start" fill="#122e3b">Q1   Eye and visit keys</text>
 <text x="445" y="1186" font-size="21" font-weight="600" text-anchor="start" fill="#122e3b">Q2   Matched fields and visibility</text>

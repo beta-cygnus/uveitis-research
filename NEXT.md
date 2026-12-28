@@ -1,0 +1,32 @@
+# What would make the next study worth doing?
+
+**The best next test is a small retrospective comparison with an independent eye key.** A useful result would change a specific sentence about improvement, separate structural reporting from inflammation, or change which existing images receive masked review. A site already doing this consistently may have little use for another analysis.
+
+## Check these opportunities in order
+
+| Priority | Candidate and decision | Evidence needed to proceed |
+|---|---|---|
+| 1 | A complete, independently graded archive held by an ocular inflammation group. Decide whether a published or draft comparison would change when structure is reported separately. | One experiment, all eligible eyes, an original schedule, separate grade components, side linkage and comparable fields. A review can run at the site with [the local tool](Start.md). No transfer or new animal work is proposed. |
+| 2 | [Shayan et al.](https://doi.org/10.1016/j.exer.2026.111312) measured multiple domains. Test whether the [conditional overlap](thickness/README.md) holds for individual eyes. | A legitimate public or authorized release connecting Figures 2–4, reconciled fundus means and grades, exact visit labels and ERG quality. A fundus score alone cannot isolate vitreous activity. |
+| 3 | [Auckland](source/README.md) provides the most specific original-grade check. | For a feasibility check, the [two informative windows](pairing/Fellow.md) require eight eye-visits. Verify both sides and fields first. M4 and M6 at weeks 7–8 test different grade limits. None supplies ERG. Do not select those dates as a confirmatory sample. |
+| 4 | [Harvard Dataverse](ledger/Harvard.md) may permit an optical sensitivity check. | Revisit file headers after service restoration. Check the ERG summary and pre/post identifiers before downloading larger files. No registered filename identifies the eye grading figure. No row-level validation yet. |
+| 5 | [Crabtree et al.](https://doi.org/10.5061/dryad.q83bk3jkq) could test clinical grades against right-eye histology. | Requires authorized file access and explicit right-eye keys. Confirm separate masked infiltrative and structural readings. No linked electrical endpoint was identified. |
+
+If a new release appears, record the version and reuse terms. Read the header, codebook and original grading convention first. A shared treatment group, anonymous dots, same sample count or identical row order never establish correspondence. Keep a small file manifest and avoid unnecessary image downloads. The [search record](ledger/SEARCH.md) documents what was checked.
+
+## A decision before a model
+
+1. Copy the [review form](Review-plan.md) outside the public project. Set one decision, a comparison window, grade thresholds, minimum coverage and what would change the conclusion before reviewing outcomes.
+2. Check original sides and image fields. Compare clear views first. Report structural rises among eyes with and without the specified vitreous decline within that window. Show distinct animals, missing views and unequal starting grades. Do not treat eyes as independent mice.
+3. Check the next scheduled image and masked review of the same feature. Show how the conclusion changes with grading uncertainty, exclusions, improved visibility and removal of each animal. Report electrical amplitudes only where a compatible trace or reliable measurement is actually available.
+4. Record the result even if inconclusive. A single exception can refute an absolute claim. A cohort claim needs the original full comparison. If the interpretation is unchanged, stop. If it changes, repeat in a separate experiment before proposing a predictor.
+
+## Lower priorities
+
+* A new OCT detector needs externally verified labels on the original scans, with negative regions and omitted fields documented. Counting bright foci without that comparison cannot validate cell counts.
+* A molecular signature needs independent experiment-level replication and a linked outcome. The present grade and function checks cannot identify a therapeutic mechanism.
+* Before adding computing capacity, time a fixed workload. The [four-worker benchmark](replay/README.md) supports local calculations and shows why a simple extrapolation failed.
+
+## Continuing the record
+
+For every material update, publish a dated [summary](UPDATES.md), changed code, study version, unit of analysis, evidence gained or ruled out, remaining uncertainty and the decision to continue or stop. Update the [task register](tasks.csv) and [graph](Task-Graph.svg) when dependencies change. Recheck the [downloaded release](VERIFICATION.md). Keep unpublished records and research correspondence out of the public repository. Include evidence of a failed replication as readily as a successful one.

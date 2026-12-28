@@ -1,6 +1,6 @@
 # Same-eye research tasks
 
-**2026-12-28 UTC** · 39 of 40 project tasks complete · 1 active · 0 planned · 3 independent evidence needs.
+**2026-12-28 UTC** · 40 of 40 project tasks complete · 0 active · 0 planned · 3 independent evidence needs.
 
 All four available workers contributed. The diagram groups related tasks. The register gives the specific dependencies, including cross-links. A completed calculation can rule out a proposed inference. External questions are separate from the completion count.
 
@@ -71,7 +71,7 @@ All four available workers contributed. The diagram groups related tasks. The re
 | H2 | done | **[Reproduction and scaling](replay/README.md)** · Time identical work on one, two and four workers and test a held-out Amdahl prediction | V5 F5 M5 T2 | Lead |
 | H3 | done | **[Lab decision brief](Brief.pdf)** · Provide a one-meeting archive proposal, alternatives and stopping criteria | V6 V7 F6 F7 M6 M7 T3 T4 T5 T6 T7 T8 T9 F8 F9 H1 H5 | Lead |
 | H6 | done | **[Interactive eye match](app/README.md)** · Recalculate the matched example offline and cross-check all 84 comparison settings | V8 H5 | Lead |
-| H4 | active | **[Release checks](VERIFICATION.md)** · Check the extracted package, references and public repository | H2 H3 H6 F1a | Lead |
+| H4 | done | **[Release checks](VERIFICATION.md)** · Check the extracted package, references and public repository | H2 H3 H6 F1a | Lead |
 
 ## External
 

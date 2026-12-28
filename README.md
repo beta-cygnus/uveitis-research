@@ -6,11 +6,11 @@ The [question for a lab](value/README.md) is whether a report based on inflammat
 
 Independent computational project for discussion with ocular inflammation researchers, including groups in Bristol. No institutional affiliation or endorsement is implied. Exploratory preclinical research only. No clinical decisions, treatment effects or new animal work.
 
-[Four-page brief](Brief.pdf) · [Start here](Start.md) · [Blank review plan](Review-plan.md) · [Empty CSV header](Columns.csv)
+[Downloadable research kits](https://github.com/beta-cygnus/uveitis-research/releases) · [Four-page brief](Brief.pdf) · [Start here](Start.md) · [Blank review plan](Review-plan.md) · [Empty CSV header](Columns.csv)
 
 **[Download the offline workbench](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Explore.html)** and open the saved HTML file. [Instructions and checks](app/README.md) cover four invented datasets and approved local animal records. No server or cloud subscription is required.
 
-[Task graph](Task-Graph.svg) · [Dependency register](TASKS.md) · [Update log](UPDATES.md)
+[Research updates](UPDATES.md) · [Task graph](Task-Graph.svg) · [Dependency register](TASKS.md) · [Reproduction checks](VERIFICATION.md) · [Next evidence checks](NEXT.md)
 
 ## Where to start
 
