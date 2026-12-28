@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · A second structural measure limits the visibility explanation
+
+Of 23 bilateral vitreous declines, ten coincide with a higher fundus structural score or OCT retinal-layer score in the nominated reading. Allow a single missed category per measurement in eyes starting at vitreous grade 2 or higher. [At most nine of ten can avoid worsening in both measures across both eyes](joint/README.md). Requiring both corrected measures to stay flat leaves eight.
+
+At M6 weeks 7–8, at most one eligible eye could have a hidden grade. The layer total rose by two. The same limit holds across 96 compatible readings, but allowing a two-category miss removes it. The eye with the rising layer score may differ from the one with the falling vitreous score. The layer grade can later decline and cannot establish permanent injury.
+
 ## 28 December 2026 · Optical sensitivity of the electrical endpoint
 
 An eye in a [published equine series](https://edoc.ub.uni-muenchen.de/8806/1/Eckenweiler_Judith.pdf#page=120) had a b-wave of 23.8 followed by 30.7 µV. With the later response as reference, the first was 22.5% lower. Depending on how close the reference response was to saturation, an unchanged rising response curve would require about 22.5%, 36.7% or 74.4% less effective light to account for the difference. These are [conditional scenarios](optics/README.md). The study did not measure transmission and a light-adapted response can turn downward. A grade change cannot calibrate this effect.

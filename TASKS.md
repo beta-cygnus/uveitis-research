@@ -1,6 +1,6 @@
 # Same-eye research tasks
 
-**2026-12-28 UTC** · 19 of 27 project tasks complete · 6 active · 2 planned · 3 independent evidence needs.
+**2026-12-28 UTC** · 20 of 27 project tasks complete · 5 active · 2 planned · 3 independent evidence needs.
 
 All four available workers contributed. The diagram groups related tasks. The register gives the specific dependencies, including cross-links. A completed calculation can rule out a proposed inference. External questions are separate from the completion count.
 
@@ -39,7 +39,7 @@ All four available workers contributed. The diagram groups related tasks. The re
 | M3 | done | **[Thickness and ERG](thickness/README.md)** · Bound overlap without matching markers or crediting hidden dots | M1 | Lead |
 | M4 | done | **[Calibration challenge](critique/README.md)** · Cross-check thickness and reproduce 360 settings with a counterexample | M2 M3 | Anatomy |
 | M5 | done | **[Masked grade report](zhu/README.md)** · Verify whether changes remain informative at wider chart tolerances | M1 | Evidence |
-| M6 | active | **Two structural readouts** · Test if one visibility explanation works for both structural series | V1 V2 | Anatomy |
+| M6 | done | **[Two structural readouts](joint/README.md)** · Test if one visibility explanation works for both structural series | V1 V2 | Anatomy |
 
 ## Archive
 
