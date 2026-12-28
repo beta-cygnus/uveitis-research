@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Anatomy and later function in human reports
+
+In a [published VKH table](https://link.springer.com/content/pdf/10.1007/s10633-025-10080-9.pdf#page=5), 12 of 28 eyes with subnormal full-field ERG at month 48 had fibrosis at month 12. If all 28 contributed integer anterior relapse counts, [at least four of those twelve had no recorded anterior relapse](human/README.md). One missing record reduces that minimum to three. Dropping the SD assumption removes the positive guarantee. This distinguishes a compartment-specific history from posterior activity and an abnormal test from a declining amplitude.
+
+A [related masked mouse study](zhu/README.md) has compatible grade and ERG changes, but the unit is unresolved and a three-pixel allowance removes a positive overlap guarantee. Neither report supplies the requested independent linked animal dataset.
+
 ## 28 December 2026 · A mouse comparison without guessing which dots match
 
 In [one published mouse series](https://doi.org/10.1016/j.exer.2026.111312), five distinct week-12 marks fall within 5 µm of baseline total thickness and eight electrical responses are below the same eye's baseline. If the two plots come from a common set of ten eyes, [at least three eyes must meet both conditions](thickness/README.md). This uses a two-pixel chart-reading allowance. Three pixels still leaves at least two eyes but [removes the guarantee of a deficit above 50 µV](critique/README.md). A narrower ±2 µm band forces no overlap. Neither band defines recovery.
