@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Freeze the full-queue scheduling test
+
+The [protocol](parallel/schedule/PLAN.md) compares the original and staggered order on the [same public revision](https://github.com/beta-cygnus/uveitis-research/tree/204b2798c9413e837ea9f623b164f9003460fd8d). All 477 source files matched the Git objects after a public download. The 137 checks include local browser tests. A change must save at least 5% by paired median, win at least three of four pairs and have positive median savings in both order groups. We will retain all runs.
+
 ## 28 December 2026 · An offline review tool and a separate check of every conditional choice
 
 [Validation.html](Validation.html) works as one offline file. Three score assumptions, 208 budget choices, paired-grade limits and exact ERG thresholds are available without a server. A [separate browser replay](decision/README.md) matched 5,013 decisions about a deferred visit and 8,388 single-input resets. The complete queue passed 137 commands and 214 unit tests. These verify the software.
