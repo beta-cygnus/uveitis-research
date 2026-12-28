@@ -25,6 +25,7 @@ CORE = (
     "pig/joint.py", "pig/extract.py", "pig/audit/geometry.py", "pig/light.py",
     "pig/check_light.py", "pig/paper.py",
     "selection/select_eyes.py", "selection/check.py", "selection/reference/reference.py",
+    "selection/reference/sharp.py",
     "linkage/relink.py", "linkage/tang.py", "linkage/rabbit.py", "linkage/check.py",
     "tang/markers.py", "repeat/perturb.py", "repeat/check.py",
     "shayan/trough.py", "shayan/check.py", "eyes/eyes.py", "eyes/detection.py",

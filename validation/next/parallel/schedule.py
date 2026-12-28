@@ -138,6 +138,10 @@ def published(root, record, deps):
             middle = [['N'+k for k in part.split()] for part in row.split('→')]
             stages = [['N01'], *middle, ['N14']]
         attest(stages, p, deps, count)
+    proof = (root/'validation/next/parallel/Schedule.md').read_text(encoding='utf8')
+    block, = re.findall(r'```text\n(.*?)\n```', proof, re.S)
+    seven = [['N'+j for j in line.split()] for line in block.splitlines()]
+    attest(seven, 7, deps, TARGET[6])
     print(summary.replace('·', '|'))
 
 

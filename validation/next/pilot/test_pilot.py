@@ -120,7 +120,10 @@ class Pilot(unittest.TestCase):
             for token in ("FICTION_ONLY", "FAKE", "EX01", "SHIFT", "DISC", str(FILE)):
                 self.assertNotIn(token, out.getvalue())
             if extra:
-                self.assertEqual(json.loads(out.getvalue()), pilot.audit(RAW, DAYS))
+                result = json.loads(out.getvalue())
+                self.assertEqual(result.pop("review_context"),
+                                 {"days": [14, 21], "fictional_marker_present": True})
+                self.assertEqual(result, pilot.audit(RAW, DAYS))
         with contextlib.redirect_stderr(StringIO()) as err:
             self.assertEqual(pilot.main(["PRIVATE_CODE.csv", "--days", DAYS]), 2)
         self.assertNotIn("PRIVATE_CODE", err.getvalue())

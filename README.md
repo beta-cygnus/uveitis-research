@@ -1,6 +1,22 @@
-# Uveitis research · Same-eye outcomes
+# Same-eye evidence in preclinical uveitis
 
-**[Download the Bristol kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-mouse/Bristol-Same-Eye-Kit.zip) · [Five-minute demonstration](START-HERE.md) · [Two-page handout](Profiles.pdf) · [Evidence and decisions](validation/leads/README.md) · [Task graph](Mouse.svg) · [Timing and schedule proof](validation/profiles/mouse/Timing.md)**
+**[Open the two-page Bristol note](SameEye.pdf) · [Five-minute walkthrough](START-HERE.md) · [Offline explorer](SameEye.html) · [Current results](validation/next/README.md) · [Task graph](SameEye.svg) · [Research updates](UPDATES.md)**
+
+Would a second archived OCT view change a statement about recovery in the same eye? [One Bristol example](validation/next/planes/README.md) shows why it is worth checking. All three central counts increased while 18 separate positions went from 30 to 11 optical peaks in total. That comparison demonstrates a sampling problem. It cannot identify cells or measure whole-eye inflammation.
+
+Download **SameEye.html** using GitHub's download button. Open the file locally and select **03 Bristol scans**, then **06 Review**. The [proposed pilot](validation/next/Impact.md) uses existing records, includes a fictional example and stops if the original review already reconciled both views. The browser performs the calculation locally. Keep animal records and small counts on site.
+
+[Shayan](validation/next/selection/README.md) remains the first external priority. Given ten common eyes and a two-pixel reading allowance, setting aside eyes within 5 µm of baseline thickness would omit at least two with a negative plotted b-wave change at both selected visits in the first display. A [reference check](validation/next/selection/reference/README.md) shows why the eye-specific baseline matters. Other evidence includes [four real EAU eyes](validation/next/eyes/README.md), [25 repeat rat recordings](validation/next/repeat/README.md) and [paired minipig signals](validation/next/pig/README.md).
+
+**All three external questions remain open.** No eligible independent source in the [78-record review](validation/Evidence.md) provided the required same-eye inflammation and injury grades, comparable visibility or quality-accepted repeat ERGs. Separate controls challenge assumptions. They cannot fill a missing measurement in another study.
+
+[Tasks and dependencies](TASKS.md) · [Measurement and code checks](validation/next/Checks.md) · [Amdahl benchmark](validation/next/parallel/README.md) · [Full verification timing](validation/next/parallel/Batch.md) · [Schedule proof](validation/next/parallel/Schedule.md) · [Next decisions](NEXT.md)
+
+Independent, exploratory research. No institutional affiliation, endorsement or clinical use. The Bristol-derived counts and results are for non-commercial use under the [source terms](validation/next/planes/README.md). Other datasets retain their respective terms and credits.
+
+## Earlier tools and reporting questions
+
+**[Previous mouse kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-mouse/Bristol-Same-Eye-Kit.zip) · [Previous demonstration](MouseGuide.md) · [Two-page handout](Profiles.pdf) · [Evidence and decisions](validation/leads/README.md) · [Previous task graph](Mouse.svg) · [Timing and schedule proof](validation/profiles/mouse/Timing.md)**
 
 Extract the kit and open **Mouse.html** locally to test a known digital reduction on real control-eye measurements. Use **Profile.html** to compare light and response changes, and **Validation.html** for a two-visit report. [Full project](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-mouse/Bristol-Same-Eye.zip) · [Seven verified downloads](validation/profiles/mouse/Checks.md) · [Earlier release](validation/leads/Verification.md)
 
@@ -18,11 +34,11 @@ Independent computational project for discussion with ocular inflammation resear
 
 For a roster and component check, open [Validation.html](Validation.html) locally. Choose **Lab report**. The fictional 16-eye example shows how many eyes can be compared after requiring the same clear field, masked agreement and qualified electrical recordings. An approved [two-visit extract](window/README.md) can be checked locally. No server, cloud account or transfer of records is needed.
 
-[Research updates](UPDATES.md) · [Current decisions](parallel/Status.md) · [Status and dependencies](TASKS.md) · [Prior 65-task graph](Current.svg) · [65-task proof](parallel/Combined.md) · [Handoff costs](parallel/Cost.md) · [Original 57 tasks](Task-Graph.svg) · [166-command Amdahl test](parallel/release/Results.md) · [Prior timing experiment](parallel/kernels/README.md) · [Schedule comparison](parallel/kernels/Dispatch.md) · [Current checks](validation/leads/Verification.md) · [Earlier verification](validation/Verification.md) · [Next checks](NEXT.md)
+[Research updates](UPDATES.md) · [Earlier decisions](parallel/Status.md) · [Status and dependencies](TASKS.md) · [Prior 65-task graph](Current.svg) · [65-task proof](parallel/Combined.md) · [Handoff costs](parallel/Cost.md) · [Original 57 tasks](Task-Graph.svg) · [166-command Amdahl test](parallel/release/Results.md) · [Prior timing experiment](parallel/kernels/README.md) · [Schedule comparison](parallel/kernels/Dispatch.md) · [Current checks](validation/leads/Verification.md) · [Earlier verification](validation/Verification.md) · [Next checks](NEXT.md)
 
 Use the [two-visit form](Review-plan.md) with **Lab report**. For persistence at a third scheduled visit, use the [full-schedule form](Longitudinal-plan.md) with [Explore.html](Explore.html) and its own header. The original release mixed these two workflows. The [correction](parallel/release/Receipt.md) affects the instructions only.
 
-## Current work
+## Earlier independent measurement checks
 
 **[Mouse demonstration](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-mouse/Mouse.html) · [Independent mouse measurement check](validation/profiles/mouse/README.md)** · In controls from 60 mice, a 25% digital reduction ruled out an unchanged scale in 45 of 119 eligible eyes on one set of flash levels and 0 of 119 on another. With the same tolerance, a simple comparison of one pair flagged the very same 45 eyes. Different peaks were reduced in the two splits. This is a stress test of the method. At a larger reduction, [37 of those 45 flags disappeared](validation/profiles/mouse/Frontier.md) when the light direction could reverse.
 
@@ -38,7 +54,7 @@ If only bilateral scores are accessible, [which original eye records must be ret
 
 ## Three open evidence questions
 
-[66 source records](validation/Evidence.md) · [What each archive file could settle](parallel/Readiness.md) · [Four unresolved leads](validation/leads/README.md) · [Selection before registration](validation/Tian.md) · [Rat side ambiguity](validation/crab/change/audit/README.md) · [Same eye with an obscured earlier view](validation/Chen.md) · [Decision rules](validation/PLAN.md)
+[78 source records](validation/Evidence.md) · [What each archive file could settle](parallel/Readiness.md) · [Four unresolved leads](validation/next/README.md) · [Selection before registration](validation/Tian.md) · [Rat side ambiguity](validation/crab/change/audit/README.md) · [Same eye with an obscured earlier view](validation/Chen.md) · [Decision rules](validation/PLAN.md)
 
 No reviewed independent preclinical cohort supplied a testable series for all three outcomes. The evidence needed is separate same-eye inflammation and structural grades over time, independent visibility and masked grading over the same fields, and comparable quality-accepted absolute ERGs. Cross-study controls only test narrower assumptions. An [ERG example](validation/reference/README.md) shows why counting only animals with two recorded eyes can reverse a threshold comparison. Record how many animals contributed one eye before dropping incomplete pairs.
 
@@ -82,6 +98,8 @@ No reviewed independent preclinical cohort supplied a testable series for all th
 | What has changed? | [Research updates](UPDATES.md) record completed work, caveats and new evidence. |
 
 ## Reproduce the calculations
+
+Run `python -B -S validation/next/replay.py --node` for the 48 current checks. See [the replay guide](validation/next/Checks.md) for optional browser tests and the distinction between source inspection and arithmetic reproduction.
 
 From the full project with Python 3.11 or later, run `python -B -S validation/leads/replay.py --python-only` for the current profile calculations and evidence checks, then `python -B -S verify.py --python-only` for the core analyses. With Node 18+, remove `--python-only` to include JavaScript checks. Add `--browser` for offline browser checks using Playwright and Chromium. See [reproduction instructions](validation/leads/Verification.md) for scope, optional files and test counts.
 

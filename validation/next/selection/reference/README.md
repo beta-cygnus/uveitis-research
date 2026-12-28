@@ -2,6 +2,10 @@
 
 **Keep the eye-specific baseline in the export.** [Shayan et al., Statistical Analysis, ERG results and Fig. 4B](https://pmc-oa-opendata.s3.amazonaws.com/PMC13842756.1/PMC13842756.1.xml) (P18, P21, P41) report changes from week 0, eye dots and mouse summaries after averaging the two eyes at each time. The natural reading is a change from each eye's own baseline. We found no explicit formula identifying the reference for each eye dot. A bilateral reference is a hypothetical challenge only. It is not evidence of the authors' analysis choices.
 
+With the six in-band slots fixed, the [full range of compatible counts](Sharp.md) also accounts for opposite offsets in the two eyes of each mouse.
+
+[Why the initial gap remains hypothetical](Context.md)
+
 ## Same plotted changes, different answers
 
 Use one invented assignment to the first display, Reg-2.3. Six of ten eye slots fall within 5 µm of baseline thickness at week 12. Keep their identities fixed and count eyes below **their own** initial dark b-wave amplitude at weeks 8 and 12.

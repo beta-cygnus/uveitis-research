@@ -164,10 +164,14 @@ def main(args):
         with path.open("rb") as f:
             raw = f.read(MAX_BYTES+1)
         report = audit(raw, args[2])
+        fictional = b"\nFICTION_ONLY," in raw
         if len(args) == 4:
-            print(json.dumps(report, indent=2))
+            metadata = {"days": [int(v) for v in args[2].split(",")],
+                        "fictional_marker_present": fictional}
+            print(json.dumps({"review_context": metadata, **report}, indent=2))
         else:
-            display(report, b"\nFICTION_ONLY," in raw)
+            print("Study days", args[2])
+            display(report, fictional)
         return 0
     except Invalid as exc:
         print(str(exc), file=sys.stderr)

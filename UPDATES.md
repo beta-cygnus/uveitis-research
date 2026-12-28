@@ -2,6 +2,14 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Bristol discussion note and verification speed
+
+The [two-page note](SameEye.pdf) and [walkthrough](START-HERE.md) begin with a counterexample from Bristol's own shared volumes. The [six-view explorer](SameEye.html) and [current findings](validation/next/README.md) cover the three unanswered validation questions and four named leads.
+
+A [Shayan pairing check](validation/next/selection/reference/Sharp.md) bounds eye and mouse counts for a specific six-in-band example. Published mouse summaries cannot establish the eye-level reference. [Other mouse recordings](validation/next/selection/reference/Context.md) did not justify importing a baseline limit.
+
+The new [48-command replay](validation/next/Checks.md) passed six timed runs. The ratio of elapsed medians was [2.805×](validation/next/parallel/Batch.md) at four jobs. The [updated schedule](TASKS.md) has 19 of 20 research tasks complete. Public packaging and independent download verification remain.
+
 ## 28 December 2026 · Try the same-eye checks locally
 
 Open [SameEye.html](SameEye.html) locally. Its [six views](validation/next/tool/README.md) include a Shayan selection check, detection scenarios, Bristol scan coverage, real repeat ERGs, an editable input and gain model, and a [coded review form](validation/next/pilot/README.md) with a fictional example. Browser and command-line review calculations agreed on 104 test reports and 80 rejections.

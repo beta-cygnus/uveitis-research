@@ -104,7 +104,10 @@ const expected = oracle(["-c", [
   "    except pilot.Invalid as exc: return str(exc)",
   "print(json.dumps([check(c) for c in json.load(sys.stdin)]))"
 ].join("\n")], JSON.stringify(cases));
-assert.deepEqual(expected[0], oracle(["pilot.py","synthetic.csv","--days","14,21","--json"]));
+const cliPilot = oracle(["pilot.py","synthetic.csv","--days","14,21","--json"]);
+assert.deepEqual(cliPilot.review_context, {days:[14,21],fictional_marker_present:true});
+delete cliPilot.review_context;
+assert.deepEqual(expected[0], cliPilot);
 assert.deepEqual(expected[0].prior_among_exceptions.missed, {eyes:1,mice:1});
 assert.deepEqual(expected[0], expected[2]);
 assert.equal(expected.length, cases.length);

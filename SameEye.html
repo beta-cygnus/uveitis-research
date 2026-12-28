@@ -138,7 +138,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 35px}
 <div class="legend"><span>Minimum supported count</span><span>Possible additional eyes</span></div>
 <div id="bars"></div>
 <p class="body" id="lost"></p>
-<div class="note"><b>Keep the baseline key.</b> The plots identify no shared eye across panels. This bound assumes the same ten eyes. A decline in an eye’s own signal also requires its own starting value.</div>
+<div class="note"><b>Keep the baseline key.</b> The plots identify no shared eye across panels. This bound assumes the same ten eyes. Keep eye-specific baselines for exact changes. The gap below affects the one-eye magnitude guarantee, leaving these plotted counts unchanged.</div>
 </article></div>
 <details open><summary>What if the reference was the mouse’s two-eye mean?</summary>
 <div class="explain"><label>Hypothetical maximum initial difference between eyes <output for="gap" id="gapval"></output><input type="range" min="0" max="200" step="5" value="100" id="gap"></label>
@@ -231,7 +231,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 35px}
 <details open><summary>What is held constant?</summary>
 <p>The two response curves stay fixed across visits, apart from an input shift and common gain. The a-wave magnitude cannot decrease as input rises. The b-wave can have one peak. Each curve is bounded in absolute log slope. The solver reports all compatible input ratios between ⅓ and 3, including separated intervals. Printed step order is mapped to 0.1, 0.3, 1 and 3. These are positive magnitudes in µV.</p>
 <p>In a separate calculation with unrestricted positive gains, a 10% allowance and slope limit 1, nine of eleven profiles fit with individual gains. Requiring a common gain within each date pair permits at most six. The dates do not establish shared equipment settings. Only three right eyes have terminal tissue grades. B416 has both atrophy and inflammatory cells at that time. No earlier tissue grade is available.</p>
-<p>To check another profile, select “Local example” and enter four paired amplitudes. Use only non-identifying positive magnitudes under the same step and measurement conventions. The calculator sends nothing and writes no data. Close the file when done.</p></details>
+<p>To check another profile, select “Local example” and enter four paired amplitudes. Use only non-identifying positive magnitudes under the same step and measurement conventions. The calculator sends no entries and does not save inputs. Close the file when done.</p></details>
 <p class="source">Adapted printed magnitudes from the Czech Academy of Sciences, Institute of Animal Physiology and Genetics, <a href="https://doi.org/10.5281/zenodo.15130305">Full-field electroretinography data (2025)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://doi.org/10.1167/iovs.66.1.48">Király et al.</a> This ocular safety study is a measurement comparison. An inferred input ratio is not measured clarity or a diagnosis.</p>
 </section>
 <section id="pilot" hidden>

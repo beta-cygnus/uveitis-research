@@ -1,24 +1,30 @@
-# Five minutes with an existing uveitis comparison
+# Five minutes with the Bristol archive checks
 
-**Could a statement about recovery change if inflammation, structure and retinal function were reported separately for the same eyes?** Start with the examples. No account, upload, new measurements or external software is needed beyond a current browser. All three pages work offline. This independent project has no institutional affiliation. It supports an exploratory research discussion only.
+Start with [SameEye.pdf](SameEye.pdf). Save [SameEye.html](SameEye.html) and open it in a current browser. All six views work offline. Source links are optional. The examples use different cohorts. None establishes that an original review missed an outcome.
 
-## First two minutes · Try a known change
+## 1 · See a case where sampling changes the answer
 
-Open **[Mouse.html](Mouse.html)** in a browser. The four current panels contain recorded dark-adapted b-wave profiles from 60 control mice in a different research setting. The two simulated reductions affect different peaks of the same five-strength series. They are digital changes, with no observation of retinal injury or recovery over time.
+Select **03 Bristol scans**. In TX13-A2 left, three central positions rose from one to 21 compact optical peaks in total. Eighteen other sampled positions fell from 30 to 11. Try the spaced positions. Agreement on three local counts cannot establish a whole-eye direction. The earlier detector identifies optical features without expert cell labels or verified registration.
 
-1. Leave the reduction at 25%, the error at 10% and the light direction unrestricted. Of 120 eyes, 119 fit the original nominal order. The lower four levels flag 45, the upper four flag none. A single brighter pair with matched error flags the very same 45. The apparent difference from the ≥20% rule comes from the cutoff.
-2. Press **Try 75%**. The lower comparison now flags 23. Among the original 45, 37 can fit again under the reverse light direction and 15 other eyes become newly incompatible. This larger reduction is exploratory.
-3. Choose **Same or higher**. Both comparisons now flag every eligible eye. The input direction is known for the nominal labels in this exercise. A clearer photograph cannot establish it in an archive.
+## 2 · Decide whether a review would add anything
 
-Do not use these counts to select a flash range or estimate sensitivity in uveitis. The older six-mouse panel gave different results. [Exact calculation, controls and caveats](https://github.com/beta-cygnus/uveitis-research/blob/main/validation/profiles/mouse/README.md)
+Open **06 Review**. The built-in file is fictional. Of twelve scheduled eyes, eight show a comparable horizontal change from visible to absent. Three of those have a positive later vertical view. Only one was coded as a verified oversight. One was already noted and the third lacked a usable original decision. The software cannot perform that adjudication.
 
-## Next two minutes · Test the interpretation
+Stop here if the original report only described the sampled line, or the review already reconciled all available views. Otherwise, check whether a single experiment has scheduled scans with verified eye, side, field and day. The [Ward thesis](https://research-information.bris.ac.uk/ws/portalfiles/portal/297442143/Amy_Ward_Thesis_Final_Edits_.pdf#page=149) motivates **days 21 and 35** for the disappearance question. It illustrates different eyes. The fictional example uses an earlier interval, days 14 and 21. Do not pool them.
 
-* Open **[Profile.html](Profile.html)**. The unchanged middle amplitude can accompany a smaller or larger response scale. The [walkthrough](Profiles.md) explains the two-wave control and visibility simulation. The [two-page handout](Profiles.pdf) summarizes the question.
-* Open **[Validation.html](Validation.html)** and choose **Lab report**. The [fictional example](Review.md) shows the difference between stable totals, matched clear fields, independent agreement and accepted electrical recordings. The no-ERG path is valid for structural review. Use the endpoint `NONE` only with zero ERG rows.
+Authorized reviewers can download the blank header inside the page or use [the same header](validation/next/pilot/blank.csv). Keep a full roster and explicit missing views. Preserve original decisions separately until two masked readers have assessed the lines. Use coded animal records only. The page checks one local CSV, produces aggregate counts and offers no upload. Keep the key and small counts on site.
 
-## Last minute · Make one decision
+## 3 · Check the function claim
 
-Choose one report sentence and an eligible experiment **before** reviewing results. Use the [two-visit plan](Review-plan.md) and [column guide](Columns.md) to check the experiment, animal, side, date and original observed grades. Use only authorised animal records on a trusted local device. Preserve all eligible eyes, distinct animal counts, missing measurements and unresolved fields. Keep records and small-cell results at the site.
+- **01 Shayan.** Keep the display at Reg-2.3, the band at ±5 µm, the reading allowance at two pixels and the visits at weeks 8 and 12. At least two in-band eyes must have negative plotted b-wave changes at both visits under the common-roster assumption. Change the loss margin to 50 µV and the floor becomes one. Change the plot allowance to three pixels and it becomes zero. The blocks count possibilities. They do not identify eyes.
+- **02 Detection.** With a fixed field and burden, getting from 4 to 62 per scan requires 15.5 times better detection. Move the field limit. This is a threshold calculation without measured clarity.
+- **04 Repeat ERG.** A 20% digital reduction creates four to seven new flags in 25 rat left eyes. Some flags were present before the change.
+- **05 Light & gain.** In B416, allow gain up to 1.15 instead of 1.10, holding the other defaults fixed. Unchanged effective input now fits. The model cannot determine whether visibility or biology changed.
 
-If the original views or components cannot be linked, stop the corresponding claim. If qualified ERGs are unavailable, retain only the image comparison. If the lab already reconciles these components and no wording or review decision could change, stop. The three [independent evidence questions](https://github.com/beta-cygnus/uveitis-research/blob/main/validation/leads/README.md) remain open.
+## Where to go next
+
+[Study-specific evidence and limits](https://github.com/beta-cygnus/uveitis-research/tree/main/validation/next) · [Task graph](SameEye.svg) · [Updates](https://github.com/beta-cygnus/uveitis-research/blob/main/UPDATES.md)
+
+For a two-visit analysis of separate component grades, visibility and accepted ERGs, see [Review-plan.md](Review-plan.md) and [Validation.html](Validation.html). The local two-orientation check uses a different file. For control recordings, visibility scenarios and the three earlier tools, see [MouseGuide.md](MouseGuide.md).
+
+This independent project has no institutional affiliation or clinical use. Bristol position counts are for non-commercial research. Derived from Lindsay Nicholson and Amy Ward (2023), [3D OCT Images of Murine Uveitis](https://doi.org/10.5523/bris.ypfrg4sz8jwi2ehjqjubbq526), University of Bristol. Contains information licensed under the [Non-Commercial Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/non-commercial-government-licence/version/2/). Additional credits accompany each example.

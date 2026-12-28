@@ -2,7 +2,7 @@
 
 **Four workers completed the 660-case check in 366 ms with a fresh pool and 182 ms with a reused pool.** The ratios of median times were **1.49×** and **3.11×**, respectively. The ideal prediction was 3.79×. Four workers were fastest among the tested configurations. A single local pass is already under one second. Reuse a pool for repeated sweeps, and leave isolated checks simple if saving about 0.18 seconds is immaterial. This workload gives no reason to rent cloud capacity.
 
-[Timing plan](PLAN.md) · [Frozen predictions](prediction.json) · [Elapsed times](runs.csv) · [20-task schedule proof](Schedule.md) · [Current graph](../../../TASKS.md)
+[End-to-end replay timings](Batch.md) · [Timing plan](PLAN.md) · [Frozen predictions](prediction.json) · [Elapsed times](runs.csv) · [20-task schedule proof](Schedule.md) · [Current graph](../../../TASKS.md)
 
 | Workers | Ideal speedup | Fresh pool, ms | Speedup | Reused pool, ms | Speedup |
 |---:|---:|---:|---:|---:|---:|

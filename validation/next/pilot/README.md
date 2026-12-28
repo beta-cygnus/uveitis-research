@@ -19,7 +19,7 @@ python -B -S test_pilot.py
 
 **Fiction only.** Among 12 eyes in six mice, eight eyes in four mice went from visible to absent horizontally. On the later vertical line, three were positive, one negative, one uncertain, one disputed, one inadequate and one missing. Of the three positives, one was already noted and one lacked an original decision. Only **one** was confirmed as a missed finding in this invented review.
 
-Substitute a local CSV and the actual ordered days. Add `--json` for machine-readable aggregate counts. The program reads one file, prints no identifiers and writes no files. It has no network access. Keep small counts and the key local. Errors exit with code 2.
+Substitute a local CSV and the actual ordered days. Add `--json` for machine-readable aggregate counts. The JSON includes study days and a flag for the supplied fictional marker. An absent marker does not certify the source or confirm that any observations are real. The program reads one file, prints no identifiers and writes no files. It has no network access. Keep small counts and the key local. Errors exit with code 2.
 
 ## Prepare the file
 

@@ -1,11 +1,7 @@
 # Bristol · Shayan and independent repeat measurements
 
-**2026-12-28 21:07 UTC** · 17 of 20 complete · 1 active · 2 planned · three external questions open.
+**2026-12-28 21:26 UTC** · 19 of 20 complete · 1 active · 0 planned · three external questions open.
 [Current task graph](SameEye.svg) · [Performance checks](validation/next/parallel/README.md)
-
-## Current work inside N11
-
-Four contributions can run at once. The lead integrates results in an offline calculator. The other three reviewers challenge the Shayan reference, the assumption of one gain per date pair and spatial coverage in the Bristol archive. These four checks share the N11 decision and are not counted as extra nodes in the timing model. Impact review and release depend on reconciliation.
 
 [Analysis decisions](validation/next/PLAN.md) · [Minipig addition](validation/next/pig/PLAN.md) · [Validation requirements](validation/PLAN.md) · [Prior graph](Mouse.svg) · [All dependencies](tasks.csv)
 
@@ -51,13 +47,13 @@ flowchart LR
     N01 --> N19
     N20["N20 · Bound changes in detection"]:::done
     N19 --> N20
-    N11["N11 · Cross-check simulations"]:::active
+    N11["N11 · Cross-check simulations"]:::done
     N08 --> N11
     N09 --> N11
     N10 --> N11
     N18 --> N11
     N20 --> N11
-    N12["N12 · Reassess impact"]:::planned
+    N12["N12 · Reassess impact"]:::done
     N02 --> N12
     N03 --> N12
     N04 --> N12
@@ -65,7 +61,7 @@ flowchart LR
     N13["N13 · Verify parallel speed"]:::done
     N10 --> N13
     N18 --> N13
-    N14["N14 · Publish verified kit"]:::planned
+    N14["N14 · Publish verified kit"]:::active
     N12 --> N14
     N13 --> N14
     classDef done fill:#e3f4ef,color:#0c5049,stroke:#8fc7bb
@@ -91,10 +87,10 @@ flowchart LR
 | N18 | done | **[Test changes in light](validation/next/pig/README.md)** · Challenge a shift and scale explanation against real repeated six-step responses. | N15 N16 N17 |
 | N19 | done | **[Trace four right eyes](validation/next/eyes/README.md)** · Verify the same-eye EAU table, masked assessments and ambiguities in the paper. | N01 |
 | N20 | done | **[Bound changes in detection](validation/next/eyes/Detection.md)** · Calculate the visibility or field change needed to explain two recorded rises. | N19 |
-| N11 | active | **Cross-check simulations** · Independently verify arithmetic and source interpretations, including failures. | N08 N09 N10 N18 N20 |
-| N12 | planned | **Reassess impact** · State separately what an archive review can test and which questions remain open. | N02 N03 N04 N11 |
+| N11 | done | **[Cross-check simulations](validation/next/Checks.md)** · Independently verify arithmetic and source interpretations, including failures. | N08 N09 N10 N18 N20 |
+| N12 | done | **[Reassess impact](validation/next/README.md)** · State separately what an archive review can test and which questions remain open. | N02 N03 N04 N11 |
 | N13 | done | **[Verify parallel speed](validation/next/parallel/README.md)** · Check the schedule and Amdahl prediction against measured numerical work. | N10 N18 |
-| N14 | planned | **Publish verified kit** · Replay clean published code, verify the deliverables and publish the handoff. | N12 N13 |
+| N14 | active | **Publish verified kit** · Replay clean published code, verify the deliverables and publish the handoff. | N12 N13 |
 
 ## How much parallel work fits?
 
