@@ -277,6 +277,8 @@ const WindowReport = (() => {
       }
       const rules = {v_drop, s_rise, erg_drop};
       const {roster, tables} = load(files, days);
+      check(endpoint !== "NONE" || tables.erg.size === 0,
+            "Choose an ERG endpoint. NONE is only for archives without ERG rows.");
       const rows = Array.from(roster, key => classify(key, tables, days, endpoint, rules));
       const kinds = Object.keys(tables);
       const trace_status = days.map(() => object(["measured","nonrecordable","unavailable"],

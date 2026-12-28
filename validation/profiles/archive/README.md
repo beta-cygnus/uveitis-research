@@ -24,7 +24,7 @@ In this invented example, allowing q from 0.5 to 2 instead makes g = 1 possible 
 
 ## Local input contract
 
-1. Follow the [two-visit protocol](../../../window/Protocol.md) on a fixed local copy. Use its roster, scores, views and ERG formats. Missing optional views prevent subgroup confirmation. Missing optional ERGs prevent profile testing. Select the visits, same field, readers, endpoint, quality criteria, strengths, allowed q range and fractional error before comparing eyes. Grade thresholds default to one point. Use --v-drop and --s-rise for integers 1–4.
+1. Follow the [two-visit protocol](../../../window/Protocol.md) on a fixed local copy. Use its roster, scores, views and ERG formats. Leave filled, carried-forward or unverifiable grades blank and keep the original values separately. Missing optional views prevent subgroup confirmation. Missing optional ERGs prevent profile testing. Select the visits, same field, readers, endpoint, quality criteria, strengths, allowed q range and fractional error before comparing eyes. Grade thresholds default to one point. Use --v-drop and --s-rise for integers 1–4.
 2. Supply a separate unquoted ASCII CSV with this exact header. Use LF or CRLF, no spaces, BOM or blank lines. Limit 6,000,000 bytes and 50,000 data rows. Order is immaterial.
 
 ~~~text

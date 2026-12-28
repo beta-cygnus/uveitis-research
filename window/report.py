@@ -329,6 +329,8 @@ def report(folder, days, endpoint, v_drop=1, s_rise=1, erg_drop=20):
     for x,cap in ((v_drop,4),(s_rise,4),(erg_drop,100)):
         check(type(x) is int and 1<=x<=cap,"Invalid change threshold.")
     roster,tables = load(Path(folder),days)
+    check(endpoint != "NONE" or not tables["erg"],
+          "Choose an ERG endpoint. NONE is only for archives without ERG rows.")
     rows = [classify(key,days,tables,v_drop,s_rise,erg_drop,endpoint) for key in sorted(roster)]
     # Cross-tabulate original ERG rows independently of pair-level exclusions.
     recorded = Counter((r["day"],r.get("recordability","measured"),r["quality"])

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-Ird6tFq2fCH5UakRol44++pjO5ltFKoBduOT8LbxtKk='; script-src 'sha256-5Ur9GBk7lYiByGivzjpyT979elpvQ4WfdQKcVK2clu4='; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-Ird6tFq2fCH5UakRol44++pjO5ltFKoBduOT8LbxtKk='; script-src 'sha256-dAAipd0hC4Qd9ggWOJwySUQWwFjQkOPLIiARSyeoPEI='; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Same-eye review | Preclinical uveitis</title>
 <style>:root{color-scheme:light;--paper:#fff;--bg:#f6f8f8;--ink:#122f42;--copy:#365165;--soft:#506b78;--accent:#086a61;--tint:#dcefe9;--rule:#cfdddf;--fog:#edf2f3;--amber:#8b490e;--honey:#fff2d8;--bad:#a22826}
@@ -622,6 +622,8 @@ const WindowReport = (() => {
       }
       const rules = {v_drop, s_rise, erg_drop};
       const {roster, tables} = load(files, days);
+      check(endpoint !== "NONE" || tables.erg.size === 0,
+            "Choose an ERG endpoint. NONE is only for archives without ERG rows.");
       const rows = Array.from(roster, key => classify(key, tables, days, endpoint, rules));
       const kinds = Object.keys(tables);
       const trace_status = days.map(() => object(["measured","nonrecordable","unavailable"],

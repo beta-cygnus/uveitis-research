@@ -4,7 +4,7 @@ Open **Lab report** in [Validation.html](Validation.html). Start from the [ficti
 
 Check the original observation flags before copying grades. Preserve any filled score separately and leave that component blank in this extract. A nonempty cell may have been inferred from other dates. Keep unreadable views and missing visits in the roster.
 
-Select two consecutive scheduled days in advance. Enter the day numbers in increasing order, one common ERG endpoint code and the minimum changes from the [review form](Review-plan.md). Days must be integers 0–999999. Grade thresholds are 1–4 points and the ERG fall is 1–100 percent. The example settings have no calibrated clinical meaning.
+Select two consecutive scheduled days in advance. Enter the day numbers in increasing order, one common ERG endpoint code (reserve `NONE` for no ERG rows) and the minimum changes from the [review form](Review-plan.md). Days must be integers 0–999999. Grade thresholds are 1–4 points and the ERG fall is 1–100 percent. The example settings have no calibrated clinical meaning.
 
 | File | Required contents |
 |---|---|

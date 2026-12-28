@@ -4,6 +4,8 @@ Use **Check records** in [Explore.html](Explore.html) with [Columns.csv](Columns
 
 **Local working copy.** Use existing, authorised animal records. Keep pseudonyms, images, this form and small counts in the approved workspace. Record aggregates only.
 
+Use directly observed grades only. Leave V blank if unverified. A clear or partial view requires an observed S. If the only S is filled from another date or its origin is unknown, retain the roster and stop this comparison until the original reading is available. Do not relabel a readable image as lost. Keep unknown quality and non-recordable ERGs separate in the source record. This format cannot distinguish them. Do not substitute zero or label an unverified trace good.
+
 ## 1 · Agree before reviewing outcomes
 
 Report and exact sentence or comparison at stake ______________________________

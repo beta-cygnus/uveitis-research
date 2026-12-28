@@ -94,6 +94,25 @@ class Status(unittest.TestCase):
         self.check_status(NR, None, "missing")
         self.check_status(None, None, "missing")
 
+    def test_none_requires_no_recording_rows(self):
+        with TemporaryDirectory() as folder:
+            for name, text in BASE.items():
+                (Path(folder)/(name+".csv")).write_bytes(text.encode("ascii"))
+            path = Path(folder)/"erg.csv"
+            def review():
+                return report.report(folder, ["7","14"], "NONE")
+            blank = review()
+            self.assert_pair(blank, "missing")
+            for header in (HEADER, HEADER+",recordability"):
+                path.write_text(header+"\n", encoding="ascii")
+                self.assertEqual(review(), blank)
+            for text in (HEADER+"\nDemo,M,R,7,T7,NONE,50,good\nDemo,M,R,14,T14,NONE,40,good",
+                         HEADER+"\nDemo,M,R,7,T7,B,50,good",
+                         HEADER+",recordability\nDemo,M,R,7,T7,B,,unknown,unavailable"):
+                path.write_text(text+"\n", encoding="ascii")
+                with self.assertRaisesRegex(report.Problem, "NONE"):
+                    review()
+
     def test_reject_inconsistent_status(self):
         for value in ("B,,good,measured", "B,,unknown,measured", "B,0,good,nonrecordable",
                       "B,5,poor,nonrecordable", "B,0,unknown,nonrecordable",

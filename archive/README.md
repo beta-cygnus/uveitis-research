@@ -2,6 +2,8 @@
 
 **Does a recorded fall in vitreous grade coincide with a higher structural grade and a smaller ERG amplitude in the same eye?** Check the clear-to-clear intervals first. Then inspect improving visibility, loss of view and missing or unreliable ERG. A co-occurrence in readable images can motivate a masked review of existing records. This descriptive audit cannot distinguish newly visible damage from new damage, isolate the optical contribution to ERG, or establish treatment response.
 
+Use directly observed grades only. Leave V blank if unverified. A clear or partial view requires an observed S. If the only S is filled from another date or its origin is unknown, retain the roster and stop this comparison until the original reading is available. Do not relabel a readable image as lost. Keep unknown quality and non-recordable ERGs separate in the source record. This format cannot distinguish them. Do not substitute zero or label an unverified trace good.
+
 ## Run locally
 
 With Python 3.10+ and no extra packages, from this folder run

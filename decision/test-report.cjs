@@ -62,6 +62,20 @@ const asFile=(k,s)=>({name:"canary-"+k+".csv",mimeType:"text/csv",buffer:Buffer.
     await run();await rejected();
     await populate();await run();await success();
     assert.match(await text(),/LOCAL RECORDS/);
+    // NONE may omit recordings without dropping the existing image review.
+    await p.fill("#ampCode","NONE");
+    assert.equal(await text(),"");
+    await run();await rejected();
+    assert.match(await text(),/NONE is only for archives without ERG rows/);
+    await file("erg",samples.erg.replaceAll("DARK_B","NONE"));
+    await run();await rejected();
+    for(const header of [null,samples.erg.split(/\r?\n/)[0],samples.erg.split(/\r?\n/)[0]+",recordability"]){
+      if(header===null)await p.setInputFiles("#read-erg",[]);
+      else await file("erg",header+"\n");
+      await run();await p.waitForSelector("#studyResults");
+      assert.deepEqual(await first(),expected.slice(0,-4).concat(["0","0","0","0"]));
+    }
+    await p.fill("#ampCode","DARK_B");await file("erg");await run();await success();
     for(const width of [320,390,768,1280]){
       await p.setViewportSize({width,height:800});
       await p.locator("#cohortOutput details").evaluateAll(items=>items.forEach(d=>d.open=true));

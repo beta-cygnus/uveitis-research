@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Reject a placeholder endpoint and require observed grades
+
+The two-visit [Python](window/report.py) and [browser](Validation.html) reports now reject a requested endpoint of `NONE` if the recording table contains any data rows. Earlier versions could count an electrical decline if the user and the recording rows both specified that placeholder. Repeat any such analysis with an actual verified endpoint. This did not affect the supplied `DARK_B` examples. An omitted recording file and a header-only file still support image review with no qualified electrical pairs. Both [unit tests](window/test_status.py) and [browser checks](decision/test-report.cjs) cover the distinction.
+
+The [two-visit form](Review-plan.md) and [full-schedule instructions](Longitudinal-plan.md) now spell out what to do with grades filled from other dates. In the full-schedule format a clear or partially visible image with no verified structural reading cannot be represented faithfully. Preserve the roster and stop that comparison.
+
 ## 28 December 2026 · Check nominal input direction in two real waves and specify the common-gain test
 
 The [within-block comparison](validation/profiles/direction/README.md) asks whether the model recognises which set of flashes was nominally brighter. At 10% tolerance and fixed gain, the a-wave permits only the nominal direction in 9/9, 10/10 and 10/10 eligible eyes by block. The b-wave already fails within-set ordering in 9/10, 10/10 and 9/10. Removing the weakest pair produces four reverse-only b-wave results in block one. These are reused measurements in five rabbits. No effective light change between visits was measured. The [next comparison](validation/profiles/coupled/PLAN.md) tests whether one common gain and one input shift could account for both waves across visits.
