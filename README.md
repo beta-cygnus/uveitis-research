@@ -17,6 +17,7 @@ Independent computational project for discussion with ocular inflammation resear
 | Question | Evidence and next test |
 |---|---|
 | Does the same eye show both grade changes? | [Auckland reconstruction](source/README.md) documents a forced example and explains why frequency is uncertain. |
+| Could the eye match reverse a comparison? | [One changed match](pairing/README.md) reverses a weekly comparison while preserving every bilateral grade. The [fellow-eye analysis](pairing/Fellow.md) identifies two informative mouse-weeks. |
 | Could a clearer view explain the structural rise? | [Exact visibility analysis](model/README.md) and [independent check](proof/README.md) give the minimum number of missed eye-visits for a flat score in both eyes. [Optical evidence](clarity/README.md) limits the interpretation. |
 | Does that explanation also cover the OCT layer score? | [Two structural measures](joint/README.md) test the same visits across both grades. One mouse constrains the answer. |
 | How much does placement matter? | [Fixed nine-miss and probability simulations](model/Simulation.md) separate carefully chosen visits from scattered misses. [Additional restrictions](sensitivity/README.md) test persistent underlying structure. |

@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · One eye match can reverse a weekly comparison
+
+In a [constructed example](pairing/README.md) for weeks 11–12, exchanging one mouse’s two structural histories changes the structural rise fractions from 2/5 versus 1/7 to 1/5 versus 2/7. The first group has a vitreous decline. Every reported total remains fixed. This illustrates a linkage requirement and gives no evidence of error in the source.
+
+The [fellow-eye analysis](pairing/Fellow.md) finds two mouse-weeks guaranteed to carry information about side. Neither direction is determined. Different calculations agreed on 712 attainable pooled count tables with opposing movements excluded and 48,890 when allowed. The expanded check passed 74 commands and 148 unit tests.
+
 ## 28 December 2026 · Check what an uncertain eye match can change
 
 The [comparison plan](pairing/PLAN.md) asks if one unknown left-right correspondence can reverse the comparison even when all unilateral histories are held fixed. It also separates each week's comparison from the pooled and fellow-eye analyses. The first public package at [0a93cd0](https://github.com/beta-cygnus/uveitis-research/commit/0a93cd0e3000a73f335bef32b476355f4f5f3506) matched all 236 tracked files on download. Its clean extraction passed 67 commands, 134 unit tests and a separate compact-kit browser check.

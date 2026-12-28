@@ -18,6 +18,8 @@ CORE = (
     "model/focal.py", "model/chance.py", "model/test_chance.py",
     "proof/proof.py", "proof/test_proof.py",
     "sensitivity/sensitivity.py --model model", "sensitivity/test_sensitivity.py",
+    "pairing/compare.py", "pairing/independent.py", "pairing/test_compare.py",
+    "pairing/relink.py", "pairing/coupling.py", "pairing/fellow.py", "pairing/test_fellow.py",
     "joint/joint.py", "joint/test_joint.py", "read/check.py",
     "fields/fields.py", "fields/test_fields.py",
     "mouse/means.py", "mouse/panels.py", "mouse/test_means.py",
