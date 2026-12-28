@@ -2,6 +2,8 @@
 
 **Use four local workers when the computer is available.** Running the same 69 checks on four workers saved 72.2% of the median wall time. A second worker captured most of the absolute time savings. Spending more effort on dispatch order has little payoff here. This benchmark cannot tell us how fast investigators or agents discover a dataset.
 
+[A larger test](Work.md) added 40 commands and a three-worker comparison. Four remained fastest, with a smaller 3.28× gain.
+
 ## A held-out check of Amdahl’s law
 
 The [plan committed before timing](https://github.com/beta-cygnus/uveitis-research/blob/f59681ebdfe29cb555f9a0724db13a988c177e74/validation/PLAN.md) fixed the [release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28), 69-command Python queue, six permutations and a ±10% tolerance. Each run checked 148 unit tests plus numerical and example commands. The same 69 results passed in the warm-up and every trial, **1,311 command executions**. The complete experiment took 343.31 seconds including the warm-up. The calculations use nanoseconds in the [log](observed.json).

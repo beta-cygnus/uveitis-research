@@ -14,6 +14,12 @@ Independent computational project for discussion with ocular inflammation resear
 
 [Research updates](UPDATES.md) · [Task graph](Task-Graph.svg) · [Dependency register](TASKS.md) · [Reproduction checks](VERIFICATION.md) · [Next evidence checks](NEXT.md)
 
+## What to bring to a lab
+
+If a lab has only bilateral component scores handy, [which original eye records must be retrieved?](bridge/README.md) In one six-mouse dataset, 58 of 72 mouse-weeks suffice to retain every possible same-eye fall in vitreous grade and rise in structural grade, assuming correct sums. [A two-stage check](bridge/adaptive/README.md) can start at 39 and may need all 58. These are coverage bounds. Uncertain visibility can invalidate exclusions. A lab with complete eye-specific grades should use them all.
+
+[Why this could matter in Bristol](bridge/Bristol.md) · [Fixed budget](bridge/budget/README.md) · [Reader changes on unchanged photos](exposure/README.md) · [Rabbit repeat measurements](repeat/README.md) · [Why matching identifiers failed](function-check/README.md) · [Calculator verification](decision/README.md) · [Expanded speed test](parallel/Work.md)
+
 ## Independent validation in progress
 
 [Current graph and assignments](TASKS.md) · [Three evidence tests and timing protocol](validation/PLAN.md). The release above preserves the previous analysis. Updates here examine whether external studies can supply repeated eye identifiers, visibility assessments and comparable ERG amplitudes together.

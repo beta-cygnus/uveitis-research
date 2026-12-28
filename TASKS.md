@@ -1,12 +1,12 @@
 # Bristol · Same-eye validation
 
-**2026-12-28 07:07 UTC** · 29 of 38 new tasks complete · 4 active · 5 planned · 40 earlier tasks complete · 3 evidence questions open.
+**2026-12-28 07:24 UTC** · 39 of 45 new tasks complete · 3 active · 3 planned · 40 earlier tasks complete · 3 evidence questions open.
 
-![Four parallel assignments converge on one review. Three external evidence questions remain open.](Task-Graph.svg)
+![Four parallel assignments inform the lab decision and tool. Three external evidence questions remain open.](Task-Graph.svg)
 
 [Decision rules](validation/PLAN.md) · [Dependency register](tasks.csv) · [Updates](UPDATES.md) · [Project](README.md)
 
-Vertical arrows show each agent’s work sequence. The register gives cross-column dependencies. The lead also supervised a local timing run during the search. The task count includes calculations, source checks and delivery. Evidence status changes only when the observations support a test.
+Vertical arrows show each agent’s work sequence. The register gives cross-column dependencies. The lead also supervised [two local timing runs](parallel/Work.md) during the research. The performance audit could finish independently of the evidence review. The task count includes calculations, source checks and delivery. Evidence status changes only when the observations support a test.
 
 ## Independent validation
 
@@ -39,16 +39,23 @@ Vertical arrows show each agent’s work sequence. The register gives cross-colu
 | Y28 | done | **[Score and visibility](components/Visibility.md)** · Test earlier grade errors, caption exclusions and stability of whole-score decisions | Y24 | Lead |
 | Y31 | done | **[Match sampling schemes](outside-transfer/matched/README.md)** · Test the two archives using the same selection rule and stress the effect of missing outcomes | Y26 | Animal |
 | Y32 | done | **[Check human timing and overlap](validation/Overlap.md)** · Independently verify timing and population overlap for the newly located human series | Y25 | Rodent |
-| Y33 | active | **Structure and ERG keys** · Check whether public structure and function spreadsheets actually share animal and side identifiers | Y32 | Rodent |
-| Y34 | active | **Lesion masks on unchanged images** · Check repeat reader markings on identical fields, independently of new lesions | Y31 | Animal |
+| Y33 | done | **[Structure and ERG keys](function-check/README.md)** · Check whether public structure and function spreadsheets actually share animal and side identifiers | Y32 | Rodent |
+| Y34 | done | **[Lesion masks on unchanged images](exposure/README.md)** · Check repeat reader markings on identical fields, independently of new lesions | Y31 | Animal |
 | Y35 | done | **[Separate replay and paired grades](components/vcheck/README.md)** · Recompute possible visibility effects without the first algorithm and test opposing eye changes | Y27 | Evidence |
-| Y36 | active | **Rabbit repeatability** · Test agreement of longitudinal and fellow-eye classifications on actual repeated ERGs | Y28 | Lead |
+| Y36 | done | **[Rabbit repeatability](repeat/README.md)** · Test agreement of longitudinal and fellow-eye classifications on actual repeated ERGs | Y28 | Lead |
 | Y37 | done | **[Opposite eye movements](flip/README.md)** · Check whether a steady bilateral sum conceals opposing eye movements in experimental uveitis | Y32 | Rodent |
-| Y38 | active | **Repeatability audit** · Check rabbit time, strength, amplitude unit, quality evidence and joins independently | Y35 | Evidence |
-| Y29 | planned | **Offline decision aid** · Explore score and side assumptions with no server or uploads and verify offline use | Y24 Y26 Y28 Y36 | Lead |
-| Y08 | planned | **Cross-check linkage** · Verify best candidates, population independence, endpoint keys and exclusions | Y02 Y03 Y04 Y05 Y07 Y12 Y13 Y14 Y15 Y16 Y17 Y18 Y19 Y20 Y21 Y22 Y23 Y24 Y25 Y26 Y27 Y28 Y30 Y31 Y32 Y33 Y34 Y35 Y36 Y37 Y38 | Lead |
-| Y09 | planned | **Decide lab value** · State which external questions changed and specify the next test capable of changing a lab conclusion | Y08 | Lead |
-| Y10 | planned | **Audit parallel work** · Separate observed agent overlap from numerical speedup and identify serial dependencies | Y06 Y08 | Lead |
+| Y38 | done | **[Repeatability audit](repeat/Audit.md)** · Check rabbit time, strength, amplitude unit, quality evidence and joins independently | Y35 | Evidence |
+| Y39 | done | **[Bristol comparison](bridge/Bristol.md)** · Identify a decision that survives grading convention and denominator checks | Y34 Y05 | Animal |
+| Y40 | done | **[Ties and visit budgets](bridge/budget/README.md)** · Compute exact interval coverage with and without representation of every mouse | Y38 Y24 | Evidence |
+| Y41 | done | **[Two-stage retrieval](bridge/adaptive/README.md)** · Verify the smallest attainable first-pass workload and maximum follow-up burden | Y33 Y24 | Rodent |
+| Y42 | done | **[Selection rules](bridge/README.md)** · Bound the missed same-eye changes and the cost of interval selection | Y36 Y24 | Lead |
+| Y43 | active | **Budget by eye events** · Optimize the worst-case number of missed eye events separately from the number of missed intervals | Y40 Y42 | Lead |
+| Y44 | active | **Under-reading stress** · Recheck the review burden when a single structural category might be missed | Y41 | Rodent |
+| Y45 | done | **[Independent calculator checks](decision/README.md)** · Compare grade allocations and amplitude decisions against an independent exhaustive calculation | Y39 | Animal |
+| Y29 | planned | **Offline decision aid** · Explore score and side assumptions with no server or uploads and verify offline use | Y24 Y26 Y28 Y36 Y43 Y45 | Lead |
+| Y08 | active | **Cross-check linkage** · Verify best candidates, population independence, endpoint keys and exclusions | Y02 Y03 Y04 Y05 Y07 Y12 Y13 Y14 Y15 Y16 Y17 Y18 Y19 Y20 Y21 Y22 Y23 Y24 Y25 Y26 Y27 Y28 Y30 Y31 Y32 Y33 Y34 Y35 Y36 Y37 Y38 Y39 Y40 Y41 Y42 | Evidence |
+| Y09 | planned | **Decide lab value** · State which external questions changed and specify the next test capable of changing a lab conclusion | Y08 Y43 Y44 | Lead |
+| Y10 | done | **[Audit parallel work](parallel/Work.md)** · Separate observed agent overlap from numerical speedup and identify serial dependencies | Y06 | Lead |
 | Y11 | planned | **Verify and release** · Check calculations, public package, summaries and task dependencies | Y09 Y10 Y29 | Lead |
 
 ## External evidence still needed

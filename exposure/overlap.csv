@@ -1,0 +1,9 @@
+class,direction,target_components,no_prior_touch,dual_supported,supported_images,supported_touching_hint,displaced_supported,far_candidates,strict_supported,strict_images,strict_touching_hint,strict_displaced,largest_supported_image
+Microaneurysms,added,390,134,5,3,5,1,125,3,2,3,1,2
+Microaneurysms,lost,245,146,3,2,0,0,134,1,1,0,0,2
+Hemorrhages,added,67,22,1,1,1,0,17,1,1,1,0,1
+Hemorrhages,lost,361,177,0,0,0,0,159,0,0,0,0,0
+Exudates,added,183,38,0,0,0,0,35,0,0,0,0,0
+Exudates,lost,218,42,0,0,0,0,32,0,0,0,0,0
+CottonWoolSpots,added,14,2,0,0,0,0,2,0,0,0,0,0
+CottonWoolSpots,lost,72,57,1,1,0,0,55,1,1,0,0,1

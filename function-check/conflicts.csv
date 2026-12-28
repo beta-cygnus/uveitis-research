@@ -1,0 +1,5 @@
+sex_code,genotype_code,erg_n,oct_n,agree,sex_only,genotype_only,both
+1,1,22,22,12,0,5,5
+1,2,22,22,9,3,7,3
+2,1,8,19,8,0,0,0
+2,2,9,21,8,1,0,0

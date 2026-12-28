@@ -2,6 +2,14 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Calculated which original visits a lab can prioritize
+
+The [screen](bridge/README.md) identifies 50 of 66 weekly intervals that could contain a vitreous decrease and structural rise in the same eye. Retrieving both endpoints takes 58 of 72 visits. One feasible history contains such a change in all 50 and another contains it in just one. The [two-stage alternative](bridge/adaptive/README.md) needs 39–58 visits. The [budget check](bridge/budget/README.md) shows how maximizing coverage can concentrate a small sample in two mice. The bounds require accurate sums. Current work challenges that premise.
+
+[Independent masks on unchanged photographs](exposure/README.md) show why a change of label matters. [Repeated rabbit measurements](repeat/README.md) show how the ratio to the fellow eye can fall even as absolute amplitude rises. The workbook timing conflicts with the article. In [a potential mouse join](function-check/README.md), 24 of 61 matching local numbers disagree in sex or genotype. None of these separate checks proves a new injury in the original mice.
+
+The [109-command timing comparison](parallel/Work.md) ran 3.28× faster with four local workers, saving 69.5% of median wall time. The original Amdahl prediction was 9.26% optimistic. Cross-checking [two offline calculators](decision/README.md) now covers every legal grade input, 6,675 amplitude cases and 114 invalid inputs. [Current assignments](TASKS.md) include the evidence register, visibility stress and an eye-event budget.
+
 ## 28 December 2026 · Set a transfer test for the larger local queue
 
 The [new comparison](parallel/Expansion.md) freezes 109 Python commands in the preceding commit. It includes a three-worker run and tests whether the previous 3.58% effective serial fraction predicts the expanded workload. This runs alongside four research assignments. No time estimate for literature discovery is implied.

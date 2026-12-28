@@ -52,6 +52,8 @@ CORE = (
     "outside-transfer/transfer.py",
     "outside-transfer/test_transfer.py", "outside-transfer/matched/matched.py",
     "outside-transfer/matched/test_matched.py", "flip/check.py",
+    "decision/fixtures.py --full", "parallel/efficiency.py", "bridge/tie_check.py", "bridge/possible.py", "bridge/screen.py",
+    "bridge/adaptive/certificate.py", "bridge/budget/budget.py", "repeat/compare.py", "repeat/test_compare.py", "function-check/audit.py", "exposure/verify.py",
 )
 EXAMPLES = {
     "archive/archive.py": ("same-eye-v1", {"all.joint": [2, 1], "all.joint_upper": [5, 3]}),
@@ -65,7 +67,7 @@ EXAMPLES = {
     "denominator/denominator.py": ("same-eye-denominator-v1", {"hypothetical.lower.fraction": "1/2",
                                                               "hypothetical.upper.fraction": "2/3"}),
 }
-NODE = ("webcheck/parity.py --page Explore.html", "webcheck/extended.py", "app/display.cjs", "webcheck/boundary.cjs", "serial/check.cjs")
+NODE = ("webcheck/parity.py --page Explore.html", "webcheck/extended.py", "app/display.cjs", "webcheck/boundary.cjs", "serial/check.cjs", "decision/exhaust.cjs")
 
 
 def commands(python_only, browser):
