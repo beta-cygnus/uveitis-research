@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Fix the independent mouse transfer test before computing outcomes
+
+The [new comparison](validation/profiles/mouse/PLAN.md) uses an existing [mouse control archive](outside/README.md), with all four current panels and a separate older panel. It tests direction at known nominal strength labels and whether a simulated 25% scale reduction can escape detection. Data layout and earlier side results are already known. The [task graph](TASKS.md) shows four parallel checks before the comparison. This is an assay challenge, without repeated visits or uveitis outcomes.
+
 ## 28 December 2026 · Verify all six public downloads and replay both suites from the release
 
 [Bristol-Optics-Kit.zip](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-profiles/Bristol-Optics-Kit.zip) contains 17 files plus a manifest. All 669 files in the [full archive](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-profiles/Bristol-Optics.zip) and all 17 in the kit matched the tagged source. The downloaded project passed all 166 core commands and all 31 current commands. [Verification and digests](validation/leads/Verification.md) include the offline checks with and without electrical recordings. No additional animal records were released or obtained.

@@ -1,8 +1,53 @@
-# Bristol · External validation and simulations
+# Bristol · Mouse control and sensitivity check
+
+**2026-12-28 10:18 UTC** · 1 of 7 complete · 4 active · 2 planned · three external questions open.
+
+[Test plan](validation/profiles/mouse/PLAN.md) · [Previous 16 tasks](Leads.svg) · [Evidence needed](validation/leads/README.md) · [All dependencies](tasks.csv)
+
+The new tasks test transfer from rabbit to mouse measurement controls and sensitivity to a known digital signal change. W1 precedes the outcome calculation. Source inspection and preparation of the independent methods began in parallel. No scores or ERG crosswalks from a uveitis archive are inferred.
+
+```mermaid
+flowchart LR
+    L12["L12 · Profiles release"]:::done
+    W1["W1 · Fix the mouse test"]:::done
+    L12 --> W1
+    W2["W2 · Recover control profiles"]:::active
+    W1 --> W2
+    W3["W3 · Check the endpoint"]:::active
+    W1 --> W3
+    W4["W4 · Solve independently"]:::active
+    W1 --> W4
+    W5["W5 · Test the profile solver"]:::active
+    W1 --> W5
+    W6["W6 · Compare measured and simulated peaks"]:::planned
+    W2 --> W6
+    W3 --> W6
+    W4 --> W6
+    W5 --> W6
+    W7["W7 · Check and publish"]:::planned
+    W6 --> W7
+    classDef done fill:#e3f4ef,color:#0c5049,stroke:#8fc7bb
+    classDef active fill:#e4f0ff,color:#12559e,stroke:#90b8e4
+    classDef planned fill:#ffffff,color:#415a6d,stroke:#bdcfdc
+```
+
+| Task | Status | Evidence | Prerequisites |
+|---|---|---|---|
+| W1 | done | **[Fix the mouse test](validation/profiles/mouse/PLAN.md)** · Set the strength splits, unit of analysis and perturbation before computing outcomes. | L12 |
+| W2 | active | **Recover control profiles** · Check the archive, eye sides, normalized peaks and agreement with the earlier comparison. | W1 |
+| W3 | active | **Check the endpoint** · Verify intensity labels, peak definition and recording limits from the paper. | W1 |
+| W4 | active | **Solve independently** · Cross-check both input orders and the boundary at equality without the profile solver. | W1 |
+| W5 | active | **Test the profile solver** · Specify the comparisons, eligible subset, paired outcomes and panels. | W1 |
+| W6 | planned | **Compare measured and simulated peaks** · Report direction, detection and losses missed under each assumption. | W2 W3 W4 W5 |
+| W7 | planned | **Check and publish** · Reproduce on a clean public copy and update the lab decision and task graph. | W6 |
+
+The four middle tasks can share one stage. At equal task durations, W1, those four tasks, W6 and W7 take 7, 5, 5 or 4 stages on 1–4 workers. The exact lower bound is 3 + ⌈4/p⌉ for p interchangeable workers. Each required barrier is explicit. Four reach the four-stage chain. The [earlier 16-task proof](parallel/LeadSchedule.md) ends at L12. For the two successive phases the bounds add to 23, 14, 11 and 9 stages. Those are scheduling calculations with no overhead. [Measured performance](validation/profiles/parallel/README.md) refers to a separate software test.
+
+## Previous 16 tasks
 
 **2026-12-28 10:12 UTC** · 16 of 16 complete · 0 active · 0 planned · three external questions open.
 
-[View the current 16-task graph](Leads.svg) · [Optimal schedule](parallel/LeadSchedule.md) · [See the nested two-wave tests](validation/profiles/coupled/PLAN.md) · [Four-source decisions](validation/leads/README.md)
+[View the 16-task graph](Leads.svg) · [Optimal schedule](parallel/LeadSchedule.md) · [See the nested two-wave tests](validation/profiles/coupled/PLAN.md) · [Four-source decisions](validation/leads/README.md)
 
 Four follow-up tasks (L13–L16) test heterogeneous input, dates and retinal regions, computation time and archive linkage. The [analysis plan](validation/leads/PLAN.md) distinguishes original same-eye evidence from control datasets and simulations. The [register](tasks.csv) includes earlier work. The 65-task diagram below covers a completed phase.
 
