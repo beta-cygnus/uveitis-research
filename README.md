@@ -24,6 +24,8 @@ Independent computational project for discussion with ocular inflammation resear
 
 **Source correction and transfer** · The [thesis](theses/README.md) confirms the three [original curves](validation/Vector.md). We previously described A3c incorrectly. It is the total of **all six** clinical scores. A [comparison in 60 mice at another facility](outside/README.md) failed to reproduce the relative direction of the dark and light side differences. A [coding check](partial-link/README.md) records why a missing cell grade must remain missing.
 
+**[Which score would trigger a review?](components/README.md)** The only forced example occurs while the overall score rises. A different interval has a flat score despite a two-point structural rise. [Two algorithms](components/independent/README.md) agree across 24 settings. The [second facility](outside-transfer/README.md) also shows why a fixed comparison side can matter even when the pattern across lighting conditions differs.
+
 ## Where to start
 
 | Question | Evidence and next test |

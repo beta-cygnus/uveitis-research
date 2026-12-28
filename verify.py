@@ -47,6 +47,9 @@ CORE = (
     "fields-link/quality.py", "fields-link/readers.py", "fields-link/test_checks.py",
     "outside/outside.py", "outside/test_outside.py", "partial-link/check.py",
     "theses/vectors.py", "components/input.py",
+    "components/summary.py", "components/limits.py", "components/test_limits.py",
+    "components/independent/test_graph.py", "outside-transfer/transfer.py",
+    "outside-transfer/test_transfer.py",
 )
 EXAMPLES = {
     "archive/archive.py": ("same-eye-v1", {"all.joint": [2, 1], "all.joint_upper": [5, 3]}),

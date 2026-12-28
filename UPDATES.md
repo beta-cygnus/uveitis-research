@@ -2,6 +2,14 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Tested all feasible eye histories under four definitions of a decline
+
+In these [six published mice](components/README.md), the vitreous score fell 23 times across 66 weekly intervals. S, a structural grade, rose in seven of the 23. The complete score fell 12 times with one S rise. That one disappears if we omit visits where the plot and caption conflict. The M4 interval forcing a same-eye event has a **rising** complete score. This is a comparison of ordinal grades. The data cannot date tissue damage.
+
+Two [independent algorithms](components/independent/README.md) agree on 24 sets of eye-level bounds. Each of 96 [hypothetical witness histories](components/witnesses.csv) reproduces its target. The [next sensitivity check](components/Visibility-plan.md) asks what a missed structural grade can do to both the event and its denominator.
+
+In [60 different control mice](outside-transfer/README.md), the 20% shortfall rule for three of six measurements occurred in 2.66% of all-right dark assignments and 0.06% of all-left dark assignments. The difference was larger under light adaptation. The Paris sample has no recording dates and deserves a separate analysis. The [register](TASKS.md) now tracks matched selection rules and a newly located human table.
+
 ## 28 December 2026 · Resolved the mouse plot ambiguities and challenged the side pattern elsewhere
 
 [Separate drawing objects](theses/README.md) in the Auckland thesis confirm 234 plotted values. [Ignoring the three target panels](validation/Vector.md), a second computation identifies the same one of 128 sets. Our earlier description of A3c was incorrect. It totals all six components. The plot matches 78 of 78 sums. These are the original mice, without eye keys. The [planned score comparison](components/PLAN.md) will separate a change in vitreous from a change in total score.

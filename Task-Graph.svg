@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1106" width="1240" height="1106" role="img" aria-labelledby="title desc"><title id="title">Bristol same-eye validation</title><desc id="desc">20 of 30 new tasks complete · 4 active · 6 planned · 40 earlier tasks complete · 3 evidence questions open. Four research streams converge on a linkage review. A fixed compute benchmark runs separately. The register contains all dependencies.</desc><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#65839b"/></marker></defs><rect width="1240" height="1106" fill="#f5f8fa"/><g font-family="Segoe UI, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1106" width="1240" height="1106" role="img" aria-labelledby="title desc"><title id="title">Bristol same-eye validation</title><desc id="desc">23 of 32 new tasks complete · 4 active · 5 planned · 40 earlier tasks complete · 3 evidence questions open. Four research streams converge on a linkage review. A fixed compute benchmark runs separately. The register contains all dependencies.</desc><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#65839b"/></marker></defs><rect width="1240" height="1106" fill="#f5f8fa"/><g font-family="Segoe UI, Arial, sans-serif">
 <text x="35" y="39" fill="#137369" font-size="17" font-weight="700" text-anchor="start">BRISTOL   /   INDEPENDENT VALIDATION</text>
-<text x="1205" y="39" fill="#496579" font-size="17" font-weight="500" text-anchor="end">2026-12-28 06:55 UTC</text>
+<text x="1205" y="39" fill="#496579" font-size="17" font-weight="500" text-anchor="end">2026-12-28 07:00 UTC</text>
 <text x="35" y="86" fill="#173449" font-size="38" font-weight="600" text-anchor="start">Which records follow the same eye?</text>
-<text x="35" y="122" fill="#496579" font-size="19" font-weight="400" text-anchor="start">20 of 30 new tasks complete · 4 active · 6 planned · 40 earlier tasks complete · 3 evidence questions open</text>
+<text x="35" y="122" fill="#496579" font-size="19" font-weight="400" text-anchor="start">23 of 32 new tasks complete · 4 active · 5 planned · 40 earlier tasks complete · 3 evidence questions open</text>
 <text x="35" y="171" fill="#365770" font-size="16" font-weight="700" text-anchor="start">PARALLEL WORK   /   EACH COLUMN TRACKS ONE ASSIGNMENT</text>
 <path d="M165 262 v18" stroke="#65839b" stroke-width="2.5" fill="none" stroke-linejoin="round" marker-end="url(#a)"/>
 <path d="M165 352 v18" stroke="#65839b" stroke-width="2.5" fill="none" stroke-linejoin="round" marker-end="url(#a)"/>
@@ -85,24 +85,24 @@
 <text x="651" y="486" fill="#0c685e" font-size="15" font-weight="700" text-anchor="start">Y23   ·   DONE</text>
 <text x="651" y="515" fill="#173449" font-size="21" font-weight="600" text-anchor="start">Thesis review</text>
 </g>
-<g data-task="Y24"><rect x="935" y="461" rx="11" width="270" height="71" fill="#e4f0ff" stroke="#90b8e4" stroke-width="1.3"/>
-<text x="951" y="486" fill="#12559e" font-size="15" font-weight="700" text-anchor="start">Y24   ·   ACTIVE</text>
+<g data-task="Y24"><rect x="935" y="461" rx="11" width="270" height="71" fill="#e3f4ef" stroke="#8fc7bb" stroke-width="1.3"/>
+<text x="951" y="486" fill="#0c685e" font-size="15" font-weight="700" text-anchor="start">Y24   ·   DONE</text>
 <text x="951" y="515" fill="#173449" font-size="21" font-weight="600" text-anchor="start">Score components</text>
 </g>
-<g data-task="Y25"><rect x="35" y="551" rx="11" width="270" height="71" fill="#e4f0ff" stroke="#90b8e4" stroke-width="1.3"/>
-<text x="51" y="576" fill="#12559e" font-size="15" font-weight="700" text-anchor="start">Y25   ·   ACTIVE</text>
-<text x="51" y="605" fill="#173449" font-size="21" font-weight="600" text-anchor="start">Second algorithm</text>
+<g data-task="Y32"><rect x="35" y="551" rx="11" width="270" height="71" fill="#e4f0ff" stroke="#90b8e4" stroke-width="1.3"/>
+<text x="51" y="576" fill="#12559e" font-size="15" font-weight="700" text-anchor="start">Y32   ·   ACTIVE</text>
+<text x="51" y="605" fill="#173449" font-size="21" font-weight="600" text-anchor="start">Overlap + solver Y25</text>
 </g>
-<g data-task="Y26"><rect x="335" y="551" rx="11" width="270" height="71" fill="#e4f0ff" stroke="#90b8e4" stroke-width="1.3"/>
-<text x="351" y="576" fill="#12559e" font-size="15" font-weight="700" text-anchor="start">Y26   ·   ACTIVE</text>
-<text x="351" y="605" fill="#173449" font-size="21" font-weight="600" text-anchor="start">Design + case Y30</text>
+<g data-task="Y31"><rect x="335" y="551" rx="11" width="270" height="71" fill="#e4f0ff" stroke="#90b8e4" stroke-width="1.3"/>
+<text x="351" y="576" fill="#12559e" font-size="15" font-weight="700" text-anchor="start">Y31   ·   ACTIVE</text>
+<text x="351" y="605" fill="#173449" font-size="21" font-weight="600" text-anchor="start">Weights + Y26, Y30</text>
 </g>
 <g data-task="Y27"><rect x="635" y="551" rx="11" width="270" height="71" fill="#e4f0ff" stroke="#90b8e4" stroke-width="1.3"/>
 <text x="651" y="576" fill="#12559e" font-size="15" font-weight="700" text-anchor="start">Y27   ·   ACTIVE</text>
 <text x="651" y="605" fill="#173449" font-size="21" font-weight="600" text-anchor="start">Repeat ERG search</text>
 </g>
-<g data-task="Y28"><rect x="935" y="551" rx="11" width="270" height="71" fill="#ffffff" stroke="#bdcfdc" stroke-width="1.3"/>
-<text x="951" y="576" fill="#51687b" font-size="15" font-weight="700" text-anchor="start">Y28   ·   PLANNED</text>
+<g data-task="Y28"><rect x="935" y="551" rx="11" width="270" height="71" fill="#e4f0ff" stroke="#90b8e4" stroke-width="1.3"/>
+<text x="951" y="576" fill="#12559e" font-size="15" font-weight="700" text-anchor="start">Y28   ·   ACTIVE</text>
 <text x="951" y="605" fill="#173449" font-size="21" font-weight="600" text-anchor="start">Visibility and score</text>
 </g>
 <path d="M621 728 V742 H315 V758" stroke="#65839b" stroke-width="2.5" fill="none" stroke-linejoin="round" marker-end="url(#a)"/>

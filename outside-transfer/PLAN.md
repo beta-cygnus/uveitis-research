@@ -1,0 +1,10 @@
+# A second archive for the six-mouse question
+
+The JAX scenario and earlier Paris side summaries are known. Before calculating the threshold events in this archive, fix these comparisons.
+
+* Among [the same 60 current control mice](../outside/README.md), use the dark and light b-wave columns at +0.3 log. Retain only complete positive pairs in both. Use the exact decimal right/left ratios. A right index passes when R/L ≤ 0.8, a left index when R/L ≥ 1/0.8. Require at least three hits out of six. Also show 10%, 20%, 30% inclusive and at least half among four, six and eight.
+* First select different mice uniformly without replacement among those 60, using all right, exactly half right assigned uniformly, or all left. Also measure how often **the same set** passes for just one fixed side versus both. Directional transfer means a larger all-right than all-left probability for dark, as in [the JAX scenario](../control/Design.md). Describe the light result separately. A measurement setting need not transfer between studies.
+* Estimate finite sampling spread using exact count distributions. Compare the main 20% six-mouse scenario with choosing one of four named control panels uniformly before choosing six mice within the panel. Panels represent reported study groupings, never dates. Show each panel separately, omit each, and add the six older controls only as a sensitivity. No weighting or pooling across facilities.
+* Check availability and repeat the six-mouse scenario with any one or any six of the 60 measurement records omitted. Give attainable extremes, with no estimate of missingness probabilities. These are stress cases, not observed omissions. Do not extrapolate to animals absent from the archive or claim an independent-site prevalence.
+
+After seeing a larger light than dark difference, check the comparison by omitting the *same* mice across both conditions. Count the fewest omissions that erase the light-minus-dark gap and compute joint extremes for six omissions. Never subtract separately optimized missing-record bounds.
