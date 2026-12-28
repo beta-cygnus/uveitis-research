@@ -1,5 +1,9 @@
 # Same-eye evidence in preclinical uveitis
 
+**[ERG recording tool](Calibration.html) · [One-page lab note](Calibration.pdf) · [Run the examples](RECORDINGS.md) · [Findings and limits](validation/next/calibration/README.md) · [Tasks](TASKS.md)**
+
+Could an apparent change in retinal response reflect the recording? In [one minipig right eye](validation/next/calibration/bridge/Inputs.md) with paired recordings and terminal tissue grades, an apparent requirement for lower effective input vanishes if shared trough movement can vary across strengths. With one defined set of assumptions, the permitted input range widens from 0.459–0.957 to 0.388–2.614 times baseline. This does not measure visibility. The [offline calculator](RECORDINGS.md) checks whether one starting profile is consistent with a lab's own accepted recordings across dates.
+
 **[Download the Bristol kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-archive/Bristol-Archive-Kit.zip) · [Open the two-page Bristol note](SameEye.pdf) · [Five-minute walkthrough](START-HERE.md) · [Offline explorer](SameEye.html) · [Current results](validation/next/README.md) · [Task graph](Calibration.svg) · [Research updates](UPDATES.md)**
 
 Would a second archived OCT view change a statement about recovery in the same eye? [One Bristol example](validation/next/planes/README.md) shows why it is worth checking. All three central counts increased while 18 separate positions went from 30 to 11 optical peaks in total. That comparison demonstrates a sampling problem. It cannot identify cells or measure whole-eye inflammation.
@@ -12,7 +16,7 @@ The [three-visit recording check](validation/next/calibration/Linked.md) makes o
 
 **All three external questions remain open.** No eligible independent source in the [78-record review](validation/Evidence.md) provided the required same-eye inflammation and injury grades, comparable visibility or quality-accepted repeat ERGs. Separate controls challenge assumptions. They cannot fill a missing measurement in another study.
 
-[Full project and checksums](validation/next/Verification.md) · [Tasks and dependencies](TASKS.md) · [Measurement and code checks](validation/next/Checks.md) · [Amdahl benchmark](validation/next/parallel/README.md) · [Full verification timing](validation/next/parallel/Batch.md) · [Updated timing and schedule proof](validation/next/calibration/Schedule.md) · [Next decisions](NEXT.md)
+[Earlier archive kit and checksums](validation/next/Verification.md) · [Tasks and dependencies](TASKS.md) · [Measurement and code checks](validation/next/Checks.md) · [Amdahl benchmark](validation/next/parallel/README.md) · [Full verification timing](validation/next/parallel/Batch.md) · [Updated timing and schedule proof](validation/next/calibration/Schedule.md) · [Next decisions](NEXT.md)
 
 Independent, exploratory research. No institutional affiliation, endorsement or clinical use. The Bristol-derived counts and results are for non-commercial use under the [source terms](validation/next/planes/README.md). Other datasets retain their respective terms and credits.
 

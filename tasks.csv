@@ -154,8 +154,8 @@ K04,Evidence,Use verified paired traces,Test a common scale on the eleven measur
 K05,Audit,Check explicit fits,"Independently verify parameters, positive amplitudes and marker use.",K01,done,2026-12-28 21:48:33,validation/next/calibration/verify.py
 K06,Lead,Test longitudinal conflict,Exhibit a contradiction or a verified compatible assignment.,K02 K03 K05,done,2026-12-28 21:49:44,validation/next/calibration/Linked.md
 K08,Performance,Verify the expanded graph,Check dependencies and the extra degree of parallelism.,K03,done,2026-12-28 21:53:59,validation/next/calibration/Schedule.md
-K07,Review,Reassess practical value,Say what the laboratory could rule out and what remains unknown.,K04 K06,active,2026-12-28 21:49:44,validation/next/calibration/README.md
-K09,Release,Check the published work,Reproduce the new calculations and public release receipts.,K07 K08,planned,2026-12-28 21:37:12,validation/next/calibration/Checks.md
+K07,Review,Reassess practical value,Say what the laboratory could rule out and what remains unknown.,K04 K06,done,2026-12-28 22:19:59,validation/next/calibration/README.md
+K09,Release,Check the published work,Reproduce the new calculations and public release receipts.,K07 K08,active,2026-12-28 22:19:59,validation/next/calibration/Checks.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md
 Q3,External,Functional endpoint,Quality-qualified linked amplitudes with the same measure and units over time,F2 M3,external,2026-12-28 04:16:55,mouse/README.md

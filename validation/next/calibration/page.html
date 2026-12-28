@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; worker-src blob:; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Can recording changes explain both ERG waves?</title>
+<style>[[styles]]</style>
+</head>
+<body>
+<main>
+<header>
+<div class="meta"><b>PRECLINICAL UVEITIS &nbsp; / &nbsp; ELECTRORETINOGRAPHY</b><span>Offline research tool</span></div>
+<h1>Can recording changes explain both ERG waves?</h1>
+<p>A change in scale affects both amplitudes. Moving their shared trough adds the same amount to each. Test what those two changes can explain.</p>
+<nav aria-label="Recording checks">
+<button id="goChart" aria-controls="chart" aria-pressed="true"><span>01</span> Shayan chart</button>
+<button id="goPaired" aria-controls="paired" aria-pressed="false"><span>02</span> Paired recordings</button>
+<button id="goInput" aria-controls="illumination" aria-pressed="false"><span>03</span> Effective light</button>
+<button id="goLocal" aria-controls="local" aria-pressed="false"><span>04</span> Your archive</button>
+</nav>
+</header>
+<noscript>Enable JavaScript for local calculations. No network service is required.</noscript>
+<section id="chart" aria-labelledby="goChart">
+<div class="two">
+<article>
+<div class="spread"><div class="kicker">REG-2.3 &nbsp; / &nbsp; WEEKS 8 AND 10</div>
+<label class="line">Chart allowance <select id="radius"><option value="2">±2 px</option><option value="4" selected>±4 px</option></select></label></div>
+<h2>One point needs a different starting ratio</h2>
+<p>For the eye with the largest week-10 a-wave change, every possible week-8 pairing falls short. Assume the same ten eyes and eye-specific baselines, positive a magnitudes and up to 20 µV of shared trough movement.</p>
+<figure id="ratio" aria-label="Limits on the starting a-wave share of both amplitudes">
+<figcaption>Starting a amplitude as a share of a + b</figcaption>
+<div class="spread"><b>Week 8 · all candidate pairs</b><output id="max8"></output></div>
+<div class="rail"><i id="bar8"></i></div>
+<div class="spread"><b>Week 10 · largest a change</b><output id="min10"></output></div>
+<div class="rail"><i id="bar10"></i></div>
+<div class="ticks"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
+</figure>
+<p class="small">Bars show necessary limits. The gap rules out a fit for any gain under these assumptions. If every starting b peak lay above the reference, week 10 alone would fail.</p>
+</article>
+<aside class="note">
+<div class="kicker">WHAT COULD OVERTURN IT?</div>
+<h2 id="extra" aria-live="polite"></h2>
+<p>That much extra allowance on every plotted change permits a fit across all three weeks, including week 12, with a 300 µV limit on the combined contribution of gain. This is a mathematical threshold. Actual precision is unknown.</p>
+<hr>
+<h3>Check one eye first</h3>
+<p>Verify the largest week-10 a change, its week-0 amplitudes and its link to week 8. A different eye or reference there can remove the conflict. Missing labels alone cannot.</p>
+</aside>
+</div>
+<article class="spacer">
+<div class="kicker">SENSITIVITY CHECK &nbsp; / &nbsp; 5,376 SETTINGS</div>
+<h2>What fits if the assumptions change?</h2>
+<p>Each column is a tested limit on the shared offset. Both readings of the same chart agree. The upper example stays fixed to Reg-2.3 and 20 µV.</p>
+<div class="controls">
+<label>Display<select id="series"><option value="A">Reg-2.3</option><option value="B">Vit D-15</option></select></label>
+<label>a convention<select id="sign"><option value="1">Magnitude</option><option value="-1">Reversed</option></select></label>
+<label>Starting order<select id="order"><option value="either">Either</option><option value="higher">b above a</option></select></label>
+<label>Gain contribution, µV<select id="cap"></select></label>
+<label>Chart allowance<select id="gridPx"><option value="2">±2 px</option><option value="4" selected>±4 px</option></select></label>
+</div>
+<div class="matrix" id="grid"></div>
+<p id="thresholds" class="result" aria-live="polite"></p>
+<details><summary>Assumptions and limits</summary>
+<p>In each eye the changes in a and b magnitudes are x = tz + u and y = (1−t)z + u. At baseline t = A/(A+B), and z = (g−1)(A+B) depends on a positive recording gain g. The limits apply to |z| and |u| in µV. Unmeasured baseline sizes are unrestricted. The gain limit is an amplitude contribution, not a percentage.</p>
+<p>A separate fit allows a different starting ratio by visit. A linked fit holds it fixed within the same eye across weeks 8, 10 and 12. A check mark means a construction exists under independent marker intervals. A dash rules it out under these assumptions. The calculation allows all pairings and omits animal summary constraints. It cannot recover the original keys or determine the cause.</p>
+</details>
+</article>
+<p class="source">Derived from <a href="https://doi.org/10.1016/j.exer.2026.111312" rel="noreferrer" target="_blank">Shayan et al., Figure 4B</a>. Ten chart points per panel. The baseline convention, original pairings and recording precision require confirmation. <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/validation/next/calibration/Linked.md" rel="noreferrer" target="_blank">Read the proof</a>.</p>
+</section>
+<section id="paired" aria-labelledby="goPaired" hidden>
+<article>
+<div class="kicker">INDEPENDENT DATA &nbsp; / &nbsp; 11 MINIPIG RIGHT EYES</div>
+<h2>How much movement would each eye need?</h2>
+<p>Assume unchanged effective input and one uncapped positive gain across the selected dark-adapted strengths in each eye. Allow a separate shift of the shared trough at each strength. These paired recordings are from an ocular safety study outside uveitis.</p>
+<div class="controls model">
+<label>Allowance per value <output id="pctOut"></output><input type="range" min="0" max="35" value="10" step="1" id="tolerance"></label>
+<label>Shift limit, µV<select id="limit"></select></label>
+<fieldset><legend>Retained steps</legend><div class="choice">
+<label><input type="checkbox" value="3" checked>3</label>
+<label><input type="checkbox" value="4" checked>4</label>
+<label><input type="checkbox" value="5" checked>5</label>
+<label><input type="checkbox" value="6" checked>6</label>
+</div></fieldset>
+<button type="button" id="restore">Restore example</button>
+</div>
+<p id="pigSummary" class="result" aria-live="polite"></p>
+<div id="pairs">
+<table><thead><tr><th>Eye</th><th class="num">Required shift</th><th>What fits</th><th class="more">Gain at minimum</th></tr></thead><tbody id="pigRows"></tbody></table>
+<p class="small">Each minimum is the smallest possible maximum |shift| across retained steps. Gains and shifts are rounded for display only. A dash means no gain works even with unrestricted shifts.</p>
+</div>
+</article>
+<div class="two spacer">
+<article><h3>Why the two distances matter</h3><p>The difference b − a runs directly from the reference to the peak. Shared trough movement cancels. With exact readings at all four strengths, none of the eleven profiles has a single gain that accounts for this difference.</p><p>Try 20% and compare omitting step 3 with omitting step 5. Eye B435 can fit in either case, but the shift needed is very different.</p></article>
+<aside class="note"><h3>What the allowance means</h3><p>At a fraction e, a printed value m permits fitted values from m/(1+e) to m/(1−e). Each magnitude at both visits may vary separately. Zero allows no rounding. All settings are hypothetical. A single step generally offers little discrimination.</p></aside>
+</div>
+<p class="source">Derived from the Institute of Animal Physiology and Genetics, Czech Academy of Sciences, <a href="https://doi.org/10.5281/zenodo.15130305" target="_blank" rel="noreferrer">Full-field electroretinography data</a>, 2025, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>. Selected and transcribed paired right-eye distances. One of 12 pairs failed the sign check. Strength labels do not verify matched input or signal quality. <a href="https://github.com/beta-cygnus/uveitis-research/tree/main/validation/next/calibration/observed" target="_blank" rel="noreferrer">Source checks</a>.</p>
+</section>
+<section id="illumination" aria-labelledby="goInput" hidden>
+<div class="two">
+<article>
+<div class="spread"><div class="kicker">B416 &nbsp; / &nbsp; RIGHT EYE</div><label class="line">Log-slope limit <select id="steep"><option value="0.5">0.5</option><option value="1" selected>1</option></select></label></div>
+<h2>Can these traces tell us whether more light reached the retina?</h2>
+<p>The result depends on how the trough was marked at each strength. Hold gain between 1/1.10 and 1.10, with 10% allowance on each reported magnitude. Both rows use the same measured eye.</p>
+<figure class="inputScale">
+<figcaption>Compatible input ratio, later divided by earlier</figcaption>
+<div class="spread"><b>No shared offset</b><output id="dimRange"></output></div>
+<div class="rail"><i id="dimBar"></i></div>
+<div class="spread"><b>Offset up to 8.50 µV¹</b><output id="wideRange"></output></div>
+<div class="rail"><i id="wideBar"></i></div>
+<div class="ticks"><span>⅓×</span><b>1× unchanged</b><span>3×</span></div>
+</figure>
+<p class="small">Log scale. Each ratio permits a separate fitted response curve. ¹ The exact limit is 84151/9900 µV, just over 8.50. The added digits specify the calculation only.</p>
+</article>
+<aside class="note">
+<div class="kicker">WHAT WOULD DISTINGUISH THEM?</div>
+<h2>Check variation across strengths</h2>
+<p>A common offset of the same size at every step cannot explain unchanged or brighter input here. At these gain and reading limits, the last offset must exceed the first by at least <strong>5.06 µV</strong>.</p>
+<hr>
+<p>Review independent bounds on gain, trough marking and other errors. Avoid counting the same error twice. If those bounds are unavailable, leave the direction undecided. Clearer OCT images cannot supply the missing light measurement.</p>
+</aside>
+</div>
+<article class="spacer">
+<div class="spread"><div class="kicker">ALL 11 EYES &nbsp; / &nbsp; LOG-SLOPE LIMIT 1</div>
+<label class="line">Allowance per value<select id="allowance"><option value="0">0%</option><option value="5">5%</option><option value="10" selected>10%</option><option value="20">20%</option></select></label></div>
+<h2>How many eyes fit unchanged input?</h2>
+<p>Each cell counts eyes out of 11 at the stated limit on the offset at each strength. A gain cap G allows any gain from 1/G through G. In the last row, any positive gain is allowed.</p>
+<table class="fits"><caption>Maximum absolute offset in µV</caption>
+<thead><tr><th>Gain cap</th><th>0</th><th>5</th><th>10</th><th>20</th><th>50</th><th>100</th></tr></thead>
+<tbody id="fits"></tbody></table>
+<p class="result" id="fixedSummary" aria-live="polite"></p>
+<details><summary>What this model assumes</summary>
+<p>The underlying a-wave magnitude cannot fall as strength increases. The b-wave may rise then fall once. Both response curves obey the stated cap on absolute log slope. One gain applies to both and to every step. The assumed input ratio shifts both curves horizontally. At each later strength, the same signed shift is added to both predicted amplitudes. The Paired recordings tab omits the gain cap and response shape restrictions.</p>
+<p>B416 has terminal atrophy and inflammatory cells recorded in the same eye. No earlier tissue score is available. This safety-study example cannot establish the course of uveitis. Effective input, quality and recording errors were not independently calibrated.</p></details>
+</article>
+<p class="source">Adapted right-eye measurements from the Institute of Animal Physiology and Genetics, Czech Academy of Sciences, <a href="https://doi.org/10.5281/zenodo.15130305" target="_blank" rel="noreferrer">Full-field electroretinography data</a>, 2025, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>. <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/validation/next/calibration/bridge/Inputs.md" target="_blank" rel="noreferrer">Continuous interval proof and limitations</a>.</p>
+</section>
+<section id="local" aria-labelledby="goLocal" hidden>
+<article>
+<div class="kicker">LOCAL ONLY &nbsp; / &nbsp; ABSOLUTE AMPLITUDES</div>
+<h2>Can one baseline fit every visit?</h2>
+<p>Both examples are fictional. Try the three-visit example to see why two successful comparisons can conflict. For real records, use authorized coded data only. Check eye, side, reference, strength, trace sets, weighting and quality first. Keep the full roster and all exclusions separately.</p>
+<div class="fileact"><button id="useDemo">Pair example</button><button id="useCycle">Three-visit example</button><button id="saveDemo">Save pair CSV</button><button id="saveCycle">Save three visits CSV</button><button id="saveBlank">Save blank CSV</button><button id="clear">Clear</button></div>
+<details id="format"><summary>Required CSV format and stopping rules</summary>
+<pre>animal,eye,visit,step,a_uv,b_uv,accepted
+DEMO_A,L,0,1,10,20,yes</pre>
+<p>Use the exact header. Local animal codes start with an uppercase letter and contain up to 24 uppercase letters, digits, hyphens or underscores. Reserve DEMO_ for fictional examples. Eye is L or R. Visit is 0 for baseline and 1–9999 for later visits. Step is 1–9999. Include the same visit and step codes for every eye, with one to three later visits and up to 16 steps.</p>
+<p>Supply positive µV magnitudes measured from reference to trough and that trough to peak. Use plain numbers with up to six digits on either side of the decimal point. Use yes only after independent acceptance. Do not use changes, mixed protocols or unknown references. Plain unquoted ASCII, no spaces or leading zeroes, up to 2,048 rows and 200,000 bytes.</p>
+<p>Missing individual rows fail. A consistently wrong key or a whole missing step, eye or visit can pass. Compare the totals against your source before interpreting the result.</p></details>
+<div class="inputs"><label>Local CSV<input id="csv" type="file" accept=".csv,text/csv"></label>
+<label>Shift limit, µV<input type="text" inputmode="decimal" id="uLocal" autocomplete="off" value="5"></label>
+<label>Allowance per value, %<input type="text" inputmode="decimal" id="eLocal" autocomplete="off" value="0"></label>
+<button type="button" class="primary" id="compute">Check pairs</button></div>
+<p class="small">For imported data, enter both limits. Use 0–50% per value with the same definition as in Paired recordings. Zero treats reported values as exact. This page sends no data and makes no persistent copy. Clear the results or close the page when finished.</p>
+<p id="progress" role="status" hidden>Checking linked dates locally. Select Clear to cancel.</p>
+<div id="alert" role="alert" hidden></div>
+<div id="report" hidden><p id="localSummary" class="result" aria-live="polite"></p><h3>One baseline per eye and strength</h3><p id="together"></p><p id="cycleExplain" hidden>In this example, the allowed peak-to-reference differences must rank step 2 above 1, then 3 above 2, then 1 above 3. A gain preserves their order. A shared trough shift cancels from each difference.</p><hr><h3>Separate comparisons with visit 0</h3><table><thead><tr><th>Result</th><th class="num">Pairs</th><th class="num">Eyes</th><th class="num">Animals</th></tr></thead><tbody id="localRows"></tbody></table><p id="worst"></p></div>
+</article>
+<aside class="note spacer"><h3>How to read the two results</h3><p>Each follow-up has one gain across strengths. The first check requires the same fitted starting amplitudes at all dates. The separate comparisons can refit the starting values when the allowance is positive. Only pair counts add across the table. Eyes and animals can repeat.</p></aside>
+<p class="source"><a href="https://github.com/beta-cygnus/uveitis-research/tree/main/validation/next/calibration/records" target="_blank" rel="noreferrer">Local analysis guide and reproducible code</a>. A fit does not establish a recording artifact. Review trace selection, matched input and shape before interpreting any failure.</p>
+</section>
+<footer>Exploratory research only. These calculations cannot determine tissue injury, visibility, treatment benefit or clinical care. No institutional endorsement.</footer>
+</main>
+<script>const DATA=[[data]];</script>
+<script>[[fit]]</script>
+<script>[[joint]]</script>
+<script>[[intake]]</script>
+<script>[[ui]]</script>
+</body>
+</html>

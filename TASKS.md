@@ -1,8 +1,8 @@
 # Bristol · How much could recording changes explain?
 
-**2026-12-28 21:55 UTC** · 7 of 9 complete · 1 active · 1 planned. The archived 20 tasks are complete. Three external validation questions remain open.
+**2026-12-28 22:19 UTC** · 8 of 9 complete · 1 active · 0 planned. The archived 20 tasks are complete. Three external validation questions remain open.
 
-[Current graph](Calibration.svg) · [Current analysis](validation/next/calibration/PLAN.md) · [Complete task table](tasks.csv) · [Archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) · [Data requirements](validation/PLAN.md)
+[Current graph](Calibration.svg) · [Current analysis](validation/next/calibration/README.md) · [Complete task table](tasks.csv) · [Archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) · [Data requirements](validation/PLAN.md)
 
 ```mermaid
 flowchart LR
@@ -23,10 +23,10 @@ flowchart LR
     K05 --> K06
     K08["K08 · Verify the expanded graph"]:::done
     K03 --> K08
-    K07["K07 · Reassess practical value"]:::active
+    K07["K07 · Reassess practical value"]:::done
     K04 --> K07
     K06 --> K07
-    K09["K09 · Check the published work"]:::planned
+    K09["K09 · Check the published work"]:::active
     K07 --> K09
     K08 --> K09
     classDef done fill:#e3f4ef,color:#0c5049,stroke:#8fc7bb
@@ -43,8 +43,8 @@ flowchart LR
 | K05 | done | **[Check explicit fits](validation/next/calibration/verify.py)** · Independently verify parameters, positive amplitudes and marker use. | K01 |
 | K06 | done | **[Test longitudinal conflict](validation/next/calibration/Linked.md)** · Exhibit a contradiction or a verified compatible assignment. | K02 K03 K05 |
 | K08 | done | **[Verify the expanded graph](validation/next/calibration/Schedule.md)** · Check dependencies and the extra degree of parallelism. | K03 |
-| K07 | active | **Reassess practical value** · Say what the laboratory could rule out and what remains unknown. | K04 K06 |
-| K09 | planned | **Check the published work** · Reproduce the new calculations and public release receipts. | K07 K08 |
+| K07 | done | **[Reassess practical value](validation/next/calibration/README.md)** · Say what the laboratory could rule out and what remains unknown. | K04 K06 |
+| K09 | active | **Check the published work** · Reproduce the new calculations and public release receipts. | K07 K08 |
 
 Four parts can start together after K01. K06 requires the bound, search and independent verifier. The chain K01 → K03 → K06 → K07 → K09 takes five equal stages. A four-worker schedule attains five. This is a model of dependencies. The [measured worker speedups](validation/next/parallel/README.md) apply to the software.
 

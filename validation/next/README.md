@@ -2,7 +2,7 @@
 
 **Bring one question to Bristol.** If infiltrate appears to have disappeared on a horizontal OCT line, how often does a second available orientation still show it, and how often was that already known? Use an existing experiment only if the answer could change a report. No new animal work, clinician-facing recommendation or transfer of images is proposed.
 
-[Two-page discussion note](../../SameEye.pdf) · [Offline explorer](../../SameEye.html) · [View guide](tool/README.md) · [Pilot and file fields](pilot/README.md) · [Checks](Checks.md) · [Task graph](../../SameEye.svg)
+[New ERG recording check](calibration/README.md) · [Two-page discussion note](../../SameEye.pdf) · [Offline explorer](../../SameEye.html) · [View guide](tool/README.md) · [Pilot and file fields](pilot/README.md) · [Checks](Checks.md) · [Archive graph](../../SameEye.svg) · [Recording graph](../../Calibration.svg)
 
 ## Why do this?
 

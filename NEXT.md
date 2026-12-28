@@ -4,6 +4,8 @@
 
 Start with the [review of two OCT orientations](validation/next/Impact.md) and the [offline example](START-HERE.md). Check whether days 21 and 35 exist for the same eyes before testing the disappearance question. Stop if no statement would change. Use the [mouse control](MouseGuide.md) to challenge the measurement assumption, then the [offline walkthrough](Profiles.md) to test the reporting argument. A [matched single-pair threshold](validation/profiles/mouse/Threshold.md) reproduced all 45 primary flags. Add complexity only if the extra strengths change interpretation at comparable error limits. The [four-source review](validation/leads/README.md) explains why a different starting date, an interpolated grade or a different recording gain can change the conclusion. Request no new measurements. Without a verified eye key, stop the longitudinal claim.
 
+If matched absolute electrical records exist, use the [recording check](RECORDINGS.md). Prioritize Shayan’s maximum week-10 a point and its original reference. At Bristol, independently bound the gain, strength-specific marker movement and any remaining error. If neither direction can be excluded, leave the direction of effective input unidentified. [One linked example](validation/next/calibration/bridge/Inputs.md) shows why. If comparable records do not exist, proceed only with the independent OCT question.
+
 ## Check these opportunities in order
 
 | Priority | Candidate and decision | Evidence needed to proceed |

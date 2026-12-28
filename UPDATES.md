@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · An offline laboratory check with one starting profile per eye
+
+[Calibration.html](Calibration.html) now contains four views. Use the [one-page note](Calibration.pdf) and [quick guide](RECORDINGS.md) to inspect Shayan, test the paired right-eye profiles, compare the effective input ranges and try a fictional three-visit conflict. A coded file can be checked entirely on site. The program does not upload or save local records. A [direct independent solver](validation/next/calibration/records/LP.md) agreed on 834 software checks. All 28 recording commands and 48 browser layouts passed locally, including invalid imports and cancellation. Eight of nine follow-up tasks are complete. Reproducing the public package is next.
+
 ## 28 December 2026 · A movable trough removes the apparent direction of the light change
 
 B416 is the one minipig right eye with paired ERGs and recorded atrophy plus inflammatory cells at endpoint. Under a 1.10 gain cap, 10% per-value allowance and slope limit 1, the [compatible input interval](validation/next/calibration/bridge/Inputs.md) expands from 0.459–0.957 with no shift to 0.388–2.614 with a shift bound of 84151/9900 µV. Any unchanged or brighter fit requires at least 5.06 µV of variation across strengths. This is a sensitivity result outside uveitis. At a 10 µV limit, [five of eleven eyes](validation/next/calibration/bridge/Unchanged.md) allow unchanged input, up from two. Independent programs checked all 1,056 fixed-input settings and 80 selected peak/ratio combinations. The original explorer now makes its zero-offset assumption explicit. A [further workbook check](validation/next/calibration/Screen.md) found pooled mouse eyes and no eligible longitudinal eye key.

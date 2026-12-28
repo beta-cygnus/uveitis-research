@@ -4,7 +4,7 @@ Use **positive absolute amplitudes** from the same accepted traces, with known e
 
 **Stop** if you have only change scores, mismatched eyes, uncertain polarity, unreviewed traces or no common acquisition and measurement convention. Keep exclusions and the denominator separately. For a review decision, justify the limits independently of these outcomes. Otherwise label every run a hypothetical sensitivity check.
 
-For two or three follow-ups, also run the [shared baseline test](Joint.md). It checks whether the same starting values work across all dates. [Fictional counterexamples](Guardrails.md) show how rounding or swapped step labels can change a result.
+The [offline browser calculator](../../../../Calibration.html) includes the same pair and joint checks for one to three follow-ups. For two or three follow-ups on the command line, also run the [shared baseline test](Joint.md). It checks whether the same starting values work across all dates. [Fictional counterexamples](Guardrails.md) show how rounding or swapped step labels can change a result.
 
 ## Run offline
 
