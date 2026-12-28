@@ -16,6 +16,8 @@ Use the [two-visit form](Review-plan.md) with **Lab report**. For persistence at
 
 ## Current work
 
+**[Why a stable peak can hide opposite response changes](validation/profiles/Simulation.md)** · [Check existing archive files locally](validation/profiles/archive/README.md) · [When a second strength helps](validation/profiles/frontier/README.md) · [What two readers cannot establish](validation/profiles/selection/README.md) · [Check filled scores](validation/leads/provenance/README.md)
+
 [Analysis plan](validation/leads/PLAN.md) · [Shayan](validation/leads/shayan/README.md) · [Zhang](validation/leads/zhang/README.md) · [Crabtree](validation/leads/crab/README.md) · [Harvard](validation/leads/harvard/README.md) · [Independent primate series](validation/leads/primate/README.md) · [Optical test](validation/profiles/Method.md) · [Failed prediction](validation/profiles/Control.md) · [Current task graph](TASKS.md) · [New Amdahl test](validation/profiles/parallel/README.md) · [Last checked release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-validation.1)
 
 ## What to bring to a lab

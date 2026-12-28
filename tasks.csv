@@ -111,13 +111,13 @@ L04,Rodent,Crabtree,"Check analysis side, accessible files and reader requiremen
 L05,Lead,Harvard,Compare metadata with published figures. Preserve uncertain dates and units.,Z8,done,2026-12-28 09:39:04,validation/leads/harvard/README.md
 L06,Lead,Response model,Distinguish effective light from vertical response on an ordered curve with bounded error.,L01,done,2026-12-28 09:10:05,validation/profiles/Method.md
 L07,Lead,Test held-out peaks,Predict the middle strength and test linkage and measurement assumptions.,L06,done,2026-12-28 09:10:05,validation/profiles/Control.md
-L08,Lead,Simulate joint observations,"Test clearing, shared reader error and technical exclusions with known truth.",L06,active,2026-12-28 09:10:05,validation/profiles/Simulation.md
+L08,Lead,Simulate joint observations,"Test clearing, shared reader error and technical exclusions with known truth.",L06,done,2026-12-28 09:46:42,validation/profiles/Simulation.md
 L09,Lead + audit,Review tool,Offer an offline example and local sensitivity check with explicit stop conditions.,L06,active,2026-12-28 09:10:05,Profile.html
 L10,Rodent,Check calculations independently,Compare with an independent solution and check edge cases and examples.,L06,done,2026-12-28 09:10:05,validation/profiles/Checks.md
 L13,Rodent,Check heterogeneous responses,Prove which combinations of input changes can reproduce the published means and SDs.,L06,done,2026-12-28 09:39:04,validation/leads/harvard/Heterogeneity.md
 L14,Animal,Check an independent primate series,Verify printed eye labels and examine sensitivity to date and retinal region.,Z8,done,2026-12-28 09:38:06,validation/leads/primate/README.md
 L15,Audit,Time the profile workload,"Compare one, two and four workers with the prespecified Amdahl prediction.",L10,done,2026-12-28 09:38:06,validation/profiles/parallel/README.md
-L16,Audit,Link existing records locally,Test recording keys and coverage in a local batch using fictional records.,L06,active,2026-12-28 09:38:06,validation/profiles/archive/README.md
+L16,Audit,Link existing records locally,Test recording keys and coverage in a local batch using fictional records.,L06,done,2026-12-28 09:46:42,validation/profiles/archive/README.md
 L11,Evidence + lead,Reconcile validation gaps,"Assess source overlap, separate direct from partial evidence and rank the next existing record.",L02 L03 L04 L05 L13 L14,active,2026-12-28 09:39:04,validation/leads/README.md
 L12,Lead,Verify and publish,Reproduce from a public copy and publish a concise Bristol handoff and research summary.,L07 L08 L09 L10 L11 L15 L16,planned,2026-12-28 09:02:46,validation/leads/Verification.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md

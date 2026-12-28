@@ -10,6 +10,10 @@ Smallest result that changes it ____________________ Minimum coverage and accept
 
 One experiment and archive version __________ Original eligibility and exclusions __________
 
+Check the provenance of each grade ___ Observed directly ___ Filled or carried forward ___ Uncertain ___
+
+Preserve reported totals. Mark any filled or unverifiable component missing in the direct comparison. A full numeric worksheet can include values inferred from earlier or later visits.
+
 Verify animal, side and consecutive study days A ___ → B ___ against the original roster and schedule. Keep both eyes under one animal code and retain every eligible eye, including missing visits. Stop an affected comparison if its keys or scale cannot be verified. Stop the review if nothing could change the report.
 
 | Check separately | Fix before review |

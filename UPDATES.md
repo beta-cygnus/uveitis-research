@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Replay a joint visibility and ERG simulation through the archive tools
+
+In the [simulated example](validation/profiles/Simulation.md), three matched ERG peaks permit **a 25% smaller response with more effective input or a 40% larger response with less**. The middle peak is unchanged. The [exact sensitivity calculation](validation/profiles/frontier/README.md) shows when a second strength adds information. Our [local batch command](validation/profiles/archive/README.md) separates opposing scale directions, exclusions, eyes and distinct animals, and checks that reference peaks agree with the original report.
+
+Of 4,096 fictional combinations, 1,200 meet the field and reader requirements, 699 also have accepted recordings, and 402 are incompatible with an unchanged scale under both assumed input ranges. Only independently justifying the nondecreasing range supports a downward direction in that comparison. Even retaining [all 32 combinations of votes, field status, loss and acceptance](validation/profiles/selection/README.md), 0–368 of the 1,200 could have a previously hidden finding. These counts describe constructed examples. A [published rule for filling obscured grades from other visits](validation/leads/provenance/README.md) prompted a provenance check on the two-visit review form.
+
 ## 28 December 2026 · Test one light shift against two waves and check dates in an independent primate series
 
 In [the Harvard study’s published figure](validation/leads/harvard/README.md), one common horizontal shift fails at the nominal amplitude means. With individual shifts, [four constructive examples](validation/leads/harvard/Heterogeneity.md) preserve both waves’ means and SDs for their respective chart readings. Assuming eight complete units, no vertical change and zero amplitude error, at least three of eight need less than a tenth of the original effective input at the nominal readings. Permitting one-pixel variations already lowers that minimum to two. The shifts are hypothetical. The [registered files](ledger/Harvard.md) still lack verified headers.
