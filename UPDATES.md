@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Lower the priority of one archive for the three-outcome test
+
+All 12 [registered components](ledger/Harvard.md) of the Harvard candidate were identifiable through public file metadata during the outage. Seven point to Figure 7 ERG data. None specifically names the Figure 6 ocular measurements. The paper describes grade averaging by mouse and gives two different follow-up dates for ERG. The files may still support an electrical response check. Matching individual eyes, independent grade components and recording conditions are unverified.
+
 ## 28 December 2026 · Try the matching example offline
 
 [Explore.html](Explore.html) now includes **Eye match**. Change the week or the mouse whose complete structural histories are exchanged. Expand the constructed grades to see which rise changed groups. This exercise never guesses the correspondence in an actual archive. The [brief](Brief.pdf) and [tour](Start.md) show how it affects the proposed review.

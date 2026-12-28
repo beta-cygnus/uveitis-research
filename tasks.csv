@@ -7,6 +7,7 @@ V4,Lead,Fixed miss counts,"Compare random placement, directed placement and corr
 V5,Methods,Structural persistence,Condition complete paths on no latent decline and report support,V4,done,2026-12-28 04:16:55,sensitivity/README.md
 V6,Lead,Linked grade uncertainty,Compute exact bounds for an archive when only partial views may hide one category,V4 T1,done,2026-12-28 04:24:04,intervals/README.md
 F1,Evidence,Direct data search,"Separate indexed papers, retrievable files and verified eye keys",,done,2026-12-28 04:16:55,ledger/SEARCH.md
+F1a,Lead,File-level evidence,Determine which registered files identify ERG or eye grades in the Harvard candidate,F1,done,2026-12-28 05:09:01,ledger/Harvard.md
 F2,Evidence,Rat endpoints,"Check inflammation, photoreceptor loss and ERG at animal level",F1,done,2026-12-28 04:16:55,ledger/README.md
 F3,Anatomy,Labelled primate eyes,"Compare localized findings, thickness and ratio versus amplitude",F1,done,2026-12-28 04:16:55,adjacent/README.md
 F4,Anatomy,Veterinary comparisons,Audit paired b-wave responses and missing anatomy in seven horses,F1,done,2026-12-28 04:16:55,vet/README.md
@@ -37,7 +38,7 @@ H2,Lead,Reproduction and scaling,"Time identical work on one, two and four worke
 H3,Lead,Lab decision brief,"Provide a one-meeting archive proposal, alternatives and stopping criteria",V6 V7 F6 F7 M6 M7 T3 T4 T5 T6 T7 T8 T9 F8 F9 H1 H5,done,2026-12-28 04:52:03,Brief.pdf
 V8,Lead,Eye correspondence,Test whether a single unknown left-right match changes the direction of the comparison,V2 V3 T6 H5,done,2026-12-28 05:02:20,pairing/README.md
 H6,Lead,Interactive eye match,Recalculate the matched example offline and cross-check all 84 comparison settings,V8 H5,done,2026-12-28 05:04:49,app/README.md
-H4,Lead,Release checks,"Check the extracted package, references and public repository",H2 H3 H6,active,2026-12-28 04:44:44,VERIFICATION.md
+H4,Lead,Release checks,"Check the extracted package, references and public repository",H2 H3 H6 F1a,active,2026-12-28 04:44:44,VERIFICATION.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md
 Q3,External,Functional endpoint,Quality-qualified linked amplitudes with the same measure and units over time,F2 M3,external,2026-12-28 04:16:55,mouse/README.md

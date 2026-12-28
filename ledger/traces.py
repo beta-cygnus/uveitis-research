@@ -105,6 +105,7 @@ def check_ledger():
     archive=read('archive.csv')
     figshare=read('figshare.csv')
     anchors=read('anchors.csv')
+    components=read('harvard.csv')
     expected={'I':3,'III A':5}
     if not all([
         counts=={k:v['count'] for k,v in queries.items()},
@@ -112,6 +113,13 @@ def check_ledger():
         len(article_ids)==743,
         sum(v['prior_pmc']=='0' for v in article_ids)==596,
         sum(h['public_record'].startswith('10.') for h in hits)==490,
+        len({r['file_doi'] for r in components})==len(components)==12,
+        all(r['file_doi'].startswith('10.7910/dvn/ize4oa/') and r['level_checked']=='metadata'
+            and r['metadata_url']=='https://api.datacite.org/dois/'+r['file_doi']
+            and (r['paper_item']=='Fig 7')==('ERG' in r['file_title'])==(r['endpoint_group']=='ERG')
+            for r in components),
+        collections.Counter(r['paper_item'] for r in components)==
+            {'Fig 1':1,'Fig 5':1,'Fig 7':7,'Fig 8':1,'Table 2':1,'Table 3':1},
         len({v['pmcid'] for v in archive})==41,
         sum(v['path'].endswith('.xml') for v in archive)==28,
         sum(v['path'].endswith('.xml') and v['prior_pmc']=='0' for v in archive)==19,
