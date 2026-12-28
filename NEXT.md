@@ -2,6 +2,8 @@
 
 **The best next test is a small retrospective comparison with an independent eye key.** A useful result would change a specific sentence about improvement, separate structural reporting from inflammation, or change which existing images receive masked review. A site already doing this consistently may have little use for another analysis.
 
+Use the [offline walkthrough](Profiles.md) to test the reporting argument first. The [four-source review](validation/leads/README.md) explains why a different starting date, an interpolated grade or a different recording gain can change the conclusion. Request no new measurements. Without a verified eye key, stop the longitudinal claim.
+
 ## Check these opportunities in order
 
 | Priority | Candidate and decision | Evidence needed to proceed |

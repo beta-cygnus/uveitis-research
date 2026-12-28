@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Release the offline profile workbench and test two recorded waves together
+
+[Profile.html](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Profile.html) has three offline views for one wave, two waves and a fictional visibility review. The [walkthrough](Profiles.md) starts with the same peak pairs fitting opposite scale changes. [Two waves together](validation/profiles/coupled/README.md) can expose an incompatibility that fitting each separately misses. [A second calculation](validation/profiles/coupled/Reverse.md) tests the constraints in reverse order. All 972 selection settings, five browser widths, invalid entries and local-only operation passed the [page test](validation/profiles/test-page.cjs).
+
+In the [planned control](validation/profiles/coupled/Rabbit.md), six of ten eyes in five rabbits failed within-visit ordering. Of the four remaining eyes in two animals, three could fit a shared input shift only with separate gains. The next pair of blocks had **zero** such cases. This is a reason to inspect the recordings before interpreting a scale change. The [four-lead decision](validation/leads/README.md) keeps all three independent questions open. [Live task graph](Leads.svg).
+
 ## 28 December 2026 · Reject a placeholder endpoint and require observed grades
 
 The two-visit [Python](window/report.py) and [browser](Validation.html) reports now reject a requested endpoint of `NONE` if the recording table contains any data rows. Earlier versions could count an electrical decline if the user and the recording rows both specified that placeholder. Repeat any such analysis with an actual verified endpoint. This did not affect the supplied `DARK_B` examples. An omitted recording file and a header-only file still support image review with no qualified electrical pairs. Both [unit tests](window/test_status.py) and [browser checks](decision/test-report.cjs) cover the distinction.

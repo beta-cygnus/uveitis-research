@@ -89,7 +89,9 @@
       inspect(q);
       previous = q;
     }
-    return {within: error(w), minimum: error(best), intervals: union(parts),
+    const below = parts.some(([a]) => cmp(a,one) < 0);
+    const above = parts.some(([,b]) => b === null || cmp(b,one) > 0);
+    return {within: error(w), minimum: error(best), intervals: union(parts), below, above,
             fixed: cmp(best, h) <= 0, ordered};
   }
 

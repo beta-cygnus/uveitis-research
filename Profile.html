@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-tLnylMYpfyQ5qldteXhtosEzlbYr+L7plHzimYURu2o=' 'sha256-Oj3DAg8QzZIWY0CKtbAt/JbDmpBIs5chRXvQzpcr9pc=' 'sha256-O1Bi1XNCDj6XojQkymxE0N5qFp1OOgnPvl2EfgHGKlg='; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
+<title>Same-eye research · Light and response</title>
+<style>
+:root{color-scheme:light;--bg:#f6f6f2;--surface:#fff;--ink:#142e37;--muted:#49616a;--soft:#e8efed;--accent:#00695f;--later:#a24615;--tint:#e2f3ed;--warm:#fff0df;--line:#d6dfdc;--focus:#1c63cb;--alert:#952937}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1160px;margin:auto;width:calc(100% - 72px)}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.03em;line-height:1.12}
+h1{font-size:clamp(35px,4vw,51px);margin:27px 0 8px}
+h2{font-size:clamp(26px,2.65vw,35px)}
+h3{font-size:16px;font-weight:650}
+p{max-width:85ch}
+p+p{margin-top:9px}
+small,.small{font-size:13px;line-height:1.48;color:var(--muted)}
+.mast{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 0 16px;border-bottom:1px solid var(--line)}
+.brand,.tag,.eyebrow{display:flex;align-items:center;gap:9px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.brand svg{width:37px;height:25px;flex:none}
+.tag{letter-spacing:.05em;color:var(--muted);font-size:11px;text-align:right}
+.intro{color:var(--muted);font-size:16px}
+nav{display:flex;align-items:stretch;gap:26px;margin:22px 0 23px;border-bottom:1px solid var(--line)}
+button,input,select,textarea{font:inherit;color:inherit}
+button,select,summary{cursor:pointer}
+button{border:1px solid var(--line);border-radius:7px;background:var(--surface);padding:8px 14px;font-size:14px;font-weight:600}
+button:hover{background:var(--soft)}
+button:disabled{opacity:.5;cursor:default}
+nav button{color:var(--muted);border:0;background:none;border-bottom:3px solid transparent;margin-bottom:-1px;font-size:15px;border-radius:0;padding:8px 0 11px}
+nav button:hover{color:var(--accent);background:none}
+nav button[aria-pressed=true]{border-color:var(--accent);color:var(--ink);font-weight:700}
+nav button span{color:var(--accent);margin-right:8px;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.grid{display:grid;grid-template-columns:minmax(315px,.86fr) minmax(0,1.68fr);align-items:start;gap:22px}
+.grid>*{min-width:0}
+.setup,.readout{background:var(--surface);border:1px solid var(--line);border-radius:15px}
+.setup{padding:21px 22px}
+.readout{overflow:hidden}
+.titleline{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.link{border:0;background:none;padding:4px;color:var(--accent);font-size:13px;text-decoration:underline;text-underline-offset:3px}
+label,.label{display:block;font-size:13px;font-weight:650}
+select,input,textarea{background:var(--surface);color:var(--ink);border:1px solid #a6b9b6;border-radius:7px;padding:8px 10px;width:100%;font-size:15px;font-variant-numeric:tabular-nums;min-width:0}
+select{padding-right:24px;text-overflow:ellipsis}
+select:focus,input:focus,textarea:focus{border-color:var(--focus)}
+select+small{display:block;margin-top:7px}
+input[aria-invalid=true]{border-color:var(--alert)}
+input::placeholder{color:var(--muted)}
+input:disabled{opacity:.6}
+textarea{resize:vertical;font:14px/1.6 Consolas,monospace;min-height:112px}
+.field{margin-top:15px}
+.field>input,.field>select,.field>.withunit,.field>div{margin-top:6px}
+.withunit{position:relative}
+.withunit span{position:absolute;right:12px;top:8px;color:var(--muted)}
+.withunit input{padding-right:32px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+table{font-variant-numeric:tabular-nums;border-collapse:collapse;width:100%;text-align:left;table-layout:fixed}
+th{font-weight:600;font-size:12px;color:var(--muted)}
+th,td{padding:3px;text-align:right;overflow-wrap:anywhere}
+td input{padding:7px 6px;text-align:right;font-size:15px}
+td:first-child,th:first-child{padding-left:0}
+td:last-child,th:last-child{width:30px;padding-right:0}
+.kill{display:block;padding:3px 5px;font-size:20px;color:var(--muted);background:none;border:0;line-height:1.5}
+.rowtools{display:flex;gap:12px;justify-content:space-between;align-items:center;margin-top:7px}
+details{padding:12px 0 0}
+summary{font-weight:600;font-size:14px;color:var(--accent)}
+details p, details textarea{margin-top:10px}
+details button{margin-top:6px}
+#issue,#pasteissue{color:var(--alert);font-weight:600;font-size:14px}
+#issue:empty,#pasteissue:empty{display:none}
+#issue{margin:12px 0}
+#prompt{padding:34px 26px}
+#prompt p{margin-top:12px}
+#assessment{padding:22px 26px;background:var(--tint)}
+#assessment.caution{background:var(--warm)}
+#assessment.caution .eyebrow{color:var(--later)}
+.eyebrow{font-size:11.5px;letter-spacing:.115em}
+#assessment h2{margin:7px 0 8px}
+#assessment p{line-height:1.43;font-size:15px}
+.plot{padding:19px 26px 15px}
+.legend{display:flex;gap:17px;color:var(--muted);font-size:13px;align-items:center;flex-wrap:wrap}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.dot,.sq{background:var(--accent);height:10px;width:10px;border-radius:100%}
+.sq{border-radius:1px;background:var(--later)}
+.chart{display:block;width:100%;height:auto;font-variant-numeric:tabular-nums;overflow:visible;color:var(--muted)}
+.figcap{text-align:center;font-size:12px;color:var(--muted)}
+.readout section+section,.readout figure+section,hr{border:0;border-top:1px solid var(--line)}
+hr{margin:19px 0}
+.range{padding:15px 26px 17px}
+.numbers{margin:9px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-variant-numeric:tabular-nums}
+.numbers span{background:var(--soft);border-radius:6px;font-weight:600;font-size:15px;padding:3px 9px;overflow-wrap:anywhere}
+.numbers em{font-style:normal;font-size:13px;color:var(--muted)}
+.meters{display:grid;grid-template-columns:1fr 1fr;background:var(--surface)}
+.meters div{padding:15px 25px;min-width:0}
+.meters div+div{border-left:1px solid var(--line)}
+.meters strong{display:block;line-height:1.2;font:600 23px/1.3 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.help{padding:19px 24px;margin:18px 0 0;border-block:1px solid var(--line)}
+.help p{max-width:100ch;color:var(--muted);font-size:14px}
+.note{padding:16px 26px;font-size:14px;color:var(--muted);max-width:none}
+.tip{margin-top:14px;color:var(--muted)}
+footer{display:flex;justify-content:space-between;gap:16px;padding:22px 0 35px;font-size:12.5px;color:var(--muted)}
+#selectionHead{background:var(--tint);padding:22px 26px}
+#selectionHead h2{margin:8px 0}
+#selectionResult{padding:20px 26px}
+#steps{font-variant-numeric:tabular-nums}
+.step{margin:16px 0 10px}
+.step strong{margin-left:auto}
+.track{display:flex;height:15px;overflow:hidden;margin-top:6px;border-radius:4px;background:var(--soft)}
+.real{background:var(--accent)}
+.hiddenpart{background:var(--later)}
+.stage{font-size:14px;display:flex;align-items:baseline;gap:9px}
+.sub{margin:4px 0;font-size:12.5px;color:var(--muted)}
+#rangeMsg,#qualityMsg{font-size:14px;margin-top:9px}
+#selection button{margin-top:17px}
+@media(prefers-color-scheme:dark){
+ :root{color-scheme:dark;--bg:#111d21;--surface:#19292e;--ink:#f1f6f1;--muted:#b4c8cb;--line:#395052;--soft:#293f44;--accent:#70d9bf;--later:#ffb17a;--tint:#193c38;--warm:#422e21;--focus:#8fcaff;--alert:#ffb6ba}
+ select,input,textarea{border-color:#627c7d}
+}
+@media(max-width:830px){
+ .wrap{width:calc(100% - 36px)}
+ .grid{grid-template-columns:1fr;gap:16px}
+ .setup{padding:18px 20px}
+ .intro{font-size:15px}
+}
+@media(max-width:520px){
+ .wrap{width:calc(100% - 24px)}
+ .titleline{align-items:baseline}
+ .brand{letter-spacing:.04em;font-size:11px;gap:5px}
+ .tag{font-size:10px;letter-spacing:.02em}
+ nav{margin:14px 0 18px;gap:18px}
+ nav button{font-size:14px}
+ nav button span{display:none}
+ .setup,.plot,.range,#assessment,.help,#selectionHead,#selectionResult,.note{padding:16px}
+ h1{font-size:34px;margin-top:21px}
+ .meters div{padding:12px 15px}
+ .meters strong{font-size:20px}
+ .meters small{display:block}
+ input,select,textarea,td input{font-size:16px}
+ .legend{gap:10px}
+ footer{display:block}
+ footer span{display:block;margin-top:10px}
+}
+@media(pointer:coarse){button,input,select,.kill,summary{min-height:44px}td:last-child,th:last-child{width:43px}.kill{width:40px}}
+@media print{
+ :root{color-scheme:light;--bg:#fff;--surface:#fff;--ink:#142e37;--muted:#374e5a;--line:#c5d4d2;--accent:#00695f;--later:#9c3c11;--tint:#e2f3ed;--warm:#fff0df}
+ *{print-color-adjust:exact}
+ .wrap{width:100%}body{font-size:11pt}nav,.rowtools,.kill,button,details:not([open]){display:none}h1{font-size:26pt}
+ .grid{grid-template-columns:34% 1fr;gap:10px}.setup,.plot,#assessment,.range{padding:11px}
+ td input,input,select{border:0;padding:0;font-size:10pt}
+ .mast{padding:8px 0}.intro{font-size:11pt;margin-bottom:15px}.setup,.readout{break-inside:avoid}
+}
+
+#twinHead{padding:22px 26px;background:var(--tint)}
+#twinHead.caution{background:var(--warm)}
+#twinHead.caution .eyebrow{color:var(--later)}
+#twinHead h2{margin:7px 0 8px}
+#twinHead p{font-size:15px;line-height:1.43}
+#twinPrompt{padding:30px 26px}
+#twinPrompt p,#checks{margin-top:12px}
+#twoIssue{color:var(--alert);font-size:14px;font-weight:600}
+#twoIssue:empty{display:none}
+#twinData{margin-top:8px;line-height:1.65;font-size:13.5px;white-space:pre;overflow:auto}
+#checks div{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:7px 0;color:var(--muted);border-bottom:1px solid var(--line);font-size:14px}
+#checks strong{color:var(--ink);text-align:right}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:12px}
+.duo>div{min-width:0}
+.duo h3{font-weight:500;color:var(--muted);font-size:14px}
+#pairCaution{margin-top:8px}
+.intro{max-width:100ch}
+#pairBands:empty{display:none}
+@media(max-width:1040px) and (min-width:831px),(max-width:620px){
+ .duo{grid-template-columns:1fr;gap:10px}
+}
+@media(max-width:600px){
+ nav{gap:12px;justify-content:space-between}nav button{font-size:13px;line-height:1.25}
+ #twinHead{padding:16px}#twinData{font-size:13px;line-height:1.55}
+}
+@media(max-width:382px){
+ nav button{max-width:32%} .brand{font-size:10px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="mast">
+<div class="brand"><svg viewBox="0 0 40 26" aria-hidden="true"><path d="M1 13Q10 1 20 1T39 13Q30 25 20 25T1 13Z" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M5 13H13L16 17L20 6L24 20L27 13H35" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/></svg> Same-eye research</div>
+<div class="tag">Preclinical &nbsp; / &nbsp; Offline</div>
+</div>
+<h1>What changed in this eye?</h1>
+<p class="intro">Compare recorded ERG peaks across two visits. See which changes in light input and response size fit the same readings.</p>
+</header>
+<noscript>Enable local JavaScript in a current browser to run the calculations.</noscript>
+<nav aria-label="Research questions">
+<button id="toProfile" type="button" aria-controls="profile" aria-pressed="true"><span>01</span>Response profile</button>
+<button id="toPair" type="button" aria-controls="pair" aria-pressed="false"><span>02</span>Two waves</button>
+<button id="toSelection" type="button" aria-controls="selection" aria-pressed="false"><span>03</span>Visibility simulation</button>
+</nav>
+<main>
+<div id="profile">
+<div class="grid">
+<div class="setup">
+<div class="titleline"><label for="example">Starting profile</label><button class="link" id="clear" type="button">Clear entries</button></div>
+<select id="example" autocomplete="off">
+<option value="cross">An unchanged middle peak</option>
+<option value="only">Input change alone</option>
+<option value="rabbit">Rabbit reference · b-wave</option>
+<option value="empty">An incompatible shape</option>
+<option value="local">Enter local numbers</option>
+</select>
+<small id="exampleNote"></small>
+<div class="field">
+<h3>Matched peaks</h3>
+<small id="units">Linear strength in cd·s/m² and peaks in µV</small>
+<table aria-describedby="units">
+<thead><tr><th scope="col">Strength</th><th scope="col">Earlier</th><th scope="col">Later</th><th scope="col" aria-label="Remove"></th></tr></thead>
+<tbody id="dataRows"></tbody>
+</table>
+<div class="rowtools"><button type="button" id="add">+ Add row</button><span class="small" id="rowTotal"></span></div>
+<details id="pastePanel"><summary>Paste three numeric columns</summary>
+<label class="field" for="paste">One row per strength, no header or IDs</label>
+<small>Use commas, tabs or spaces. Replace all rows with 2–16 complete triples.</small>
+<textarea id="paste" autocomplete="off" spellcheck="false" placeholder="0.1,42,57.75&#10;1,231,231&#10;10,420,330"></textarea>
+<p id="pasteissue" role="alert"></p>
+<button type="button" id="apply">Replace rows</button></details>
+</div>
+<hr>
+<h3>Assumptions</h3>
+<label class="field" for="direction">Later input relative to earlier
+<select id="direction" autocomplete="off"><option value="both">Either direction · 0.5–2×</option><option value="up">Same or higher · 1–2×</option><option value="down">Same or lower · 0.5–1×</option><option value="same">No shift · 1×</option><option value="custom">Custom range</option></select></label>
+<div id="custom" class="two" hidden>
+<label class="field" for="lower">Lower factor<input id="lower" value="0.5" inputmode="decimal" autocomplete="off"></label>
+<label class="field" for="upper">Upper factor<input id="upper" value="2" inputmode="decimal" autocomplete="off"></label>
+</div>
+<label class="field" for="error">Error allowed per peak
+<div class="withunit"><input type="text" id="error" value="5" inputmode="decimal" autocomplete="off"><span>%</span></div></label>
+<p class="small tip">Choose these limits before reviewing a real profile. A clearer image alone cannot establish how much light reached the retina.</p>
+<div role="alert" id="issue"></div>
+</div>
+<div class="readout">
+<div id="prompt" hidden><h2>Check the inputs</h2><p id="how"></p></div>
+<div id="result">
+<section id="assessment" aria-live="polite" aria-atomic="true">
+<div class="eyebrow" id="status"></div>
+<h2 id="verdict"></h2>
+<p id="meaning"></p>
+</section>
+<figure class="plot">
+<div class="titleline"><h3>Recorded peaks <small>µV</small></h3>
+<div class="legend"><span><i class="dot"></i>Earlier</span><span><i class="sq"></i>Later</span></div></div>
+<svg id="peaks" class="chart" role="img" aria-label="Earlier and later amplitudes on a logarithmic strength axis"></svg>
+<figcaption class="figcap">Flash strength (cd·s/m², log scale)</figcaption>
+</figure>
+<section class="range">
+<div class="titleline"><h3>Compatible response scales</h3><small>1× means unchanged</small></div>
+<div id="ranges" class="numbers"></div>
+<svg id="bands" class="chart" aria-label="Allowed scales and reference at one" role="img"></svg>
+<p class="small" id="rounding"></p>
+</section>
+<section class="meters">
+<div><small>Minimum error for within-visit order</small><strong id="inOrder"></strong></div>
+<div><small>Minimum error for a fixed scale</small><strong id="fixedError"></strong></div>
+</section>
+<p class="note" id="guide"></p>
+</div>
+</div>
+</div>
+<details class="help"><summary>How to interpret the profile</summary>
+<p>An electroretinogram (ERG) records an electrical response. The earlier positive peaks follow an unknown nondecreasing curve F(s). Later peaks follow g F(qs), with one input multiplier q and one vertical scale g across strengths. Measurement error is relative to the true amplitude. Each observation may vary separately within the same bound. No slope or saturation limit is assumed.</p>
+<p>The solver tests every possible input order, including ties. Bars show the union of feasible positive scales on a logarithmic axis. An open end can extend without limit. Numeric labels are rounded. All comparisons and boundary decisions use exact arithmetic. A compatible scale is a possibility under these assumptions. It is neither a fitted estimate nor a confidence interval.</p>
+<p><strong>Before using local results</strong>, verify the same eye, two scheduled visits, waveform, adaptation, linear stimulus units, recording conditions and quality at every strength. Only enter authorised, accepted positive peaks on a defensibly rising branch. Keep excluded, nonrecordable, zero, poor and missing rows separately. Never discard a strength merely to obtain a fit. Do not paste identifiers or patient information. This page cannot verify source identity or trace quality.</p>
+<p>The fictional first example uses 462s/(1+s), q = 2 and g = 0.75. A different rising curve fits exactly with q = 0.5 and g = 1.4. The rabbit b-wave example uses Bach’s public recording table, study rank 1 right eye, first two blocks (Figshare 10.6084/m9.figshare.4246982.v1, CC BY 4.0). Session dating and quality remain uncertain. It is a measurement control.</p>
+</details>
+</div>
+<div id="pair" hidden>
+<div class="grid">
+<div class="setup">
+<div class="titleline"><label for="twinPick">Two waves from the same eye</label>
+<button type="button" id="clearPair" class="link">Clear entries</button></div>
+<select id="twinPick" autocomplete="off">
+<option value="differ">Rabbit · Wave disagreement</option>
+<option value="double">Rabbit · Two possible directions</option>
+<option value="reject">Rabbit · Ordering fails</option>
+<option value="demo">Fictional · Different scales</option>
+<option value="demo2">Fictional · Input change only</option>
+<option value="local">Enter local numbers</option>
+</select>
+<small id="twinNote"></small>
+<label for="twinData" class="field">Strength, a early, a late, b early, b late</label>
+<small>One row per flash, linear cd·s/m² and µV. Use spaces, tabs or commas. No header or IDs.</small>
+<textarea id="twinData" wrap="off" spellcheck="false" autocomplete="off" rows="6"></textarea>
+<p id="twoIssue" role="alert"></p>
+<label class="field" for="twinRange">Later/earlier input ratio for both waves
+<select id="twinRange" autocomplete="off"><option value="both">Either direction · 0.5–2×</option><option value="up">Same or higher · 1–2×</option><option value="down">Same or lower · 0.5–1×</option><option value="same">No shift · 1×</option><option value="custom">Custom range</option></select></label>
+<div id="twinExtra" class="two" hidden>
+<label class="field" for="twinLow">Lower factor<input id="twinLow" value="0.5" inputmode="decimal" autocomplete="off"></label>
+<label class="field" for="twinHigh">Upper factor<input id="twinHigh" value="2" inputmode="decimal" autocomplete="off"></label>
+</div>
+<label class="field" for="twinError">Error allowed per peak
+<div class="withunit"><input type="text" id="twinError" value="10" inputmode="decimal" autocomplete="off"><span>%</span></div></label>
+<p class="small tip">Use 2–16 complete rows. Verify that both waves came from the same accepted recordings. Check trace keys and the sign convention. Use comparable, observed positive amplitudes only. Never fill a gap.</p>
+</div>
+<div class="readout">
+<div id="twinPrompt" hidden><h2>Check both waves</h2><p id="twoHelp"></p></div>
+<div id="twinResult">
+<section id="twinHead" aria-live="polite" aria-atomic="true">
+<div class="eyebrow" id="twinFlag"></div>
+<h2 id="twinTitle"></h2>
+<p id="twinMeaning"></p>
+</section>
+<figure class="plot">
+<div class="titleline"><h3>Matched ERG peaks <small>µV</small></h3>
+<div class="legend"><span><i class="dot"></i>Earlier</span><span><i class="sq"></i>Later</span></div></div>
+<div class="duo">
+<div><h3>a-wave</h3><svg id="peakA" class="chart" role="img"></svg></div>
+<div><h3>b-wave</h3><svg id="peakB" class="chart" role="img"></svg></div>
+</div>
+<figcaption class="figcap">Flash strength (cd·s/m², log scale) · Separate amplitude axes</figcaption>
+</figure>
+<section class="range"><h3>What can be shared across both waves?</h3>
+<div id="checks"></div>
+<div class="numbers" id="pairBands"></div>
+<svg id="twinBands" class="chart" role="img" aria-label="Compatible common response scales"></svg>
+<p class="small" id="pairCaution"></p></section>
+</div>
+</div>
+</div>
+<details class="help"><summary>What a shared recording gain would mean</summary>
+<p>Each wave has its own positive, nondecreasing response curve. At the second visit a single input multiplier shifts both curves. First allow each wave its own vertical scale. Then require one scale across both waves, as a simple model of an overall recording gain. Finally test that this scale equals one. Every decision uses exact arithmetic before rounding.</p>
+<p>Only ranges at the same input multiplier may be combined. If an allowed shift puts all later inputs entirely above or below the earlier range, a free common scale always fits once each visit passes ordering. Overlap between two separately calculated ranges can be misleading. A failed common scale may reflect waveform-specific measurement problems, a nonmonotone response, an incorrect input range or physiological change. Do not infer injury or an anatomical location.</p>
+<p>The three public examples use earlier and later blocks 1 and 2 under the study key from Bach, Figshare 10.6084/m9.figshare.4246982.v1, CC BY 4.0. Recording quality and dates remain unresolved. Rank 4 has a disputed cross-block identifier. These examples demonstrate sensitivity in a rabbit recording control. Always verify the original side, visit, sign convention, waveform and trace quality for local research.</p>
+</details>
+</div>
+<div id="selection" hidden>
+<div class="grid">
+<div class="setup">
+<div class="eyebrow">Fictional archive</div>
+<h3 style="margin-top:8px">Which reading was hidden?</h3>
+<p class="small" style="margin-top:6px">All records show a vitreous fall, a structural rise and an unchanged fundus total. In some, the earlier image hid an existing finding.</p>
+<label class="field">Initially hidden share<select id="prior"><option>25%</option><option selected>50%</option><option>75%</option></select></label>
+<label class="field">Chance of a shared reader judgment<select id="shared"><option>0%</option><option selected>50%</option><option>100%</option></select></label>
+<label class="field">Field passes with genuine grade rise<select id="realPass"><option>50%</option><option selected>75%</option><option>100%</option></select></label>
+<label class="field">Field passes despite hidden finding<select id="hiddenPass"><option>0%</option><option selected>25%</option><option>50%</option><option>75%</option></select></label>
+<label class="field">Scale loss with real / hidden finding<select id="lossRates"><option value="75,25">75% / 25%</option><option value="50,50">50% / 50%</option><option value="25,75">25% / 75%</option></select></label>
+<label class="field">Trace accepted with / without loss<select id="accepted"><option value="50,75">50% / 75%</option><option value="75,50">75% / 50%</option><option value="100,100">100% / 100%</option></select></label>
+<button type="button" id="restore">Restore example</button>
+</div>
+<div class="readout">
+<div id="selectionHead" aria-live="polite" aria-atomic="true">
+<div class="eyebrow">After both votes and a field pass</div>
+<h2 id="selectionShare"></h2>
+<p id="rangeMsg"></p>
+</div>
+<div id="selectionResult">
+<div class="titleline"><h3>Where records drop out</h3>
+<div class="legend"><span><i class="dot"></i>True grade rise</span><span><i class="sq"></i>Earlier finding hidden</span></div></div>
+<div id="steps"></div>
+<p class="small">Weights out of 4,096 fictional combinations. Fractions are possible when you change the assumptions. Bar widths use the original denominator.</p>
+<hr>
+<h3>When the middle peak stays flat</h3>
+<p id="qualityMsg"></p>
+<button type="button" id="tryProfile">Inspect the simulated profile →</button>
+</div></div></div>
+<details class="help"><summary>Assumptions behind the visibility simulation</summary>
+<p>The recorded structural grade rises from 1 to 2. In the hidden class it was already 2. The disc score falls 2 to 1, vessel and tissue grades stay at 1 and the vitreous grade falls 3 to 2. Two masked readers each endorse a rise with probability 75% for a true grade change and 50% for an earlier hidden finding. The shared setting makes both respond to one common draw that fraction of the time. Otherwise they draw independently.</p>
+<p>The primary scenario treats votes, coverage and scale loss as independent within class. The range allows field decisions and reader votes to be dependent while retaining each class’s margins and the total passing both checks. Technical acceptance depends only on simulated scale loss. For the first example, even keeping the complete five-way table fixed, separate constructions allow 0–368 hidden among 1,200 selected, and 0–126 among 402 accepted losses when combinations have unit weights.</p>
+<p>All later inputs double. The vertical scale is 0.75 or 1. The displayed loss cases use the first profile at 5% tolerance. These are deliberately constructed examples. They cannot estimate the frequency of an obscured finding, retinal injury or an effect in any experiment.</p>
+</details>
+</div>
+</main>
+<footer><span>Independent research demonstration · No clinical or treatment interpretation</span><span>Works locally · No uploads or saved inputs</span></footer>
+</div>
+<script>
+// Two positive profiles, one unknown nondecreasing response. All decisions,
+// including equality of inputs and interval merging, precede Number conversion.
+(function (root) {
+  'use strict';
+  const UNIT = 1000000n;
+  const zero = [0n, 1n], one = [1n, 1n];
+
+  function decimal(value, allowZero = false) {
+    if (typeof value !== 'string' || value.length > 15 ||
+        !/^(?:0|[1-9][0-9]{0,7})(?:\.[0-9]{1,6})?$/.test(value)) {
+      throw new TypeError('Use plain decimal strings with up to 8 whole and 6 fractional digits.');
+    }
+    const [whole, fraction = ''] = value.split('.');
+    const units = BigInt(whole) * UNIT + BigInt(fraction.padEnd(6, '0'));
+    if (!allowZero && units === 0n) throw new RangeError('Positive values required.');
+    return units;
+  }
+
+  // A rational is [numerator, positive denominator]. null is an open upper limit.
+  function cmp(a, b) {
+    const d = a[0] * b[1] - a[1] * b[0];
+    return d < 0n ? -1 : d > 0n ? 1 : 0;
+  }
+  const max = (a, b) => cmp(a, b) > 0 ? a : b;
+  const number = a => Number(a[0]) / Number(a[1]);
+  const error = ([a,b]) => number([a-b, a+b]);
+
+  function union(parts) {
+    const result = [];
+    for (const [l, r] of parts.sort((a, b) => cmp(a[0], b[0]))) {
+      const last = result[result.length - 1];
+      if (last && last[1] === null) break;
+      if (!last || cmp(l, last[1]) > 0) result.push([l, r]);
+      else if (r === null || cmp(r, last[1]) > 0) last[1] = r;
+    }
+    return result.map(([l,r]) => [number(l), r === null ? null : number(r)]);
+  }
+
+  function analyze(input) {
+    const arrays = [input.s, input.x, input.y];
+    if (!arrays.every(v => Array.isArray(v) && v.length >= 2 && v.length <= 16 &&
+                           v.length === arrays[0].length)) {
+      throw new RangeError('Supply equal arrays of 2 to 16 strengths and peaks.');
+    }
+    const [s,x,y] = arrays.map(a => Array.from(a, v => decimal(v)));
+    if (s.some((v,i) => i && v <= s[i-1])) {
+      throw new RangeError('Strengths must increase strictly.');
+    }
+    const lo = [decimal(input.qmin), UNIT], hi = [decimal(input.qmax), UNIT];
+    const e = decimal(input.e, true);
+    if (cmp(lo, hi) > 0 || e >= UNIT) throw new RangeError('Check the input range and error fraction.');
+    const h = [UNIT+e, UNIT-e];
+
+    // Explicit pair constraints. At q = s_i/s_j, both directions apply.
+    const pairs = [], cuts = [lo, hi];
+    let w = one;
+    for (let i = 0; i < s.length; ++i) {
+      for (let j = 0; j < s.length; ++j) {
+        if (i < j) w = max(w, max([x[i],x[j]], [y[i],y[j]]));
+        const crossing = [s[i],s[j]];
+        if (cmp(lo, crossing) < 0 && cmp(crossing, hi) < 0) cuts.push(crossing);
+        pairs.push([crossing, [y[j],x[i]]]);
+      }
+    }
+    const ordered = cmp(w, h) <= 0;
+    let best = null;
+    const parts = [];
+    function inspect(q) {
+      let low = zero, high = null;
+      for (const [crossing, ratio] of pairs) {
+        const order = cmp(q, crossing);
+        if (order <= 0) low = max(low, ratio);
+        if (order >= 0 && (!high || cmp(ratio, high) < 0)) high = ratio;
+      }
+      let required = max(w, low);
+      if (high) required = max(required, [high[1], high[0]]);
+      if (!best || cmp(required, best) < 0) best = required;
+      if (!ordered) return;
+      const a = [low[0]*h[1], low[1]*h[0]];
+      const b = high && [high[0]*h[0], high[1]*h[1]];
+      if (!b || cmp(a, b) <= 0) parts.push([a,b]);
+    }
+
+    // Each mediant lies strictly inside one open gap. Probe all boundaries too.
+    let previous = null;
+    for (const q of cuts.sort(cmp)) {
+      if (previous && cmp(previous, q) === 0) continue;
+      if (previous) inspect([previous[0]+q[0], previous[1]+q[1]]);
+      inspect(q);
+      previous = q;
+    }
+    const below = parts.some(([a]) => cmp(a,one) < 0);
+    const above = parts.some(([,b]) => b === null || cmp(b,one) > 0);
+    return {within: error(w), minimum: error(best), intervals: union(parts), below, above,
+            fixed: cmp(best, h) <= 0, ordered};
+  }
+
+  const api = Object.freeze({analyze});
+  if (typeof module === 'object' && module && module.exports) module.exports = api;
+  else root.ProfileEngine = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+</script>
+<script>
+// Two ordered waves. Test a shared horizontal shift before projecting to gains.
+// Exact decisions use BigInt. Only display endpoints are converted to Number.
+(function (root) {
+  'use strict';
+  const UNIT = 1000000n;
+  const zero = [0n, 1n], one = [1n, 1n];
+
+  function decimal(value, allowZero = false) {
+    if (typeof value !== 'string' || value.length > 15 ||
+        !/^(?:0|[1-9][0-9]{0,7})(?:\.[0-9]{1,6})?$/.test(value)) {
+      throw new TypeError('Use plain decimal strings with up to 8 whole and 6 fractional digits.');
+    }
+    const [whole, fraction = ''] = value.split('.');
+    const units = BigInt(whole) * UNIT + BigInt(fraction.padEnd(6, '0'));
+    if (!allowZero && units === 0n) throw new RangeError('Positive values required.');
+    return units;
+  }
+
+  function cmp(a, b) {
+    const d = a[0]*b[1] - a[1]*b[0];
+    return d < 0n ? -1 : d > 0n ? 1 : 0;
+  }
+  const max = (a, b) => cmp(a, b) > 0 ? a : b;
+  // null as an upper bound denotes infinity.
+  const minHigh = (a, b) => !a || (b && cmp(a, b) > 0) ? b : a;
+  const number = a => Number(a[0]) / Number(a[1]);
+
+  function union(parts) {
+    const merged = [];
+    for (const [lo, hi] of parts.sort((a, b) => cmp(a[0], b[0]))) {
+      const prev = merged[merged.length-1];
+      if (prev && prev[1] === null) break;
+      if (!prev || cmp(lo, prev[1]) > 0) merged.push([lo, hi]);
+      else if (hi === null || cmp(hi, prev[1]) > 0) prev[1] = hi;
+    }
+    return merged.map(([lo, hi]) => [number(lo), hi === null ? null : number(hi)]);
+  }
+
+  function analyze(input) {
+    const arrays = [input.s, input.xa, input.ya, input.xb, input.yb];
+    if (!arrays.every(v => Array.isArray(v) && v.length >= 2 && v.length <= 16 &&
+                           v.length === arrays[0].length)) {
+      throw new RangeError('Supply equal arrays of 2 to 16 strengths and peaks.');
+    }
+    const [s, xa, ya, xb, yb] = arrays.map(a => Array.from(a, v => decimal(v)));
+    if (s.some((v, i) => i && v <= s[i-1])) {
+      throw new RangeError('Strengths must increase strictly.');
+    }
+    const lo = [decimal(input.qmin), UNIT], hi = [decimal(input.qmax), UNIT];
+    const e = decimal(input.e, true);
+    if (cmp(lo, hi) > 0 || e >= UNIT) throw new RangeError('Check the input range and error fraction.');
+
+    // Each crossing contributes a lower and an upper scale bound for each wave.
+    const order = [false, false], cuts = [lo, hi], pairs = [];
+    for (let i = 0; i < s.length; ++i) {
+      for (let j = 0; j < s.length; ++j) {
+        const q = [s[i], s[j]];
+        if (cmp(lo, q) < 0 && cmp(q, hi) < 0) cuts.push(q);
+        const bounds = [[xa, ya], [xb, yb]].map(([x, y], k) => {
+          if (i < j && (x[i]*(UNIT-e) > x[j]*(UNIT+e) ||
+                        y[i]*(UNIT-e) > y[j]*(UNIT+e))) order[k] = true;
+          return [[y[j]*(UNIT-e), x[i]*(UNIT+e)], [y[j]*(UNIT+e), x[i]*(UNIT-e)]];
+        });
+        pairs.push([q, bounds]);
+      }
+    }
+
+    const possible = [false, false], parts = [];
+    let separate = false;
+    function inspect(q) {
+      const lower = [zero, zero], upper = [null, null];
+      for (const [crossing, bounds] of pairs) {
+        const d = cmp(q, crossing);
+        for (let k = 0; k < 2; ++k) {
+          if (d <= 0) lower[k] = max(lower[k], bounds[k][0]);
+          if (d >= 0) upper[k] = minHigh(upper[k], bounds[k][1]);
+        }
+      }
+      const ok = order.map((failed, k) =>
+        !failed && (upper[k] === null || cmp(lower[k], upper[k]) <= 0));
+      if (ok[0]) possible[0] = true;
+      if (ok[1]) possible[1] = true;
+      if (!ok[0] || !ok[1]) return;
+      separate = true;
+      const a = max(lower[0], lower[1]), b = minHigh(upper[0], upper[1]);
+      if (b === null || cmp(a, b) <= 0) parts.push([a, b]);
+    }
+
+    // Check each boundary and a mediant strictly inside each open gap.
+    let previous = null;
+    for (const q of cuts.sort(cmp)) {
+      if (previous && cmp(previous, q) === 0) continue;
+      if (previous) inspect([previous[0]+q[0], previous[1]+q[1]]);
+      inspect(q);
+      previous = q;
+    }
+    const single = order.map((failed, k) => !failed && !possible[k]);
+    const common = parts.length > 0;
+    const unit = parts.some(([a,b]) => cmp(a,one) <= 0 && (b === null || cmp(b,one) >= 0));
+    const below = parts.some(([a]) => cmp(a,one) < 0);
+    const above = parts.some(([,b]) => b === null || cmp(b,one) > 0);
+    const status = order.some(Boolean) ? 'order' : single.some(Boolean) ? 'single' :
+      !separate ? 'no_shared_q' : !common ? 'no_shared_g' : unit ? 'unit' : 'free_only';
+    return {status, order, single, separate, common, unit, gains: union(parts), below, above};
+  }
+
+  const api = Object.freeze({analyze});
+  if (typeof module === 'object' && module && module.exports) module.exports = api;
+  else root.PairEngine = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+</script>
+<script>
+// Local visual report. Decisions come from the exact engine, never rounded labels.
+(() => {
+'use strict';
+const el = id => document.getElementById(id);
+const set = (id,value) => { el(id).textContent = value; };
+const examples = {
+  cross: {
+    rows:[['0.1','42','57.75'],['1','231','231'],['10','420','330']],
+    text:'Fictional. The middle peak stays at 231 µV. The other peaks move in opposite directions.', range:'both', e:'5'
+  },
+  only: {
+    rows:[['0.1','42','77'],['1','231','308'],['10','420','440']],
+    text:'Fictional. Later input doubles while the response curve stays fixed.', range:'up', e:'0'
+  },
+  rabbit: {
+    rows:[['0.1','89.54','38.55'],['0.3','69.44','48.18'],['1','131.21','91.05'],
+          ['3','130.98','181.81'],['10','145.59','182.44']],
+    text:'Public control from Bach. One rabbit eye, two recording blocks. Quality unknown.', range:'both', e:'10'
+  },
+  empty: {
+    rows:[['1','1','2'],['3','4','6']],
+    text:'Fictional. Gains of 2× and 1.5× conflict when the input is fixed. Try either direction.',range:'same',e:'0'
+  },
+  local: {
+    rows:[['','',''],['','','']],
+    text:'Use authorised positive peaks only. Verify eye, visits, wave, quality and units first. No identifiers.',range:'both',e:'5'
+  }
+};
+const ranges = {both:['0.5','2'], up:['1','2'], down:['0.5','1'], same:['1','1']};
+const labels = ['Strength','Earlier peak','Later peak'];
+const dec = /^(?:0|[1-9][0-9]{0,7})(?:\.[0-9]{1,6})?$/;
+const err = /^(?:0|[1-9][0-9]?)(?:\.[0-9]{1,4})?$/;
+const pct = f => {
+  const value = 100*f;
+  if (value > 0 && value < 0.005) return '<0.01%';
+  if (value > 99.995 && value < 100) return '>99.99%';
+  return String(Number(value.toFixed(2)))+'%';
+};
+const num = (v,sig=5) => v===0 ? '0' : v>=1e5 || v<1e-3 ?
+  v.toExponential(2).replace(/\.?0+e/,'e') : String(Number(v.toPrecision(sig)));
+function scaleLabel(v,allowsOne){
+  const rounded = num(v);
+  if(rounded === '1' && v!==1) return String(v);
+  if(rounded === '1' && !allowsOne) return '≈1';
+  return rounded;
+}
+const rows = () => Array.from(el('dataRows').rows);
+const extract = () => rows().map(row => Array.from(row.querySelectorAll('input'),i=>i.value.trim()));
+function markLocal(){
+  el('example').value='local';
+  set('exampleNote',examples.local.text);
+}
+function cleanPaste(){
+  el('paste').value=''; el('pastePanel').open=false; set('pasteissue','');
+}
+function loadExample(key){
+  const ex=examples[key];
+  el('example').value=key;
+  set('exampleNote',ex.text);
+  el('direction').value=ex.range; el('error').value=ex.e;
+  el('lower').value='0.5'; el('upper').value='2';
+  el('dataRows').replaceChildren();
+  for(const row of ex.rows) addRow(row);
+  cleanPaste();
+  updateRows();
+}
+function addRow(values){
+  const row=el('dataRows').insertRow();
+  for (const value of values){
+    const input=document.createElement('input');
+    input.value=value; input.inputMode='decimal'; input.autocomplete='off';
+    input.spellcheck=false; input.placeholder='–';
+    input.addEventListener('input',()=>{markLocal();solve();});
+    row.insertCell().append(input);
+  }
+  const button=document.createElement('button');
+  button.type='button';button.className='kill';button.textContent='×';
+  button.addEventListener('click',()=>{
+    const index=row.sectionRowIndex;
+    if (rows().length<=2) return;
+    row.remove();markLocal();updateRows();
+    const next=rows()[Math.min(index,rows().length-1)];
+    next.querySelector('input').focus();
+  });
+  row.insertCell().append(button);
+}
+function updateRows(){
+  const all=rows();
+  all.forEach((row,i)=>{
+    row.querySelectorAll('input').forEach((v,j)=>v.setAttribute('aria-label',labels[j]+' row '+(i+1)));
+    const button=row.querySelector('button');
+    button.disabled=all.length<=2;
+    button.setAttribute('aria-label','Remove row '+(i+1));
+  });
+  el('add').disabled=all.length>=16;
+  set('rowTotal',all.length+' of 16 rows');
+  solve();
+}
+function validate(data){
+  if(data.length<2||data.length>16) throw Error('Use 2 to 16 matched rows.');
+  data.forEach((r,i)=>{
+    if(r.length!==3) throw Error('Row '+(i+1)+' needs exactly three numbers.');
+    for (const [j,v] of r.entries()){
+      if(!dec.test(v)||Number(v)<=0) throw Error(labels[j]+' in row '+(i+1)+' must be a positive plain decimal. Enter up to 8 whole and 6 fractional digits.');
+    }
+    if(i&&Number(r[0])<=Number(data[i-1][0])) throw Error('Strengths must be in strictly increasing order. Check row '+(i+1)+'.');
+  });
+}
+function pasteRows(){
+  try {
+    let src=el('paste').value;
+    if(src.length>2048 || /[^\x09\x0a\x0d\x20-\x7e]/.test(src)) throw Error('Paste a small table of plain numbers only.');
+    src=src.replace(/\r\n?/g,'\n').replace(/\n+$/,'');
+    const vals=src.split('\n').map(line=>{
+      if(line.includes(',') && line.includes('\t')) throw Error('Use just one delimiter per row.');
+      if(line.includes(',') || line.includes('\t')) return line.split(line.includes(',')?',':'\t').map(v=>v.trim());
+      return line.trim().split(/ +/);
+    });
+    validate(vals); el('dataRows').replaceChildren();
+    vals.forEach(addRow);markLocal();cleanPaste();updateRows();
+  } catch(ex){set('pasteissue',ex.message+' Original rows are unchanged.');}
+}
+function assumptions(){
+  const option=el('direction').value;
+  el('custom').hidden=option!=='custom';
+  const [qmin,qmax]=ranges[option] || [el('lower').value.trim(),el('upper').value.trim()];
+  if(![qmin,qmax].every(s=>dec.test(s)&&Number(s)>0)||Number(qmin)>Number(qmax))
+    throw Error('Use two positive input factors, lower first. Up to 8 whole and 6 fractional digits.');
+  const e=el('error').value.trim();
+  if(!err.test(e)) throw Error('Use an error from 0 to below 100%, up to four decimal places.');
+  const [w,f='']=e.split('.');
+  return {qmin,qmax,e:'0.'+w.padStart(2,'0')+f};
+}
+function verdict(m){
+  if(!m.ordered) return ['Stop · Ordering','A visit fails the rising-curve check',
+    'At least one peak falls too far as the stimulus increases. Check the response branch, waveform and recording quality before comparing visits.','stop'];
+  if(m.intervals.length===0) return ['Stop · Incompatible profiles','No common scale fits',
+    'The visits each pass on their own. Together they require a different input range, tolerance or response model. No direction follows.','stop'];
+  if(m.fixed) return ['Fixed scale possible','An unchanged scale fits',
+    'A horizontal input change within the selected range can explain the peaks at this tolerance. The data do not establish a light change or preserved retinal function.','fit'];
+  if(m.below&&m.above) return ['Fixed scale excluded','Either direction still fits',
+    'An unchanged response scale cannot explain these peaks. Both smaller and larger response scales are compatible. These peaks alone cannot identify the direction.','split'];
+  if(m.below) return ['Fixed scale excluded','Only lower scales fit',
+    'Every allowed response scale is below one under these assumptions. A technical gain change or reversible response could also contribute.','below'];
+  return ['Fixed scale excluded','Only higher scales fit',
+    'Every allowed response scale is above one under these assumptions. A change of recording gain can produce this pattern.','above'];
+}
+function knotGuide(mode){
+  const example=el('example').value;
+  if(example==='cross'){
+    if(mode==='split') return 'Try “Same or higher” under input. The upper range disappears. A grade alone cannot justify that choice.';
+    if(mode==='below'||mode==='above') return 'Try “Either direction” at 5% error. Opposite response changes then fit exactly the same three pairs.';
+    if(mode==='fit') return 'At the default input range, 12% error is enough to admit scale 1. This boundary describes these readings only.';
+  }
+  if(example==='rabbit') return 'These five values per visit are a control. A nonmonotone b-wave or peak selection can defeat this model even in a rabbit recording control.';
+  return 'Screen the quality and ordering first. Independent evidence is needed to constrain effective input. The scale includes instrument gain and cannot identify injury.';
+}
+function describe(m){
+  const [tag,title,body,mode]=verdict(m);
+  el('assessment').classList.toggle('caution',mode==='stop');
+  el('assessment').dataset.state=mode;
+  set('status',tag);set('verdict',title);set('meaning',body);
+  set('inOrder',pct(m.within));set('fixedError',pct(m.minimum));
+  el('ranges').replaceChildren();
+  if(!m.intervals.length) set('ranges','No feasible scale for these settings.');
+  for(const [a,b] of m.intervals){
+    if(el('ranges').childNodes.length){
+      const separator=document.createElement('em');separator.textContent='or';el('ranges').append(separator);
+    }
+    const item=document.createElement('span');
+    item.textContent=(a===0?'(0':'['+scaleLabel(a,m.fixed))+' – '+(b===null?'∞)':scaleLabel(b,m.fixed)+']');
+    el('ranges').append(item);
+  }
+  set('rounding',m.intervals.length ? 'Log scale. Rounded bounds can look identical near a threshold. The verdict uses unrounded values.' : 'Stop before interpreting the direction of change.');
+  set('guide',knotGuide(mode));
+}
+let current=null;
+function solve(){
+  try {
+    const inputs=assumptions(), data=extract();
+    validate(data);
+    const [s,x,y]=[0,1,2].map(i=>data.map(row=>row[i]));
+    const m=window.ProfileEngine.analyze({s,x,y,...inputs});
+    current={s:s.map(Number),x:x.map(Number),y:y.map(Number),m};
+    set('issue','');el('prompt').hidden=true;el('result').hidden=false;
+    describe(m);draw();
+  }catch(ex){
+    current=null;el('result').hidden=true;el('prompt').hidden=false;
+    set('issue',ex.message);set('how',ex.message);
+    el('peaks').replaceChildren();el('bands').replaceChildren();
+    ['verdict','meaning','ranges','fixedError','inOrder','guide','status','rounding'].forEach(id=>set(id,''));
+    el('assessment').removeAttribute('data-state');
+  }
+}
+function svg(elm,kind,attrs,caption) {
+  const node=document.createElementNS('http://www.w3.org/2000/svg',kind);
+  for (const [k,v] of Object.entries(attrs)) node.setAttribute(k,v);
+  if(caption!==undefined) node.textContent=caption;
+  elm.append(node); return node;
+}
+function canvas(id,height){
+  const c=el(id),width=Math.max(160,Math.round(c.getBoundingClientRect().width));
+  c.replaceChildren();c.setAttribute('viewBox','0 0 '+width+' '+height);
+  c.setAttribute('width',width);c.setAttribute('height',height);
+  return {c,width};
+}
+function label(c,x,y,v,anchor='middle'){
+  return svg(c,'text',{x,y,fill:'currentColor','text-anchor':anchor,'font-size':12},v);
+}
+function line(c,x1,y1,x2,y2,color='var(--line)',style={}){
+  svg(c,'line',{x1,y1,x2,y2,stroke:color,...style});
+}
+function drawPeaks({s,x,y},id='peaks'){
+  const {c,width:w}=canvas(id,210);
+  const top=Math.max(...x,...y)*1.08, ticks=[0,1,2,3,4].map(i=>top*i/4);
+  const left=Math.max(30,Math.max(...ticks.map(t=>num(t,3).length))*7.2+12);
+  const right=w-(num(s.at(-1),4).length*3.8+6);
+  const position=z=> left+(right-left)*Math.log(z/s[0])/Math.log(s.at(-1)/s[0]);
+  const py=v=>175-156*v/top;
+  for(const t of ticks){
+    line(c,left,py(t),right,py(t));
+    label(c,left-9,py(t)+4,num(t,3),'end');
+  }
+  let end=-1;
+  s.forEach((z,i)=>{
+    const x=position(z),v=num(z,4),half=3.8*v.length;
+    line(c,x,175,x,180,'var(--muted)');
+    if(i===0||i===s.length-1||(x-half>end+6&&x+half<right-num(s.at(-1),4).length*3.8-8)){
+      label(c,x,198,v);end=x+half;
+    }
+  });
+  for(const [j,v] of [x,y].entries()){
+    const color=j?'var(--later)':'var(--accent)';
+    const path=s.map((z,i)=>position(z)+','+py(v[i])).join(' ');
+    svg(c,'polyline',{points:path,stroke:color,fill:'none','stroke-linejoin':'round','stroke-width':2.5,
+                      'stroke-dasharray':j?'7 4':'none'});
+  }
+  for(const [j,v] of [x,y].entries()){
+    const color=j?'var(--later)':'var(--accent)';
+    s.forEach((z,i)=>{
+      const xx=position(z),yy=py(v[i]);
+      if(j) svg(c,'rect',{x:xx-3.7,y:yy-3.7,width:7.4,height:7.4,fill:color});
+      else svg(c,'circle',{cx:xx,cy:yy,r:5.2,fill:color});
+    });
+  }
+  c.setAttribute('aria-label',s.map((z,i)=>'Strength '+z+', earlier '+x[i]+', later '+y[i]+' microvolts').join('. '));
+}
+function drawBands(parts,id='bands'){
+  el(id).toggleAttribute('hidden',!parts.length);
+  if(!parts.length){el(id).replaceChildren();return;}
+  const {c,width:w}=canvas(id,64);
+  const vals=parts.flat().filter(v=>v!==null&&v>0).concat([0.9,1.1]);
+  let lo=Math.log(Math.min(...vals)), hi=Math.log(Math.max(...vals));
+  const margin=(hi-lo)*0.11;
+  lo-=margin;hi+=margin;
+  const x=z=>22+(w-44)*(Math.log(z)-lo)/(hi-lo);
+  line(c,14,26,w-14,26,'var(--soft)',{'stroke-width':8,'stroke-linecap':'round'});
+  for(const [a,b] of parts){
+    const start=a===0?15:x(a), stop=b===null?w-15:x(b);
+    svg(c,'rect',{x:start-0.5,y:20,width:Math.max(2,stop-start+1),height:12,rx:3,fill:'var(--accent)'});
+    if(a===0) svg(c,'polygon',{points:'7,26 17,17 17,35',fill:'var(--accent)'});
+    if(b===null) svg(c,'polygon',{points:(w-7)+',26 '+(w-17)+',17 '+(w-17)+',35',fill:'var(--accent)'});
+  }
+  line(c,x(1),9,x(1),41,'var(--ink)',{'stroke-width':1.8});
+  label(c,x(1),55,'1×');
+  if(x(1)>90) label(c,12,55,'Lower','start');
+  if(w-x(1)>90) label(c,w-12,55,'Higher','end');
+}
+function draw(){
+  if(!current||el('profile').hidden) return;
+  drawPeaks(current);drawBands(current.m.intervals);
+}
+function reflect(){
+  const val=id=>parseFloat(el(id).value)/100;
+  const pair=id=>el(id).value.split(',').map(v=>Number(v)/100);
+  const hidden=val('prior'), share=val('shared');
+  const field=[val('realPass'),val('hiddenPass')];
+  const loss=pair('lossRates'), accepted=pair('accepted');
+  const base=[4096*(1-hidden),4096*hidden];
+  const both=[0.75,0.5].map(p=>(1-share)*p*p+share*p);
+  const times=(a,b)=>a.map((v,i)=>v*b[i]);
+  const total=arr=>arr[0]+arr[1];
+  const reader=times(base,both), selected=times(reader,field);
+  const high=base.map((n,i)=>n*Math.min(both[i],field[i]));
+  const low=base.map((n,i)=>n*Math.max(0,both[i]+field[i]-1));
+  const passed=total(selected);
+  const range=[Math.max(low[1],passed-high[0]),Math.min(high[1],passed-low[0])];
+  const before=times(selected,loss), after=before.map(v=>v*accepted[0]);
+  const tested=after.map((v,i)=>v+(selected[i]-before[i])*accepted[1]);
+  const n=v=>v.toLocaleString('en-US',{maximumFractionDigits:4});
+  set('selectionShare',pct(selected[1]/passed)+' could be earlier hidden findings');
+  set('rangeMsg','The example has '+n(selected[1])+' hidden out of '+n(passed)+'. Allowing dependence between reader and field decisions gives '+n(range[0])+'–'+n(range[1])+' hidden at this total, with the same class margins.');
+  const steps=el('steps');steps.replaceChildren();
+  function step(name,values){
+    const box=document.createElement('div');box.className='step';
+    const row=document.createElement('div');row.className='stage';row.textContent=name;
+    const num=document.createElement('strong');num.textContent=n(total(values));row.append(num);
+    const track=document.createElement('div');track.className='track';track.setAttribute('aria-hidden','true');
+    values.forEach((v,i)=>{
+      const bar=document.createElement('div');bar.className=i?'hiddenpart':'real';
+      bar.style.width=(100*v/4096)+'%';track.append(bar);
+    });
+    const info=document.createElement('div');info.className='sub';
+    info.textContent=n(values[0])+' real grade rises · '+n(values[1])+' hidden';
+    box.append(row,track,info);steps.append(box);
+  }
+  step('Apparent rises',base);step('Both readers see a rise',reader);step('Field also passes',selected);
+  step('Accepted ERG pair',tested);step('Simulated 25% scale loss',after);
+  set('qualityMsg','Among selected records, the share with a scale loss goes from '+pct(total(before)/passed)+' to '+pct(total(after)/total(tested))+' after technical exclusions. With twice the input, all '+n(total(after))+' accepted losses miss a 20% fall at the middle peak. The three-strength check excludes an unchanged scale at 5% tolerance.');
+}
+const twinSets={
+  differ:{text:'Bach control · Rank 5, right eye. The two waves require different response scales at the starting settings.',
+    rows:'0.1 51.44 112.27 220.67 161.9\n0.3 125.59 195.59 248.45 217.66\n1 183.05 229.08 298.52 326.96\n3 216.09 294.38 349.97 354.52\n10 220.95 294.77 368.71 366.74'},
+  double:{text:'Bach control · Rank 4, right eye. Cross-block identity is disputed. Use only as a sensitivity example.',
+    rows:'0.1 88.81 79.62 127.36 102.78\n0.3 132.53 166.97 136.5 136.16\n1 182.72 231.12 211.25 202.28\n3 213.57 265.56 275.45 283.73\n10 226.76 278.24 279.1 328.3'},
+  reject:{text:'Bach control · Rank 1, right eye. Inspect the two weakest b-wave peaks at the first visit.',
+    rows:'0.1 70.76 46.44 89.54 38.55\n0.3 118.19 119.92 69.44 48.18\n1 142.56 149.71 131.21 91.05\n3 193.2 203.43 130.98 181.81\n10 212.56 184.96 145.59 182.44'},
+  demo:{text:'Fictional. Each wave alone admits an unchanged scale at zero error, but the two shifts disagree.',rows:'1 2 1 2 3\n3 4 2 4 6'},
+  demo2:{text:'Fictional. Input doubles for both waves with unchanged curves.',rows:'0.1 42 77 21 38.5\n1 231 308 115.5 154\n10 420 440 210 220'},
+  local:{text:'Use authorised numeric data only. Keep missing and rejected records in a separate roster.',rows:''}
+};
+let paired=null;
+function resetTwin(k){
+  el('twinPick').value=k;el('twinData').value=twinSets[k].rows;
+  set('twinNote',twinSets[k].text);
+  el('twinRange').value='both';el('twinLow').value='0.5';el('twinHigh').value='2';
+  el('twinError').value=k==='demo2'?'0':'10';
+  solveTwin();
+}
+function twinVerdict(m){
+  if(m.status==='order')return ['Stop · Order',m.order.every(Boolean)?'Both waves fail ordering':(m.order[0]?'The a-wave':'The b-wave')+' fails ordering',
+    'At least one visit fails before comparing the waves. Inspect the response branch and trace quality first.'];
+  if(m.status==='single')return ['Stop · Single-wave model','A single wave already fails',
+    'At least one wave cannot fit any response scale within this input range. The joint test cannot isolate a recording factor.'];
+  if(m.status==='no_shared_q')return ['No shared input','The waves need different input shifts',
+    'Each wave can fit individually, but no single input multiplier works for both, even with separate gains.'];
+  if(m.status==='no_shared_g')return ['Different scales needed','One recording gain cannot fit both waves',
+    'A shared input shift works if the waves can scale separately. Check waveform quality and response shape before interpreting the difference.'];
+  if(m.status==='unit')return ['Fixed scale possible','Both waves allow an unchanged scale',
+    'One input shift can fit both waves without changing either vertical scale. Other explanations may fit as well.'];
+  if(m.below&&m.above)return ['Common scale · Two directions','A common change fits in either direction',
+    'A single vertical change can fit both waves. A scale of one is excluded, while smaller and larger scales are both possible.'];
+  return ['Common change needed',m.below?'A lower common scale fits':'A higher common scale fits',
+    'Both waves can share a single response scale. Its direction is conditional on these settings. Recording gain can affect both waves.'];
+}
+function showPair(){
+  if(!paired||el('pair').hidden)return;
+  const {a,b,m}=paired;
+  drawPeaks(a,'peakA');drawPeaks(b,'peakB');drawBands(m.gains,'twinBands');
+}
+function pairChecks(m){
+  const [tag,headline,detail]=twinVerdict(m);
+  set('twinFlag',tag);set('twinTitle',headline);set('twinMeaning',detail);
+  el('twinHead').dataset.state=m.status;
+  el('twinHead').classList.toggle('caution',!m.common);
+  const checks=el('checks');checks.replaceChildren();
+  const good=!m.order.some(Boolean), possible=good&&!m.single.some(Boolean);
+  const labels=[
+    ['Rising order within each visit',good?'Both pass':(m.order.every(Boolean)?'Both fail':(m.order[0]?'a':'b')+' fails')],
+    ['Fit each wave separately',good?(possible?'Both pass':(m.single.every(Boolean)?'Both fail':(m.single[0]?'a':'b')+' fails')):'—'],
+    ['Shared input shift, separate scales',possible?(m.separate?'Fits':'Fails'):'—'],
+    ['Shared input shift and scale',m.separate?(m.common?'Fits':'Fails'):'—'],
+    ['Shared input shift, scale fixed at 1',m.common?(m.unit?'Fits':'Fails'):'—']
+  ];
+  for(const [name,pass] of labels){
+    const row=document.createElement('div'),value=document.createElement('strong');
+    row.textContent=name;value.textContent=pass;row.append(value);checks.append(row);
+  }
+  const out=el('pairBands');out.replaceChildren();
+  for(const [i,[a,b]] of m.gains.entries()){
+    if(i){const sep=document.createElement('em');sep.textContent='or';out.append(sep);}
+    const item=document.createElement('span');
+    item.textContent=(a===0?'(0':'['+scaleLabel(a,m.unit))+' – '+(b===null?'∞)':scaleLabel(b,m.unit)+']');out.append(item);
+  }
+  set('pairCaution',m.common?'Possible common scales on a log axis. Rounded limits can hide a difference from 1. The fixed-scale decision above uses exact values.':
+    'No compatible common scale at the selected limits. A failure cannot identify tissue injury.');
+}
+function solveTwin(){
+  try{
+    const option=el('twinRange').value;
+    el('twinExtra').hidden=option!=='custom';
+    const [qmin,qmax]=ranges[option] || [el('twinLow').value.trim(),el('twinHigh').value.trim()];
+    if(![qmin,qmax].every(v=>dec.test(v)&&Number(v)>0)||Number(qmin)>Number(qmax))throw Error('Check the two input factors. Enter positive limits, lower first.');
+    const raw=el('twinError').value.trim();
+    if(!err.test(raw))throw Error('Use an error from 0 to below 100%, up to four decimal places.');
+    const [whole,part='']=raw.split('.');
+    const e='0.'+whole.padStart(2,'0')+part;
+    const source=el('twinData').value;
+    if(source.length>4096||/[^\x09\x0a\x0d\x20-\x7e]/.test(source)) throw Error('Use a small table of plain decimal numbers only.');
+    const lines=source.replace(/\r\n?/g,'\n').replace(/\n+$/,'').split('\n');
+    if(lines.length<2||lines.length>16)throw Error('Use 2–16 rows, each with five positive numbers.');
+    const data=lines.map((v,i)=>{
+      if(v.includes(',')&&v.includes('\t'))throw Error('Choose one separator within each row.');
+      const r=v.includes(',')||v.includes('\t')?v.split(v.includes(',')?',':'\t').map(x=>x.trim()):v.trim().split(/ +/);
+      if(r.length!==5||r.some(n=>!dec.test(n)||Number(n)<=0))throw Error('Row '+(i+1)+' needs five positive decimals with up to 8 whole and 6 fractional digits.');
+      return r;
+    });
+    const [s,xa,ya,xb,yb]=[0,1,2,3,4].map(j=>data.map(r=>r[j]));
+    if(s.some((v,i)=>i&&Number(v)<=Number(s[i-1])))throw Error('Use strictly increasing strengths.');
+    const m=window.PairEngine.analyze({s,xa,ya,xb,yb,qmin,qmax,e});
+    paired={m,a:{s:s.map(Number),x:xa.map(Number),y:ya.map(Number)},
+              b:{s:s.map(Number),x:xb.map(Number),y:yb.map(Number)}};
+    set('twoIssue','');el('twinPrompt').hidden=true;el('twinResult').hidden=false;
+    pairChecks(m);showPair();
+  }catch(ex){
+    paired=null;el('twinPrompt').hidden=false;el('twinResult').hidden=true;
+    set('twoIssue',ex.message);set('twoHelp',ex.message);el('twinHead').removeAttribute('data-state');
+    for(const id of ['twinFlag','twinTitle','twinMeaning','checks','pairBands','peakA','peakB','twinBands'])set(id,'');
+  }
+}
+el('twinPick').onchange=()=>resetTwin(el('twinPick').value);
+el('twinData').oninput=()=>{el('twinPick').value='local';set('twinNote',twinSets.local.text);solveTwin();};
+el('clearPair').onclick=()=>{resetTwin('local');el('twinData').focus();};
+el('twinRange').onchange=solveTwin;
+for(const id of ['twinLow','twinHigh','twinError'])el(id).addEventListener('input',solveTwin);
+function switchView(view){
+  for (const [key,id] of [['profile','toProfile'],['pair','toPair'],['selection','toSelection']]){
+    el(key).hidden=key!==view;
+    el(id).setAttribute('aria-pressed',String(key===view));
+  }
+  if(view==='selection'){
+    el('tryProfile').textContent=el('example').value==='local'?'Replace local profile with the example →':'Inspect the simulated profile →';
+    reflect();
+  }
+  if(view==='pair')showPair();
+  if(view==='profile')draw();
+}
+el('toProfile').onclick=()=>switchView('profile');
+el('toPair').onclick=()=>switchView('pair');
+el('toSelection').onclick=()=>switchView('selection');
+el('tryProfile').onclick=()=>{loadExample('cross');switchView('profile');el('toProfile').focus();};
+el('example').onchange=()=>loadExample(el('example').value);
+el('add').onclick=()=>{
+  if(rows().length>=16) return;
+  markLocal();addRow(['','','']);updateRows();rows().at(-1).querySelector('input').focus();
+};
+el('clear').onclick=()=>{loadExample('local');rows()[0].querySelector('input').focus();};
+el('apply').onclick=pasteRows;
+el('direction').onchange=solve;
+for(const id of ['lower','upper','error']) el(id).addEventListener('input',solve);
+const rules=Array.from(el('selection').querySelectorAll('select'));
+for(const field of rules) field.addEventListener('change',reflect);
+el('restore').onclick=()=>{
+  rules.forEach((field,i)=>{field.selectedIndex=[1,1,1,1,0,0][i];});
+  reflect();
+};
+window.addEventListener('resize',()=>{draw();showPair();});
+resetTwin('differ');
+loadExample('cross');
+reflect();
+})();
+</script>
+</body>
+</html>

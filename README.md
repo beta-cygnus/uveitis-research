@@ -1,5 +1,9 @@
 # Uveitis research · Same-eye outcomes
 
+**[Save the offline ERG tool](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Profile.html) · [Five-minute walkthrough](Profiles.md) · [Evidence and decisions](validation/leads/README.md) · [Task graph](Leads.svg)**
+
+In a [constructed profile](validation/profiles/Simulation.md), the middle peak stays at 231 µV. All three pairs of readings fit a 25% smaller response with more effective input or a 40% larger response with less. The new [two-wave check](validation/profiles/coupled/README.md) asks whether one recording gain can account for both waves. [Real rabbit controls](validation/profiles/coupled/Rabbit.md) show why failure can reflect a measurement assumption. Open **Profile.html** locally to try both checks and the visibility simulation. No source records leave the browser.
+
 **When the vitreous grade falls, can the same eye receive a higher structural grade?** In [one published mouse interval](source/README.md) the reported totals require exactly that, if the reconstructed grades and animal labels are correct. In one compatible assignment, one missed earlier fundus category explains the rise without any change in the underlying grade. The available evidence cannot establish new damage or a corresponding decline in electrical function.
 
 The [question for a lab](value/README.md) is whether a report based on inflammation alone should also show structure and function. Existing work already distinguishes these outcomes. The contribution here is a way to recheck original records, test whether improved visibility could account for changes and identify what still requires individual eye data.
@@ -8,9 +12,9 @@ Independent computational project for discussion with ocular inflammation resear
 
 **Two-visit correction.** Use the current [offline report](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Validation.html). Earlier builds could accept a placeholder as an endpoint if both the request and the rows were labelled `NONE`. Repeat any such comparison using a verified endpoint. Reserve `NONE` for an archive with no ERG rows.
 
-**[Prior lab kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-validation.1/Bristol-Review-Kit.zip) · [Full release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-validation.1)** · [Two-page Bristol note](Review.pdf) · [Decision and limits](validation/README.md) · [Save the offline tool](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Validation.html) · [Reviewer handout](Review.md) · [Input guide](Columns.md) · [Five views](decision/README.md) · [Plan a review](Review-plan.md)
+[Initial Bristol note](Review.pdf) · [Two-visit workflow](validation/README.md) · [Reviewer handout](Review.md) · [Input guide](Columns.md) · [Plan a review](Review-plan.md)
 
-Extract the kit and open **Validation.html**. Choose **Lab report**. The fictional 16-eye example shows how many eyes can be compared after requiring the same clear field, masked agreement and qualified electrical recordings. An approved [two-visit extract](window/README.md) can be checked locally. No server, cloud account or transfer of records is needed.
+For a roster and component check, open [Validation.html](Validation.html) locally. Choose **Lab report**. The fictional 16-eye example shows how many eyes can be compared after requiring the same clear field, masked agreement and qualified electrical recordings. An approved [two-visit extract](window/README.md) can be checked locally. No server, cloud account or transfer of records is needed.
 
 [Research updates](UPDATES.md) · [Current decisions](parallel/Status.md) · [Status and dependencies](TASKS.md) · [Prior 65-task graph](Current.svg) · [65-task proof](parallel/Combined.md) · [Handoff costs](parallel/Cost.md) · [Original 57 tasks](Task-Graph.svg) · [166-command Amdahl test](parallel/release/Results.md) · [Prior timing experiment](parallel/kernels/README.md) · [Schedule comparison](parallel/kernels/Dispatch.md) · [Verification](validation/Verification.md) · [Next checks](NEXT.md)
 
@@ -18,7 +22,7 @@ Use the [two-visit form](Review-plan.md) with **Lab report**. For persistence at
 
 ## Current work
 
-**[Why a stable peak can hide opposite response changes](validation/profiles/Simulation.md)** · [Check existing archive files locally](validation/profiles/archive/README.md) · [When a second strength helps](validation/profiles/frontier/README.md) · [Real wave control](validation/profiles/direction/README.md) · [Two-wave plan](validation/profiles/coupled/PLAN.md) · [What two readers cannot establish](validation/profiles/selection/README.md) · [Check filled scores](validation/leads/provenance/README.md)
+**[Why a stable peak can hide opposite response changes](validation/profiles/Simulation.md)** · [Check existing archive files locally](validation/profiles/archive/README.md) · [When a second strength helps](validation/profiles/frontier/README.md) · [Real wave control](validation/profiles/direction/README.md) · [Two-wave plan](validation/profiles/coupled/PLAN.md) · [Independent model check](validation/profiles/coupled/Reverse.md) · [What two readers cannot establish](validation/profiles/selection/README.md) · [Check filled scores](validation/leads/provenance/README.md)
 
 [Analysis plan](validation/leads/PLAN.md) · [Shayan](validation/leads/shayan/README.md) · [Zhang](validation/leads/zhang/README.md) · [Crabtree](validation/leads/crab/README.md) · [Harvard](validation/leads/harvard/README.md) · [Independent primate series](validation/leads/primate/README.md) · [Optical test](validation/profiles/Method.md) · [Failed prediction](validation/profiles/Control.md) · [Current task graph](TASKS.md) · [New Amdahl test](validation/profiles/parallel/README.md) · [Last checked release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-validation.1)
 
@@ -30,7 +34,7 @@ If only bilateral scores are accessible, [which original eye records must be ret
 
 ## Three open evidence questions
 
-[66 source records](validation/Evidence.md) · [What each archive file could settle](parallel/Readiness.md) · [Four unresolved leads](validation/Rechecks.md) · [Selection before registration](validation/Tian.md) · [Rat side ambiguity](validation/crab/change/audit/README.md) · [Same eye with an obscured earlier view](validation/Chen.md) · [Decision rules](validation/PLAN.md)
+[66 source records](validation/Evidence.md) · [What each archive file could settle](parallel/Readiness.md) · [Four unresolved leads](validation/leads/README.md) · [Selection before registration](validation/Tian.md) · [Rat side ambiguity](validation/crab/change/audit/README.md) · [Same eye with an obscured earlier view](validation/Chen.md) · [Decision rules](validation/PLAN.md)
 
 No reviewed independent preclinical cohort supplied a testable series for all three outcomes. The evidence needed is separate same-eye inflammation and structural grades over time, independent visibility and masked grading over the same fields, and comparable quality-accepted absolute ERGs. Cross-study controls only test narrower assumptions. An [ERG example](validation/reference/README.md) shows why counting only animals with two recorded eyes can reverse a threshold comparison. Record how many animals contributed one eye before dropping incomplete pairs.
 

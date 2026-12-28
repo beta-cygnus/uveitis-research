@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src @@SCRIPT_HASHES@@; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
+<title>Same-eye research · Light and response</title>
+<style>
+:root{color-scheme:light;--bg:#f6f6f2;--surface:#fff;--ink:#142e37;--muted:#49616a;--soft:#e8efed;--accent:#00695f;--later:#a24615;--tint:#e2f3ed;--warm:#fff0df;--line:#d6dfdc;--focus:#1c63cb;--alert:#952937}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1160px;margin:auto;width:calc(100% - 72px)}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.03em;line-height:1.12}
+h1{font-size:clamp(35px,4vw,51px);margin:27px 0 8px}
+h2{font-size:clamp(26px,2.65vw,35px)}
+h3{font-size:16px;font-weight:650}
+p{max-width:85ch}
+p+p{margin-top:9px}
+small,.small{font-size:13px;line-height:1.48;color:var(--muted)}
+.mast{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 0 16px;border-bottom:1px solid var(--line)}
+.brand,.tag,.eyebrow{display:flex;align-items:center;gap:9px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.brand svg{width:37px;height:25px;flex:none}
+.tag{letter-spacing:.05em;color:var(--muted);font-size:11px;text-align:right}
+.intro{color:var(--muted);font-size:16px}
+nav{display:flex;align-items:stretch;gap:26px;margin:22px 0 23px;border-bottom:1px solid var(--line)}
+button,input,select,textarea{font:inherit;color:inherit}
+button,select,summary{cursor:pointer}
+button{border:1px solid var(--line);border-radius:7px;background:var(--surface);padding:8px 14px;font-size:14px;font-weight:600}
+button:hover{background:var(--soft)}
+button:disabled{opacity:.5;cursor:default}
+nav button{color:var(--muted);border:0;background:none;border-bottom:3px solid transparent;margin-bottom:-1px;font-size:15px;border-radius:0;padding:8px 0 11px}
+nav button:hover{color:var(--accent);background:none}
+nav button[aria-pressed=true]{border-color:var(--accent);color:var(--ink);font-weight:700}
+nav button span{color:var(--accent);margin-right:8px;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.grid{display:grid;grid-template-columns:minmax(315px,.86fr) minmax(0,1.68fr);align-items:start;gap:22px}
+.grid>*{min-width:0}
+.setup,.readout{background:var(--surface);border:1px solid var(--line);border-radius:15px}
+.setup{padding:21px 22px}
+.readout{overflow:hidden}
+.titleline{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.link{border:0;background:none;padding:4px;color:var(--accent);font-size:13px;text-decoration:underline;text-underline-offset:3px}
+label,.label{display:block;font-size:13px;font-weight:650}
+select,input,textarea{background:var(--surface);color:var(--ink);border:1px solid #a6b9b6;border-radius:7px;padding:8px 10px;width:100%;font-size:15px;font-variant-numeric:tabular-nums;min-width:0}
+select{padding-right:24px;text-overflow:ellipsis}
+select:focus,input:focus,textarea:focus{border-color:var(--focus)}
+select+small{display:block;margin-top:7px}
+input[aria-invalid=true]{border-color:var(--alert)}
+input::placeholder{color:var(--muted)}
+input:disabled{opacity:.6}
+textarea{resize:vertical;font:14px/1.6 Consolas,monospace;min-height:112px}
+.field{margin-top:15px}
+.field>input,.field>select,.field>.withunit,.field>div{margin-top:6px}
+.withunit{position:relative}
+.withunit span{position:absolute;right:12px;top:8px;color:var(--muted)}
+.withunit input{padding-right:32px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+table{font-variant-numeric:tabular-nums;border-collapse:collapse;width:100%;text-align:left;table-layout:fixed}
+th{font-weight:600;font-size:12px;color:var(--muted)}
+th,td{padding:3px;text-align:right;overflow-wrap:anywhere}
+td input{padding:7px 6px;text-align:right;font-size:15px}
+td:first-child,th:first-child{padding-left:0}
+td:last-child,th:last-child{width:30px;padding-right:0}
+.kill{display:block;padding:3px 5px;font-size:20px;color:var(--muted);background:none;border:0;line-height:1.5}
+.rowtools{display:flex;gap:12px;justify-content:space-between;align-items:center;margin-top:7px}
+details{padding:12px 0 0}
+summary{font-weight:600;font-size:14px;color:var(--accent)}
+details p, details textarea{margin-top:10px}
+details button{margin-top:6px}
+#issue,#pasteissue{color:var(--alert);font-weight:600;font-size:14px}
+#issue:empty,#pasteissue:empty{display:none}
+#issue{margin:12px 0}
+#prompt{padding:34px 26px}
+#prompt p{margin-top:12px}
+#assessment{padding:22px 26px;background:var(--tint)}
+#assessment.caution{background:var(--warm)}
+#assessment.caution .eyebrow{color:var(--later)}
+.eyebrow{font-size:11.5px;letter-spacing:.115em}
+#assessment h2{margin:7px 0 8px}
+#assessment p{line-height:1.43;font-size:15px}
+.plot{padding:19px 26px 15px}
+.legend{display:flex;gap:17px;color:var(--muted);font-size:13px;align-items:center;flex-wrap:wrap}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.dot,.sq{background:var(--accent);height:10px;width:10px;border-radius:100%}
+.sq{border-radius:1px;background:var(--later)}
+.chart{display:block;width:100%;height:auto;font-variant-numeric:tabular-nums;overflow:visible;color:var(--muted)}
+.figcap{text-align:center;font-size:12px;color:var(--muted)}
+.readout section+section,.readout figure+section,hr{border:0;border-top:1px solid var(--line)}
+hr{margin:19px 0}
+.range{padding:15px 26px 17px}
+.numbers{margin:9px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-variant-numeric:tabular-nums}
+.numbers span{background:var(--soft);border-radius:6px;font-weight:600;font-size:15px;padding:3px 9px;overflow-wrap:anywhere}
+.numbers em{font-style:normal;font-size:13px;color:var(--muted)}
+.meters{display:grid;grid-template-columns:1fr 1fr;background:var(--surface)}
+.meters div{padding:15px 25px;min-width:0}
+.meters div+div{border-left:1px solid var(--line)}
+.meters strong{display:block;line-height:1.2;font:600 23px/1.3 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.help{padding:19px 24px;margin:18px 0 0;border-block:1px solid var(--line)}
+.help p{max-width:100ch;color:var(--muted);font-size:14px}
+.note{padding:16px 26px;font-size:14px;color:var(--muted);max-width:none}
+.tip{margin-top:14px;color:var(--muted)}
+footer{display:flex;justify-content:space-between;gap:16px;padding:22px 0 35px;font-size:12.5px;color:var(--muted)}
+#selectionHead{background:var(--tint);padding:22px 26px}
+#selectionHead h2{margin:8px 0}
+#selectionResult{padding:20px 26px}
+#steps{font-variant-numeric:tabular-nums}
+.step{margin:16px 0 10px}
+.step strong{margin-left:auto}
+.track{display:flex;height:15px;overflow:hidden;margin-top:6px;border-radius:4px;background:var(--soft)}
+.real{background:var(--accent)}
+.hiddenpart{background:var(--later)}
+.stage{font-size:14px;display:flex;align-items:baseline;gap:9px}
+.sub{margin:4px 0;font-size:12.5px;color:var(--muted)}
+#rangeMsg,#qualityMsg{font-size:14px;margin-top:9px}
+#selection button{margin-top:17px}
+@media(prefers-color-scheme:dark){
+ :root{color-scheme:dark;--bg:#111d21;--surface:#19292e;--ink:#f1f6f1;--muted:#b4c8cb;--line:#395052;--soft:#293f44;--accent:#70d9bf;--later:#ffb17a;--tint:#193c38;--warm:#422e21;--focus:#8fcaff;--alert:#ffb6ba}
+ select,input,textarea{border-color:#627c7d}
+}
+@media(max-width:830px){
+ .wrap{width:calc(100% - 36px)}
+ .grid{grid-template-columns:1fr;gap:16px}
+ .setup{padding:18px 20px}
+ .intro{font-size:15px}
+}
+@media(max-width:520px){
+ .wrap{width:calc(100% - 24px)}
+ .titleline{align-items:baseline}
+ .brand{letter-spacing:.04em;font-size:11px;gap:5px}
+ .tag{font-size:10px;letter-spacing:.02em}
+ nav{margin:14px 0 18px;gap:18px}
+ nav button{font-size:14px}
+ nav button span{display:none}
+ .setup,.plot,.range,#assessment,.help,#selectionHead,#selectionResult,.note{padding:16px}
+ h1{font-size:34px;margin-top:21px}
+ .meters div{padding:12px 15px}
+ .meters strong{font-size:20px}
+ .meters small{display:block}
+ input,select,textarea,td input{font-size:16px}
+ .legend{gap:10px}
+ footer{display:block}
+ footer span{display:block;margin-top:10px}
+}
+@media(pointer:coarse){button,input,select,.kill,summary{min-height:44px}td:last-child,th:last-child{width:43px}.kill{width:40px}}
+@media print{
+ :root{color-scheme:light;--bg:#fff;--surface:#fff;--ink:#142e37;--muted:#374e5a;--line:#c5d4d2;--accent:#00695f;--later:#9c3c11;--tint:#e2f3ed;--warm:#fff0df}
+ *{print-color-adjust:exact}
+ .wrap{width:100%}body{font-size:11pt}nav,.rowtools,.kill,button,details:not([open]){display:none}h1{font-size:26pt}
+ .grid{grid-template-columns:34% 1fr;gap:10px}.setup,.plot,#assessment,.range{padding:11px}
+ td input,input,select{border:0;padding:0;font-size:10pt}
+ .mast{padding:8px 0}.intro{font-size:11pt;margin-bottom:15px}.setup,.readout{break-inside:avoid}
+}
+
+#twinHead{padding:22px 26px;background:var(--tint)}
+#twinHead.caution{background:var(--warm)}
+#twinHead.caution .eyebrow{color:var(--later)}
+#twinHead h2{margin:7px 0 8px}
+#twinHead p{font-size:15px;line-height:1.43}
+#twinPrompt{padding:30px 26px}
+#twinPrompt p,#checks{margin-top:12px}
+#twoIssue{color:var(--alert);font-size:14px;font-weight:600}
+#twoIssue:empty{display:none}
+#twinData{margin-top:8px;line-height:1.65;font-size:13.5px;white-space:pre;overflow:auto}
+#checks div{display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:7px 0;color:var(--muted);border-bottom:1px solid var(--line);font-size:14px}
+#checks strong{color:var(--ink);text-align:right}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:12px}
+.duo>div{min-width:0}
+.duo h3{font-weight:500;color:var(--muted);font-size:14px}
+#pairCaution{margin-top:8px}
+.intro{max-width:100ch}
+#pairBands:empty{display:none}
+@media(max-width:1040px) and (min-width:831px),(max-width:620px){
+ .duo{grid-template-columns:1fr;gap:10px}
+}
+@media(max-width:600px){
+ nav{gap:12px;justify-content:space-between}nav button{font-size:13px;line-height:1.25}
+ #twinHead{padding:16px}#twinData{font-size:13px;line-height:1.55}
+}
+@media(max-width:382px){
+ nav button{max-width:32%} .brand{font-size:10px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="mast">
+<div class="brand"><svg viewBox="0 0 40 26" aria-hidden="true"><path d="M1 13Q10 1 20 1T39 13Q30 25 20 25T1 13Z" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M5 13H13L16 17L20 6L24 20L27 13H35" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/></svg> Same-eye research</div>
+<div class="tag">Preclinical &nbsp; / &nbsp; Offline</div>
+</div>
+<h1>What changed in this eye?</h1>
+<p class="intro">Compare recorded ERG peaks across two visits. See which changes in light input and response size fit the same readings.</p>
+</header>
+<noscript>Enable local JavaScript in a current browser to run the calculations.</noscript>
+<nav aria-label="Research questions">
+<button id="toProfile" type="button" aria-controls="profile" aria-pressed="true"><span>01</span>Response profile</button>
+<button id="toPair" type="button" aria-controls="pair" aria-pressed="false"><span>02</span>Two waves</button>
+<button id="toSelection" type="button" aria-controls="selection" aria-pressed="false"><span>03</span>Visibility simulation</button>
+</nav>
+<main>
+<div id="profile">
+<div class="grid">
+<div class="setup">
+<div class="titleline"><label for="example">Starting profile</label><button class="link" id="clear" type="button">Clear entries</button></div>
+<select id="example" autocomplete="off">
+<option value="cross">An unchanged middle peak</option>
+<option value="only">Input change alone</option>
+<option value="rabbit">Rabbit reference · b-wave</option>
+<option value="empty">An incompatible shape</option>
+<option value="local">Enter local numbers</option>
+</select>
+<small id="exampleNote"></small>
+<div class="field">
+<h3>Matched peaks</h3>
+<small id="units">Linear strength in cd·s/m² and peaks in µV</small>
+<table aria-describedby="units">
+<thead><tr><th scope="col">Strength</th><th scope="col">Earlier</th><th scope="col">Later</th><th scope="col" aria-label="Remove"></th></tr></thead>
+<tbody id="dataRows"></tbody>
+</table>
+<div class="rowtools"><button type="button" id="add">+ Add row</button><span class="small" id="rowTotal"></span></div>
+<details id="pastePanel"><summary>Paste three numeric columns</summary>
+<label class="field" for="paste">One row per strength, no header or IDs</label>
+<small>Use commas, tabs or spaces. Replace all rows with 2–16 complete triples.</small>
+<textarea id="paste" autocomplete="off" spellcheck="false" placeholder="0.1,42,57.75&#10;1,231,231&#10;10,420,330"></textarea>
+<p id="pasteissue" role="alert"></p>
+<button type="button" id="apply">Replace rows</button></details>
+</div>
+<hr>
+<h3>Assumptions</h3>
+<label class="field" for="direction">Later input relative to earlier
+<select id="direction" autocomplete="off"><option value="both">Either direction · 0.5–2×</option><option value="up">Same or higher · 1–2×</option><option value="down">Same or lower · 0.5–1×</option><option value="same">No shift · 1×</option><option value="custom">Custom range</option></select></label>
+<div id="custom" class="two" hidden>
+<label class="field" for="lower">Lower factor<input id="lower" value="0.5" inputmode="decimal" autocomplete="off"></label>
+<label class="field" for="upper">Upper factor<input id="upper" value="2" inputmode="decimal" autocomplete="off"></label>
+</div>
+<label class="field" for="error">Error allowed per peak
+<div class="withunit"><input type="text" id="error" value="5" inputmode="decimal" autocomplete="off"><span>%</span></div></label>
+<p class="small tip">Choose these limits before reviewing a real profile. A clearer image alone cannot establish how much light reached the retina.</p>
+<div role="alert" id="issue"></div>
+</div>
+<div class="readout">
+<div id="prompt" hidden><h2>Check the inputs</h2><p id="how"></p></div>
+<div id="result">
+<section id="assessment" aria-live="polite" aria-atomic="true">
+<div class="eyebrow" id="status"></div>
+<h2 id="verdict"></h2>
+<p id="meaning"></p>
+</section>
+<figure class="plot">
+<div class="titleline"><h3>Recorded peaks <small>µV</small></h3>
+<div class="legend"><span><i class="dot"></i>Earlier</span><span><i class="sq"></i>Later</span></div></div>
+<svg id="peaks" class="chart" role="img" aria-label="Earlier and later amplitudes on a logarithmic strength axis"></svg>
+<figcaption class="figcap">Flash strength (cd·s/m², log scale)</figcaption>
+</figure>
+<section class="range">
+<div class="titleline"><h3>Compatible response scales</h3><small>1× means unchanged</small></div>
+<div id="ranges" class="numbers"></div>
+<svg id="bands" class="chart" aria-label="Allowed scales and reference at one" role="img"></svg>
+<p class="small" id="rounding"></p>
+</section>
+<section class="meters">
+<div><small>Minimum error for within-visit order</small><strong id="inOrder"></strong></div>
+<div><small>Minimum error for a fixed scale</small><strong id="fixedError"></strong></div>
+</section>
+<p class="note" id="guide"></p>
+</div>
+</div>
+</div>
+<details class="help"><summary>How to interpret the profile</summary>
+<p>An electroretinogram (ERG) records an electrical response. The earlier positive peaks follow an unknown nondecreasing curve F(s). Later peaks follow g F(qs), with one input multiplier q and one vertical scale g across strengths. Measurement error is relative to the true amplitude. Each observation may vary separately within the same bound. No slope or saturation limit is assumed.</p>
+<p>The solver tests every possible input order, including ties. Bars show the union of feasible positive scales on a logarithmic axis. An open end can extend without limit. Numeric labels are rounded. All comparisons and boundary decisions use exact arithmetic. A compatible scale is a possibility under these assumptions. It is neither a fitted estimate nor a confidence interval.</p>
+<p><strong>Before using local results</strong>, verify the same eye, two scheduled visits, waveform, adaptation, linear stimulus units, recording conditions and quality at every strength. Only enter authorised, accepted positive peaks on a defensibly rising branch. Keep excluded, nonrecordable, zero, poor and missing rows separately. Never discard a strength merely to obtain a fit. Do not paste identifiers or patient information. This page cannot verify source identity or trace quality.</p>
+<p>The fictional first example uses 462s/(1+s), q = 2 and g = 0.75. A different rising curve fits exactly with q = 0.5 and g = 1.4. The rabbit b-wave example uses Bach’s public recording table, study rank 1 right eye, first two blocks (Figshare 10.6084/m9.figshare.4246982.v1, CC BY 4.0). Session dating and quality remain uncertain. It is a measurement control.</p>
+</details>
+</div>
+<div id="pair" hidden>
+<div class="grid">
+<div class="setup">
+<div class="titleline"><label for="twinPick">Two waves from the same eye</label>
+<button type="button" id="clearPair" class="link">Clear entries</button></div>
+<select id="twinPick" autocomplete="off">
+<option value="differ">Rabbit · Wave disagreement</option>
+<option value="double">Rabbit · Two possible directions</option>
+<option value="reject">Rabbit · Ordering fails</option>
+<option value="demo">Fictional · Different scales</option>
+<option value="demo2">Fictional · Input change only</option>
+<option value="local">Enter local numbers</option>
+</select>
+<small id="twinNote"></small>
+<label for="twinData" class="field">Strength, a early, a late, b early, b late</label>
+<small>One row per flash, linear cd·s/m² and µV. Use spaces, tabs or commas. No header or IDs.</small>
+<textarea id="twinData" wrap="off" spellcheck="false" autocomplete="off" rows="6"></textarea>
+<p id="twoIssue" role="alert"></p>
+<label class="field" for="twinRange">Later/earlier input ratio for both waves
+<select id="twinRange" autocomplete="off"><option value="both">Either direction · 0.5–2×</option><option value="up">Same or higher · 1–2×</option><option value="down">Same or lower · 0.5–1×</option><option value="same">No shift · 1×</option><option value="custom">Custom range</option></select></label>
+<div id="twinExtra" class="two" hidden>
+<label class="field" for="twinLow">Lower factor<input id="twinLow" value="0.5" inputmode="decimal" autocomplete="off"></label>
+<label class="field" for="twinHigh">Upper factor<input id="twinHigh" value="2" inputmode="decimal" autocomplete="off"></label>
+</div>
+<label class="field" for="twinError">Error allowed per peak
+<div class="withunit"><input type="text" id="twinError" value="10" inputmode="decimal" autocomplete="off"><span>%</span></div></label>
+<p class="small tip">Use 2–16 complete rows. Verify that both waves came from the same accepted recordings. Check trace keys and the sign convention. Use comparable, observed positive amplitudes only. Never fill a gap.</p>
+</div>
+<div class="readout">
+<div id="twinPrompt" hidden><h2>Check both waves</h2><p id="twoHelp"></p></div>
+<div id="twinResult">
+<section id="twinHead" aria-live="polite" aria-atomic="true">
+<div class="eyebrow" id="twinFlag"></div>
+<h2 id="twinTitle"></h2>
+<p id="twinMeaning"></p>
+</section>
+<figure class="plot">
+<div class="titleline"><h3>Matched ERG peaks <small>µV</small></h3>
+<div class="legend"><span><i class="dot"></i>Earlier</span><span><i class="sq"></i>Later</span></div></div>
+<div class="duo">
+<div><h3>a-wave</h3><svg id="peakA" class="chart" role="img"></svg></div>
+<div><h3>b-wave</h3><svg id="peakB" class="chart" role="img"></svg></div>
+</div>
+<figcaption class="figcap">Flash strength (cd·s/m², log scale) · Separate amplitude axes</figcaption>
+</figure>
+<section class="range"><h3>What can be shared across both waves?</h3>
+<div id="checks"></div>
+<div class="numbers" id="pairBands"></div>
+<svg id="twinBands" class="chart" role="img" aria-label="Compatible common response scales"></svg>
+<p class="small" id="pairCaution"></p></section>
+</div>
+</div>
+</div>
+<details class="help"><summary>What a shared recording gain would mean</summary>
+<p>Each wave has its own positive, nondecreasing response curve. At the second visit a single input multiplier shifts both curves. First allow each wave its own vertical scale. Then require one scale across both waves, as a simple model of an overall recording gain. Finally test that this scale equals one. Every decision uses exact arithmetic before rounding.</p>
+<p>Only ranges at the same input multiplier may be combined. If an allowed shift puts all later inputs entirely above or below the earlier range, a free common scale always fits once each visit passes ordering. Overlap between two separately calculated ranges can be misleading. A failed common scale may reflect waveform-specific measurement problems, a nonmonotone response, an incorrect input range or physiological change. Do not infer injury or an anatomical location.</p>
+<p>The three public examples use earlier and later blocks 1 and 2 under the study key from Bach, Figshare 10.6084/m9.figshare.4246982.v1, CC BY 4.0. Recording quality and dates remain unresolved. Rank 4 has a disputed cross-block identifier. These examples demonstrate sensitivity in a rabbit recording control. Always verify the original side, visit, sign convention, waveform and trace quality for local research.</p>
+</details>
+</div>
+<div id="selection" hidden>
+<div class="grid">
+<div class="setup">
+<div class="eyebrow">Fictional archive</div>
+<h3 style="margin-top:8px">Which reading was hidden?</h3>
+<p class="small" style="margin-top:6px">All records show a vitreous fall, a structural rise and an unchanged fundus total. In some, the earlier image hid an existing finding.</p>
+<label class="field">Initially hidden share<select id="prior"><option>25%</option><option selected>50%</option><option>75%</option></select></label>
+<label class="field">Chance of a shared reader judgment<select id="shared"><option>0%</option><option selected>50%</option><option>100%</option></select></label>
+<label class="field">Field passes with genuine grade rise<select id="realPass"><option>50%</option><option selected>75%</option><option>100%</option></select></label>
+<label class="field">Field passes despite hidden finding<select id="hiddenPass"><option>0%</option><option selected>25%</option><option>50%</option><option>75%</option></select></label>
+<label class="field">Scale loss with real / hidden finding<select id="lossRates"><option value="75,25">75% / 25%</option><option value="50,50">50% / 50%</option><option value="25,75">25% / 75%</option></select></label>
+<label class="field">Trace accepted with / without loss<select id="accepted"><option value="50,75">50% / 75%</option><option value="75,50">75% / 50%</option><option value="100,100">100% / 100%</option></select></label>
+<button type="button" id="restore">Restore example</button>
+</div>
+<div class="readout">
+<div id="selectionHead" aria-live="polite" aria-atomic="true">
+<div class="eyebrow">After both votes and a field pass</div>
+<h2 id="selectionShare"></h2>
+<p id="rangeMsg"></p>
+</div>
+<div id="selectionResult">
+<div class="titleline"><h3>Where records drop out</h3>
+<div class="legend"><span><i class="dot"></i>True grade rise</span><span><i class="sq"></i>Earlier finding hidden</span></div></div>
+<div id="steps"></div>
+<p class="small">Weights out of 4,096 fictional combinations. Fractions are possible when you change the assumptions. Bar widths use the original denominator.</p>
+<hr>
+<h3>When the middle peak stays flat</h3>
+<p id="qualityMsg"></p>
+<button type="button" id="tryProfile">Inspect the simulated profile →</button>
+</div></div></div>
+<details class="help"><summary>Assumptions behind the visibility simulation</summary>
+<p>The recorded structural grade rises from 1 to 2. In the hidden class it was already 2. The disc score falls 2 to 1, vessel and tissue grades stay at 1 and the vitreous grade falls 3 to 2. Two masked readers each endorse a rise with probability 75% for a true grade change and 50% for an earlier hidden finding. The shared setting makes both respond to one common draw that fraction of the time. Otherwise they draw independently.</p>
+<p>The primary scenario treats votes, coverage and scale loss as independent within class. The range allows field decisions and reader votes to be dependent while retaining each class’s margins and the total passing both checks. Technical acceptance depends only on simulated scale loss. For the first example, even keeping the complete five-way table fixed, separate constructions allow 0–368 hidden among 1,200 selected, and 0–126 among 402 accepted losses when combinations have unit weights.</p>
+<p>All later inputs double. The vertical scale is 0.75 or 1. The displayed loss cases use the first profile at 5% tolerance. These are deliberately constructed examples. They cannot estimate the frequency of an obscured finding, retinal injury or an effect in any experiment.</p>
+</details>
+</div>
+</main>
+<footer><span>Independent research demonstration · No clinical or treatment interpretation</span><span>Works locally · No uploads or saved inputs</span></footer>
+</div>
+<script>
+/* PROFILE_ENGINE */
+</script>
+<script>
+/* PAIR_ENGINE */
+</script>
+<script>
+/* PROFILE_VIEW */
+</script>
+</body>
+</html>

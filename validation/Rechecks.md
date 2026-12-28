@@ -1,5 +1,7 @@
 # What changed after reopening the uncertain sources?
 
+**[Later decisions and new simulations](leads/README.md)** include paired waves, reader ambiguity and the original primate tables. The earlier record below preserves the initial access assessment.
+
 On 28 December 2026 UTC we rechecked the [source register](Evidence.md). Four records remain unresolved for Q1. Three of those also remain unresolved for Q2 and Q3. A file being unavailable leaves its contents unknown. An accessible article can still rule out a particular inference.
 
 | Source and access | Decision now | What would warrant reopening |

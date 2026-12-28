@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1120" viewBox="0 0 1540 1120" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">Bristol uveitis research tasks and evidence still needed</title>
+<desc id="desc">15 of 16 complete     /     1 active     /     0 planned. Arrows point from prerequisites to dependent tasks. The prior release Z8 enables five evidence checks and the external test plan. L06 enables six further tasks. L11 combines five source checks and L13. L12 needs L07, L08, L09, L10, L11, L15 and L16. Three external questions remain open. The four-worker forecast missed its tolerance.</desc>
+<defs><marker id="tip" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#547486"/></marker></defs>
+<rect width="1540" height="1120" fill="white"/>
+<text x="46" y="39" font-size="17" font-weight="700" fill="#006959" text-anchor="start" letter-spacing="1.8">BRISTOL    /    SAME-EYE UVEITIS</text>
+<text x="1494" y="39" font-size="16" font-weight="700" fill="#405d70" text-anchor="end" letter-spacing="1.1">2026-12-28   10:03 UTC</text>
+<text x="45" y="87" font-size="41" font-weight="700" fill="#123246" text-anchor="start" letter-spacing="0">External evidence and ERG profile checks</text>
+<text x="46" y="125" font-size="21" font-weight="700" fill="#006959" text-anchor="start" letter-spacing="0">15 of 16 complete     /     1 active     /     0 planned</text>
+<text x="1494" y="125" font-size="18" font-weight="400" fill="#405d70" text-anchor="end" letter-spacing="0">Arrows show prerequisites.  Each task shows its current status.</text>
+<g data-from="Z8" data-to="L01"><path d="M310 202 V233" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L01" data-to="L06"><path d="M310 307 V388" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="Z8" data-to="L02"><path d="M678 202 V233" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L02" data-to="L11"><path d="M678 307 V380 H1358 V487" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="Z8" data-to="L03"><path d="M862 202 V233" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L03" data-to="L11"><path d="M862 307 V366 H1386 V487" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="Z8" data-to="L04"><path d="M1046 202 V233" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L04" data-to="L11"><path d="M1046 307 V352 H1414 V487" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="Z8" data-to="L05"><path d="M1230 202 V233" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L05" data-to="L11"><path d="M1230 307 V338 H1442 V487" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="Z8" data-to="L14"><path d="M1414 202 V233" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L14" data-to="L11"><path d="M1414 307 V324 H1470 V487" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L06" data-to="L07"><path d="M126 455 V487" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L07" data-to="L12"><path d="M126 591 V624" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L06" data-to="L08"><path d="M310 455 V487" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L08" data-to="L12"><path d="M310 591 V624" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L06" data-to="L09"><path d="M494 455 V487" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L09" data-to="L12"><path d="M494 591 V624" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L06" data-to="L16"><path d="M678 455 V487" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L16" data-to="L12"><path d="M678 591 V624" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L06" data-to="L10"><path d="M862 455 V487" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L10" data-to="L12"><path d="M862 591 V624" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L15" data-to="L12"><path d="M1046 591 V624" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L06" data-to="L13"><path d="M1230 455 V487" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L11" data-to="L12"><path d="M1414 591 V624" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L10" data-to="L15"><path d="M942 540 H963" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g data-from="L13" data-to="L11"><path d="M1310 540 H1331" fill="none" stroke="#547486" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#tip)"/></g>
+<g id="Z8" data-status="done" data-requires="Z2 Z6 Z7"><title>Publish verified status · Reconcile the board, verify the updated kit and publish the evidence and timing decisions Requires Z2 Z6 Z7</title>
+<rect x="46" y="150" width="1448" height="52" rx="10" fill="#e3f4ef" stroke="#91c5b8" stroke-width="1.4"/>
+<text x="65" y="182" font-size="16" font-weight="700" fill="#006959" text-anchor="start" letter-spacing="0.7">Z8  /  DONE</text>
+<text x="248" y="183" font-size="22" font-weight="700" fill="#123246" text-anchor="start" letter-spacing="0">Prior release verified</text>
+<text x="1474" y="182" font-size="18" font-weight="400" fill="#405d70" text-anchor="end" letter-spacing="0">Starting point outside the 16 new tasks</text>
+</g>
+<g id="L01" data-status="done" data-requires="Z8"><title>Set external tests · Fix inclusion rules and prediction comparison before calculating new control results. Requires Z8</title>
+<rect x="46" y="236" width="528" height="71" rx="10" fill="#e3f4ef" stroke="#91c5b8" stroke-width="1.4"/>
+<text x="310" y="261" font-size="14" font-weight="700" fill="#006959" text-anchor="middle" letter-spacing="0.5">L01  /  DONE</text>
+<text x="310" y="288" font-size="19" font-weight="700" fill="#123246" text-anchor="middle" letter-spacing="0">Set the external tests</text>
+</g>
+<g id="L02" data-status="done" data-requires="Z8"><title>Shayan · Check eye correspondence, repeat visits, chart uncertainty and any accessible source table. Requires Z8</title>
+<rect x="598" y="236" width="160" height="71" rx="10" fill="#e3f4ef" stroke="#91c5b8" stroke-width="1.4"/>
+<text x="678" y="261" font-size="14" font-weight="700" fill="#006959" text-anchor="middle" letter-spacing="0.5">L02  /  DONE</text>
+<text x="678" y="288" font-size="19" font-weight="700" fill="#123246" text-anchor="middle" letter-spacing="0">Shayan</text>
+</g>
+<g id="L03" data-status="done" data-requires="Z8"><title>Zhang · Resolve what can be verified across publications, repositories and related cohorts. Requires Z8</title>
+<rect x="782" y="236" width="160" height="71" rx="10" fill="#e3f4ef" stroke="#91c5b8" stroke-width="1.4"/>
+<text x="862" y="261" font-size="14" font-weight="700" fill="#006959" text-anchor="middle" letter-spacing="0.5">L03  /  DONE</text>
+<text x="862" y="288" font-size="19" font-weight="700" fill="#123246" text-anchor="middle" letter-spacing="0">Zhang</text>
+</g>
+<g id="L04" data-status="done" data-requires="Z8"><title>Crabtree · Check analysis side, accessible files and reader requirements. Requires Z8</title>
+<rect x="966" y="236" width="160" height="71" rx="10" fill="#e3f4ef" stroke="#91c5b8" stroke-width="1.4"/>
+<text x="1046" y="261" font-size="14" font-weight="700" fill="#006959" text-anchor="middle" letter-spacing="0.5">L04  /  DONE</text>
+<text x="1046" y="288" font-size="19" font-weight="700" fill="#123246" text-anchor="middle" letter-spacing="0">Crabtree</text>
+</g>
+<g id="L05" data-status="done" data-requires="Z8"><title>Harvard · Compare metadata with published figures. Preserve uncertain dates and units. Requires Z8</title>
+<rect x="1150" y="236" width="160" height="71" rx="10" fill="#e3f4ef" stroke="#91c5b8" stroke-width="1.4"/>
+<text x="1230" y="261" font-size="14" font-weight="700" fill="#006959" text-anchor="middle" letter-spacing="0.5">L05  /  DONE</text>
+<text x="1230" y="288" font-size="19" font-weight="700" fill="#123246" text-anchor="middle" letter-spacing="0">Harvard</text>
+</g>
+<g id="L14" data-status="done" data-requires="Z8"><title>Check an independent primate series · Verify printed eye labels and examine sensitivity to date and retinal region. Requires Z8</title>
+<rect x="1334" y="236" width="160" height="71" rx="10" fill="#e3f4ef" stroke="#91c5b8" stroke-width="1.4"/>
+<text x="1414" y="261" font-size="14" font-weight="700" fill="#006959" text-anchor="middle" letter-spacing="0.5">L14  /  DONE</text>
+<text x="1414" y="288" font-size="19" font-weight="700" fill="#123246" text-anchor="middle" letter-spacing="0">Primate series</text>
+</g>
+<g id="L06" data-status="done" data-requires="L01"><title>Response model · Distinguish effective light from vertical response on an ordered curve with bounded error. Requires L01</title>
+<rect x="46" y="391" width="1264" height="64" rx="10" fill="#e3f4ef" stroke="#91c5b8" stroke-width="1.4"/>
+<text x="65" y="429" font-size="16" font-weight="700" fill="#006959" text-anchor="start" letter-spacing="0.7">L06  /  DONE</text>
+<text x="248" y="430" font-size="22" font-weight="700" fill="#123246" text-anchor="start" letter-spacing="0">Model the response</text>
+<text x="1290" y="429" font-size="18" font-weight="400" fill="#405d70" text-anchor="end" letter-spacing="0">Separate effective input from vertical response scale</text>
+</g>
+<g id="L07" data-status="done" data-requires="L06"><title>Test held-out peaks · Predict the middle strength and test linkage and measurement assumptions. Requires L06</title>
+<rect x="46" y="490" width="160" height="101" rx="10" fill="#e3f4ef" stroke="#91c5b8" stroke-width="1.4"/>
+<text x="126" y="515" font-size="14" font-weight="700" fill="#006959" text-anchor="middle" letter-spacing="0.5">L07  /  DONE</text>
+<text x="126" y="542" font-size="19" font-weight="700" fill="#123246" text-anchor="middle" letter-spacing="0">Predict peaks</text>
+<text x="126" y="567" font-size="17" font-weight="400" fill="#405d70" text-anchor="middle" letter-spacing="0">Held-out test</text>
+</g>
+<g id="L08" data-status="done" data-requires="L06"><title>Simulate joint observations · Test clearing, shared reader error and technical exclusions with known truth. Requires L06</title>
+<rect x="230" y="490" width="160" height="101" rx="10" fill="#e3f4ef" stroke="#91c5b8" stroke-width="1.4"/>
+<text x="310" y="515" font-size="14" font-weight="700" fill="#006959" text-anchor="middle" letter-spacing="0.5">L08  /  DONE</text>
+<text x="310" y="542" font-size="19" font-weight="700" fill="#123246" text-anchor="middle" letter-spacing="0">Simulate</text>
+<text x="310" y="567" font-size="17" font-weight="400" fill="#405d70" text-anchor="middle" letter-spacing="0">Joint outcomes</text>
+</g>
+<g id="L09" data-status="done" data-requires="L06"><title>Review tool · Offer an offline example and local sensitivity check with explicit stop conditions. Requires L06</title>
+<rect x="414" y="490" width="160" height="101" rx="10" fill="#e3f4ef" stroke="#91c5b8" stroke-width="1.4"/>
+<text x="494" y="515" font-size="14" font-weight="700" fill="#006959" text-anchor="middle" letter-spacing="0.5">L09  /  DONE</text>
+<text x="494" y="542" font-size="19" font-weight="700" fill="#123246" text-anchor="middle" letter-spacing="0">Review tool</text>
+<text x="494" y="567" font-size="17" font-weight="400" fill="#405d70" text-anchor="middle" letter-spacing="0">Offline example</text>
+</g>
+<g id="L16" data-status="done" data-requires="L06"><title>Link existing records locally · Test recording keys and coverage in a local batch using fictional records. Requires L06</title>
+<rect x="598" y="490" width="160" height="101" rx="10" fill="#e3f4ef" stroke="#91c5b8" stroke-width="1.4"/>
+<text x="678" y="515" font-size="14" font-weight="700" fill="#006959" text-anchor="middle" letter-spacing="0.5">L16  /  DONE</text>
+<text x="678" y="542" font-size="19" font-weight="700" fill="#123246" text-anchor="middle" letter-spacing="0">Link records</text>
+<text x="678" y="567" font-size="17" font-weight="400" fill="#405d70" text-anchor="middle" letter-spacing="0">Local archive</text>
+</g>
+<g id="L10" data-status="done" data-requires="L06"><title>Check calculations independently · Compare with an independent solution and check edge cases and examples. Requires L06</title>
+<rect x="782" y="490" width="160" height="101" rx="10" fill="#e3f4ef" stroke="#91c5b8" stroke-width="1.4"/>
+<text x="862" y="515" font-size="14" font-weight="700" fill="#006959" text-anchor="middle" letter-spacing="0.5">L10  /  DONE</text>
+<text x="862" y="542" font-size="19" font-weight="700" fill="#123246" text-anchor="middle" letter-spacing="0">Check results</text>
+<text x="862" y="567" font-size="17" font-weight="400" fill="#405d70" text-anchor="middle" letter-spacing="0">Second solver</text>
+</g>
+<g id="L15" data-status="done" data-requires="L10"><title>Time the profile workload · Compare one, two and four workers with the prespecified Amdahl prediction. Requires L10</title>
+<rect x="966" y="490" width="160" height="101" rx="10" fill="#e3f4ef" stroke="#91c5b8" stroke-width="1.4"/>
+<text x="1046" y="515" font-size="14" font-weight="700" fill="#006959" text-anchor="middle" letter-spacing="0.5">L15  /  DONE</text>
+<text x="1046" y="542" font-size="19" font-weight="700" fill="#123246" text-anchor="middle" letter-spacing="0">Time the test</text>
+<text x="1046" y="567" font-size="17" font-weight="400" fill="#405d70" text-anchor="middle" letter-spacing="0">1, 2, 4 workers</text>
+</g>
+<g id="L13" data-status="done" data-requires="L06"><title>Check heterogeneous responses · Prove which combinations of input changes can reproduce the published means and SDs. Requires L06</title>
+<rect x="1150" y="490" width="160" height="101" rx="10" fill="#e3f4ef" stroke="#91c5b8" stroke-width="1.4"/>
+<text x="1230" y="515" font-size="14" font-weight="700" fill="#006959" text-anchor="middle" letter-spacing="0.5">L13  /  DONE</text>
+<text x="1230" y="542" font-size="19" font-weight="700" fill="#123246" text-anchor="middle" letter-spacing="0">Vary inputs</text>
+<text x="1230" y="567" font-size="17" font-weight="400" fill="#405d70" text-anchor="middle" letter-spacing="0">Across units</text>
+</g>
+<g id="L11" data-status="done" data-requires="L02 L03 L04 L05 L13 L14"><title>Reconcile validation gaps · Assess source overlap, separate direct from partial evidence and rank the next existing record. Requires L02 L03 L04 L05 L13 L14</title>
+<rect x="1334" y="490" width="160" height="101" rx="10" fill="#e3f4ef" stroke="#91c5b8" stroke-width="1.4"/>
+<text x="1414" y="515" font-size="14" font-weight="700" fill="#006959" text-anchor="middle" letter-spacing="0.5">L11  /  DONE</text>
+<text x="1414" y="542" font-size="19" font-weight="700" fill="#123246" text-anchor="middle" letter-spacing="0">Assess gaps</text>
+<text x="1414" y="567" font-size="17" font-weight="400" fill="#405d70" text-anchor="middle" letter-spacing="0">Source overlap</text>
+</g>
+<g id="L12" data-status="active" data-requires="L07 L08 L09 L10 L11 L15 L16"><title>Verify and publish · Reproduce from a public copy and publish a concise Bristol handoff and research summary. Requires L07 L08 L09 L10 L11 L15 L16</title>
+<rect x="46" y="627" width="1448" height="58" rx="10" fill="#e4f0ff" stroke="#90b8e4" stroke-width="1.4"/>
+<text x="65" y="662" font-size="16" font-weight="700" fill="#12559e" text-anchor="start" letter-spacing="0.7">L12  /  ACTIVE</text>
+<text x="248" y="663" font-size="22" font-weight="700" fill="#123246" text-anchor="start" letter-spacing="0">Verify and publish</text>
+<text x="1474" y="662" font-size="18" font-weight="400" fill="#405d70" text-anchor="end" letter-spacing="0">Requires L07, L08, L09, L10, L11, L15 and L16</text>
+</g>
+<text x="46" y="734" font-size="26" font-weight="700" fill="#854507" text-anchor="start" letter-spacing="0">Three questions still need independent records</text>
+<text x="1494" y="734" font-size="18" font-weight="400" fill="#405d70" text-anchor="end" letter-spacing="0">Completing a calculation cannot supply a missing observation.</text>
+<g id="Q1" data-status="external" data-requires="F1 T1"><title>Verified same-eye export · One independent archive with eligible animal, eye, visit and exact endpoint keys Requires F1 T1</title>
+<rect x="46" y="754" width="464" height="103" rx="10" fill="#fff6e7" stroke="#e3c38d" stroke-width="1.4"/>
+<text x="64" y="783" font-size="15" font-weight="700" fill="#854507" text-anchor="start" letter-spacing="0.6">Q1  /  EXTERNAL</text>
+<text x="64" y="812" font-size="21" font-weight="700" fill="#123246" text-anchor="start" letter-spacing="0">Same eye and interval</text>
+<text x="64" y="837" font-size="17" font-weight="400" fill="#405d70" text-anchor="start" letter-spacing="0">Separate inflammation and injury at both visits.</text>
+</g>
+<g id="Q2" data-status="external" data-requires="T3"><title>Visibility evidence · Independent masked grades and comparable field coverage at each visit Requires T3</title>
+<rect x="538" y="754" width="464" height="103" rx="10" fill="#fff6e7" stroke="#e3c38d" stroke-width="1.4"/>
+<text x="556" y="783" font-size="15" font-weight="700" fill="#854507" text-anchor="start" letter-spacing="0.6">Q2  /  EXTERNAL</text>
+<text x="556" y="812" font-size="21" font-weight="700" fill="#123246" text-anchor="start" letter-spacing="0">Comparable visibility</text>
+<text x="556" y="837" font-size="17" font-weight="400" fill="#405d70" text-anchor="start" letter-spacing="0">Confirm the field and obtain masked rereads.</text>
+</g>
+<g id="Q3" data-status="external" data-requires="F2 M3"><title>Functional endpoint · Quality-qualified linked amplitudes with the same measure and units over time Requires F2 M3</title>
+<rect x="1030" y="754" width="464" height="103" rx="10" fill="#fff6e7" stroke="#e3c38d" stroke-width="1.4"/>
+<text x="1048" y="783" font-size="15" font-weight="700" fill="#854507" text-anchor="start" letter-spacing="0.6">Q3  /  EXTERNAL</text>
+<text x="1048" y="812" font-size="21" font-weight="700" fill="#123246" text-anchor="start" letter-spacing="0">Retinal function</text>
+<text x="1048" y="837" font-size="17" font-weight="400" fill="#405d70" text-anchor="start" letter-spacing="0">Match absolute ERG peaks and trace quality.</text>
+</g>
+<rect x="46" y="882" width="1448" height="206" rx="10" fill="#f0f5f7" stroke="none" stroke-width="1.4"/>
+<text x="68" y="915" font-size="16" font-weight="700" fill="#006959" text-anchor="start" letter-spacing="1.1">L15    /    ONE PYTHON VERIFICATION BATCH</text>
+<text x="68" y="943" font-size="19" font-weight="700" fill="#123246" text-anchor="start" letter-spacing="0">Median elapsed time including worker startup</text>
+<text x="68" y="976" font-size="18" font-weight="400" fill="#405d70" text-anchor="start" letter-spacing="0">1 worker</text>
+<rect x="178" y="960" width="352.17" height="18" rx="3" fill="#55788c" stroke="none" stroke-width="1.4"/>
+<text x="600" y="976" font-size="18" font-weight="700" fill="#123246" text-anchor="start" letter-spacing="0">440.3 ms</text>
+<text x="68" y="1015" font-size="18" font-weight="400" fill="#405d70" text-anchor="start" letter-spacing="0">2 workers</text>
+<rect x="178" y="999" width="396.0" height="18" rx="3" fill="#55788c" stroke="none" stroke-width="1.4"/>
+<text x="600" y="1015" font-size="18" font-weight="700" fill="#123246" text-anchor="start" letter-spacing="0">495.1 ms</text>
+<text x="68" y="1054" font-size="18" font-weight="400" fill="#405d70" text-anchor="start" letter-spacing="0">4 workers</text>
+<rect x="178" y="1038" width="287.69" height="18" rx="3" fill="#006959" stroke="none" stroke-width="1.4"/>
+<text x="600" y="1054" font-size="18" font-weight="700" fill="#123246" text-anchor="start" letter-spacing="0">359.7 ms</text>
+<rect x="730" y="906" width="1.5" height="156" rx="0" fill="#c6d6dc" stroke="none" stroke-width="1.4"/>
+<text x="766" y="920" font-size="23" font-weight="700" fill="#123246" text-anchor="start" letter-spacing="0">Amdahl forecast missed the 10% tolerance</text>
+<text x="766" y="956" font-size="19" font-weight="400" fill="#123246" text-anchor="start" letter-spacing="0">Four workers took 359.7 ms. The forecast was 522.5 ms, 45.3% too high.</text>
+<text x="766" y="988" font-size="18" font-weight="400" fill="#405d70" text-anchor="start" letter-spacing="0">The one- and two-worker fit gave f = 1.249, outside the range 0 to 1.</text>
+<text x="766" y="1023" font-size="18" font-weight="400" fill="#405d70" text-anchor="start" letter-spacing="0">All 18 runs agreed on 240 scenarios from five rabbits’ recorded peaks.</text>
+<text x="766" y="1055" font-size="18" font-weight="400" fill="#405d70" text-anchor="start" letter-spacing="0">The timing trial excluded literature searches.</text>
+</svg>

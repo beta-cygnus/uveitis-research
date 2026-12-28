@@ -36,7 +36,7 @@ const examples = [
   {...gap,s:['99999999.999998',high],x:[low,high],y:[low,high]},
   {...gap,s:grid,x:grid,y:grid.slice().reverse(),qmin:low,qmax:high,e:'0.999999'}
 ];
-assert.deepEqual(analyze(gap), {within:0, minimum:0, intervals:[[0.5,1.5],[2,6]], fixed:true, ordered:true});
+assert.deepEqual(analyze(gap), {within:0, minimum:0, intervals:[[0.5,1.5],[2,6]], fixed:true, ordered:true, below:true, above:true});
 assert.deepEqual(analyze(examples[1]).intervals, []);
 assert.equal(analyze(examples[1]).ordered, true);
 assert.deepEqual(analyze(examples[2]).intervals, [[0.5,0.5]]);
@@ -79,7 +79,9 @@ const reference = [
   '    e=Fraction(d["e"])',
   '    a,b=m.order_error(),m.requirement()[0]',
   '    parts=[[float(l),float(h) if h is not None else None] for l,h in m.intervals(e)]',
-  '    print(json.dumps([d,dict(within=float(a),minimum=float(b),intervals=parts,ordered=a<=e,fixed=b<=e)]))',
+  '    below=any(l<1 for l,h in m.intervals(e))',
+  '    above=any(h is None or h>1 for l,h in m.intervals(e))',
+  '    print(json.dumps([d,dict(within=float(a),minimum=float(b),intervals=parts,ordered=a<=e,fixed=b<=e,below=below,above=above)]))',
   'def decimal(z):',
   '    value=format(float(z),".2f")',
   '    if Fraction(value)!=z: raise ValueError("Check amplitude units")',
@@ -117,6 +119,8 @@ for (const [input,want] of cases) {
   assert.deepEqual(Object.keys(got).sort(), Object.keys(want).sort());
   assert.equal(got.ordered, want.ordered);
   assert.equal(got.fixed, want.fixed);
+  assert.equal(got.below, want.below);
+  assert.equal(got.above, want.above);
   equalNumber(got.within, want.within);
   equalNumber(got.minimum, want.minimum);
   assert.equal(got.intervals.length, want.intervals.length);
