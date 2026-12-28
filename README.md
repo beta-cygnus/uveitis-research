@@ -24,7 +24,7 @@ If a lab has only bilateral component scores handy, [which original eye records 
 
 ## Independent validation in progress
 
-[58 source records](validation/Evidence.md) · [A censored same-eye example](validation/Chen.md) · [Current graph and assignments](TASKS.md) · [Three evidence tests and timing protocol](validation/PLAN.md). The release above preserves the previous analysis. Updates here examine whether external studies can supply repeated eye identifiers, visibility assessments and comparable ERG amplitudes together.
+[59 source records](validation/Evidence.md) · [Bristol pair selection](validation/Tian.md) · [Terminal rat scores](validation/crab/README.md) · [A censored same-eye example](validation/Chen.md) · [Current graph and assignments](TASKS.md) · [Three evidence tests and timing protocol](validation/PLAN.md). The release above preserves the previous analysis. Updates here examine whether external studies can supply repeated eye identifiers, visibility assessments and comparable ERG amplitudes together.
 
 [Mouse group estimates](rodent/README.md) · [Primate case with matched images and recordings](animal/README.md) · [Human recurrence, fibrosis and ERG](human-link/README.md) · [Serial amplitudes](human-link/Serial.md) · [69-command timing study](parallel/README.md)
 

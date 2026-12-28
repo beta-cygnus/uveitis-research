@@ -2,6 +2,14 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Bristol’s selected pairs and a terminal rat comparison
+
+The [Bristol registration study](validation/Tian.md) screened 95 longitudinal OCT pairs. The thesis identifies 43 as candidates and the related paper documents 31 successful registrations in 43. The 72% success figure applies to the selected comparisons. Field visibility and lesion grades still require separate evidence.
+
+In [Crabtree’s terminal measurements](validation/crab/README.md), at least three of six positive tissue scores accompany a day-14 right-eye clinical grade below the first explicit haze category, **if** the histology is right-sided and the plotted errors are conventional standard errors of rat means. [A second argument](validation/crab/audit/README.md) agrees. Ignoring error bars lowers the minimum to one. The paper conflicts on the side convention. No normal eye is required, and no earlier tissue change is observed.
+
+The [source register](validation/Evidence.md) now covers 59 entries. The [new lab comparison protocol](window/Protocol.md) fixes a single interval and report before linking any records. All three external questions are still open.
+
 ## 28 December 2026 · Freeze the full-queue scheduling test
 
 The [protocol](parallel/schedule/PLAN.md) compares the original and staggered order on the [same public revision](https://github.com/beta-cygnus/uveitis-research/tree/204b2798c9413e837ea9f623b164f9003460fd8d). All 477 source files matched the Git objects after a public download. The 137 checks include local browser tests. A change must save at least 5% by paired median, win at least three of four pairs and have positive median savings in both order groups. We will retain all runs.
