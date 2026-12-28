@@ -1,0 +1,9 @@
+# Does absent flare guarantee absent cells?
+
+**No in one documented dog.** [Ledbetter, Lamkin and Peters-Kennedy, §2](https://pmc.ncbi.nlm.nih.gov/articles/PMC11745554/#sec2) describe anterior uveitis with histologically confirmed vitiligo. At month nine both eyes had absent aqueous flare but a 1+ anterior chamber cell grade. Posterior synechiae were static, corneal deposits had mildly progressed, and the fundus examination was normal in both eyes. The last two structures belong to different compartments. The case cannot establish why the cornea changed or what caused the uveitis.
+
+Five dated examinations have bilateral findings. Three report no flare. Only month nine explicitly grades cells among those three. Counting a visit once, one to three of the no-flare visits could have had cells. This logical range carries no estimate of frequency. It rules out replacing an unreported cell grade with zero based solely on absent flare.
+
+[visits.csv](visits.csv) keeps bilateral statements together and leaves nonspecific or unreported fields blank. Explicit normal fundus findings were retained at four visits. Intervening care, sparse observations and narrative grades preclude inference about untreated trajectories. There is no bilateral numerical retinal damage series, vitreous grade or ERG. This is a cross-check on data coding in a spontaneous veterinary case, with uncertain etiology.
+
+Run `python -B check.py` in Python 3.9+ to replay the bounds. Optionally add `--xml PATH` using the [archived article XML](https://pmc-oa-opendata.s3.amazonaws.com/PMC11745554.1/PMC11745554.1.xml). This checks its pinned digest and paragraph locators. Source interpretation is manual. The CSV is an original abstraction of [the case report](https://doi.org/10.1155/crve/6586766) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

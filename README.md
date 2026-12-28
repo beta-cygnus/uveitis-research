@@ -22,6 +22,8 @@ Independent computational project for discussion with ocular inflammation resear
 
 **New measurement checks** · [Bristol sources](validation/Bristol.md) · [Expert grading of 100 images](fields-link/README.md) · [Rat visibility and ERG](rat-link/README.md) · [Mouse opacity flags](control/README.md) · [Reserved eye pairs](control/Holdout.md) · [Side assignment scenarios](control/Design.md) · [Independent checks](validation/Checks.md)
 
+**Source correction and transfer** · The [thesis](theses/README.md) confirms the three [original curves](validation/Vector.md). We previously described A3c incorrectly. It is the total of **all six** clinical scores. A [comparison in 60 mice at another facility](outside/README.md) failed to reproduce the relative direction of the dark and light side differences. A [coding check](partial-link/README.md) records why a missing cell grade must remain missing.
+
 ## Where to start
 
 | Question | Evidence and next test |

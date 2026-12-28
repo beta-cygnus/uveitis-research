@@ -16,7 +16,7 @@ The OCT reading came first. We added the fundus panel as an exploratory extensio
 
 Read one whole trajectory per mouse from [paths.csv](paths.csv). Each path is a sequence of bilateral integer grades 0–8, numbered in lexicographic order within mouse and panel. Across 234 mouse-week-component entries including baseline, 78 were anchored manually to the two foreground curves, 57 constrained by marker centres, 50 by adjacent segments and 40 by path continuity. **Nine retained multiple values.** The alternatives involve M3, M4 and M6 in A3b and M3 and M5 in A2d. They cannot be combined independently week by week.
 
-**Source discrepancy.** The A2d caption describes no response in M6 for six weeks. The red traces and partial star imply scores 1 and 2 at weeks 5 and 6. We retained the graphical reading and [tested sensitivity to these visits](../joint/README.md). A3c combines the OCT components and supplied no independent check.
+**Source discrepancy.** The A2d caption describes no response in M6 for six weeks. The red traces and partial star imply scores 1 and 2 at weeks 5 and 6. We retained the graphical reading and [tested sensitivity to these visits](../joint/README.md). **Correction, 28 December 2026.** The [A3c caption](https://www.mdpi.com/2227-9059/11/7/2022#app1-biomedicines-11-02022) identifies a total over all six components, including the four fundus scores. Our earlier description of this panel as combining just the OCT components was incorrect. The six-component total provides an additional arithmetic and mouse-label check. It is calculated from the same observations. This correction does not change the three component paths used by the model.
 
 ## Reading the flags
 

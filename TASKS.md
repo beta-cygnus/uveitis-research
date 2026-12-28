@@ -1,6 +1,6 @@
 # Bristol · Same-eye validation
 
-**2026-12-28 06:46 UTC** · 16 of 24 new tasks complete · 4 active · 4 planned · 40 earlier tasks complete · 3 evidence questions open.
+**2026-12-28 06:55 UTC** · 20 of 30 new tasks complete · 4 active · 6 planned · 40 earlier tasks complete · 3 evidence questions open.
 
 ![Four parallel assignments converge on one review. Three external evidence questions remain open.](Task-Graph.svg)
 
@@ -26,16 +26,22 @@ Vertical arrows show each agent’s work sequence. The register gives cross-colu
 | Y16 | done | **[Held-out side comparison](control/Holdout.md)** · Check a suspected direction effect in animals outside the paired analysis | Y01 | Lead |
 | Y17 | done | **[Publication overlap](order-check/README.md)** · Check eye orientation, duplicate sources and date alignment against the original JAX spreadsheets | Y14 | Animal |
 | Y18 | done | **[Time and family checks](side-check/README.md)** · Test date, litter and missingness dependence independently | Y12 Y16 | Rodent |
-| Y19 | active | **Thesis source records** · Check whether a second publication or thesis gives new eye keys | Y18 | Rodent |
-| Y20 | active | **Independent facility** · Challenge the inter-eye asymmetry at another site without assuming transfer between cohorts | Y17 | Animal |
+| Y19 | done | **[Thesis source records](theses/README.md)** · Check whether a second publication or thesis gives new eye keys | Y18 | Rodent |
+| Y20 | done | **[Independent facility](outside/README.md)** · Challenge the inter-eye asymmetry at another site without assuming transfer between cohorts | Y17 | Animal |
 | Y21 | done | **[Independent reading](validation/Checks.md)** · Test case mapping, reader denominators and changes over calendar time | Y15 Y03 Y12 | Evidence |
 | Y22 | done | **[Six-mouse scenarios](control/Design.md)** · Measure how side assignment affects the same decision using exact sampling without replacement | Y16 | Lead |
-| Y23 | active | **Independent thesis reading** · Check the source of ambiguous grade readings without relying on the first extraction | Y21 | Evidence |
+| Y23 | done | **[Independent thesis reading](validation/Vector.md)** · Check the source of ambiguous grade readings without relying on the first extraction | Y21 | Evidence |
 | Y24 | active | **Separate clinical score components** · Quantify whether one score could obscure a change in a distinct component | Y22 | Lead |
-| Y08 | planned | **Cross-check linkage** · Verify best candidates, population independence, endpoint keys and exclusions | Y02 Y03 Y04 Y05 Y07 Y12 Y13 Y14 Y15 Y16 Y17 Y18 Y19 Y20 Y21 Y22 Y23 Y24 | Lead |
+| Y30 | done | **[Missing cell grades](partial-link/README.md)** · Check an example where absent flare and cell grading diverge | Y20 | Animal |
+| Y25 | active | **Independent score solution** · Verify the exact same-eye limits with a second algorithm and bounded toy histories | Y19 | Rodent |
+| Y26 | active | **Design across facilities** · Test the side assignment rule in an independent monitoring program and report sensitivity | Y20 Y22 | Animal |
+| Y27 | active | **Repeat amplitude search** · Check additional longitudinal series for repeat quality-controlled absolute values and eye linkage | Y23 | Evidence |
+| Y28 | planned | **Score and visibility** · Test earlier grade errors, caption exclusions and stability of whole-score decisions | Y24 | Lead |
+| Y29 | planned | **Offline decision aid** · Explore score and side assumptions with no server or uploads and verify offline use | Y24 Y26 Y28 | Lead |
+| Y08 | planned | **Cross-check linkage** · Verify best candidates, population independence, endpoint keys and exclusions | Y02 Y03 Y04 Y05 Y07 Y12 Y13 Y14 Y15 Y16 Y17 Y18 Y19 Y20 Y21 Y22 Y23 Y24 Y25 Y26 Y27 Y28 Y30 | Lead |
 | Y09 | planned | **Decide lab value** · State which external questions changed and specify the next test capable of changing a lab conclusion | Y08 | Lead |
 | Y10 | planned | **Audit parallel work** · Separate observed agent overlap from numerical speedup and identify serial dependencies | Y06 Y08 | Lead |
-| Y11 | planned | **Verify and release** · Check calculations, public package, summaries and task dependencies | Y09 Y10 | Lead |
+| Y11 | planned | **Verify and release** · Check calculations, public package, summaries and task dependencies | Y09 Y10 Y29 | Lead |
 
 ## External evidence still needed
 

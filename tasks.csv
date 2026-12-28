@@ -53,16 +53,22 @@ Y15,Evidence,Repeated rat outcomes,"Test the identity, schedule and attrition as
 Y16,Lead,Held-out side comparison,Check a suspected direction effect in animals outside the paired analysis,Y01,done,2026-12-28 06:43:47,control/Holdout.md
 Y17,Animal,Publication overlap,"Check eye orientation, duplicate sources and date alignment against the original JAX spreadsheets",Y14,done,2026-12-28 06:43:47,order-check/README.md
 Y18,Rodent,Time and family checks,"Test date, litter and missingness dependence independently",Y12 Y16,done,2026-12-28 06:43:47,side-check/README.md
-Y19,Rodent,Thesis source records,Check whether a second publication or thesis gives new eye keys,Y18,active,2026-12-28 06:43:47,theses/README.md
-Y20,Animal,Independent facility,Challenge the inter-eye asymmetry at another site without assuming transfer between cohorts,Y17,active,2026-12-28 06:43:47,outside/README.md
+Y19,Rodent,Thesis source records,Check whether a second publication or thesis gives new eye keys,Y18,done,2026-12-28 06:54:43,theses/README.md
+Y20,Animal,Independent facility,Challenge the inter-eye asymmetry at another site without assuming transfer between cohorts,Y17,done,2026-12-28 06:54:43,outside/README.md
 Y21,Evidence,Independent reading,"Test case mapping, reader denominators and changes over calendar time",Y15 Y03 Y12,done,2026-12-28 06:46:39,validation/Checks.md
 Y22,Lead,Six-mouse scenarios,Measure how side assignment affects the same decision using exact sampling without replacement,Y16,done,2026-12-28 06:46:39,control/Design.md
-Y23,Evidence,Independent thesis reading,Check the source of ambiguous grade readings without relying on the first extraction,Y21,active,2026-12-28 06:46:39,validation/Vector.md
+Y23,Evidence,Independent thesis reading,Check the source of ambiguous grade readings without relying on the first extraction,Y21,done,2026-12-28 06:54:43,validation/Vector.md
 Y24,Lead,Separate clinical score components,Quantify whether one score could obscure a change in a distinct component,Y22,active,2026-12-28 06:46:39,components/README.md
-Y08,Lead,Cross-check linkage,"Verify best candidates, population independence, endpoint keys and exclusions",Y02 Y03 Y04 Y05 Y07 Y12 Y13 Y14 Y15 Y16 Y17 Y18 Y19 Y20 Y21 Y22 Y23 Y24,planned,2026-12-28 06:16:41,validation/evidence.csv
+Y30,Animal,Missing cell grades,Check an example where absent flare and cell grading diverge,Y20,done,2026-12-28 06:54:43,partial-link/README.md
+Y25,Rodent,Independent score solution,Verify the exact same-eye limits with a second algorithm and bounded toy histories,Y19,active,2026-12-28 06:54:43,components/independent/README.md
+Y26,Animal,Design across facilities,Test the side assignment rule in an independent monitoring program and report sensitivity,Y20 Y22,active,2026-12-28 06:54:43,outside-transfer/README.md
+Y27,Evidence,Repeat amplitude search,Check additional longitudinal series for repeat quality-controlled absolute values and eye linkage,Y23,active,2026-12-28 06:54:43,validation/Serial.md
+Y28,Lead,Score and visibility,"Test earlier grade errors, caption exclusions and stability of whole-score decisions",Y24,planned,2026-12-28 06:54:43,components/Visibility.md
+Y29,Lead,Offline decision aid,Explore score and side assumptions with no server or uploads and verify offline use,Y24 Y26 Y28,planned,2026-12-28 06:54:43,Validation.html
+Y08,Lead,Cross-check linkage,"Verify best candidates, population independence, endpoint keys and exclusions",Y02 Y03 Y04 Y05 Y07 Y12 Y13 Y14 Y15 Y16 Y17 Y18 Y19 Y20 Y21 Y22 Y23 Y24 Y25 Y26 Y27 Y28 Y30,planned,2026-12-28 06:16:41,validation/evidence.csv
 Y09,Lead,Decide lab value,State which external questions changed and specify the next test capable of changing a lab conclusion,Y08,planned,2026-12-28 06:16:41,validation/README.md
 Y10,Lead,Audit parallel work,Separate observed agent overlap from numerical speedup and identify serial dependencies,Y06 Y08,planned,2026-12-28 06:16:41,parallel/Work.md
-Y11,Lead,Verify and release,"Check calculations, public package, summaries and task dependencies",Y09 Y10,planned,2026-12-28 06:16:41,validation/Verification.md
+Y11,Lead,Verify and release,"Check calculations, public package, summaries and task dependencies",Y09 Y10 Y29,planned,2026-12-28 06:16:41,validation/Verification.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md
 Q3,External,Functional endpoint,Quality-qualified linked amplitudes with the same measure and units over time,F2 M3,external,2026-12-28 04:16:55,mouse/README.md

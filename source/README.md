@@ -7,6 +7,8 @@ The two CSV files contain project readings of the published appendix plots of **
 
 [How the plot readings were selected](PROVENANCE.md) gives the ambiguous positions, additional assumptions and the effect of alternative interpretations. The [offline replay](check_paths.py) reproduces the candidate readings from 39 panel-week summaries.
 
+**28 December source check.** An [independent reading of the thesis curves](../theses/README.md) confirms the nominated paths and resolves the overlapping markers. [A separate arithmetic check](../validation/Vector.md) selects the same one of 128 combinations. A3c is the total of all six components. This corrects our earlier description of that panel and leaves the component findings below unchanged.
+
 ## One forced interval
 
 M4 weeks 7 to 8 has vitreous total 6 then 1. Both eyes must begin at 2 or above and end at 1 or below. A simultaneous structural change from 3 to 4 requires exactly one eye to increase, since integer changes in two eyes add to one. That eye’s vitreous score necessarily fell. Its identity remains unknown. If changes of at least two are required in both components, the example is no longer forced.

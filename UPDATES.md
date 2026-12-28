@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Resolved the mouse plot ambiguities and challenged the side pattern elsewhere
+
+[Separate drawing objects](theses/README.md) in the Auckland thesis confirm 234 plotted values. [Ignoring the three target panels](validation/Vector.md), a second computation identifies the same one of 128 sets. Our earlier description of A3c was incorrect. It totals all six components. The plot matches 78 of 78 sums. These are the original mice, without eye keys. The [planned score comparison](components/PLAN.md) will separate a change in vitreous from a change in total score.
+
+In [60 other control mice](outside/README.md), the right b-wave was smaller in 33 in the dark and 37 in the light. The relative direction from JAX failed to reproduce at that facility. Applying a fixed side correction across studies is unsupported. A [veterinary coding check](partial-link/README.md) also shows why an absent flare cannot fill in missing cell grades. The [current work](TASKS.md) includes a second algorithm for the eye bounds, a side-assignment test and a search for repeated recordings.
+
 ## 28 December 2026 · Tested image visibility, opacity flags and fixed-side comparisons
 
 Of 74 [uveitis photographs](fields-link/README.md) independently passed overall by three readers, eight had low contrast according to all three. A relevant [rat series](rat-link/README.md) illustrates the effect of excluding poor views, conditional on an uncertain denominator. The [Bristol workbook](validation/Bristol.md) contains molecular tables and no extracted eye-grade crosswalk.
