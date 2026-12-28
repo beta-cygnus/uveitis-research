@@ -1,0 +1,31 @@
+id,owner,title,exit_condition,requires,status,last_status_recorded_utc,artifact
+T1,Methods,Archive contract,"Reject invalid grades and report schedule, attrition and ERG quality",,done,2026-12-28 04:16:55,archive/README.md
+V1,Lead,Bilateral source,Record uncertain readings and grading limits for six mice,,done,2026-12-28 04:16:55,source/README.md
+V2,Lead,Possible eye histories,Establish the forced example and exact cost by visibility threshold,V1,done,2026-12-28 04:16:55,model/README.md
+V3,Methods,Independent enumeration,Check the full grid with separate state enumeration,V1,done,2026-12-28 04:16:55,proof/README.md
+V4,Lead,Fixed miss counts,"Compare random placement, directed placement and correlated errors",V2 V3,done,2026-12-28 04:16:55,model/Simulation.md
+V5,Methods,Structural persistence,Condition complete paths on no latent decline and report support,V4,done,2026-12-28 04:16:55,sensitivity/README.md
+V6,Lead,Linked grade uncertainty,Compute exact bounds for an archive when only partial views may hide one category,V4 T1,active,2026-12-28 04:16:55,intervals/README.md
+F1,Evidence,Direct data search,"Separate indexed papers, retrievable files and verified eye keys",,done,2026-12-28 04:16:55,ledger/SEARCH.md
+F2,Evidence,Rat endpoints,"Check inflammation, photoreceptor loss and ERG at animal level",F1,done,2026-12-28 04:16:55,ledger/README.md
+F3,Anatomy,Labelled primate eyes,"Compare localized findings, thickness and ratio versus amplitude",F1,done,2026-12-28 04:16:55,adjacent/README.md
+F4,Anatomy,Veterinary comparisons,Audit paired b-wave responses and missing anatomy in seven horses,F1,done,2026-12-28 04:16:55,vet/README.md
+F5,Methods,Human evidence,Bound recorded anterior relapses and fibrosis in the later abnormal ERG stratum,F1,done,2026-12-28 04:16:55,human/README.md
+F6,Methods,Optical effect on ERG,Quantify optical changes compatible with amplitude ratios and challenge a simple model,F4,active,2026-12-28 04:16:55,optics/README.md
+M1,Evidence,Matched mouse series,Retain conflicting mean and plotted positive grades as separate readings,F1,done,2026-12-28 04:16:55,mouse/README.md
+M2,Methods,Fellow-eye pairings,Check error bars over possible bilateral pairings,M1,done,2026-12-28 04:16:55,errors/README.md
+M3,Lead,Thickness and ERG,Bound overlap without matching markers or crediting hidden dots,M1,done,2026-12-28 04:16:55,thickness/README.md
+M4,Anatomy,Calibration challenge,Cross-check thickness and reproduce 360 settings with a counterexample,M2 M3,done,2026-12-28 04:16:55,critique/README.md
+M5,Evidence,Masked grade report,Verify whether changes remain informative at wider chart tolerances,M1,done,2026-12-28 04:16:55,zhu/README.md
+M6,Anatomy,Two structural readouts,Test if one visibility explanation works for both structural series,V1 V2,active,2026-12-28 04:16:55,joint/README.md
+T2,Methods,Browser parity,Compare browser and Python aggregate counts and error handling,T1,done,2026-12-28 04:16:55,webcheck/README.md
+T3,Methods,Visibility coding,Keep a lost view distinct from the worst score and model field coverage,T1,done,2026-12-28 04:16:55,clarity/README.md
+T4,Evidence,Bristol archive fit,Check original eye identifiers in candidate records and decision value,F1 T1,active,2026-12-28 04:16:55,external/README.md
+T5,Evidence,Next scheduled visit,Check persistence without skipping unavailable follow-up,T1,active,2026-12-28 04:16:55,persistence/README.md
+H1,Lead,Offline workbench,Exercise assumptions and a fictional archive offline on desktop and mobile,M4 V4 T2,active,2026-12-28 04:16:55,Explore.html
+H2,Lead,Reproduction and scaling,"Time identical work on one, two and four workers and test a held-out Amdahl prediction",V5 F5 M5 T2,active,2026-12-28 04:16:55,replay/README.md
+H3,Lead,Lab decision brief,"Provide a one-meeting archive proposal, alternatives and stopping criteria",V6 F6 M6 T3 T4 T5 H1,planned,2026-12-28 04:16:55,Brief.pdf
+H4,Lead,Release checks,"Check the extracted package, references and public repository",H2 H3,planned,2026-12-28 04:16:55,VERIFICATION.md
+Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
+Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md
+Q3,External,Functional endpoint,Quality-qualified linked amplitudes with the same measure and units over time,F2 M3,external,2026-12-28 04:16:55,mouse/README.md

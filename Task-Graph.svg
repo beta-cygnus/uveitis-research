@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1410 1270" width="1410" height="1270" role="img" aria-labelledby="title desc">
+<title id="title">Bristol same-eye research dependencies</title>
+<desc id="desc">The visibility, function, anatomy and archive workstreams inform the offline analysis and reproducibility testing. A lab brief and release checks follow. Independent evidence is required for validation.</desc>
+<style>text{font-family:'Segoe UI',Arial,sans-serif;font-variant-numeric:tabular-nums}.ser{font-family:Georgia,serif}</style>
+<rect x="0" y="0" width="1410" height="1270" rx="0" fill="#fbfaf6"/>
+<text x="49" y="46" font-size="18" font-weight="700" text-anchor="start" fill="#046d63">OCULAR INFLAMMATION     /     BRISTOL RESEARCH PLAN</text>
+<text x="1361" y="46" font-size="18" font-weight="600" text-anchor="end" fill="#435f68">2026-12-28   UTC</text>
+<text class="ser" x="49" y="110" font-size="51" font-weight="400" text-anchor="start" fill="#122e3b">When a quieter eye looks more damaged</text>
+<text x="50" y="153" font-size="24" font-weight="400" text-anchor="start" fill="#435f68">Use existing records to separate a clearer view, persistent structural change and a lower electrical response.</text>
+<rect x="49" y="181" width="1312" height="63" rx="8" fill="#122e3b"/>
+<text x="71" y="221" font-size="23" font-weight="600" text-anchor="start" fill="#ffffff">18 / 27 complete      ·      7 active      ·      2 planned</text>
+<text x="1338" y="221" font-size="21" font-weight="500" text-anchor="end" fill="#d7efec">4 workers used    /    3 external questions</text>
+<text x="50" y="289" font-size="24" font-weight="600" text-anchor="start" fill="#122e3b">Visibility</text>
+<rect x="49" y="303" width="313" height="3" rx="0" fill="#046d63"/>
+<rect x="49" y="321" width="313" height="139" rx="9" fill="#ecf1ef"/>
+<text x="67" y="349" font-size="16" font-weight="600" text-anchor="start" fill="#046d63">V1 · V2 · V3</text>
+<text x="344" y="349" font-size="15" font-weight="700" text-anchor="end" fill="#046d63">DONE</text>
+<text x="67" y="382" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Split two-eye totals</text>
+<text x="67" y="412" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Check each possible history</text>
+<text x="67" y="437" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">and reproduce the bounds.</text>
+<path d="M205,460 l0,29" stroke="#77959b" stroke-width="2" fill="none"/>
+<path d="M199,480h12l-6,9z" fill="#77959b"/>
+<rect x="49" y="489" width="313" height="139" rx="9" fill="#ecf1ef"/>
+<text x="67" y="517" font-size="16" font-weight="600" text-anchor="start" fill="#046d63">V4 · V5</text>
+<text x="344" y="517" font-size="15" font-weight="700" text-anchor="end" fill="#046d63">DONE</text>
+<text x="67" y="550" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Vary missed grades</text>
+<text x="67" y="580" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Compare scattered errors</text>
+<text x="67" y="605" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">with targeted placement.</text>
+<path d="M205,628 l0,29" stroke="#77959b" stroke-width="2" fill="none"/>
+<path d="M199,648h12l-6,9z" fill="#77959b"/>
+<rect x="49" y="657" width="313" height="139" rx="9" fill="#fff1dc"/>
+<text x="67" y="685" font-size="16" font-weight="600" text-anchor="start" fill="#97500e">V6</text>
+<text x="344" y="685" font-size="15" font-weight="700" text-anchor="end" fill="#97500e">ACTIVE</text>
+<text x="67" y="718" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Use linked records</text>
+<text x="67" y="748" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Bound hidden grades across</text>
+<text x="67" y="773" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">consecutive visits in one eye.</text>
+<path d="M205,796 l0,22" stroke="#77959b" stroke-width="2" fill="none"/>
+<text x="383" y="289" font-size="24" font-weight="600" text-anchor="start" fill="#122e3b">Retinal function</text>
+<rect x="382" y="303" width="313" height="3" rx="0" fill="#52778a"/>
+<rect x="382" y="321" width="313" height="139" rx="9" fill="#ecf1ef"/>
+<text x="400" y="349" font-size="16" font-weight="600" text-anchor="start" fill="#046d63">F1 · F2</text>
+<text x="677" y="349" font-size="15" font-weight="700" text-anchor="end" fill="#046d63">DONE</text>
+<text x="400" y="382" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Find usable records</text>
+<text x="400" y="412" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Separate eye, animal and</text>
+<text x="400" y="437" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">group-level evidence.</text>
+<path d="M538,460 l0,29" stroke="#77959b" stroke-width="2" fill="none"/>
+<path d="M532,480h12l-6,9z" fill="#77959b"/>
+<rect x="382" y="489" width="313" height="139" rx="9" fill="#ecf1ef"/>
+<text x="400" y="517" font-size="16" font-weight="600" text-anchor="start" fill="#046d63">F3 · F4 · F5</text>
+<text x="677" y="517" font-size="15" font-weight="700" text-anchor="end" fill="#046d63">DONE</text>
+<text x="400" y="550" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Check other cohorts</text>
+<text x="400" y="580" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Compare primates, horses</text>
+<text x="400" y="605" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">and human study tables.</text>
+<path d="M538,628 l0,29" stroke="#77959b" stroke-width="2" fill="none"/>
+<path d="M532,648h12l-6,9z" fill="#77959b"/>
+<rect x="382" y="657" width="313" height="139" rx="9" fill="#fff1dc"/>
+<text x="400" y="685" font-size="16" font-weight="600" text-anchor="start" fill="#97500e">F6</text>
+<text x="677" y="685" font-size="15" font-weight="700" text-anchor="end" fill="#97500e">ACTIVE</text>
+<text x="400" y="718" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Stress-test optics</text>
+<text x="400" y="748" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Ask how much a change in</text>
+<text x="400" y="773" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">light could alter amplitude.</text>
+<path d="M538,796 l0,22" stroke="#77959b" stroke-width="2" fill="none"/>
+<text x="716" y="289" font-size="24" font-weight="600" text-anchor="start" fill="#122e3b">Anatomy</text>
+<rect x="715" y="303" width="313" height="3" rx="0" fill="#52778a"/>
+<rect x="715" y="321" width="313" height="139" rx="9" fill="#ecf1ef"/>
+<text x="733" y="349" font-size="16" font-weight="600" text-anchor="start" fill="#046d63">M1 · M2</text>
+<text x="1010" y="349" font-size="15" font-weight="700" text-anchor="end" fill="#046d63">DONE</text>
+<text x="733" y="382" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Check plotted grades</text>
+<text x="733" y="412" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Preserve separate text and</text>
+<text x="733" y="437" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">chart readings from mice.</text>
+<path d="M871,460 l0,29" stroke="#77959b" stroke-width="2" fill="none"/>
+<path d="M865,480h12l-6,9z" fill="#77959b"/>
+<rect x="715" y="489" width="313" height="139" rx="9" fill="#ecf1ef"/>
+<text x="733" y="517" font-size="16" font-weight="600" text-anchor="start" fill="#046d63">M3 · M4 · M5</text>
+<text x="1010" y="517" font-size="15" font-weight="700" text-anchor="end" fill="#046d63">DONE</text>
+<text x="733" y="550" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Bound the overlap</text>
+<text x="733" y="580" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Test changes to thickness,</text>
+<text x="733" y="605" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">ERG and reading precision.</text>
+<path d="M871,628 l0,29" stroke="#77959b" stroke-width="2" fill="none"/>
+<path d="M865,648h12l-6,9z" fill="#77959b"/>
+<rect x="715" y="657" width="313" height="139" rx="9" fill="#fff1dc"/>
+<text x="733" y="685" font-size="16" font-weight="600" text-anchor="start" fill="#97500e">M6</text>
+<text x="1010" y="685" font-size="15" font-weight="700" text-anchor="end" fill="#97500e">ACTIVE</text>
+<text x="733" y="718" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Check two measures</text>
+<text x="733" y="748" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Can better visibility explain</text>
+<text x="733" y="773" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">both structural scores?</text>
+<path d="M871,796 l0,22" stroke="#77959b" stroke-width="2" fill="none"/>
+<text x="1049" y="289" font-size="24" font-weight="600" text-anchor="start" fill="#122e3b">Archived visits</text>
+<rect x="1048" y="303" width="313" height="3" rx="0" fill="#046d63"/>
+<rect x="1048" y="321" width="313" height="139" rx="9" fill="#ecf1ef"/>
+<text x="1066" y="349" font-size="16" font-weight="600" text-anchor="start" fill="#046d63">T1 · T2</text>
+<text x="1343" y="349" font-size="15" font-weight="700" text-anchor="end" fill="#046d63">DONE</text>
+<text x="1066" y="382" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Verify local counts</text>
+<text x="1066" y="412" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Match browser results to</text>
+<text x="1066" y="437" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">a second implementation.</text>
+<path d="M1204,460 l0,29" stroke="#77959b" stroke-width="2" fill="none"/>
+<path d="M1198,480h12l-6,9z" fill="#77959b"/>
+<rect x="1048" y="489" width="313" height="139" rx="9" fill="#fff1dc"/>
+<text x="1066" y="517" font-size="16" font-weight="600" text-anchor="start" fill="#97500e">T3 · T4</text>
+<text x="1343" y="517" font-size="15" font-weight="700" text-anchor="end" fill="#97500e">ACTIVE</text>
+<text x="1066" y="550" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Check comparability</text>
+<text x="1066" y="580" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Identify lost views, shared</text>
+<text x="1066" y="605" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">fields and labelled eyes.</text>
+<path d="M1204,628 l0,29" stroke="#77959b" stroke-width="2" fill="none"/>
+<path d="M1198,648h12l-6,9z" fill="#77959b"/>
+<rect x="1048" y="657" width="313" height="139" rx="9" fill="#fff1dc"/>
+<text x="1066" y="685" font-size="16" font-weight="600" text-anchor="start" fill="#97500e">T5</text>
+<text x="1343" y="685" font-size="15" font-weight="700" text-anchor="end" fill="#97500e">ACTIVE</text>
+<text x="1066" y="718" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Look one visit later</text>
+<text x="1066" y="748" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Keep the scheduled visit</text>
+<text x="1066" y="773" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">even if the view is lost.</text>
+<path d="M1204,796 l0,22" stroke="#77959b" stroke-width="2" fill="none"/>
+<path d="M205,818 l999,0" stroke="#77959b" stroke-width="2" fill="none"/>
+<path d="M372,818 l0,23" stroke="#77959b" stroke-width="2" fill="none"/>
+<path d="M366,832h12l-6,9z" fill="#77959b"/>
+<path d="M1038,818 l0,23" stroke="#77959b" stroke-width="2" fill="none"/>
+<path d="M1032,832h12l-6,9z" fill="#77959b"/>
+<rect x="49" y="841" width="646" height="139" rx="9" fill="#fff1dc"/>
+<text x="67" y="869" font-size="16" font-weight="600" text-anchor="start" fill="#97500e">H1</text>
+<text x="677" y="869" font-size="15" font-weight="700" text-anchor="end" fill="#97500e">ACTIVE</text>
+<text x="67" y="902" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Use the offline workbench</text>
+<text x="67" y="932" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Explore assumptions, then test synthetic or local records.</text>
+<text x="67" y="957" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Check labels, exclusions and dependent observations.</text>
+<rect x="715" y="841" width="646" height="139" rx="9" fill="#fff1dc"/>
+<text x="733" y="869" font-size="16" font-weight="600" text-anchor="start" fill="#97500e">H2</text>
+<text x="1343" y="869" font-size="15" font-weight="700" text-anchor="end" fill="#97500e">ACTIVE</text>
+<text x="733" y="902" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Test speed and reproducibility</text>
+<text x="733" y="932" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Run the same verification work on one, two and four workers.</text>
+<text x="733" y="957" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Compare the Amdahl prediction with a held-out run.</text>
+<path d="M372,980 l0,18" stroke="#77959b" stroke-width="2" fill="none"/>
+<path d="M1038,980 l0,18" stroke="#77959b" stroke-width="2" fill="none"/>
+<path d="M372,998 l666,0" stroke="#77959b" stroke-width="2" fill="none"/>
+<path d="M705,998 l0,19" stroke="#77959b" stroke-width="2" fill="none"/>
+<path d="M699,1008h12l-6,9z" fill="#77959b"/>
+<rect x="49" y="1017" width="1312" height="89" rx="8" fill="#122e3b"/>
+<text x="72" y="1054" font-size="25" font-weight="600" text-anchor="start" fill="#ffffff">H3   Lab brief     →     H4   Release checks</text>
+<text x="72" y="1086" font-size="20" font-weight="400" text-anchor="start" fill="#d9edeb">Define when to stop. Check the release against its source and publish the summary.</text>
+<text x="1339" y="1053" font-size="17" font-weight="650" text-anchor="end" fill="#d9edeb">PLANNED</text>
+<text x="49" y="1150" font-size="23" font-weight="650" text-anchor="start" fill="#046d63">Independent validation still needs</text>
+<text x="49" y="1186" font-size="21" font-weight="600" text-anchor="start" fill="#122e3b">Q1   Eye and visit keys</text>
+<text x="445" y="1186" font-size="21" font-weight="600" text-anchor="start" fill="#122e3b">Q2   Matched fields and visibility</text>
+<text x="949" y="1186" font-size="21" font-weight="600" text-anchor="start" fill="#122e3b">Q3   Comparable ERG amplitudes</text>
+<text x="49" y="1235" font-size="19" font-weight="400" text-anchor="start" fill="#435f68">Arrows summarize the workstreams. See tasks.csv for exact dependencies. Completed work can include negative results.</text>
+</svg>

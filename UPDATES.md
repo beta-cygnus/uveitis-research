@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Four parallel workstreams
+
+The [task graph](Task-Graph.svg) and [register](TASKS.md) track visibility, function, anatomy and archived visits. At this checkpoint 18 of 27 work items are complete. The next tests address shared error across structural measures, possible optical effects on ERG, and whether a structural rise survives the next scheduled visit. Three external evidence needs remain independent of software completion.
+
 ## 28 December 2026 · Anatomy and later function in human reports
 
 In a [published VKH table](https://link.springer.com/content/pdf/10.1007/s10633-025-10080-9.pdf#page=5), 12 of 28 eyes with subnormal full-field ERG at month 48 had fibrosis at month 12. If all 28 contributed integer anterior relapse counts, [at least four of those twelve had no recorded anterior relapse](human/README.md). One missing record reduces that minimum to three. Dropping the SD assumption removes the positive guarantee. This distinguishes a compartment-specific history from posterior activity and an abnormal test from a declining amplitude.

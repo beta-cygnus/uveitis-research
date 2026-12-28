@@ -4,6 +4,8 @@
 
 Independent computational project for discussion with ocular inflammation researchers, including groups in Bristol. No institutional affiliation or endorsement is implied. Exploratory preclinical research only. No clinical decisions, treatment effects or new animal work.
 
+[Task graph](Task-Graph.svg) · [Dependency register](TASKS.md) · [Update log](UPDATES.md)
+
 ## Where to start
 
 | Question | Evidence and next test |
