@@ -11,7 +11,7 @@ F2,Evidence,Rat endpoints,"Check inflammation, photoreceptor loss and ERG at ani
 F3,Anatomy,Labelled primate eyes,"Compare localized findings, thickness and ratio versus amplitude",F1,done,2026-12-28 04:16:55,adjacent/README.md
 F4,Anatomy,Veterinary comparisons,Audit paired b-wave responses and missing anatomy in seven horses,F1,done,2026-12-28 04:16:55,vet/README.md
 F5,Methods,Human evidence,Bound recorded anterior relapses and fibrosis in the later abnormal ERG stratum,F1,done,2026-12-28 04:16:55,human/README.md
-F6,Methods,Optical effect on ERG,Quantify optical changes compatible with amplitude ratios and challenge a simple model,F4,active,2026-12-28 04:16:55,optics/README.md
+F6,Methods,Optical effect on ERG,Quantify optical changes compatible with amplitude ratios and challenge a simple model,F4,done,2026-12-28 04:21:53,optics/README.md
 M1,Evidence,Matched mouse series,Retain conflicting mean and plotted positive grades as separate readings,F1,done,2026-12-28 04:16:55,mouse/README.md
 M2,Methods,Fellow-eye pairings,Check error bars over possible bilateral pairings,M1,done,2026-12-28 04:16:55,errors/README.md
 M3,Lead,Thickness and ERG,Bound overlap without matching markers or crediting hidden dots,M1,done,2026-12-28 04:16:55,thickness/README.md

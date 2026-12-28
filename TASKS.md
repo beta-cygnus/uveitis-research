@@ -1,6 +1,6 @@
 # Same-eye research tasks
 
-**2026-12-28 UTC** · 18 of 27 project tasks complete · 7 active · 2 planned · 3 independent evidence needs.
+**2026-12-28 UTC** · 19 of 27 project tasks complete · 6 active · 2 planned · 3 independent evidence needs.
 
 All four available workers contributed. The diagram groups related tasks. The register gives the specific dependencies, including cross-links. A completed calculation can rule out a proposed inference. External questions are separate from the completion count.
 
@@ -17,7 +17,7 @@ All four available workers contributed. The diagram groups related tasks. The re
 | V3 | done | **[Independent enumeration](proof/README.md)** · Check the full grid with separate state enumeration | V1 | Methods |
 | V4 | done | **[Fixed miss counts](model/Simulation.md)** · Compare random placement, directed placement and correlated errors | V2 V3 | Lead |
 | V5 | done | **[Structural persistence](sensitivity/README.md)** · Condition complete paths on no latent decline and report support | V4 | Methods |
-| V6 | active | **Linked grade uncertainty** · Compute exact bounds for an archive when only partial views may hide one category | V4 T1 | Lead |
+| V6 | active | **[Linked grade uncertainty](intervals/README.md)** · Compute exact bounds for an archive when only partial views may hide one category | V4 T1 | Lead |
 
 ## Function
 
@@ -28,7 +28,7 @@ All four available workers contributed. The diagram groups related tasks. The re
 | F3 | done | **[Labelled primate eyes](adjacent/README.md)** · Compare localized findings, thickness and ratio versus amplitude | F1 | Anatomy |
 | F4 | done | **[Veterinary comparisons](vet/README.md)** · Audit paired b-wave responses and missing anatomy in seven horses | F1 | Anatomy |
 | F5 | done | **[Human evidence](human/README.md)** · Bound recorded anterior relapses and fibrosis in the later abnormal ERG stratum | F1 | Methods |
-| F6 | active | **Optical effect on ERG** · Quantify optical changes compatible with amplitude ratios and challenge a simple model | F4 | Methods |
+| F6 | done | **[Optical effect on ERG](optics/README.md)** · Quantify optical changes compatible with amplitude ratios and challenge a simple model | F4 | Methods |
 
 ## Anatomy
 
@@ -48,8 +48,8 @@ All four available workers contributed. The diagram groups related tasks. The re
 | T1 | done | **[Archive contract](archive/README.md)** · Reject invalid grades and report schedule, attrition and ERG quality | — | Methods |
 | T2 | done | **[Browser parity](webcheck/README.md)** · Compare browser and Python aggregate counts and error handling | T1 | Methods |
 | T3 | done | **[Visibility coding](clarity/README.md)** · Keep a lost view distinct from the worst score and model field coverage | T1 | Methods |
-| T4 | active | **Bristol archive fit** · Check original eye identifiers in candidate records and decision value | F1 T1 | Evidence |
-| T5 | active | **Next scheduled visit** · Check persistence without skipping unavailable follow-up | T1 | Evidence |
+| T4 | active | **[Bristol archive fit](external/README.md)** · Check original eye identifiers in candidate records and decision value | F1 T1 | Evidence |
+| T5 | active | **[Next scheduled visit](persistence/README.md)** · Check persistence without skipping unavailable follow-up | T1 | Evidence |
 
 ## Integration
 

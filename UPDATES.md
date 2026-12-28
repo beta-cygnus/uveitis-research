@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Optical sensitivity of the electrical endpoint
+
+An eye in a [published equine series](https://edoc.ub.uni-muenchen.de/8806/1/Eckenweiler_Judith.pdf#page=120) had a b-wave of 23.8 followed by 30.7 µV. With the later response as reference, the first was 22.5% lower. Depending on how close the reference response was to saturation, an unchanged rising response curve would require about 22.5%, 36.7% or 74.4% less effective light to account for the difference. These are [conditional scenarios](optics/README.md). The study did not measure transmission and a light-adapted response can turn downward. A grade change cannot calibrate this effect.
+
 ## 28 December 2026 · Four parallel workstreams
 
 The [task graph](Task-Graph.svg) and [register](TASKS.md) track visibility, function, anatomy and archived visits. At this checkpoint 18 of 27 work items are complete. The next tests address shared error across structural measures, possible optical effects on ERG, and whether a structural rise survives the next scheduled visit. Three external evidence needs remain independent of software completion.

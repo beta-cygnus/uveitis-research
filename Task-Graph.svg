@@ -8,7 +8,7 @@
 <text class="ser" x="49" y="110" font-size="51" font-weight="400" text-anchor="start" fill="#122e3b">When a quieter eye looks more damaged</text>
 <text x="50" y="153" font-size="24" font-weight="400" text-anchor="start" fill="#435f68">Use existing records to separate a clearer view, persistent structural change and a lower electrical response.</text>
 <rect x="49" y="181" width="1312" height="63" rx="8" fill="#122e3b"/>
-<text x="71" y="221" font-size="23" font-weight="600" text-anchor="start" fill="#ffffff">18 / 27 complete      ·      7 active      ·      2 planned</text>
+<text x="71" y="221" font-size="23" font-weight="600" text-anchor="start" fill="#ffffff">19 / 27 complete      ·      6 active      ·      2 planned</text>
 <text x="1338" y="221" font-size="21" font-weight="500" text-anchor="end" fill="#d7efec">4 workers used    /    3 external questions</text>
 <text x="50" y="289" font-size="24" font-weight="600" text-anchor="start" fill="#122e3b">Visibility</text>
 <rect x="49" y="303" width="313" height="3" rx="0" fill="#046d63"/>
@@ -53,9 +53,9 @@
 <text x="400" y="605" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">and human study tables.</text>
 <path d="M538,628 l0,29" stroke="#77959b" stroke-width="2" fill="none"/>
 <path d="M532,648h12l-6,9z" fill="#77959b"/>
-<rect x="382" y="657" width="313" height="139" rx="9" fill="#fff1dc"/>
-<text x="400" y="685" font-size="16" font-weight="600" text-anchor="start" fill="#97500e">F6</text>
-<text x="677" y="685" font-size="15" font-weight="700" text-anchor="end" fill="#97500e">ACTIVE</text>
+<rect x="382" y="657" width="313" height="139" rx="9" fill="#ecf1ef"/>
+<text x="400" y="685" font-size="16" font-weight="600" text-anchor="start" fill="#046d63">F6</text>
+<text x="677" y="685" font-size="15" font-weight="700" text-anchor="end" fill="#046d63">DONE</text>
 <text x="400" y="718" font-size="22" font-weight="650" text-anchor="start" fill="#122e3b">Stress-test optics</text>
 <text x="400" y="748" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">Ask how much a change in</text>
 <text x="400" y="773" font-size="18" font-weight="400" text-anchor="start" fill="#435f68">light could alter amplitude.</text>
