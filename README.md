@@ -1,6 +1,8 @@
 # Uveitis research · Same-eye outcomes
 
-**[Save the offline ERG tool](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Profile.html) · [Two-page handout](Profiles.pdf) · [Five-minute walkthrough](Profiles.md) · [Evidence and decisions](validation/leads/README.md) · [Task graph](Leads.svg)**
+**[Download the Bristol kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-profiles/Bristol-Optics-Kit.zip) · [ERG tool](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-profiles/Profile.html) · [Two-page handout](Profiles.pdf) · [Five-minute walkthrough](Profiles.md) · [Evidence and decisions](validation/leads/README.md) · [Task graph](Leads.svg)**
+
+Extract the kit and open **Profiles.pdf** followed by **Profile.html**. Open **Validation.html** for a two-visit report. [Complete project](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-profiles/Bristol-Optics.zip) · [Verified downloads](validation/leads/Verification.md)
 
 In a [constructed profile](validation/profiles/Simulation.md), the middle peak stays at 231 µV. All three pairs of readings fit a 25% smaller response with more effective input or a 40% larger response with less. The new [two-wave check](validation/profiles/coupled/README.md) asks whether one recording gain can account for both waves. [Real rabbit controls](validation/profiles/coupled/Rabbit.md) show why failure can reflect a measurement assumption. Open **Profile.html** locally to try both checks and the visibility simulation. No source records leave the browser.
 

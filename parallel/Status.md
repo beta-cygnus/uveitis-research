@@ -1,6 +1,6 @@
 # Bristol status and next decision
 
-**All 16 current tasks are complete. The three external validation questions remain open.** [Bristol handout](../Profiles.pdf) · [Five-minute demonstration](../Profiles.md) · [Four leads](../validation/leads/README.md) · [Reproduce the results](../validation/leads/Verification.md)
+**All 16 current tasks are complete. The three external validation questions remain open.** [Bristol kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-profiles/Bristol-Optics-Kit.zip) · [Bristol handout](../Profiles.pdf) · [Five-minute demonstration](../Profiles.md) · [Four leads](../validation/leads/README.md) · [Reproduce the results](../validation/leads/Verification.md)
 
 **All four available agent roles contributed.** The lead integrated the software and calculations. Parallel work covered source verification, independent mathematical checks, timing trials, the task schedule and a review of the lab workflow. [Current status](../TASKS.md) · [Register](../tasks.csv) · [Graph](../Leads.svg) · [Individual updates](../UPDATES.md)
 

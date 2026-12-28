@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Verify all six public downloads and replay both suites from the release
+
+[Bristol-Optics-Kit.zip](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-profiles/Bristol-Optics-Kit.zip) contains 17 files plus a manifest. All 669 files in the [full archive](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-profiles/Bristol-Optics.zip) and all 17 in the kit matched the tagged source. The downloaded project passed all 166 core commands and all 31 current commands. [Verification and digests](validation/leads/Verification.md) include the offline checks with and without electrical recordings. No additional animal records were released or obtained.
+
 ## 28 December 2026 · Test what a Bristol group curve can show and complete the 16-task schedule
 
 In a [Bristol-linked 18-hour ERG plot](validation/leads/chu/README.md), all or none of the constructed records in either series can pass the ordering check at the three strongest levels. Both constructions preserve the estimated means and sample SDs. The comparison assumes complete records and 10% tolerance. It cannot identify what happened in the original eyes. [Ward’s earlier work](validation/leads/README.md) already addresses the distinction between inflammatory and structural contributions. Test whether an exception changes the wording of one report.
