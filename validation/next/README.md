@@ -18,6 +18,10 @@ That is enough reason to retain positions and to check the scope of a report. It
 * [Which baseline?](selection/reference/README.md) Own-eye subtraction is the natural reading. In a separate [fixed-marker example](selection/reference/Sharp.md), six slots are in band. With own-eye baselines, three to six can have persistent deficits. With a hypothetical bilateral reference and a 140 µV allowed difference between eyes, zero to six can. Both constructions respect the checked plots. This example is conditional on fixed readings. It cannot recover the actual links or tighten the principal result.
 * [Shared trough](shayan/README.md) tests a different reference inside a trace. At a common trough, the signed difference of the amplitude changes removes that trough. At least eight peak changes are negative in the first display at week 8 with a two-pixel allowance. Alternative scaling, input and quality explanations remain.
 
+### Could the ERG change establish the direction of a light change?
+
+For the B416 right-eye comparison outside uveitis, the [original no-offset model](pig/smooth/Exact.md) required a lower effective input at a 1.10 gain cap, 10% allowance per magnitude and log-slope limit 1. A [shared trough shift varying by strength](calibration/bridge/Inputs.md) widens the compatible range from 0.459–0.957 to 0.388–2.614 at an offset bound of 84151/9900 µV. The direction no longer follows. Neither input nor the shift limit was measured. Independently justify those bounds before interpreting a fitted change.
+
 ## What happened to the four leads?
 
 | Lead | What the follow-up settled | What can change its status |

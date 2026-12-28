@@ -30,7 +30,7 @@ Each eye contributes once. An animal can appear in two categories. Zero error tr
 
 **Cycle.** In the [second example](fictional_cycle.csv), every b value is twice the corresponding a. Each two-visit comparison works at 10% with shifts up to 10 µV. At a plotted a of x the fitted difference lies in [70x/99, 130x/99]. Thus 9 outranks 4 in all cases. The three visits demand D₂ > D₁, D₃ > D₂, D₁ > D₃ for the baseline differences indexed by strength. This is impossible even with arbitrary shifts. Checking only the signs misses this conflict.
 
-The [unrestricted-shift check](Free.md) gives a distinct example where a finite shift limit determines the outcome.
+The [unrestricted-shift check](Free.md) gives a distinct example where a finite shift limit determines the outcome. An [independent linear program](LP.md) tests both implementations on measured and synthetic examples.
 
 ## Exact verification
 

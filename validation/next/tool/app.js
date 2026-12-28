@@ -94,12 +94,12 @@
      segment.style.width=Math.max(0,point(hi)-point(lo))+"%";
      el("qSegments").append(segment);
    }
-   metric("qStatus",parts.length?(one?"Unchanged input fits":"A shift is required"):"No compatible input");
+   metric("qStatus",parts.length?(one?"Unchanged input fits":"Input shift required here"):"No compatible input");
    const endpoint=x=>x===1?"1.000":round(x,3)==="1.000"?(x<1?"just below 1":"just above 1"):round(x,3);
    say("ranges",parts.length?parts.map(([a,b])=>a===b?endpoint(a):endpoint(a)+" to "+endpoint(b)).join("  or  ")+" · log scale, rounded":"No ratio fits both waves with these constraints.");
    let msg=!parts.length?"The model fails at these settings. Check assumptions, measurement conventions and the original traces before interpreting disease.":one?"A shift in effective light is unnecessary under these assumptions. Other explanations can still fit.":"This is conditional on the assumed response shapes and error limits. It does not identify the cause.";
    if(id==="B416"&&slope===1&&err===.1&&(cap===1.1||cap===1.15)){
-     msg=cap===1.1?"Try widening the gain limit to 1.15. With the same observations, unchanged effective input then fits.":"A gain limit of 1.10 excludes unchanged input for this eye. At 1.15 that conclusion disappears.";
+     msg=cap===1.1?"With zero trough movement, raising the gain limit to 1.15 permits unchanged input. At the original 1.10 limit, a separate analysis allowing shifts by strength also permits unchanged or brighter input.":"With zero trough movement a gain cap of 1.10 excludes unchanged input. At 1.15 it fits. Allowing shifts by strength can also change this conclusion.";
    }
    say("lightNote",msg);
  }

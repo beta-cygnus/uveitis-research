@@ -2,6 +2,8 @@
 
 **The assumed gain limit can decide whether an input shift is required.** For the [published B416 right-eye observations](../printed.csv), consider the four retained DA steps, a 10% tolerance per magnitude, and the [two-wave model](PLAN.md). At log-slope limit K = 1, restricting the shared gain g to [1/1.10, 1.10] requires a later effective input ratio q between 0.459274 and 0.956600, rounded. **Unchanged input is feasible at g = 1.15**, even for the stricter K = 0.5. Neither gain is measured. These are conditional fits to printed marker distances, with no inference about an actual optical change or the condition of the retina.
 
+This calculation sets shared trough movement to **zero**. A [later analysis](../../calibration/bridge/Inputs.md) allows a strength-specific offset of up to 84151/9900 µV. At the same gain cap 1.10, slope limit 1 and allowance of 10%, dimmer, unchanged and brighter input all fit under that extension.
+
 ## Three inequalities for B416
 
 Let c = 1.10/0.90 = 11/9. The earlier recording uses the nominal strengths x. The later response is g times the same curve at qx. A ratio of printed magnitudes can exceed the ratio of fitted magnitudes by at most c. Assume 1/3 ≤ q ≤ 3.

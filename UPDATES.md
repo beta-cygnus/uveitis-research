@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · A movable trough removes the apparent direction of the light change
+
+B416 is the one minipig right eye with paired ERGs and recorded atrophy plus inflammatory cells at endpoint. Under a 1.10 gain cap, 10% per-value allowance and slope limit 1, the [compatible input interval](validation/next/calibration/bridge/Inputs.md) expands from 0.459–0.957 with no shift to 0.388–2.614 with a shift bound of 84151/9900 µV. Any unchanged or brighter fit requires at least 5.06 µV of variation across strengths. This is a sensitivity result outside uveitis. At a 10 µV limit, [five of eleven eyes](validation/next/calibration/bridge/Unchanged.md) allow unchanged input, up from two. Independent programs checked all 1,056 fixed-input settings and 80 selected peak/ratio combinations. The original explorer now makes its zero-offset assumption explicit. A [further workbook check](validation/next/calibration/Screen.md) found pooled mouse eyes and no eligible longitudinal eye key.
+
 ## 28 December 2026 · Check all follow-ups against one baseline in the laboratory
 
 [An offline calculator](validation/next/calibration/records/README.md) now takes coded absolute amplitudes from quality-accepted, matched recordings. The [joint test](validation/next/calibration/records/Joint.md) keeps one starting value per eye, strength and wave over up to three follow-ups. Two [fictional examples](validation/next/calibration/records/Free.md) pass every separate gain-only comparison while the shared baseline can fail. They explain why passing each visit can mislead. [Removing steps](validation/next/calibration/observed/Steps.md) from eleven actual minipig profiles tests which source records change the answer. No Shayan eye identifiers or new quality adjudications were recovered.

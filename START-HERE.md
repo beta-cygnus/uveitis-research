@@ -19,7 +19,7 @@ Authorized reviewers can download the blank header inside the page or use [the s
 - **01 Shayan.** Keep the display at Reg-2.3, the band at ±5 µm, the reading allowance at two pixels and the visits at weeks 8 and 12. At least two in-band eyes must have negative plotted b-wave changes at both visits under the common-roster assumption. Change the loss margin to 50 µV and the floor becomes one. Change the plot allowance to three pixels and it becomes zero. The blocks count possibilities. They do not identify eyes.
 - **02 Detection.** With a fixed field and burden, getting from 4 to 62 per scan requires 15.5 times better detection. Move the field limit. This is a threshold calculation without measured clarity.
 - **04 Repeat ERG.** A 20% digital reduction creates four to seven new flags in 25 rat left eyes. Some flags were present before the change.
-- **05 Light & gain.** In B416, allow gain up to 1.15 instead of 1.10, holding the other defaults fixed. Unchanged effective input now fits. The model cannot determine whether visibility or biology changed.
+- **05 Light & gain.** This view assumes no shared trough movement. In B416, raise the gain cap from 1.10 to 1.15. Unchanged input now fits. The [follow-up analysis](https://github.com/beta-cygnus/uveitis-research/blob/main/validation/next/calibration/bridge/Inputs.md) shows how allowing the trough to move differently at each strength can also remove the apparent direction of change at 1.10. No optical grades are inferred.
 
 ## Where to go next
 

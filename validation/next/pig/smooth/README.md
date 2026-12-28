@@ -1,5 +1,7 @@
 # How far would effective light have to shift?
 
+This version sets the shared trough offset to zero. The [later recording analysis](../../calibration/bridge/Inputs.md) shows why the direction of change depends on that choice.
+
 **The apparent need for less light can disappear when the gain assumption changes.** In B416 OD, the eye with terminal atrophy and inflammatory cells, a 10% tolerance and a log-slope limit of 1 allow a later effective input between about 46% and 96% of the first session's input if gain is constrained to 1/1.10–1.10. At a gain of 1.15, **unchanged input also fits**. The difference comes from the imposed gain limit. Neither input nor gain was measured.
 
 [Question and assumptions](PLAN.md) · [Observed changes](../README.md) · [Independent exact proof](Exact.md) · [All intervals](ranges.csv) · [Runtime](../../parallel/README.md)
