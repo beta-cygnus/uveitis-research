@@ -1,6 +1,6 @@
 # Bristol · Same-eye validation
 
-**2026-12-28 07:39 UTC** · 45 of 51 new tasks complete · 4 active · 2 planned · 40 earlier tasks complete · 3 evidence questions open.
+**2026-12-28 07:51 UTC** · 46 of 51 new tasks complete · 4 active · 1 planned · 40 earlier tasks complete · 3 evidence questions open.
 
 ![Four parallel assignments inform the lab decision and tool. Three external evidence questions remain open.](Task-Graph.svg)
 
@@ -127,10 +127,10 @@ flowchart TB
     Y49["Y49 · Time the full queue"]:::active
     Y10 --> Y49
     Y47 --> Y49
-    Y50["Y50 · Test one report"]:::active
+    Y50["Y50 · Test one report"]:::done
     Y08 --> Y50
     Y29 --> Y50
-    Y51["Y51 · Independent report replay"]:::planned
+    Y51["Y51 · Independent report replay"]:::active
     Y50 --> Y51
     Y11["Y11 · Verify and release"]:::planned
     Y09 --> Y11
@@ -197,8 +197,8 @@ flowchart TB
 | Y47 | done | **[Independent page replay](decision/test-conditional.cjs)** · Verify all conditional menu states and transitions against an independent oracle | Y29 Y41 Y44 | Animal |
 | Y48 | active | **Reopen uncertain records** · Recheck at-risk leads and constrain the overlap of rat inflammation and terminal tissue scores | Y08 | Evidence |
 | Y49 | active | **Time the full queue** · Compare four worker counts and test a rearranged browser queue on the identical release snapshot | Y10 Y29 Y47 | Lead |
-| Y50 | active | **Test one report** · Reconcile the original roster, comparable fields, reader agreement and qualified same-eye function with the report | Y08 Y39 Y29 | Lead |
-| Y51 | planned | **Independent report replay** · Challenge the local report with missing, mismatched and contradictory rows without exposing any eye record | Y50 | Evidence |
+| Y50 | done | **[Test one report](window/README.md)** · Reconcile the original roster, comparable fields, reader agreement and qualified same-eye function with the report | Y08 Y39 Y29 | Lead |
+| Y51 | active | **Independent report replay** · Challenge the local report with missing, mismatched and contradictory rows without exposing any eye record | Y50 | Evidence |
 | Y11 | planned | **Verify and release** · Check calculations, public package, summaries and task dependencies | Y09 Y10 Y29 Y46 Y47 Y48 Y49 Y51 | Lead |
 
 ## External evidence still needed

@@ -2,6 +2,14 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Why both the side and the denominator can change the answer
+
+[Day 12 to 14 in the rat study](validation/crab/change/README.md) requires at least one declining bilateral average among animals with positive terminal structure, yet allows **zero to all six** affected right eyes to decline. This leaves the same-eye question unresolved.
+
+[Replaying Bristol’s 113 direct volume labels](validation/pairs/README.md) gives 84 possible distinct-day comparisons. A numerical match to 95 is possible only in this particular exercise after two unsupported changes. [Even a unanimous hypothetical result in 43 pairs](validation/yield/README.md) would need another five positives to demonstrate a majority among 95.
+
+The [one-window local report](window/README.md) checks eligibility, component grades, masked reviews, comparable fields and repeated ERG. Its 15 unit tests use invented records and include all possible unknown-status assignments across 160 small fictional rosters. Independent replay is in progress.
+
 ## 28 December 2026 · Bristol’s selected pairs and a terminal rat comparison
 
 The [Bristol registration study](validation/Tian.md) screened 95 longitudinal OCT pairs. The thesis identifies 43 as candidates and the related paper documents 31 successful registrations in 43. The 72% success figure applies to the selected comparisons. Field visibility and lesion grades still require separate evidence.

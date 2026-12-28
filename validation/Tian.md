@@ -14,4 +14,8 @@ That leaves **43/95 (45.3%)** judged eligible for registration. Set 0 descriptio
 
 **Implication for an archive review.** Keep the count of all candidate pairs before alignment. Record registration failure separately from each visit’s field visibility and the independent structural grade. The 52 exclusions cannot be coded as missing structure in 52 eyes or attributed to inflammation. Pairs may share mice or scans. No independent masked comparison of a specific lesion at both visits, side-by-date grading key, or qualified ERG linkage was verified. Matching dimensions and dates cannot establish identity with the [public Bristol TX volumes](https://doi.org/10.5523/bris.ypfrg4sz8jwi2ehjqjubbq526). The first useful recheck would be a pair-to-volume key retaining Set 0 and separate field judgments at both dates. This is a Q2 selection check only.
 
+A [selection sensitivity check](yield/README.md) asks what an assessment on these selected pairs could establish across the full roster. Even if a separately defined field criterion held in all 43, five additional positives outside the 43 would still be needed to demonstrate a majority of 95.
+
+The [public catalogue replay](pairs/README.md) gives at most 84 distinct-day pairs from the 113 direct labels. An apparent numerical match to 95 can be manufactured with two unjustified label decisions. Use the original pair manifest for any linkage.
+
 Source check, 28 December 2026. The thesis counts and chapter attribution come from the indexed Bristol pages linked above. Direct PDF retrieval was unavailable in this check. The eight-page author preprint was read directly.

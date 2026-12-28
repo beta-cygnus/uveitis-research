@@ -4,6 +4,8 @@ In this 14-rat example, **3 to 6 of the six nonzero structural histology scores*
 
 This is an adjacent check on a retrospective grade filter. Grade 2 is the first category explicitly describing anterior chamber haze in [Crabtree et al. (2022)](https://doi.org/10.1371/journal.pone.0270972). A grade below 2 can still indicate an abnormality. Neither a clear retinal view nor absence of inflammation follows. The endpoints differ from vitreous and fundus grades. Nothing here establishes structural worsening, an individual trajectory or retinal function.
 
+[Do the clinical scores actually fall?](change/README.md) Day 12 versus day 14 requires at least one bilateral average decline among the six animals, yet permits zero to six declines in the corresponding right eyes.
+
 ## What the paper identifies
 
 The paper’s tissue collection section puts histology on right globes at day 14. [Figure 3b–c](https://doi.org/10.1371/journal.pone.0270972.g003) describes one point per eye averaged across two masked observers. The statistical analysis paragraph also refers to averaging histological scores between eyes. **If that conflicting sentence applies to the plotted histology observations, withdraw all right-eye interpretations.** No raw identifiers, individual observer grades or cross-panel pairings were available for this check.

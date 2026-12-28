@@ -87,8 +87,8 @@ Y46,Rodent,Retrieval costs,Compare exact cost bounds and identify when screening
 Y47,Animal,Independent page replay,Verify all conditional menu states and transitions against an independent oracle,Y29 Y41 Y44,done,2026-12-28 07:39:14,decision/test-conditional.cjs
 Y48,Evidence,Reopen uncertain records,Recheck at-risk leads and constrain the overlap of rat inflammation and terminal tissue scores,Y08,active,2026-12-28 07:39:14,validation/Rechecks.md
 Y49,Lead,Time the full queue,Compare four worker counts and test a rearranged browser queue on the identical release snapshot,Y10 Y29 Y47,active,2026-12-28 07:39:14,parallel/schedule/Results.md
-Y50,Lead,Test one report,"Reconcile the original roster, comparable fields, reader agreement and qualified same-eye function with the report",Y08 Y39 Y29,active,2026-12-28 07:39:14,window/README.md
-Y51,Evidence,Independent report replay,"Challenge the local report with missing, mismatched and contradictory rows without exposing any eye record",Y50,planned,2026-12-28 07:39:14,window/Independent.md
+Y50,Lead,Test one report,"Reconcile the original roster, comparable fields, reader agreement and qualified same-eye function with the report",Y08 Y39 Y29,done,2026-12-28 07:51:03,window/README.md
+Y51,Evidence,Independent report replay,"Challenge the local report with missing, mismatched and contradictory rows without exposing any eye record",Y50,active,2026-12-28 07:51:03,window/Independent.md
 Y11,Lead,Verify and release,"Check calculations, public package, summaries and task dependencies",Y09 Y10 Y29 Y46 Y47 Y48 Y49 Y51,planned,2026-12-28 06:16:41,validation/Verification.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md

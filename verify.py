@@ -53,6 +53,8 @@ CORE = (
     "outside-transfer/test_transfer.py", "outside-transfer/matched/matched.py",
     "outside-transfer/matched/test_matched.py", "flip/check.py",
     "decision/fixtures.py --full", "parallel/efficiency.py", "bridge/tie_check.py", "bridge/possible.py", "bridge/screen.py",
+    "validation/crab/change/changes.py", "validation/yield/coverage_bound.py",
+    "window/test_report.py", "validation/pairs/pairs.py",
     "parallel/schedule/test_schedule.py", "validation/crab/crab.py", "validation/crab/audit/moments.py",
     "decision/build.py", "validation/register.py", "bridge/test_bridge.py", "bridge/value/verify.py",
     "bridge/adaptive/stress.py", "bridge/cost.py", "bridge/proof/replay.py", "bridge/quality/quality.py",

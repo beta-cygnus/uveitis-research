@@ -18,6 +18,8 @@ Independent computational project for discussion with ocular inflammation resear
 
 ## What to bring to a lab
 
+[Check a single report on site](window/README.md) using a roster, original component grades, independently assessed fields and two masked readers. Count compatible same-eye recordings separately. The included example is fictional. [Bristol catalogue limits](validation/pairs/README.md) · [Selection and stopping bounds](validation/yield/README.md) · [Why an animal average can mislead](validation/crab/change/README.md)
+
 If a lab has only bilateral component scores handy, [which original eye records must be retrieved?](bridge/README.md) In one six-mouse dataset, 58 of 72 mouse-weeks suffice to retain every possible same-eye fall in vitreous grade and rise in structural grade, assuming correct sums. [A two-stage check](bridge/adaptive/README.md) can start at 39 and may need all 58. These are coverage bounds. Uncertain visibility can invalidate exclusions. A lab with complete eye-specific grades should use them all.
 
 [Why this could matter in Bristol](bridge/Bristol.md) · [Budget by eye event](bridge/Cost.md) · [Uncertain sums](bridge/quality/README.md) · [One missed category](bridge/adaptive/Stress.md) · [Budget by interval](bridge/budget/README.md) · [Reader changes on unchanged photos](exposure/README.md) · [Rabbit repeat measurements](repeat/README.md) · [Why matching identifiers failed](function-check/README.md) · [Calculator verification](decision/README.md) · [Expanded speed test](parallel/Work.md)
