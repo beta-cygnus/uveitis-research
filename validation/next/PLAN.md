@@ -1,0 +1,23 @@
+# Bristol review · What does keeping the eye key buy us?
+
+Opened 28 December 2026 UTC. [Work graph](../../TASKS.md) · [Eligibility](../PLAN.md) · [Earlier evidence](../leads/README.md)
+
+The first priority is [Shayan et al.](https://doi.org/10.1016/j.exer.2026.111312). Recheck funding, data and related reports for a key before trying to infer anything from plots. Revisit the Zhang conference and journal reports, Harvard Dataverse and the Crabtree deposit separately. Track any overlap. Never infer an eye identifier from a similar position in different plots. Preserve the distinction between unavailable data and observed insufficiency.
+
+## What the lab could do differently
+
+* If a screen based on near-baseline OCT thickness can omit eyes with depressed electrical responses, retain their original traces in the archive review. Show what is logically inevitable, the cost of lost links, and what the chart cannot decide. Do not interpret thickness as injury or the recorded voltage as an isolated retinal effect.
+* Test whether changes in b-wave amplitude could be accounted for solely by movement of the reference trough shared with the a-wave. Check definitions and units before subtracting. Illumination, recording quality and response physiology can still affect the result.
+* Before describing a 20% decline or applying a ±10% repeat tolerance, check genuinely repeated same-eye observations. Use retained eye keys, then hide keys to test what a chart or a sorted join could misleadingly suggest. Distinguish a measured difference from a response to a digitally imposed change.
+
+## Analysis decisions
+
+The older Shayan endpoint counts and signed thickness results, four [primate eye records](../../adjacent/README.md) and prior [control analyses](../profiles/Control.md) are known. This is a targeted, exploratory follow-up. Source checks are in progress. Preliminary rank counts from [Tang et al.](https://doi.org/10.1007/s10633-025-10045-y) were known before writing this plan. Absolute scatter readings, if usable, and the new perturbation results are pending. These are separate cohorts. No eye or threshold is calibrated across species.
+
+1. Retain both Shayan series, weeks 8, 10 and 12 separately. Within ten common eyes, bound the count one might skip by setting aside records within 5 µm of baseline at week 12. Check a dark-adapted b-wave below baseline at weeks 8 and 12, then all three weeks. Examine extension to a change toward baseline and the direction between visits. Sweep 0, 25 and 50 µV margins, two readings where available, 0–4 pixels and broken links. Leave unresolved thickness markers unconstrained. Show when a positive result vanishes. Never use raw percent changes on baseline-subtracted dots.
+2. Preserve a published same-eye thickness and absolute amplitude comparison before removing a key. Benchmark what sorted or arbitrarily assigned links could do to the number and location of disagreements. Keep animal clustering, repeat readings and timing visible. A tiny published example can expose a failure of linkage, with no claim of generalization.
+3. Primary repeat control for the perturbation study is the dark-adapted 10 b-wave in Tang if the figure supports usable within-eye pairs. Multiply the second observation by 1, 0.90, 0.80, 0.75, 0.65 and 0.50. Count flags already present, total flags and additional flags relative to the same unaltered repeats. Check a fixed 20% decline, incompatibility with ±10% per reading in the downward direction and a leave-one-animal-out comparison against the two smallest ratios among 24 other repeats. For the latter, require a strict crossing below the second smallest, keep comparator repeats unaltered, and use all 25 ranks or mark it unavailable. Audit ties, digitization intervals, unresolved marks and agreement with independent plot components. A rank reference based on the same cohort is an internal sensitivity comparison. No diagnostic accuracy or pure optical effect follows.
+4. If a better eligible external dataset is found, record the unit, provenance and exclusions and report direct tests separately from these controls. Preserve the [three evidence requirements](../PLAN.md). A useful partial check is insufficient to mark any of them complete.
+5. Benchmark an identical numerical workload serially and with 2–4 workers. Estimate the serial fraction on a serial run before examining worker times. Include overhead in elapsed comparisons and check numerical identity. Prove the equal-length dependency schedule separately. No timing claim for search or agent work follows from CPU timings.
+
+Retain only compact, shareable derivatives and references. No original unpublished records, messages to investigators or cloud compute are needed for these checks.

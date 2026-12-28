@@ -1,8 +1,86 @@
-# Bristol · Mouse control and sensitivity check
+# Bristol · Shayan and independent repeat measurements
+
+**2026-12-28 20:20 UTC** · 1 of 14 complete · 4 active · 9 planned · three external questions open.
+
+[Analysis decisions](validation/next/PLAN.md) · [Validation requirements](validation/PLAN.md) · [Prior graph](Mouse.svg) · [All dependencies](tasks.csv)
+
+The four initial checks cover Shayan, the two repository leads, the Zhang reports and independent same-eye records. Each can continue separately as sources are located. The arrows express requirements for the deliverable, not the sequence of exploratory reading. The three evidence questions stay open until an eligible series is verified.
+
+```mermaid
+flowchart LR
+    W7["W7 · Mouse release"]:::done
+    N01["N01 · Fix the questions"]:::done
+    W7 --> N01
+    N02["N02 · Check Shayan"]:::active
+    N01 --> N02
+    N03["N03 · Inspect two deposits"]:::active
+    N01 --> N03
+    N04["N04 · Resolve Zhang overlap"]:::active
+    N01 --> N04
+    N05["N05 · Find independent eyes"]:::active
+    N01 --> N05
+    N06["N06 · Test thickness selection"]:::planned
+    N01 --> N06
+    N07["N07 · Read rat repeats"]:::planned
+    N01 --> N07
+    N08["N08 · Hide and restore keys"]:::planned
+    N05 --> N08
+    N09["N09 · Challenge thickness bounds"]:::planned
+    N06 --> N09
+    N10["N10 · Perturb paired responses"]:::planned
+    N07 --> N10
+    N11["N11 · Cross-check simulations"]:::planned
+    N08 --> N11
+    N09 --> N11
+    N10 --> N11
+    N12["N12 · Reassess impact"]:::planned
+    N02 --> N12
+    N03 --> N12
+    N04 --> N12
+    N11 --> N12
+    N13["N13 · Verify parallel speed"]:::planned
+    N10 --> N13
+    N14["N14 · Publish verified kit"]:::planned
+    N12 --> N14
+    N13 --> N14
+    classDef done fill:#e3f4ef,color:#0c5049,stroke:#8fc7bb
+    classDef active fill:#e4f0ff,color:#12559e,stroke:#90b8e4
+    classDef planned fill:#ffffff,color:#415a6d,stroke:#bdcfdc
+```
+
+| Task | Status | Evidence | Prerequisites |
+|---|---|---|---|
+| N01 | done | **[Fix the questions](validation/next/PLAN.md)** · State which records could change the Bristol decision and why. | W7 |
+| N02 | active | **Check Shayan** · Search the primary data trail and test the common trough and gain explanations. | N01 |
+| N03 | active | **Inspect two deposits** · Reconcile Harvard metadata and the linked Crabtree supplement with both reports. | N01 |
+| N04 | active | **Resolve Zhang overlap** · Check the journal and SPIE records for cohort overlap and accessible original data. | N01 |
+| N05 | active | **Find independent eyes** · Search for actual repeat records and report what the best ones identify. | N01 |
+| N06 | planned | **Test thickness selection** · Bound persistent b-wave losses in eyes near baseline thickness. | N01 |
+| N07 | planned | **Read rat repeats** · Check source, wave conventions, repeat intervals and absolute readings in Tang. | N01 |
+| N08 | planned | **Hide and restore keys** · Measure the consequences of removing labels from real same-eye data. | N05 |
+| N09 | planned | **Challenge thickness bounds** · Independently challenge the limits and check one missing link. | N06 |
+| N10 | planned | **Perturb paired responses** · Compare new and pre-existing flags across imposed decreases and reading errors. | N07 |
+| N11 | planned | **Cross-check simulations** · Independently verify arithmetic and source interpretations, including failures. | N08 N09 N10 |
+| N12 | planned | **Reassess impact** · State separately what an archive review can test and which questions remain open. | N02 N03 N04 N11 |
+| N13 | planned | **Verify parallel speed** · Check the schedule and Amdahl prediction against measured numerical work. | N10 |
+| N14 | planned | **Publish verified kit** · Replay clean published code, verify the deliverables and publish the handoff. | N12 N13 |
+
+## How much parallel work fits?
+
+For equal-duration tasks the minimum is **14, 8, 7 and 6 stages** on one through four workers. N01 and N14 each run alone. Two workers need at least six stages between them. With three workers, twelve intermediate tasks cannot fit four stages since only N12 and N13 can finish last in that set. A six-task chain bounds the four-worker case. Each minimum is attained below. Durations are hypothetical. These are scheduling limits, separate from elapsed work or measurements of the software.
+
+| Workers | Stages between N01 and N14, in order |
+|---|---|
+| 1 | Numeric order |
+| 2 | 05 06 → 07 08 → 09 10 → 02 03 → 04 11 → 12 13 |
+| 3 | 05 06 07 → 08 09 10 → 02 03 04 → 11 13 → 12 |
+| 4 | 05 06 07 02 → 08 09 10 03 → 04 11 13 → 12 |
+
+## Earlier mouse control and sensitivity check
 
 **2026-12-28 10:31 UTC** · 7 of 7 complete · 0 active · 0 planned · three external questions open.
 
-[Current 23-task graph](Mouse.svg) · [Test plan](validation/profiles/mouse/PLAN.md) · [Previous 16 tasks](Leads.svg) · [Evidence needed](validation/leads/README.md) · [All dependencies](tasks.csv)
+[Previous 23-task graph](Mouse.svg) · [Test plan](validation/profiles/mouse/PLAN.md) · [Previous 16 tasks](Leads.svg) · [Evidence needed](validation/leads/README.md) · [All dependencies](tasks.csv)
 
 The new tasks test transfer from rabbit to mouse measurement controls and sensitivity to a known digital signal change. W1 precedes the outcome calculation. Source inspection and preparation of the independent methods began in parallel. No scores or ERG crosswalks from a uveitis archive are inferred.
 

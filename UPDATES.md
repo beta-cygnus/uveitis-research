@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Shayan and independent repeat measurements
+
+The [new analysis plan](validation/next/PLAN.md) asks whether setting aside eyes with near-baseline thickness could hide repeated electrical changes. Four [work streams](TASKS.md) are checking the data trail, duplicate reports and same-eye controls. All three direct validation questions remain open. The plan separates observations from imposed changes and requires comparison against unaltered repeats.
+
 ## 28 December 2026 · Publish and verify the combined Bristol kit
 
 [Download the 158 KB kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-mouse/Bristol-Same-Eye-Kit.zip) and open **Mouse.html**. All seven assets were checked anonymously. The [full archive](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-mouse/Bristol-Same-Eye.zip) matched all 699 tagged files and passed 166 core and 42 supplemental commands. The kit’s 19 files matched the same source, and the two-visit review passed with and without ERG records. Both archives include a checksum manifest. [Verification details](validation/profiles/mouse/Checks.md) · [Current graph](Mouse.svg) · [Remaining evidence](validation/leads/README.md)

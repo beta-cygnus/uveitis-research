@@ -127,6 +127,20 @@ W4,Audit,Solve independently,Cross-check both input orders and the boundary at e
 W5,Lead,Test the profile solver,"Specify the comparisons, eligible subset, paired outcomes and panels.",W1,done,2026-12-28 10:22:14,validation/profiles/mouse/transfer.py
 W6,Lead + audit,Compare measured and simulated peaks,"Report direction, detection and losses missed under each assumption.",W2 W3 W4 W5,done,2026-12-28 10:28:21,validation/profiles/mouse/README.md
 W7,Lead,Check and publish,Reproduce on a clean public copy and update the lab decision and task graph.,W6,done,2026-12-28 10:31:27,validation/profiles/mouse/Checks.md
+N01,Lead,Fix the questions,State which records could change the Bristol decision and why.,W7,done,2026-12-28 20:20:57,validation/next/PLAN.md
+N02,Measurement,Check Shayan,Search the primary data trail and test the common trough and gain explanations.,N01,active,2026-12-28 20:20:57,validation/next/shayan/README.md
+N03,Repositories,Inspect two deposits,Reconcile Harvard metadata and the linked Crabtree supplement with both reports.,N01,active,2026-12-28 20:20:57,validation/next/repositories/README.md
+N04,Evidence,Resolve Zhang overlap,Check the journal and SPIE records for cohort overlap and accessible original data.,N01,active,2026-12-28 20:20:57,validation/next/zhang/README.md
+N05,Lead,Find independent eyes,Search for actual repeat records and report what the best ones identify.,N01,active,2026-12-28 20:20:57,validation/next/Search.md
+N06,Lead,Test thickness selection,Bound persistent b-wave losses in eyes near baseline thickness.,N01,planned,2026-12-28 20:20:57,validation/next/selection/README.md
+N07,Evidence,Read rat repeats,"Check source, wave conventions, repeat intervals and absolute readings in Tang.",N01,planned,2026-12-28 20:20:57,validation/next/tang/README.md
+N08,Lead,Hide and restore keys,Measure the consequences of removing labels from real same-eye data.,N05,planned,2026-12-28 20:20:57,validation/next/linkage/README.md
+N09,Audit,Challenge thickness bounds,Independently challenge the limits and check one missing link.,N06,planned,2026-12-28 20:20:57,validation/next/selection/check.py
+N10,Lead,Perturb paired responses,Compare new and pre-existing flags across imposed decreases and reading errors.,N07,planned,2026-12-28 20:20:57,validation/next/repeat/README.md
+N11,Audit,Cross-check simulations,"Independently verify arithmetic and source interpretations, including failures.",N08 N09 N10,planned,2026-12-28 20:20:57,validation/next/Checks.md
+N12,Review,Reassess impact,State separately what an archive review can test and which questions remain open.,N02 N03 N04 N11,planned,2026-12-28 20:20:57,validation/next/README.md
+N13,Performance,Verify parallel speed,Check the schedule and Amdahl prediction against measured numerical work.,N10,planned,2026-12-28 20:20:57,validation/next/parallel/README.md
+N14,Release,Publish verified kit,"Replay clean published code, verify the deliverables and publish the handoff.",N12 N13,planned,2026-12-28 20:20:57,validation/next/Verification.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md
 Q3,External,Functional endpoint,Quality-qualified linked amplitudes with the same measure and units over time,F2 M3,external,2026-12-28 04:16:55,mouse/README.md
