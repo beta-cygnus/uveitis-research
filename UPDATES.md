@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · A shared voltage reference and a real repeat check
+
+[Shayan's dark waves](validation/next/shayan/README.md) can be tested for a common reference error. With common traces, ten eyes per display, a positive a-wave magnitude and ±2 pixels, the first week-8 panel requires at least eight falls and one rise in peak relative to baseline. A moving trough alone cannot produce that pattern. Absolute values and trace acceptance are still missing. [Zhang](validation/next/zhang/README.md), [Crabtree and Harvard](validation/next/repositories/README.md) remain unresolved. A second rat summary confirms the interpretation of 36 bars while leaving side ambiguous.
+
+[Independent rat repeats](validation/next/tang/README.md) put the 20% screen in context. At ±3 pixels, 4–6 of 25 ordinary left-eye repeats already cross it for a dark b-wave. The [new analysis](validation/next/pig/PLAN.md) adds a separate real minipig series to the [task graph](TASKS.md). Neither comparison qualifies as uveitis validation.
+
 ## 28 December 2026 · Shayan and independent repeat measurements
 
 The [new analysis plan](validation/next/PLAN.md) asks whether setting aside eyes with near-baseline thickness could hide repeated electrical changes. Four [work streams](TASKS.md) are checking the data trail, duplicate reports and same-eye controls. All three direct validation questions remain open. The plan separates observations from imposed changes and requires comparison against unaltered repeats.
