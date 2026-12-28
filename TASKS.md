@@ -1,6 +1,6 @@
 # Bristol · Same-eye validation
 
-**2026-12-28 06:16 UTC** · 1 of 11 new tasks complete · 5 active · 5 planned · 40 earlier tasks complete · 3 evidence questions open.
+**2026-12-28 06:21 UTC** · 1 of 11 new tasks complete · 6 active · 4 planned · 40 earlier tasks complete · 3 evidence questions open.
 
 ![Four parallel assignments converge on one review. Three external evidence questions remain open.](Task-Graph.svg)
 
@@ -18,7 +18,7 @@ Assignments can overlap. One agent can supervise a local timing run while examin
 | Y04 | active | **Human comparisons** · Test an eye-level implication in a separate population without exporting participant records | F5 F8 | Human |
 | Y05 | active | **Bristol and visibility** · Check accessible primary labels, repeated fields and the effect of losing a view | T3 T4 | Lead |
 | Y06 | active | **Time the fixed queue** · Measure all 69 checks at 1, 2 and 4 workers and audit the forecast and load balance | Y01 H2 | Lead |
-| Y07 | planned | **Independent control** · Test one measurement assumption against externally linked observations | Y01 | Lead |
+| Y07 | active | **Independent control** · Test one measurement assumption against externally linked observations | Y01 | Lead |
 | Y08 | planned | **Cross-check linkage** · Verify best candidates, population independence, endpoint keys and exclusions | Y02 Y03 Y04 Y05 Y07 | Lead |
 | Y09 | planned | **Decide lab value** · State which external questions changed and specify the next test capable of changing a lab conclusion | Y08 | Lead |
 | Y10 | planned | **Audit parallel work** · Separate observed agent overlap from numerical speedup and identify serial dependencies | Y06 Y08 | Lead |

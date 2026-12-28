@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Identified a same-eye optical control before examining ERG values
+
+The [measurement plan](control/PLAN.md) fixes a side-specific test using IMPC mouse records. The 269 mice with matching identifiers include 281 unilateral opacity flags. None of the 20 abnormal vitreous records matched the selected ERG series. This can test a measurement assumption. The search for direct uveitis replication continues.
+
 ## 28 December 2026 · Started the independent validation round
 
 The [current task graph](TASKS.md) separates four concurrent searches from the three unresolved evidence questions. The [plan](validation/PLAN.md) defines what would support an independent test, how to handle partial matches and how to time the fixed 69-command release queue. No new replication is claimed. The previous 40 completed tasks and their evidence remain in the register.

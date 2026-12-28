@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 895" width="1240" height="895" role="img" aria-labelledby="title desc"><title id="title">Bristol same-eye validation</title><desc id="desc">1 of 11 new tasks complete · 5 active · 5 planned · 40 earlier tasks complete · 3 evidence questions open. Four research streams converge on a linkage review. A fixed compute benchmark runs separately. The register contains all dependencies.</desc><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#65839b"/></marker></defs><rect width="1240" height="895" fill="#f5f8fa"/><g font-family="Segoe UI, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 895" width="1240" height="895" role="img" aria-labelledby="title desc"><title id="title">Bristol same-eye validation</title><desc id="desc">1 of 11 new tasks complete · 6 active · 4 planned · 40 earlier tasks complete · 3 evidence questions open. Four research streams converge on a linkage review. A fixed compute benchmark runs separately. The register contains all dependencies.</desc><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#65839b"/></marker></defs><rect width="1240" height="895" fill="#f5f8fa"/><g font-family="Segoe UI, Arial, sans-serif">
 <text x="35" y="39" fill="#137369" font-size="17" font-weight="700" text-anchor="start">BRISTOL   /   INDEPENDENT VALIDATION</text>
-<text x="1205" y="39" fill="#496579" font-size="17" font-weight="500" text-anchor="end">2026-12-28 06:16 UTC</text>
+<text x="1205" y="39" fill="#496579" font-size="17" font-weight="500" text-anchor="end">2026-12-28 06:21 UTC</text>
 <text x="35" y="86" fill="#173449" font-size="38" font-weight="600" text-anchor="start">Which records follow the same eye?</text>
-<text x="35" y="122" fill="#496579" font-size="19" font-weight="400" text-anchor="start">1 of 11 new tasks complete · 5 active · 5 planned · 40 earlier tasks complete · 3 evidence questions open</text>
+<text x="35" y="122" fill="#496579" font-size="19" font-weight="400" text-anchor="start">1 of 11 new tasks complete · 6 active · 4 planned · 40 earlier tasks complete · 3 evidence questions open</text>
 <text x="35" y="174" fill="#365770" font-size="16" font-weight="700" text-anchor="start">PARALLEL SEARCHES   /   FOUR AGENTS</text>
 <path d="M164 291 V316 H53" stroke="#65839b" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
 <path d="M450 291 V316 H53" stroke="#65839b" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
@@ -41,8 +41,8 @@
 <text x="51" y="376" fill="#0c685e" font-size="15" font-weight="700" text-anchor="start">Y01   ·   DONE</text>
 <text x="51" y="405" fill="#173449" font-size="21" font-weight="600" text-anchor="start">Decision rules</text>
 </g>
-<g data-task="Y07"><rect x="300" y="351" rx="11" width="474" height="70" fill="#ffffff" stroke="#bdcfdc" stroke-width="1.3"/>
-<text x="316" y="376" fill="#51687b" font-size="15" font-weight="700" text-anchor="start">Y07   ·   PLANNED</text>
+<g data-task="Y07"><rect x="300" y="351" rx="11" width="474" height="70" fill="#e4f0ff" stroke="#90b8e4" stroke-width="1.3"/>
+<text x="316" y="376" fill="#12559e" font-size="15" font-weight="700" text-anchor="start">Y07   ·   ACTIVE</text>
 <text x="316" y="405" fill="#173449" font-size="21" font-weight="600" text-anchor="start">Independent measurement control</text>
 </g>
 <g data-task="Y08"><rect x="35" y="450" rx="11" width="739" height="73" fill="#ffffff" stroke="#bdcfdc" stroke-width="1.3"/>
