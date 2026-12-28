@@ -1,0 +1,202 @@
+/* Offline aggregate-only mirror of archive.py, schema same-eye-v1. */
+(function () {
+  "use strict";
+  const header = "animal,eye,visit,vitreous,structure,visibility,reason,erg,erg_quality";
+  const visitKeys = ("clear partial ungradable missing v_blank s_blank erg_good erg_poor " +
+    "erg_missing erg_zero reason_none reason_whiteout reason_detachment reason_technical " +
+    "reason_unknown reason_absent").split(" ");
+  const intervalKeys = ("scheduled imaging_missing ungradable v_blank paired v_drop s_rise both " +
+    "erg_missing erg_poor erg_zero assessable erg_drop both_assessable joint " +
+    "both_unknown joint_upper").split(" ");
+  const strata = ["clear", "partial", "improved", "worsened", "unavailable"];
+  const reasons = ["whiteout", "detachment", "technical", "unknown"];
+
+  function fail(message) {
+    throw new Error(message);
+  }
+
+  function uint(token) {
+    return typeof token === "string" && token.length <= 6 &&
+      /^(0|[1-9][0-9]{0,5})$/.test(token) && String(Number(token)) === token;
+  }
+
+  function threshold(token, max) {
+    const n = uint(token) ? Number(token) : token;
+    if (!Number.isInteger(n) || n < 1 || n > max) {
+      fail("Threshold must be an integer from 1 to " + max + ".");
+    }
+    return n;
+  }
+
+  function parseSchedule(spec) {
+    if (typeof spec !== "string" || spec.length > 895) fail("Invalid schedule length.");
+    const parts = spec.split(",");
+    if (parts.length < 2 || parts.length > 128 || !parts.every(uint)) {
+      fail("Use 2 to 128 comma-separated visits from 0 to 999999 without leading zeros.");
+    }
+    const times = parts.map(Number);
+    if (times.some((n, i) => i && n <= times[i - 1])) {
+      fail("Scheduled visits must be strictly increasing.");
+    }
+    return times;
+  }
+
+  function parse(text, schedule) {
+    if (typeof text !== "string" || text.length > 5000000 || /[^\x21-\x7e\r\n]/.test(text)) {
+      fail("Use plain ASCII without spaces, at most 5,000,000 bytes.");
+    }
+    // Keep at most 50,001 lines. Avoid splitting huge malformed inputs.
+    const animals = new Map();
+    const allowed = new Set(schedule);
+    let line = 0, start = 0, eyes = 0;
+    while (start < text.length) {
+      let end = text.indexOf("\n", start);
+      const terminated = end >= 0;
+      if (!terminated) end = text.length;
+      const stop = terminated && text[end - 1] === "\r" ? end - 1 : end;
+      line++;
+      const reject = message => fail("Row " + line + ". " + message);
+      if (line > 50001) fail("Use at most 50,000 data rows.");
+      if (stop - start > 128) reject("Row exceeds the allowed field sizes.");
+      const raw = text.slice(start, stop);
+      start = end + 1;
+      if (raw.includes("\r")) reject("Use LF or CRLF line endings.");
+      if (line === 1) {
+        if (raw !== header) fail("Use the exact nine-column header.");
+        continue;
+      }
+      const fields = raw.split(",");
+      if (fields.length !== 9) reject("Expected nine fields.");
+      const [animal, eye, day, v, s, view, reason, amp, quality] = fields;
+      if (!/^[A-Za-z0-9][A-Za-z0-9_-]{0,31}$/.test(animal)) reject("Invalid pseudonym.");
+      if (eye !== "L" && eye !== "R") reject("Eye must be L or R.");
+      if (!uint(day) || !allowed.has(Number(day))) reject("Check visit and schedule.");
+      if (!/^[0-4]?$/.test(v) || !/^[0-4]?$/.test(s)) {
+        reject("Expected a 0-4 grade or blank. Review lost views separately.");
+      }
+      const valid = (view === "clear" && s !== "" && reason === "none") ||
+        (view === "partial" && s !== "" && reasons.includes(reason)) ||
+        (view === "ungradable" && s === "" && reasons.includes(reason)) ||
+        (view === "missing" && v === "" && s === "" && reason === "absent");
+      if (!valid) reject("Visibility, reason or grade fields are inconsistent.");
+      let erg = null;
+      if (quality === "missing" && amp === "") {
+        erg = null;
+      } else if ((quality === "good" || quality === "poor") &&
+                 /^[0-9]{1,8}(?:\.[0-9]{1,6})?$/.test(amp)) {
+        const [whole, fraction = ""] = amp.split(".");
+        erg = BigInt(whole + fraction.padEnd(6, "0"));
+      } else {
+        reject("Check ERG amplitude and quality.");
+      }
+      if (!animals.has(animal)) animals.set(animal, new Map());
+      const sides = animals.get(animal);
+      if (!sides.has(eye)) {
+        eyes++;
+        sides.set(eye, new Map());
+      }
+      const timeline = sides.get(eye);
+      const t = Number(day);
+      if (timeline.has(t)) reject("Repeated eye and visit.");
+      timeline.set(t, {v: v === "" ? null : Number(v), s: s === "" ? null : Number(s),
+        view, reason, erg, quality});
+    }
+    if (!eyes) fail("Expected a header and at least one data row.");
+    if (eyes * schedule.length !== line - 1) {
+      fail("A scheduled row is absent. Supply explicit missing records for each eye.");
+    }
+    return {animals, eyes};
+  }
+
+  function counts(keys = intervalKeys) {
+    const data = {}, previous = new Map();
+    for (const key of keys) data[key] = [0, 0];
+    return {
+      data,
+      add(animal, tags) {
+        for (const tag of tags) {
+          data[tag][0]++;
+          if (animal !== previous.get(tag)) {
+            data[tag][1]++;
+            previous.set(tag, animal);
+          }
+        }
+      }
+    };
+  }
+
+  function visits(x) {
+    const out = [x.view, "reason_" + x.reason, "erg_" + x.quality];
+    if (x.v === null) out.push("v_blank");
+    if (x.s === null) out.push("s_blank");
+    if (x.erg === 0n) out.push("erg_zero");
+    return out;
+  }
+
+  function stratum(x, y) {
+    if (x.s === null || y.s === null) return "unavailable";
+    if (x.view === y.view) return x.view;
+    return y.view === "clear" ? "improved" : "worsened";
+  }
+
+  function events(x, y, vDrop, sRise, ergDrop) {
+    if (x.view === "missing" || y.view === "missing") return ["scheduled", "imaging_missing"];
+    if (x.s === null || y.s === null) return ["scheduled", "ungradable"];
+    if (x.v === null || y.v === null) return ["scheduled", "v_blank"];
+    const tags = ["scheduled", "paired"];
+    const v = x.v - y.v >= vDrop;
+    const s = y.s - x.s >= sRise;
+    if (v) tags.push("v_drop");
+    if (s) tags.push("s_rise");
+    if (v && s) tags.push("both");
+    if (x.quality === "missing" || y.quality === "missing") {
+      tags.push("erg_missing");
+    } else if (x.quality === "poor" || y.quality === "poor") {
+      tags.push("erg_poor");
+    } else if (x.erg === 0n) {
+      tags.push("erg_zero");
+    } else {
+      tags.push("assessable");
+      if (v && s) tags.push("both_assessable");
+      if (100n * (x.erg - y.erg) >= ergDrop * x.erg) {
+        tags.push("erg_drop");
+        if (v && s) tags.push("joint", "joint_upper");
+      }
+      return tags;
+    }
+    if (v && s) tags.push("both_unknown", "joint_upper");
+    return tags;
+  }
+
+  window.sameEyeAudit = function sameEyeAudit(text, scheduleStr, vDrop, sRise, ergDrop) {
+    const v = threshold(vDrop, 4), s = threshold(sRise, 4), e = threshold(ergDrop, 100);
+    const percent = BigInt(e);
+    const schedule = parseSchedule(scheduleStr);
+    const {animals, eyes} = parse(text, schedule);
+    const byVisit = counts(visitKeys), all = counts();
+    const intervals = schedule.slice(1).map(() => counts());
+    const groups = new Map(strata.map(name => [name, counts()]));
+    for (const [animal, sides] of animals) {
+      for (const timeline of sides.values()) {
+        const ordered = schedule.map(t => timeline.get(t));
+        for (const x of ordered) byVisit.add(animal, visits(x));
+        for (let i = 0; i < ordered.length - 1; i++) {
+          const x = ordered[i], y = ordered[i + 1];
+          const result = events(x, y, v, s, percent);
+          all.add(animal, result);
+          intervals[i].add(animal, result);
+          groups.get(stratum(x, y)).add(animal, result);
+        }
+      }
+    }
+    return {
+      schema: "same-eye-v1", schedule, thresholds: {v_drop: v, s_rise: s, erg_drop: e},
+      animals: animals.size, eyes, rows: eyes * schedule.length, visits: byVisit.data,
+      all: all.data,
+      by_interval: intervals.map((x, i) => ({
+        start: schedule[i], end: schedule[i + 1], counts: x.data
+      })),
+      by_visibility: Object.fromEntries(strata.map(name => [name, groups.get(name).data]))
+    };
+  };
+}());

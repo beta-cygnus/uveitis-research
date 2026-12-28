@@ -1,0 +1,9 @@
+# Independent conditional-weight check
+
+The plan, stochastic implementation, reconstructed grade totals and earlier attainable limits were visible before this check. The proposed probabilities are artificial sensitivities. No parameter estimation is intended.
+
+1. Recalculate the nominated reading (4) independently. Combine bilateral recorded grades and both latent binary flags directly at every visit, retaining exact integer path weights. Carry a bit for each strictly explained marked interval and the weighted total number of one-grade misses. Compare with the stochastic release tables only after the independent run.
+2. For a given reference split law and error process, divide the remaining path weight by its original total after retaining only histories with (i) no new T decline when the same S did not fall, or (ii) T never declining in either eye. Neither restriction is established in the measurements. Report scenario mass, conditional mean strict count, distribution, and mean misses. Do not interpret zero retained weight as zero expected events.
+3. Run V ≥ 2 with p = 0.10, 0.25 and 0.50, four split laws, independent flags, and the persistent jointly varying case (rho and alpha both 0.8). Add other dependence combinations if inexpensive.
+4. As a construction check, remove the V threshold, matching expected total misses before restrictions and using independent flags. Keep the same definition of marked intervals. This control tests how the target depends on the observation mechanism. It is neither a null distribution of biology nor a fit to the data.
+5. Verify the transitions by direct enumeration in tiny panels with a separate implementation, test impossible conditioning and compare reference-table means and probabilities. Use no observed quality calibration, therapy interpretation or inference for any individual animal.

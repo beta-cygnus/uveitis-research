@@ -10,9 +10,10 @@ Independent computational project for discussion with ocular inflammation resear
 |---|---|
 | Does the same eye show both grade changes? | [Auckland reconstruction](source/README.md) documents a forced example and explains why frequency is uncertain. |
 | Could a clearer view explain the structural rise? | [Exact visibility analysis](model/README.md) and [independent check](proof/README.md) give the minimum number of missed eye-visits for a flat score in both eyes. [Optical evidence](clarity/README.md) limits the interpretation. |
-| Is retinal function preserved? | [Rat evidence](ledger/README.md), [search record](ledger/SEARCH.md) and [eye-linked animal examples](adjacent/README.md) show what the data support. |
+| How much does placement matter? | [Fixed nine-miss and probability simulations](model/Simulation.md) separate carefully chosen visits from scattered misses. [Additional restrictions](sensitivity/README.md) test persistent underlying structure. |
+| Is retinal function preserved? | [Rat evidence](ledger/README.md), [search record](ledger/SEARCH.md) and [eye-linked animal examples](adjacent/README.md) show what the data support. [Veterinary records](vet/README.md) illustrate the cost of unknown anatomy and changing clarity. |
 | Could field coverage change a measurement? | [Scar-area model](fields/README.md) tests obscuration, denominator choices and repeated coverage without assigning an anatomical grade. |
-| Can the comparison run locally? | [Offline auditor](archive/README.md) checks scheduled eye visits, grade thresholds, ERG and missingness. The example is fictional. |
+| Can the comparison run locally? | [Offline auditor](archive/README.md) checks scheduled eye visits, grade thresholds, ERG and missingness. The [browser calculation](webcheck/README.md) has a matching interface. The example is fictional. |
 | What has changed? | [Research updates](UPDATES.md) summarize completed work, caveats and current priorities. |
 
 ## Evidence standards
