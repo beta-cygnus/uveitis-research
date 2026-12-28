@@ -2,7 +2,7 @@
 
 **Ask for one original eye record before fitting another curve.** The [Shayan comparison](Linked.md) is most sensitive to the largest week-10 a-wave change in the first display. Confirm its side, its own week-0 reference and the same eye at week 8. At Bristol, first establish whether comparable absolute ERG records exist for the same archived eyes. If they do not, retain the independent [two-view OCT review](../Impact.md). No new collection is needed.
 
-[One-page note](../../../Calibration.pdf) · [Offline tool](../../../Calibration.html) · [Five-minute guide](../../../RECORDINGS.md) · [Current graph](../../../Calibration.svg) · [Timing and proof](Schedule.md)
+[One-page note](../../../Calibration.pdf) · [Offline tool](../../../Calibration.html) · [Five-minute guide](../../../RECORDINGS.md) · [Current graph](../../../Calibration.svg) · [Timing and proof](Schedule.md) · [Verification](Checks.md)
 
 ## Three decisions for a lab
 

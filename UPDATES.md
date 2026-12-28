@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · All nine recording tasks completed and reproduced on public source
+
+The [public source replay](validation/next/calibration/Checks.md) verified 943 files and passed the 28 recording commands, 48 archive commands, both earlier suites, 48 recording layouts and 35 archive layouts. A second mathematical implementation agreed on 834 decisions, 1,056 fixed-input settings and 80 peak and input combinations. The [task graph](Calibration.svg) now shows nine of nine follow-up tasks complete, after twenty archive tasks. The three evidence requirements remain external. The [lab note](Calibration.pdf) and [recording check](RECORDINGS.md) summarize what existing records could change.
+
 ## 28 December 2026 · An offline laboratory check with one starting profile per eye
 
 [Calibration.html](Calibration.html) now contains four views. Use the [one-page note](Calibration.pdf) and [quick guide](RECORDINGS.md) to inspect Shayan, test the paired right-eye profiles, compare the effective input ranges and try a fictional three-visit conflict. A coded file can be checked entirely on site. The program does not upload or save local records. A [direct independent solver](validation/next/calibration/records/LP.md) agreed on 834 software checks. All 28 recording commands and 48 browser layouts passed locally, including invalid imports and cancellation. Eight of nine follow-up tasks are complete. Reproducing the public package is next.
