@@ -23,7 +23,7 @@ In the [constructed example](synthetic.csv), the measured vitreous grade V falls
 
 Of the **four recorded rises**, at least **one** has to survive in its original window. Across **all six windows**, at least **two** rises must remain. These answers address different questions. With a limit of two hidden categories at partial views, only one rise is required overall. With an additional one-category reader allowance in either direction, even at nominally clear visits, none is forced.
 
-Three of four recorded rises also met the illustrative 20% measured amplitude drop criterion. At least one of these joint events survives the one-category, partial-only model. The local [persistence check](../persistence/README.md) asks a different question about the next clear scheduled observation. The [Auckland simulation](../model/Simulation.md) has bilateral sums and no visibility flags. It cannot be used as this check's input.
+Three of four recorded rises also met the illustrative 20% measured amplitude drop criterion. At least one of these joint events survives the one-category, partial-only model. The local [persistence check](../persistence/README.md) asks a different question about the immediate next scheduled visit, with a clear structural grade required for confirmation. The [Auckland simulation](../model/Simulation.md) has bilateral sums and no visibility flags. It cannot be used as this check's input.
 
 ## How to read the output
 

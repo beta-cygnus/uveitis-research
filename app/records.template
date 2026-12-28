@@ -1,0 +1,66 @@
+<section id="audit" hidden aria-labelledby="atitle">
+<p class="eyebrow">Local only &nbsp; / &nbsp; Existing animal records</p>
+<h2 id="atitle">Follow each eye through the next visit</h2>
+<p class="lede">Count a vitreous grade fall, a structural grade rise and a measured ERG fall in the same eye. Look at clear views first. Establish comparable retinal fields and a complete eligible roster outside this tool.</p>
+<div class="layout archive">
+<aside>
+<label for="fixture">Input</label>
+<select id="fixture"><option value="persistence">Fictional · next visit</option><option value="intervals">Fictional · hidden grades</option><option value="archive">Fictional · missing data</option><option value="own">Your local CSV</option></select>
+<div id="local" hidden><label for="csv">Approved animal records only</label><input type="file" accept=".csv,text/csv" id="csv">
+<p class="note">Up to 5 MB. Select an approved, pseudonymous export with no personal details. No uploads. Close or clear after use.</p></div>
+<label for="schedule">Scheduled visits</label>
+<input type="text" id="schedule" value="0,7,14" autocomplete="off" autocapitalize="off" spellcheck="false">
+<div class="twocol">
+<div><label for="vd">V drop ≥</label><select id="vd" data-list="1 2 3 4" data-default="1"></select></div>
+<div><label for="sr">S rise ≥</label><select id="sr" data-list="1 2 3 4" data-default="1"></select></div>
+</div>
+<label for="ed">ERG drop ≥ (%)</label>
+<input type="text" id="ed" value="20" inputmode="numeric" autocomplete="off">
+<label for="hd">Extra grades hidden on partial views</label>
+<select id="hd" data-list="0 1 2 3 4" data-default="1"></select>
+<label for="rg">Reader uncertainty on all graded views</label>
+<select id="rg" data-list="0 1 2 3 4" data-default="0" data-prefix="±"></select>
+<div class="actions"><button id="compute">Check records</button><button id="clear">Clear</button></div>
+<p id="msg" class="note" role="status"></p>
+<p id="error" role="alert" hidden></p>
+</aside>
+<div class="figure" id="auditFig">
+<p class="figtag">Record check <span id="dataBadge">Fictional</span></p>
+<div id="answer" aria-live="polite"><p>Choose one of the three fictional examples or check an approved local file.</p></div>
+</div>
+</div>
+<details class="how"><summary>How to prepare a compatible file</summary>
+<p>Use one cohort and the original schedule, with the same units, ERG measure and grading rules at every visit. Use an ERG from that specific eye. Never copy an amplitude across eyes or use bilateral totals. The tool cannot detect an entirely omitted eye or schedule label. Supply a row even when a scheduled observation is missing. The file must be plain ASCII, 50,000 data rows or fewer, comma-separated, without quotes, extra columns or a byte-order mark. Use this exact first line.</p>
+<code>animal,eye,visit,vitreous,structure,visibility,reason,erg,erg_quality</code>
+<ul>
+<li>Use a short animal code beginning with a letter or digit, up to 32 letters, digits, underscores or hyphens. Side is L or R. Use 2–128 increasing visit labels from 0 to 999999. No leading zeros.</li>
+<li>Vitreous (V) and structure (S) are separate recorded grades from 0 to 4. Higher means more abnormal. Leave V blank when unknown. Never use a total clinical score for both. A code of 5 for a lost view becomes blank S and ungradable visibility. Keep the original code separately.</li>
+<li>A clear view requires S and reason none. A partial view requires S. An ungradable view requires blank S. For partial or ungradable enter whiteout, detachment, technical or unknown. Missing imaging requires blank V and S and reason absent.</li>
+<li>For good or poor ERG quality use a nonnegative amplitude with at most eight integer and six fractional digits. For missing ERG leave amplitude blank. Poor quality, missing readings and an earlier zero preclude relative comparison.</li>
+</ul>
+<p>Fictional row with a lost structural view and a missing electrical measurement</p>
+<code>DEMO_4,L,7,2,,ungradable,whiteout,,missing</code>
+<p>Verify reported counts against the schedule. No records are transmitted, saved or placed in links by this page. Keep small group summaries private. The original <a href="@@REPO@@archive/README.md">input rules</a>, <a href="@@REPO@@intervals/README.md">linked bounds</a> and <a href="@@REPO@@persistence/README.md">persistence definition</a> include reproducible checks.</p>
+</details>
+<p class="refs">These are descriptive counts for repeated observations. Thresholds are illustrative. Decide eligibility, cutoffs, comparable fields and stopping rules before examining a real archive. An ERG response is a separate functional measure.</p>
+</section>
+<section id="guide" hidden aria-labelledby="gtitle">
+<p class="eyebrow">A decision for an existing preclinical archive</p>
+<h2 id="gtitle">When is a second look worthwhile?</h2>
+<p class="lede">Find out whether a lower inflammation grade could mask a structural change that persists. Check function independently, where it was recorded. The evidence below comes from different studies and cannot be combined into a single trajectory.</p>
+<div class="evidence">
+<article><span>01 &nbsp; / &nbsp; Bristol</span><h3>Keep the original eye label</h3>
+<p><a href="https://research-information.bris.ac.uk/ws/portalfiles/portal/297442143/Amy_Ward_Thesis_Final_Edits_.pdf#page=149">Ward’s Figure 4.3</a> shows less visible inflammation and late scarring. The illustrative sequence uses different eyes. A real test requires the original animal, side and date at every observation.</p>
+<p>Verify retinal landmarks, field coverage and lost views before comparing any grades. The <a href="@@REPO@@external/README.md">public index</a> alone cannot establish the full link. A separate <a href="@@REPO@@side/README.md">side-label check</a> shows how often both eyes receive tied grades.</p></article>
+<article><span>02 &nbsp; / &nbsp; Auckland</span><h3>Separate the two imaging grades</h3>
+<p>Mouse 4 at weeks 7–8 requires a recorded structural rise on a side with a vitreous decline under the transcribed scores. A single hidden category can be enough to erase it.</p>
+<p>In mouse 6, an OCT layer total rose from 3 to 5 with a vitreous total of 3 at the start. At most one eye could start at grade 2 or higher. Allowing only one miss there cannot erase the rise. <a href="@@REPO@@joint/README.md">Two missed categories change the result.</a> The rising eye need not be the quieter eye.</p></article>
+<article><span>03 &nbsp; / &nbsp; Other studies</span><h3>Track function independently</h3>
+<p>The <a href="@@REPO@@ledger/README.md">rat observations</a> link endpoints to animals. The <a href="@@REPO@@adjacent/README.md">primate reports</a> illustrate local lesions and functional changes in a different setting. <a href="@@REPO@@human/README.md">Human summaries</a> distinguish anterior relapse history from posterior activity and later abnormal function.</p>
+<p>None supplies a verified, transferable numerical series covering all three endpoints with the needed eye, quality and visit keys.</p></article>
+<article><span>04 &nbsp; / &nbsp; Decision</span><h3>Choose the smallest informative review</h3>
+<p>Start with one complete experiment. Report all scheduled windows and reasons for exclusions. Recheck candidate intervals on the same retinal field under masking, including the next scheduled view and relevant comparison eyes.</p>
+<p>If the signal disappears when both images are clear, check for loss of comparable cases as well as changes in visibility. If it persists across animals, test a separate experiment. If function is absent, leave the functional question open. Stop when the result would change no decision.</p></article>
+</div>
+<p class="refs">Explore the <a href="@@REPO@@ledger/SEARCH.md">search record</a>, <a href="@@REPO@@TASKS.md">task graph</a> and <a href="@@REPO@@UPDATES.md">research updates</a>.</p>
+</section>

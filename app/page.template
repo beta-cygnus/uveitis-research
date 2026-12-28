@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src @@HASHES@@; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'; img-src data:">
+<meta name="referrer" content="no-referrer">
+<title>Same eye · Evidence and archive checks for uveitis</title>
+<style>
+@@CSS@@
+</style>
+</head>
+<body>
+<header>
+<div class="mast">
+<div class="brand"><svg width="47" height="40" viewBox="0 0 47 40" aria-hidden="true"><path d="M2 20Q23-8 45 20Q23 48 2 20Z" stroke="currentColor" stroke-width="2.1" fill="none"/><circle cx="23.5" cy="20" r="10" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="23.5" cy="20" r="5" fill="currentColor"/><path d="M3 31h13l4-5 5 11 5-9 3 3h10" stroke="var(--signal)" stroke-width="2" fill="none"/></svg>
+<h1>Same eye</h1><span>Uveitis research</span></div>
+<p>Independent analysis <span>·</span> December 2026</p>
+</div>
+<nav aria-label="Choose a question">
+<button data-view="vis" aria-pressed="true">Visibility</button>
+<button data-view="thick" aria-pressed="false">Thickness &amp; ERG</button>
+<button data-view="light" aria-pressed="false">Optics</button>
+<button data-view="audit" aria-pressed="false">Check records</button>
+<button data-view="guide" aria-pressed="false">Evidence</button>
+</nav>
+</header>
+<noscript>Enable JavaScript to use the offline calculations. The project repository includes the results in text.</noscript>
+<main>
+<section id="vis" aria-labelledby="vtitle">
+<p class="eyebrow">Auckland &nbsp; / &nbsp; Six mice &nbsp; / &nbsp; Twelve weeks</p>
+<h2 id="vtitle">Could a clearer view explain the rise?</h2>
+<p class="lede">In 23 of 66 weekly comparisons the combined vitreous grade fell. The fundus structural grade rose in seven of those in the selected reading, with six to eight across compatible readings. Try placing the same number of hypothetical missed grades in different visits.</p>
+<div class="layout">
+<aside>
+<label for="budget">Missed eye-visits <output id="missNum" for="budget">9</output></label>
+<input id="budget" type="range" min="0" max="12" value="9"><div class="ends"><span>0</span><span>12</span></div>
+<label for="law">How the two eyes change</label>
+<select id="law"><option value="together">No opposing changes</option><option value="uniform">All histories weighted equally</option><option value="aligned">Favor the same higher side</option><option value="balanced">Favor similar eye grades</option></select>
+<p class="note" id="lawNote"></p>
+<div class="limit" id="best" aria-live="polite"></div>
+</aside>
+<div class="figure">
+<p class="figtag">Fig. 01 <span>Model averages</span></p>
+<h3>How many of seven rises would disappear?</h3>
+<p class="note">Place exactly the selected number of one-category misses at random among eligible eye-visits. V is a possible eye grade consistent with the reported bilateral vitreous total.</p>
+<div id="means" aria-live="polite"></div>
+<p class="note" id="weights"></p>
+<details><summary>Chance of explaining zero, one or more</summary><div class="narrow" id="chances"></div></details>
+</div>
+</div>
+<div class="bottom">
+<div><h3>What counts as explained?</h3><p>Each eye’s corrected structural grade stays flat. Neither recorded grade for structure falls. Each eye with a structural rise also has a vitreous decline. Even a suitable grade pattern cannot establish why it happened.</p></div>
+<div><h3>What would change the answer?</h3><p>With one missed category allowed at V ≥ 2, both eyes must have been under-read in mouse 2 at week 2 and mouse 4 at week 9 to explain all seven. A reliable earlier reading in either eye at either visit rules out this complete explanation.</p></div>
+</div>
+<p class="refs">Read the <a href="@@REPO@@model/Simulation.md">simulation</a>, <a href="@@REPO@@model/README.md">exact bounds</a> and <a href="@@REPO@@joint/README.md">two-measure check</a>. The <a href="https://doi.org/10.3390/biomedicines11072022">study</a> gives bilateral totals. Eye assignments, missed grades and visibility histories are hypothetical.</p>
+</section>
+<section id="thick" hidden aria-labelledby="ttitle">
+<p class="eyebrow">Independent mouse study &nbsp; / &nbsp; Week&nbsp;12</p>
+<h2 id="ttitle">How much overlap is unavoidable?</h2>
+<p class="lede">Two plots show changes from each eye’s baseline in total retinal thickness and the dark-adapted b-wave of the electroretinogram (ERG). If both plots cover the same ten eyes, some overlap can be forced without matching any dots.</p>
+<div class="layout">
+<aside>
+<label for="band">Thickness within</label><select id="band" data-list="0.5 1 2 3 4 5 6 8 10 15" data-default="5" data-unit=" µm" data-prefix="±"></select>
+<label for="loss">ERG loss greater than</label><select id="loss" data-list="0 10 25 50 75 100" data-default="0" data-unit=" µV"></select>
+<label for="px">Chart-reading allowance</label><select id="px" data-list="0 1 2 3 4 5" data-default="2" data-unit=" px" data-prefix="±"></select>
+<label for="fund">Require positive fundus grade</label>
+<select id="fund"><option value="none">No additional requirement</option><option value="plot">Use the plotted grades</option><option value="text">Use the written mean only</option></select>
+</aside>
+<div class="figure">
+<p class="figtag">Fig. 02 <span>Lower bound</span></p>
+<h3>Minimum overlap among ten eyes</h3>
+<div id="bound" aria-live="polite"></div>
+<div id="boundmarks"></div>
+<p id="formula" class="math"></p>
+<p class="note">Bars are separate counts. No horizontal position identifies an eye. Two unresolvable thickness marks receive no credit. Zero means these counts alone do not force overlap.</p>
+</div>
+</div>
+<div class="bottom">
+<div><h3>Try to break it</h3><p>Keep the ±5 µm band, set the loss threshold to 50 µV, require a positive grade by the written mean and increase the allowance from two to three pixels. A chart reading that preserves the printed ERG mean can remove the guarantee.</p></div>
+<div><h3>A narrow conclusion</h3><p>Five mice contributed both eyes. The plotted and written fundus means disagree. Neither distinguishes vitreous inflammation. Near-baseline total thickness can coexist with swelling or loss. The bands are exploratory.</p></div>
+</div>
+<p class="refs">See the Reg-2.3 series in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13842756/figure/F2/">Figure 2</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13842756/figure/F3/">Figure 3</a> and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13842756/figure/F4/">Figure 4</a>. Check the <a href="@@REPO@@thickness/README.md">assumptions</a> and <a href="@@REPO@@critique/README.md">reading challenge</a>. No linked eye-level table was verified.</p>
+</section>
+<section id="light" hidden aria-labelledby="ltitle">
+<p class="eyebrow">Optical sensitivity &nbsp; / &nbsp; Illustrative rising response</p>
+<h2 id="ltitle">Could light loss mimic a smaller response?</h2>
+<p class="lede">An equine case recorded a b-wave of 23.8 µV followed by 30.7 µV as the view improved. Hold the retinal response curve fixed and find the light loss needed to reproduce a difference. Effective light was never measured.</p>
+<div class="layout">
+<aside>
+<label for="ratio">Smaller / reference b-wave</label>
+<select id="ratio"><option value="repeat">23.8 / 30.7 · reported</option><option value="later">23.8 / 36.1 · after procedure</option><option value="eg">80 / 100 · fictional</option></select>
+<label for="sat">Reference saturation <output id="satNum">50%</output></label><input id="sat" type="range" min="0" max="95" step="5" value="50"><div class="ends"><span>Weak input limit</span><span>95%</span></div>
+<label for="slope">Curve exponent</label><select id="slope" data-list="0.7 1 1.3" data-default="1"></select>
+<label for="err">Error per amplitude reading</label><select id="err" data-list="0 5 10 20" data-unit="%" data-default="0" data-prefix="±"></select>
+</aside>
+<div class="figure">
+<p class="figtag">Fig. 03 <span>Counterfactual</span></p><h3>Required reduction in effective light</h3>
+<div id="lightResult" aria-live="polite"></div>
+<div id="optBars"></div>
+<p class="note" id="equalError"></p>
+<details><summary>Formula and interpretation</summary><p>Let r be the smaller true amplitude divided by the reference, s the reference saturation, and n the curve exponent. Relative input q = [r(1 − s)/(1 − sr)]<sup>1/n</sup>. Loss is 1 − q. Opposing measurement errors give extreme ratios. Inputs with q above 1 are excluded. These choices illustrate a saturating curve and are not estimates for the eye.</p></details>
+</div>
+</div>
+<div class="bottom">
+<div><h3>Why the sign matters</h3><p>If light reaching the retina truly improved and the response was rising with light, optics alone would predict a stable or larger response. A falling vitreous grade cannot establish improved light delivery.</p></div>
+<div><h3>Why this model can fail</h3><p>Light-adapted responses can peak and fall. Scatter, adaptation, electrode factors and changing retinal function can all break the assumptions. The late measurement followed a procedure. The paired profiles are from horses, with no calibration to mice.</p></div>
+</div>
+<p class="refs">See the <a href="https://edoc.ub.uni-muenchen.de/8806/1/Eckenweiler_Judith.pdf#page=120">source table</a>, <a href="@@REPO@@optics/README.md">paired profile checks</a> and <a href="https://doi.org/10.1016/j.visres.2007.04.020">light-adapted response evidence</a>.</p>
+</section>
+@@ARCHIVE@@
+@@GUIDE@@
+</main>
+<footer><p>Exploratory research only. No clinical or treatment decisions. No affiliation with a research institution.</p><p>Calculations run locally. Source links open online.</p></footer>
+@@SCRIPTS@@
+</body></html>

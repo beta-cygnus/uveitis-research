@@ -28,7 +28,7 @@ T6,Evidence,Laterality check,Test whether within-mouse orientation predicts late
 T7,Evidence,Fixed review budget,Compare dates under a fixed review budget with all feasible ties,T6,active,2026-12-28 04:32:12,reread/README.md
 T8,Methods,Lost structural views,Account for all measured vitreous falls even when the structural image is ungradable,T1,active,2026-12-28 04:32:12,missing/README.md
 M7,Anatomy,Shared score components,Identify whether the same features enter two nominally separate measurements,F1,active,2026-12-28 04:32:12,anchors/README.md
-H1,Lead,Offline workbench,Exercise assumptions and a fictional archive offline on desktop and mobile,M4 V4 V6 F6 T2 T5,active,2026-12-28 04:16:55,Explore.html
+H1,Lead,Offline workbench,Exercise assumptions and a fictional archive offline on desktop and mobile,M4 V4 V6 F6 T2 T5,done,2026-12-28 04:33:31,Explore.html
 H2,Lead,Reproduction and scaling,"Time identical work on one, two and four workers and test a held-out Amdahl prediction",V5 F5 M5 T2,done,2026-12-28 04:30:50,replay/README.md
 H3,Lead,Lab decision brief,"Provide a one-meeting archive proposal, alternatives and stopping criteria",V6 V7 F6 F7 M6 M7 T3 T4 T5 T6 T7 T8 H1,planned,2026-12-28 04:16:55,Brief.pdf
 H4,Lead,Release checks,"Check the extracted package, references and public repository",H2 H3,planned,2026-12-28 04:16:55,VERIFICATION.md

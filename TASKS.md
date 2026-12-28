@@ -1,6 +1,6 @@
 # Same-eye research tasks
 
-**2026-12-28 UTC** · 27 of 33 project tasks complete · 4 active · 2 planned · 3 independent evidence needs.
+**2026-12-28 UTC** · 28 of 33 project tasks complete · 3 active · 2 planned · 3 independent evidence needs.
 
 All four available workers contributed. The diagram groups related tasks. The register gives the specific dependencies, including cross-links. A completed calculation can rule out a proposed inference. External questions are separate from the completion count.
 
@@ -54,14 +54,14 @@ All four available workers contributed. The diagram groups related tasks. The re
 | T4 | done | **[Bristol archive fit](external/README.md)** · Check original eye identifiers in candidate records and decision value | F1 T1 | Evidence |
 | T5 | done | **[Next scheduled visit](persistence/README.md)** · Check persistence without skipping unavailable follow-up | T1 | Evidence |
 | T6 | done | **[Laterality check](side/README.md)** · Test whether within-mouse orientation predicts later histology beyond tied outcomes | T1 | Evidence |
-| T7 | active | **Fixed review budget** · Compare dates under a fixed review budget with all feasible ties | T6 | Evidence |
+| T7 | active | **[Fixed review budget](reread/README.md)** · Compare dates under a fixed review budget with all feasible ties | T6 | Evidence |
 | T8 | active | **Lost structural views** · Account for all measured vitreous falls even when the structural image is ungradable | T1 | Methods |
 
 ## Integration
 
 | ID | Status | Work | Requires | Owner |
 |---|---|---|---|---|
-| H1 | active | **[Offline workbench](Explore.html)** · Exercise assumptions and a fictional archive offline on desktop and mobile | M4 V4 V6 F6 T2 T5 | Lead |
+| H1 | done | **[Offline workbench](Explore.html)** · Exercise assumptions and a fictional archive offline on desktop and mobile | M4 V4 V6 F6 T2 T5 | Lead |
 | H2 | done | **[Reproduction and scaling](replay/README.md)** · Time identical work on one, two and four workers and test a held-out Amdahl prediction | V5 F5 M5 T2 | Lead |
 | H3 | planned | **Lab decision brief** · Provide a one-meeting archive proposal, alternatives and stopping criteria | V6 V7 F6 F7 M6 M7 T3 T4 T5 T6 T7 T8 H1 | Lead |
 | H4 | planned | **Release checks** · Check the extracted package, references and public repository | H2 H3 | Lead |

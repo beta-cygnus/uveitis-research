@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-VxBoMnzMCCrXhBlgL+jaXNyhGj5vJY5FVtQ2qx5Mok0=' 'sha256-lBfBpvSmVBRRmMkpt8wJcJly0pVghTZ7RhwbFTCMzMU='; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'; img-src data:">
+<meta name="referrer" content="no-referrer">
+<title>Same eye · Evidence and archive checks for uveitis</title>
+<style>
+:root{--paper:#faf9f4;--surface:#fffefa;--ink:#152f3c;--quiet:#465f67;--rule:#ccd7d4;--sea:#006c64;--shade:#e8f1ed;--signal:#a74b21;--bar:#dfe8e6;--sky:#416d86;--pale:#f7ecdd;--white:#fff;--danger:#933822}
+*{box-sizing:border-box}
+html{font:16px/1.53 "Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);text-size-adjust:100%}
+body{margin:auto;max-width:1280px;padding:0 clamp(17px,5vw,84px) 3rem}
+main{min-height:35rem}
+p,h1,h2,h3,h4,ul,figure,ol{margin:0}
+a{color:var(--sea);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+button,input,select{font:inherit;color:inherit;max-width:100%;min-width:0}
+input[type=text],select,input[type=file]{font-size:1rem;display:block;width:100%;background:var(--surface);border:1px solid #839c9c;min-height:45px;border-radius:5px;padding:8px}
+input[type=file]{font-size:.92rem}
+button,summary,input[type=range],select{cursor:pointer}
+button{border:0;min-height:45px;border-radius:5px;padding:.55rem 1rem;background:var(--bar);font-weight:600}
+button:hover{color:var(--sea)}
+*:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+[hidden]{display:none!important}
+.mast,.brand,nav,.ends,.actions,.twohalf,footer{display:flex;align-items:center}
+.mast{justify-content:space-between;gap:.6rem;flex-wrap:wrap;padding:1.45rem 0 1.15rem}
+.brand{gap:.85rem;color:var(--sea);flex-wrap:wrap}
+h1{font:500 2.26rem/1 Georgia,serif;letter-spacing:-.05em;color:var(--ink)}
+.brand span,.mast p,.eyebrow,.figtag,.evidence article>span{font-size:.75rem;font-weight:700;letter-spacing:.105em;text-transform:uppercase}
+.brand span{border-left:1px solid var(--rule);padding:.3em 0 .3em 1.15em}
+.mast p{color:var(--quiet);font-weight:600;letter-spacing:.04em}
+.mast p span{padding:0 .55em}
+nav{gap:0 clamp(1rem,3vw,2.65rem);border-block:1px solid var(--rule);flex-wrap:wrap}
+nav button{font-size:1rem;padding:.9em .03em .7em;background:transparent;border-radius:0;color:var(--quiet);border-bottom:4px solid transparent}
+nav button[aria-pressed=true]{border-bottom-color:var(--sea);color:var(--sea)}
+section{padding:2.1rem 0 .75rem}
+.eyebrow,.evidence article>span{color:var(--sea)}
+h2{font:400 clamp(2rem,3.9vw,3.35rem)/1.1 Georgia,serif;letter-spacing:-.039em;margin:.48rem 0 .78rem;max-width:22em;text-wrap:balance}
+.lede{font-size:1.13rem;max-width:54em;color:var(--quiet);text-wrap:pretty}
+.layout{display:grid;grid-template-columns:minmax(270px,31%) minmax(0,1fr);margin:1.7rem 0 1.45rem;background:var(--surface);border-radius:10px;overflow:clip;border:1px solid var(--rule)}
+aside{background:var(--shade);padding:clamp(1.25rem,2.15vw,2rem);min-width:0}
+label{display:block;line-height:1.4;margin:1.05rem 0 .42rem;font-size:.925rem;font-weight:650}
+label:first-child{margin-top:0}
+output{float:right;color:var(--sea);font-weight:700;font-variant-numeric:tabular-nums}
+input[type=range]{accent-color:var(--sea);width:100%;margin:0;display:block;height:27px}
+.ends{justify-content:space-between;color:var(--quiet);font-size:.83rem}
+.note,.refs,.how p,.how li,.hint{font-size:.925rem;color:var(--quiet);line-height:1.52}
+aside .note,.refs{margin-top:.8rem}
+.limit{margin:1.1rem 0 0;border-top:1px solid #b8ccc6;padding-top:1rem}
+.limit strong{display:block;font:500 2.7rem/1.15 Georgia,serif;color:var(--sea);margin-bottom:.45rem}
+.figure{padding:clamp(1.3rem,2.5vw,2.4rem);min-width:0}
+.figtag{display:flex;gap:.75rem;align-items:center;color:var(--signal);font-variant-numeric:tabular-nums}
+.figtag span{font-weight:600;color:var(--quiet);border-left:1px solid var(--rule);padding-left:.7rem}
+h3{font-size:1.28rem;font-weight:650;line-height:1.32;letter-spacing:-.02em}
+h4{font-size:1.04rem;font-weight:650;line-height:1.38}
+.figure h3{font-size:1.42rem;margin:.45rem 0 .6rem}
+.figure h4{margin:1.1rem 0 .42rem}
+.figure .note + .note{margin-top:.6em}
+#means,#boundmarks,#optBars{margin:1.3rem 0 1.2rem}
+.metric{margin-top:1.15rem;font-variant-numeric:tabular-nums}
+.metric div:first-child{display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.metric b{font-size:1.13rem;color:var(--sea)}
+.metric span{font-weight:500;font-size:.97rem}
+.track{background:var(--bar);height:13px;border-radius:2px;overflow:hidden;margin:.35rem 0}
+.track i{display:block;background:var(--sea);height:100%}
+.metric.accent .track i{background:var(--signal)}
+.metric.accent b{color:var(--signal)}
+.metric.sky .track i{background:var(--sky)}
+.metric.sky b{color:var(--sky)}
+.badge{margin:1.3rem 0 .85rem;font:400 3.2rem/1.13 Georgia,serif;color:var(--sea);letter-spacing:-.035em}
+.caption{font-weight:500;font-size:1.06rem}
+.math,code,.warning{display:block;padding:.75rem .9rem;background:var(--shade);border-radius:4px;margin:.9rem 0;font-variant-numeric:tabular-nums}
+code{overflow-wrap:anywhere;font-size:.9rem}
+.warning{background:var(--pale);font-size:.94rem}
+details{margin:1.25rem 0 0;border-top:1px solid var(--rule);padding:.5rem 0 0}
+summary{color:var(--sea);font-weight:600;padding:.5em .1em}
+details p,.evidence p,.bottom p{margin-top:.55rem}
+details p{font-size:.95rem}
+.bottom,.evidence,.twocol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.bottom,.evidence{gap:1.5rem 3.4rem}
+.bottom{margin-top:1.8rem}
+.bottom p,.evidence p{color:var(--quiet)}
+.refs{padding-top:.8rem;border-top:1px solid var(--rule);margin-top:1.6rem}
+.evidence{margin-top:1.6rem}
+.evidence article{padding:1.1rem 0;border-top:2px solid var(--sea)}
+.evidence h3{font-size:1.32rem;margin-top:.42rem}
+.twocol{gap:.85rem;margin-top:1.05rem}
+.actions{gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+#compute{background:var(--sea);color:var(--white)}
+#clear{border:1px solid #839c9c;background:transparent}
+#local{margin-top:.85em}
+#error{color:var(--danger);margin-top:1rem;font-weight:600}
+.how{margin:0;padding:1rem 0}
+ul{padding:.35rem 0 .35rem 1.35rem}
+li{margin-top:.4rem}
+table{width:100%;text-align:left;font-variant-numeric:tabular-nums;border-collapse:collapse;margin:.7rem 0 1rem;font-size:.92rem}
+th,td{border-bottom:1px solid var(--rule);padding:.56rem .4rem;vertical-align:top}
+th{font-size:.86rem;background:var(--shade);line-height:1.35;font-weight:650}
+th:first-child,td:first-child{padding-left:.32rem}
+th:not(:first-child),td:not(:first-child){text-align:right}
+th[scope=row]{background:transparent;font-size:inherit;font-weight:500}
+caption{text-align:left;color:var(--quiet);margin-bottom:.42rem}
+.narrow{overflow:auto}
+footer{margin-top:2.3rem;gap:.65rem 2rem;justify-content:space-between;flex-wrap:wrap;padding-top:1rem;border-top:2px solid var(--ink);font-size:.83rem;color:var(--quiet)}
+@media(max-width:850px){
+body{padding-inline:4vw}
+.layout{grid-template-columns:minmax(230px,35%) minmax(0,1fr)}
+.archive{display:block}
+.mast p{display:none}
+nav{gap:0 1.45rem}
+.figure,aside{padding:1.2rem}
+}
+@media(max-width:710px){
+body{padding-inline:max(.9rem,4vw)}
+.mast{padding:.85rem 0}
+.brand svg{width:36px}
+.brand{gap:.58rem}
+.brand span{font-size:.65rem;padding-left:.85em}
+h1{font-size:1.9rem}
+.lede{font-size:1rem}
+section{padding-top:1.45rem}
+.eyebrow,.figtag{font-size:.69rem}
+.layout,.bottom,.evidence{grid-template-columns:1fr}
+.bottom,.evidence{gap:1.2rem}
+.layout{margin-block:1.35rem}
+aside,.figure{padding:1.05rem}
+nav{gap:.04rem 1.2rem}
+nav button{font-size:.93rem;padding:.55em 0 .42em}
+.figure h3{font-size:1.22rem}
+.badge{font-size:2.45rem}
+.metric span{font-size:.92rem}
+.metric b{font-size:1rem}
+table{font-size:.85rem}
+th{font-size:.78rem;overflow-wrap:normal}
+td,th{padding:.48rem .29rem}
+}
+@media print{
+body{max-width:none;padding:0}
+nav,.actions,#local,footer{display:none}
+.layout{border:0;display:block}
+aside{padding:.7rem 0}
+.figure{padding:.75rem 0}
+.metric,article,details,tr,.bottom>div{break-inside:avoid}
+input[type=range],.ends{display:none}
+a{text-decoration:none}
+}
+
+</style>
+</head>
+<body>
+<header>
+<div class="mast">
+<div class="brand"><svg width="47" height="40" viewBox="0 0 47 40" aria-hidden="true"><path d="M2 20Q23-8 45 20Q23 48 2 20Z" stroke="currentColor" stroke-width="2.1" fill="none"/><circle cx="23.5" cy="20" r="10" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="23.5" cy="20" r="5" fill="currentColor"/><path d="M3 31h13l4-5 5 11 5-9 3 3h10" stroke="var(--signal)" stroke-width="2" fill="none"/></svg>
+<h1>Same eye</h1><span>Uveitis research</span></div>
+<p>Independent analysis <span>·</span> December 2026</p>
+</div>
+<nav aria-label="Choose a question">
+<button data-view="vis" aria-pressed="true">Visibility</button>
+<button data-view="thick" aria-pressed="false">Thickness &amp; ERG</button>
+<button data-view="light" aria-pressed="false">Optics</button>
+<button data-view="audit" aria-pressed="false">Check records</button>
+<button data-view="guide" aria-pressed="false">Evidence</button>
+</nav>
+</header>
+<noscript>Enable JavaScript to use the offline calculations. The project repository includes the results in text.</noscript>
+<main>
+<section id="vis" aria-labelledby="vtitle">
+<p class="eyebrow">Auckland &nbsp; / &nbsp; Six mice &nbsp; / &nbsp; Twelve weeks</p>
+<h2 id="vtitle">Could a clearer view explain the rise?</h2>
+<p class="lede">In 23 of 66 weekly comparisons the combined vitreous grade fell. The fundus structural grade rose in seven of those in the selected reading, with six to eight across compatible readings. Try placing the same number of hypothetical missed grades in different visits.</p>
+<div class="layout">
+<aside>
+<label for="budget">Missed eye-visits <output id="missNum" for="budget">9</output></label>
+<input id="budget" type="range" min="0" max="12" value="9"><div class="ends"><span>0</span><span>12</span></div>
+<label for="law">How the two eyes change</label>
+<select id="law"><option value="together">No opposing changes</option><option value="uniform">All histories weighted equally</option><option value="aligned">Favor the same higher side</option><option value="balanced">Favor similar eye grades</option></select>
+<p class="note" id="lawNote"></p>
+<div class="limit" id="best" aria-live="polite"></div>
+</aside>
+<div class="figure">
+<p class="figtag">Fig. 01 <span>Model averages</span></p>
+<h3>How many of seven rises would disappear?</h3>
+<p class="note">Place exactly the selected number of one-category misses at random among eligible eye-visits. V is a possible eye grade consistent with the reported bilateral vitreous total.</p>
+<div id="means" aria-live="polite"></div>
+<p class="note" id="weights"></p>
+<details><summary>Chance of explaining zero, one or more</summary><div class="narrow" id="chances"></div></details>
+</div>
+</div>
+<div class="bottom">
+<div><h3>What counts as explained?</h3><p>Each eye’s corrected structural grade stays flat. Neither recorded grade for structure falls. Each eye with a structural rise also has a vitreous decline. Even a suitable grade pattern cannot establish why it happened.</p></div>
+<div><h3>What would change the answer?</h3><p>With one missed category allowed at V ≥ 2, both eyes must have been under-read in mouse 2 at week 2 and mouse 4 at week 9 to explain all seven. A reliable earlier reading in either eye at either visit rules out this complete explanation.</p></div>
+</div>
+<p class="refs">Read the <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/model/Simulation.md">simulation</a>, <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/model/README.md">exact bounds</a> and <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/joint/README.md">two-measure check</a>. The <a href="https://doi.org/10.3390/biomedicines11072022">study</a> gives bilateral totals. Eye assignments, missed grades and visibility histories are hypothetical.</p>
+</section>
+<section id="thick" hidden aria-labelledby="ttitle">
+<p class="eyebrow">Independent mouse study &nbsp; / &nbsp; Week&nbsp;12</p>
+<h2 id="ttitle">How much overlap is unavoidable?</h2>
+<p class="lede">Two plots show changes from each eye’s baseline in total retinal thickness and the dark-adapted b-wave of the electroretinogram (ERG). If both plots cover the same ten eyes, some overlap can be forced without matching any dots.</p>
+<div class="layout">
+<aside>
+<label for="band">Thickness within</label><select id="band" data-list="0.5 1 2 3 4 5 6 8 10 15" data-default="5" data-unit=" µm" data-prefix="±"></select>
+<label for="loss">ERG loss greater than</label><select id="loss" data-list="0 10 25 50 75 100" data-default="0" data-unit=" µV"></select>
+<label for="px">Chart-reading allowance</label><select id="px" data-list="0 1 2 3 4 5" data-default="2" data-unit=" px" data-prefix="±"></select>
+<label for="fund">Require positive fundus grade</label>
+<select id="fund"><option value="none">No additional requirement</option><option value="plot">Use the plotted grades</option><option value="text">Use the written mean only</option></select>
+</aside>
+<div class="figure">
+<p class="figtag">Fig. 02 <span>Lower bound</span></p>
+<h3>Minimum overlap among ten eyes</h3>
+<div id="bound" aria-live="polite"></div>
+<div id="boundmarks"></div>
+<p id="formula" class="math"></p>
+<p class="note">Bars are separate counts. No horizontal position identifies an eye. Two unresolvable thickness marks receive no credit. Zero means these counts alone do not force overlap.</p>
+</div>
+</div>
+<div class="bottom">
+<div><h3>Try to break it</h3><p>Keep the ±5 µm band, set the loss threshold to 50 µV, require a positive grade by the written mean and increase the allowance from two to three pixels. A chart reading that preserves the printed ERG mean can remove the guarantee.</p></div>
+<div><h3>A narrow conclusion</h3><p>Five mice contributed both eyes. The plotted and written fundus means disagree. Neither distinguishes vitreous inflammation. Near-baseline total thickness can coexist with swelling or loss. The bands are exploratory.</p></div>
+</div>
+<p class="refs">See the Reg-2.3 series in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13842756/figure/F2/">Figure 2</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13842756/figure/F3/">Figure 3</a> and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13842756/figure/F4/">Figure 4</a>. Check the <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/thickness/README.md">assumptions</a> and <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/critique/README.md">reading challenge</a>. No linked eye-level table was verified.</p>
+</section>
+<section id="light" hidden aria-labelledby="ltitle">
+<p class="eyebrow">Optical sensitivity &nbsp; / &nbsp; Illustrative rising response</p>
+<h2 id="ltitle">Could light loss mimic a smaller response?</h2>
+<p class="lede">An equine case recorded a b-wave of 23.8 µV followed by 30.7 µV as the view improved. Hold the retinal response curve fixed and find the light loss needed to reproduce a difference. Effective light was never measured.</p>
+<div class="layout">
+<aside>
+<label for="ratio">Smaller / reference b-wave</label>
+<select id="ratio"><option value="repeat">23.8 / 30.7 · reported</option><option value="later">23.8 / 36.1 · after procedure</option><option value="eg">80 / 100 · fictional</option></select>
+<label for="sat">Reference saturation <output id="satNum">50%</output></label><input id="sat" type="range" min="0" max="95" step="5" value="50"><div class="ends"><span>Weak input limit</span><span>95%</span></div>
+<label for="slope">Curve exponent</label><select id="slope" data-list="0.7 1 1.3" data-default="1"></select>
+<label for="err">Error per amplitude reading</label><select id="err" data-list="0 5 10 20" data-unit="%" data-default="0" data-prefix="±"></select>
+</aside>
+<div class="figure">
+<p class="figtag">Fig. 03 <span>Counterfactual</span></p><h3>Required reduction in effective light</h3>
+<div id="lightResult" aria-live="polite"></div>
+<div id="optBars"></div>
+<p class="note" id="equalError"></p>
+<details><summary>Formula and interpretation</summary><p>Let r be the smaller true amplitude divided by the reference, s the reference saturation, and n the curve exponent. Relative input q = [r(1 − s)/(1 − sr)]<sup>1/n</sup>. Loss is 1 − q. Opposing measurement errors give extreme ratios. Inputs with q above 1 are excluded. These choices illustrate a saturating curve and are not estimates for the eye.</p></details>
+</div>
+</div>
+<div class="bottom">
+<div><h3>Why the sign matters</h3><p>If light reaching the retina truly improved and the response was rising with light, optics alone would predict a stable or larger response. A falling vitreous grade cannot establish improved light delivery.</p></div>
+<div><h3>Why this model can fail</h3><p>Light-adapted responses can peak and fall. Scatter, adaptation, electrode factors and changing retinal function can all break the assumptions. The late measurement followed a procedure. The paired profiles are from horses, with no calibration to mice.</p></div>
+</div>
+<p class="refs">See the <a href="https://edoc.ub.uni-muenchen.de/8806/1/Eckenweiler_Judith.pdf#page=120">source table</a>, <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/optics/README.md">paired profile checks</a> and <a href="https://doi.org/10.1016/j.visres.2007.04.020">light-adapted response evidence</a>.</p>
+</section>
+<section id="audit" hidden aria-labelledby="atitle">
+<p class="eyebrow">Local only &nbsp; / &nbsp; Existing animal records</p>
+<h2 id="atitle">Follow each eye through the next visit</h2>
+<p class="lede">Count a vitreous grade fall, a structural grade rise and a measured ERG fall in the same eye. Look at clear views first. Establish comparable retinal fields and a complete eligible roster outside this tool.</p>
+<div class="layout archive">
+<aside>
+<label for="fixture">Input</label>
+<select id="fixture"><option value="persistence">Fictional · next visit</option><option value="intervals">Fictional · hidden grades</option><option value="archive">Fictional · missing data</option><option value="own">Your local CSV</option></select>
+<div id="local" hidden><label for="csv">Approved animal records only</label><input type="file" accept=".csv,text/csv" id="csv">
+<p class="note">Up to 5 MB. Select an approved, pseudonymous export with no personal details. No uploads. Close or clear after use.</p></div>
+<label for="schedule">Scheduled visits</label>
+<input type="text" id="schedule" value="0,7,14" autocomplete="off" autocapitalize="off" spellcheck="false">
+<div class="twocol">
+<div><label for="vd">V drop ≥</label><select id="vd" data-list="1 2 3 4" data-default="1"></select></div>
+<div><label for="sr">S rise ≥</label><select id="sr" data-list="1 2 3 4" data-default="1"></select></div>
+</div>
+<label for="ed">ERG drop ≥ (%)</label>
+<input type="text" id="ed" value="20" inputmode="numeric" autocomplete="off">
+<label for="hd">Extra grades hidden on partial views</label>
+<select id="hd" data-list="0 1 2 3 4" data-default="1"></select>
+<label for="rg">Reader uncertainty on all graded views</label>
+<select id="rg" data-list="0 1 2 3 4" data-default="0" data-prefix="±"></select>
+<div class="actions"><button id="compute">Check records</button><button id="clear">Clear</button></div>
+<p id="msg" class="note" role="status"></p>
+<p id="error" role="alert" hidden></p>
+</aside>
+<div class="figure" id="auditFig">
+<p class="figtag">Record check <span id="dataBadge">Fictional</span></p>
+<div id="answer" aria-live="polite"><p>Choose one of the three fictional examples or check an approved local file.</p></div>
+</div>
+</div>
+<details class="how"><summary>How to prepare a compatible file</summary>
+<p>Use one cohort and the original schedule, with the same units, ERG measure and grading rules at every visit. Use an ERG from that specific eye. Never copy an amplitude across eyes or use bilateral totals. The tool cannot detect an entirely omitted eye or schedule label. Supply a row even when a scheduled observation is missing. The file must be plain ASCII, 50,000 data rows or fewer, comma-separated, without quotes, extra columns or a byte-order mark. Use this exact first line.</p>
+<code>animal,eye,visit,vitreous,structure,visibility,reason,erg,erg_quality</code>
+<ul>
+<li>Use a short animal code beginning with a letter or digit, up to 32 letters, digits, underscores or hyphens. Side is L or R. Use 2–128 increasing visit labels from 0 to 999999. No leading zeros.</li>
+<li>Vitreous (V) and structure (S) are separate recorded grades from 0 to 4. Higher means more abnormal. Leave V blank when unknown. Never use a total clinical score for both. A code of 5 for a lost view becomes blank S and ungradable visibility. Keep the original code separately.</li>
+<li>A clear view requires S and reason none. A partial view requires S. An ungradable view requires blank S. For partial or ungradable enter whiteout, detachment, technical or unknown. Missing imaging requires blank V and S and reason absent.</li>
+<li>For good or poor ERG quality use a nonnegative amplitude with at most eight integer and six fractional digits. For missing ERG leave amplitude blank. Poor quality, missing readings and an earlier zero preclude relative comparison.</li>
+</ul>
+<p>Fictional row with a lost structural view and a missing electrical measurement</p>
+<code>DEMO_4,L,7,2,,ungradable,whiteout,,missing</code>
+<p>Verify reported counts against the schedule. No records are transmitted, saved or placed in links by this page. Keep small group summaries private. The original <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/archive/README.md">input rules</a>, <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/intervals/README.md">linked bounds</a> and <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/persistence/README.md">persistence definition</a> include reproducible checks.</p>
+</details>
+<p class="refs">These are descriptive counts for repeated observations. Thresholds are illustrative. Decide eligibility, cutoffs, comparable fields and stopping rules before examining a real archive. An ERG response is a separate functional measure.</p>
+</section>
+<section id="guide" hidden aria-labelledby="gtitle">
+<p class="eyebrow">A decision for an existing preclinical archive</p>
+<h2 id="gtitle">When is a second look worthwhile?</h2>
+<p class="lede">Find out whether a lower inflammation grade could mask a structural change that persists. Check function independently, where it was recorded. The evidence below comes from different studies and cannot be combined into a single trajectory.</p>
+<div class="evidence">
+<article><span>01 &nbsp; / &nbsp; Bristol</span><h3>Keep the original eye label</h3>
+<p><a href="https://research-information.bris.ac.uk/ws/portalfiles/portal/297442143/Amy_Ward_Thesis_Final_Edits_.pdf#page=149">Ward’s Figure 4.3</a> shows less visible inflammation and late scarring. The illustrative sequence uses different eyes. A real test requires the original animal, side and date at every observation.</p>
+<p>Verify retinal landmarks, field coverage and lost views before comparing any grades. The <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/external/README.md">public index</a> alone cannot establish the full link. A separate <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/side/README.md">side-label check</a> shows how often both eyes receive tied grades.</p></article>
+<article><span>02 &nbsp; / &nbsp; Auckland</span><h3>Separate the two imaging grades</h3>
+<p>Mouse 4 at weeks 7–8 requires a recorded structural rise on a side with a vitreous decline under the transcribed scores. A single hidden category can be enough to erase it.</p>
+<p>In mouse 6, an OCT layer total rose from 3 to 5 with a vitreous total of 3 at the start. At most one eye could start at grade 2 or higher. Allowing only one miss there cannot erase the rise. <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/joint/README.md">Two missed categories change the result.</a> The rising eye need not be the quieter eye.</p></article>
+<article><span>03 &nbsp; / &nbsp; Other studies</span><h3>Track function independently</h3>
+<p>The <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/ledger/README.md">rat observations</a> link endpoints to animals. The <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/adjacent/README.md">primate reports</a> illustrate local lesions and functional changes in a different setting. <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/human/README.md">Human summaries</a> distinguish anterior relapse history from posterior activity and later abnormal function.</p>
+<p>None supplies a verified, transferable numerical series covering all three endpoints with the needed eye, quality and visit keys.</p></article>
+<article><span>04 &nbsp; / &nbsp; Decision</span><h3>Choose the smallest informative review</h3>
+<p>Start with one complete experiment. Report all scheduled windows and reasons for exclusions. Recheck candidate intervals on the same retinal field under masking, including the next scheduled view and relevant comparison eyes.</p>
+<p>If the signal disappears when both images are clear, check for loss of comparable cases as well as changes in visibility. If it persists across animals, test a separate experiment. If function is absent, leave the functional question open. Stop when the result would change no decision.</p></article>
+</div>
+<p class="refs">Explore the <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/ledger/SEARCH.md">search record</a>, <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/TASKS.md">task graph</a> and <a href="https://github.com/beta-cygnus/uveitis-research/blob/main/UPDATES.md">research updates</a>.</p>
+</section>
+
+</main>
+<footer><p>Exploratory research only. No clinical or treatment decisions. No affiliation with a research institution.</p><p>Calculations run locally. Source links open online.</p></footer>
+<script>
+/* Offline aggregate-only mirrors of archive.py, linked.py and persist.py. */
+(function () {
+  "use strict";
+  const header = "animal,eye,visit,vitreous,structure,visibility,reason,erg,erg_quality";
+  const visitKeys = ("clear partial ungradable missing v_blank s_blank erg_good erg_poor " +
+    "erg_missing erg_zero reason_none reason_whiteout reason_detachment reason_technical " +
+    "reason_unknown reason_absent").split(" ");
+  const intervalKeys = ("scheduled imaging_missing ungradable v_blank paired v_drop s_rise both " +
+    "erg_missing erg_poor erg_zero assessable erg_drop both_assessable joint " +
+    "both_unknown joint_upper").split(" ");
+  const strata = ["clear", "partial", "improved", "worsened", "unavailable"];
+  const reasons = ["whiteout", "detachment", "technical", "unknown"];
+
+  function fail(message) {
+    throw new Error(message);
+  }
+
+  function uint(token) {
+    return typeof token === "string" && token.length <= 6 &&
+      /^(0|[1-9][0-9]{0,5})$/.test(token) && String(Number(token)) === token;
+  }
+
+  function threshold(token, max, min = 1) {
+    const n = uint(token) ? Number(token) : token;
+    if (!Number.isInteger(n) || n < min || n > max) {
+      fail("Threshold must be an integer from " + min + " to " + max + ".");
+    }
+    return n;
+  }
+
+  function parseSchedule(spec) {
+    if (typeof spec !== "string" || spec.length > 895) fail("Invalid schedule length.");
+    const parts = spec.split(",");
+    if (parts.length < 2 || parts.length > 128 || !parts.every(uint)) {
+      fail("Use 2 to 128 comma-separated visits from 0 to 999999 without leading zeros.");
+    }
+    const times = parts.map(Number);
+    if (times.some((n, i) => i && n <= times[i - 1])) {
+      fail("Scheduled visits must be strictly increasing.");
+    }
+    return times;
+  }
+
+  function parse(text, schedule) {
+    if (typeof text !== "string" || text.length > 5000000 || /[^\x21-\x7e\r\n]/.test(text)) {
+      fail("Use plain ASCII without spaces, at most 5,000,000 bytes.");
+    }
+    // Keep at most 50,001 lines. Avoid splitting huge malformed inputs.
+    const animals = new Map();
+    const allowed = new Set(schedule);
+    let line = 0, start = 0, eyes = 0;
+    while (start < text.length) {
+      let end = text.indexOf("\n", start);
+      const terminated = end >= 0;
+      if (!terminated) end = text.length;
+      const stop = terminated && text[end - 1] === "\r" ? end - 1 : end;
+      line++;
+      const reject = message => fail("Row " + line + ". " + message);
+      if (line > 50001) fail("Use at most 50,000 data rows.");
+      if (stop - start > 128) reject("Row exceeds the allowed field sizes.");
+      const raw = text.slice(start, stop);
+      start = end + 1;
+      if (raw.includes("\r")) reject("Use LF or CRLF line endings.");
+      if (line === 1) {
+        if (raw !== header) fail("Use the exact nine-column header.");
+        continue;
+      }
+      const fields = raw.split(",");
+      if (fields.length !== 9) reject("Expected nine fields.");
+      const [animal, eye, day, v, s, view, reason, amp, quality] = fields;
+      if (!/^[A-Za-z0-9][A-Za-z0-9_-]{0,31}$/.test(animal)) reject("Invalid pseudonym.");
+      if (eye !== "L" && eye !== "R") reject("Eye must be L or R.");
+      if (!uint(day) || !allowed.has(Number(day))) reject("Check visit and schedule.");
+      if (!/^[0-4]?$/.test(v) || !/^[0-4]?$/.test(s)) {
+        reject("Expected a 0-4 grade or blank. Review lost views separately.");
+      }
+      const valid = (view === "clear" && s !== "" && reason === "none") ||
+        (view === "partial" && s !== "" && reasons.includes(reason)) ||
+        (view === "ungradable" && s === "" && reasons.includes(reason)) ||
+        (view === "missing" && v === "" && s === "" && reason === "absent");
+      if (!valid) reject("Visibility, reason or grade fields are inconsistent.");
+      let erg = null;
+      if (quality === "missing" && amp === "") {
+        erg = null;
+      } else if ((quality === "good" || quality === "poor") &&
+                 /^[0-9]{1,8}(?:\.[0-9]{1,6})?$/.test(amp)) {
+        const [whole, fraction = ""] = amp.split(".");
+        erg = BigInt(whole + fraction.padEnd(6, "0"));
+      } else {
+        reject("Check ERG amplitude and quality.");
+      }
+      if (!animals.has(animal)) animals.set(animal, new Map());
+      const sides = animals.get(animal);
+      if (!sides.has(eye)) {
+        eyes++;
+        sides.set(eye, new Map());
+      }
+      const timeline = sides.get(eye);
+      const t = Number(day);
+      if (timeline.has(t)) reject("Repeated eye and visit.");
+      timeline.set(t, {v: v === "" ? null : Number(v), s: s === "" ? null : Number(s),
+        view, reason, erg, quality});
+    }
+    if (!eyes) fail("Expected a header and at least one data row.");
+    if (eyes * schedule.length !== line - 1) {
+      fail("A scheduled row is absent. Supply explicit missing records for each eye.");
+    }
+    return {animals, eyes};
+  }
+
+  function counts(keys = intervalKeys) {
+    const data = {}, previous = new Map();
+    for (const key of keys) data[key] = [0, 0];
+    return {
+      data,
+      add(animal, tags) {
+        for (const tag of tags) {
+          data[tag][0]++;
+          if (animal !== previous.get(tag)) {
+            data[tag][1]++;
+            previous.set(tag, animal);
+          }
+        }
+      }
+    };
+  }
+
+  function visits(x) {
+    const out = [x.view, "reason_" + x.reason, "erg_" + x.quality];
+    if (x.v === null) out.push("v_blank");
+    if (x.s === null) out.push("s_blank");
+    if (x.erg === 0n) out.push("erg_zero");
+    return out;
+  }
+
+  function stratum(x, y) {
+    if (x.s === null || y.s === null) return "unavailable";
+    if (x.view === y.view) return x.view;
+    return y.view === "clear" ? "improved" : "worsened";
+  }
+
+  function events(x, y, vDrop, sRise, ergDrop) {
+    if (x.view === "missing" || y.view === "missing") return ["scheduled", "imaging_missing"];
+    if (x.s === null || y.s === null) return ["scheduled", "ungradable"];
+    if (x.v === null || y.v === null) return ["scheduled", "v_blank"];
+    const tags = ["scheduled", "paired"];
+    const v = x.v - y.v >= vDrop;
+    const s = y.s - x.s >= sRise;
+    if (v) tags.push("v_drop");
+    if (s) tags.push("s_rise");
+    if (v && s) tags.push("both");
+    if (x.quality === "missing" || y.quality === "missing") {
+      tags.push("erg_missing");
+    } else if (x.quality === "poor" || y.quality === "poor") {
+      tags.push("erg_poor");
+    } else if (x.erg === 0n) {
+      tags.push("erg_zero");
+    } else {
+      tags.push("assessable");
+      if (v && s) tags.push("both_assessable");
+      if (100n * (x.erg - y.erg) >= ergDrop * x.erg) {
+        tags.push("erg_drop");
+        if (v && s) tags.push("joint", "joint_upper");
+      }
+      return tags;
+    }
+    if (v && s) tags.push("both_unknown", "joint_upper");
+    return tags;
+  }
+
+  window.sameEyeAudit = function sameEyeAudit(text, scheduleStr, vDrop, sRise, ergDrop) {
+    const v = threshold(vDrop, 4), s = threshold(sRise, 4), e = threshold(ergDrop, 100);
+    const percent = BigInt(e);
+    const schedule = parseSchedule(scheduleStr);
+    const {animals, eyes} = parse(text, schedule);
+    const byVisit = counts(visitKeys), all = counts();
+    const intervals = schedule.slice(1).map(() => counts());
+    const groups = new Map(strata.map(name => [name, counts()]));
+    for (const [animal, sides] of animals) {
+      for (const timeline of sides.values()) {
+        const ordered = schedule.map(t => timeline.get(t));
+        for (const x of ordered) byVisit.add(animal, visits(x));
+        for (let i = 0; i < ordered.length - 1; i++) {
+          const x = ordered[i], y = ordered[i + 1];
+          const result = events(x, y, v, s, percent);
+          all.add(animal, result);
+          intervals[i].add(animal, result);
+          groups.get(stratum(x, y)).add(animal, result);
+        }
+      }
+    }
+    return {
+      schema: "same-eye-v1", schedule, thresholds: {v_drop: v, s_rise: s, erg_drop: e},
+      animals: animals.size, eyes, rows: eyes * schedule.length, visits: byVisit.data,
+      all: all.data,
+      by_interval: intervals.map((x, i) => ({
+        start: schedule[i], end: schedule[i + 1], counts: x.data
+      })),
+      by_visibility: Object.fromEntries(strata.map(name => [name, groups.get(name).data]))
+    };
+  };
+
+  const objectives = ["any_rise", "retained_rise", "with_erg_drop", "retained_with_erg_drop"];
+  const nextKeys = ("clear_both no_next eligible next_missing next_ungradable next_partial " +
+    "next_clear retained below retained_upper retained_assessable retained_joint retained_unknown").split(" ");
+
+  function grades(x, hidden, reader) {
+    if (x.s === null) return [null];
+    const first = Math.max(0, x.s - reader);
+    const last = Math.min(4, x.s + reader + (x.view === "partial" ? hidden : 0));
+    return Array.from({length: last - first + 1}, (_, i) => first + i);
+  }
+
+  function optimize(seq, choices, include, rise) {
+    // A visit has a single grade shared by both adjacent intervals. At each final
+    // grade keep the least count, least changes at that count, and greatest count.
+    let states = choices[0].map(g => [g, 0, Number(g !== seq[0].s), 0]);
+    for (let i = 1; i < seq.length; i++) {
+      states = choices[i].map(g => {
+        let low = Infinity, cost = Infinity, high = -1;
+        const changed = Number(g !== seq[i].s);
+        for (const [prev, min, edits, max] of states) {
+          const hit = Number(include[i - 1] && g - prev >= rise);
+          if (min + hit < low || (min + hit === low && edits + changed < cost)) {
+            low = min + hit;
+            cost = edits + changed;
+          }
+          high = Math.max(high, max + hit);
+        }
+        return [g, low, cost, high];
+      });
+    }
+    const low = Math.min(...states.map(x => x[1]));
+    const cost = Math.min(...states.filter(x => x[1] === low).map(x => x[2]));
+    return [low, cost, Math.max(...states.map(x => x[3]))];
+  }
+
+  window.sameEyeUncertainty = function sameEyeUncertainty(text, scheduleStr, vDrop, sRise, ergDrop, hidden, reader) {
+    const v = threshold(vDrop, 4), s = threshold(sRise, 4), e = threshold(ergDrop, 100);
+    hidden = threshold(hidden, 4, 0);
+    reader = threshold(reader, 4, 0);
+    const percent = BigInt(e);
+    const schedule = parseSchedule(scheduleStr);
+    const {animals, eyes} = parse(text, schedule);
+    const totals = {};
+    for (const name of objectives) {
+      totals[name] = {eligible: 0, recorded: 0, min_windows: 0, max_windows: 0,
+        min_changed_at_min: 0, min_eyes: 0, max_eyes: 0, min_animals: 0, max_animals: 0};
+    }
+    for (const sides of animals.values()) {
+      const required = new Set(), possible = new Set();
+      for (const timeline of sides.values()) {
+        const seq = schedule.map(t => timeline.get(t));
+        const choices = seq.map(x => grades(x, hidden, reader));
+        const flags = seq.slice(1).map((y, i) => events(seq[i], y, v, s, percent));
+        objectives.forEach((name, j) => {
+          const use = flags.map(f => f.includes("v_drop") &&
+            (j % 2 === 0 || f.includes("both")) && (j < 2 || f.includes("erg_drop")));
+          if (!use.some(Boolean)) return;
+          const m = totals[name];
+          for (let i = 0; i < use.length; i++) {
+            if (use[i]) {
+              m.eligible++;
+              if (flags[i].includes("both")) m.recorded++;
+            }
+          }
+          const [lo, changes, hi] = optimize(seq, choices, use, s);
+          m.min_changed_at_min += changes;
+          m.min_windows += lo;
+          m.max_windows += hi;
+          if (lo > 0) { m.min_eyes++; required.add(name); }
+          if (hi > 0) { m.max_eyes++; possible.add(name); }
+        });
+      }
+      for (const name of required) totals[name].min_animals++;
+      for (const name of possible) totals[name].max_animals++;
+    }
+    return {schema: "same-eye-uncertainty-v1", schedule,
+      thresholds: {v_drop: v, s_rise: s, erg_drop: e}, hidden, reader,
+      animals: animals.size, eyes, rows: eyes * schedule.length, counts: totals};
+  };
+
+  function nextTags(x, y, z, v, s, percent) {
+    if (stratum(x, y) !== "clear") return [];
+    const flags = events(x, y, v, s, percent);
+    if (!flags.includes("both")) return [];
+    const tags = ["clear_both"];
+    if (z === undefined) return tags.concat("no_next");
+    tags.push("eligible", "next_" + z.view);
+    if (z.view !== "clear") return tags.concat("retained_upper");
+    if (z.s - x.s < s) return tags.concat("below");
+    tags.push("retained", "retained_upper",
+      flags.includes("both_assessable") ? "retained_assessable" : "retained_unknown");
+    if (flags.includes("joint")) tags.push("retained_joint");
+    return tags;
+  }
+
+  window.sameEyePersistence = function sameEyePersistence(text, scheduleStr, vDrop, sRise, ergDrop) {
+    const v = threshold(vDrop, 4), s = threshold(sRise, 4), e = threshold(ergDrop, 100);
+    const percent = BigInt(e);
+    const schedule = parseSchedule(scheduleStr);
+    const {animals, eyes} = parse(text, schedule);
+    const all = counts(nextKeys);
+    const intervals = schedule.slice(1).map(() => counts(nextKeys));
+    for (const [animal, sides] of animals) {
+      for (const timeline of sides.values()) {
+        const seq = schedule.map(t => timeline.get(t));
+        for (let i = 0; i < intervals.length; i++) {
+          const keys = nextTags(seq[i], seq[i + 1], seq[i + 2], v, s, percent);
+          all.add(animal, keys);
+          intervals[i].add(animal, keys);
+        }
+      }
+    }
+    return {schema: "same-eye-persistence-v1", schedule,
+      thresholds: {v_drop: v, s_rise: s, erg_drop: e},
+      animals: animals.size, eyes, rows: eyes * schedule.length, all: all.data,
+      by_interval: intervals.map((item, i) => ({start: schedule[i], end: schedule[i + 1],
+        next: i + 2 < schedule.length ? schedule[i + 2] : null, counts: item.data}))};
+  };
+}());
+</script>
+<script>
+const tables = {"snapshot":{"0/0.5/0":[2,8,10,9,0,0,0],"0/0.5/10":[2,8,10,9,0,0,0],"0/0.5/25":[2,7,10,9,0,0,0],"0/0.5/50":[2,7,10,9,0,0,0],"0/0.5/75":[2,6,10,9,0,0,0],"0/0.5/100":[2,6,10,9,0,0,0],"0/1/0":[2,8,10,9,0,0,0],"0/1/10":[2,8,10,9,0,0,0],"0/1/25":[2,7,10,9,0,0,0],"0/1/50":[2,7,10,9,0,0,0],"0/1/75":[2,6,10,9,0,0,0],"0/1/100":[2,6,10,9,0,0,0],"0/2/0":[2,8,10,9,0,0,0],"0/2/10":[2,8,10,9,0,0,0],"0/2/25":[2,7,10,9,0,0,0],"0/2/50":[2,7,10,9,0,0,0],"0/2/75":[2,6,10,9,0,0,0],"0/2/100":[2,6,10,9,0,0,0],"0/3/0":[3,8,10,9,1,1,0],"0/3/10":[3,8,10,9,1,1,0],"0/3/25":[3,7,10,9,0,0,0],"0/3/50":[3,7,10,9,0,0,0],"0/3/75":[3,6,10,9,0,0,0],"0/3/100":[3,6,10,9,0,0,0],"0/4/0":[4,8,10,9,2,2,1],"0/4/10":[4,8,10,9,2,2,1],"0/4/25":[4,7,10,9,1,1,0],"0/4/50":[4,7,10,9,1,1,0],"0/4/75":[4,6,10,9,0,0,0],"0/4/100":[4,6,10,9,0,0,0],"0/5/0":[5,8,10,9,3,3,2],"0/5/10":[5,8,10,9,3,3,2],"0/5/25":[5,7,10,9,2,2,1],"0/5/50":[5,7,10,9,2,2,1],"0/5/75":[5,6,10,9,1,1,0],"0/5/100":[5,6,10,9,1,1,0],"0/6/0":[6,8,10,9,4,4,3],"0/6/10":[6,8,10,9,4,4,3],"0/6/25":[6,7,10,9,3,3,2],"0/6/50":[6,7,10,9,3,3,2],"0/6/75":[6,6,10,9,2,2,1],"0/6/100":[6,6,10,9,2,2,1],"0/8/0":[7,8,10,9,5,5,4],"0/8/10":[7,8,10,9,5,5,4],"0/8/25":[7,7,10,9,4,4,3],"0/8/50":[7,7,10,9,4,4,3],"0/8/75":[7,6,10,9,3,3,2],"0/8/100":[7,6,10,9,3,3,2],"0/10/0":[7,8,10,9,5,5,4],"0/10/10":[7,8,10,9,5,5,4],"0/10/25":[7,7,10,9,4,4,3],"0/10/50":[7,7,10,9,4,4,3],"0/10/75":[7,6,10,9,3,3,2],"0/10/100":[7,6,10,9,3,3,2],"0/15/0":[7,8,10,9,5,5,4],"0/15/10":[7,8,10,9,5,5,4],"0/15/25":[7,7,10,9,4,4,3],"0/15/50":[7,7,10,9,4,4,3],"0/15/75":[7,6,10,9,3,3,2],"0/15/100":[7,6,10,9,3,3,2],"1/0.5/0":[1,8,10,9,0,0,0],"1/0.5/10":[1,8,10,9,0,0,0],"1/0.5/25":[1,7,10,9,0,0,0],"1/0.5/50":[1,7,10,9,0,0,0],"1/0.5/75":[1,6,10,9,0,0,0],"1/0.5/100":[1,5,10,9,0,0,0],"1/1/0":[2,8,10,9,0,0,0],"1/1/10":[2,8,10,9,0,0,0],"1/1/25":[2,7,10,9,0,0,0],"1/1/50":[2,7,10,9,0,0,0],"1/1/75":[2,6,10,9,0,0,0],"1/1/100":[2,5,10,9,0,0,0],"1/2/0":[2,8,10,9,0,0,0],"1/2/10":[2,8,10,9,0,0,0],"1/2/25":[2,7,10,9,0,0,0],"1/2/50":[2,7,10,9,0,0,0],"1/2/75":[2,6,10,9,0,0,0],"1/2/100":[2,5,10,9,0,0,0],"1/3/0":[3,8,10,9,1,1,0],"1/3/10":[3,8,10,9,1,1,0],"1/3/25":[3,7,10,9,0,0,0],"1/3/50":[3,7,10,9,0,0,0],"1/3/75":[3,6,10,9,0,0,0],"1/3/100":[3,5,10,9,0,0,0],"1/4/0":[4,8,10,9,2,2,1],"1/4/10":[4,8,10,9,2,2,1],"1/4/25":[4,7,10,9,1,1,0],"1/4/50":[4,7,10,9,1,1,0],"1/4/75":[4,6,10,9,0,0,0],"1/4/100":[4,5,10,9,0,0,0],"1/5/0":[5,8,10,9,3,3,2],"1/5/10":[5,8,10,9,3,3,2],"1/5/25":[5,7,10,9,2,2,1],"1/5/50":[5,7,10,9,2,2,1],"1/5/75":[5,6,10,9,1,1,0],"1/5/100":[5,5,10,9,0,0,0],"1/6/0":[6,8,10,9,4,4,3],"1/6/10":[6,8,10,9,4,4,3],"1/6/25":[6,7,10,9,3,3,2],"1/6/50":[6,7,10,9,3,3,2],"1/6/75":[6,6,10,9,2,2,1],"1/6/100":[6,5,10,9,1,1,0],"1/8/0":[7,8,10,9,5,5,4],"1/8/10":[7,8,10,9,5,5,4],"1/8/25":[7,7,10,9,4,4,3],"1/8/50":[7,7,10,9,4,4,3],"1/8/75":[7,6,10,9,3,3,2],"1/8/100":[7,5,10,9,2,2,1],"1/10/0":[7,8,10,9,5,5,4],"1/10/10":[7,8,10,9,5,5,4],"1/10/25":[7,7,10,9,4,4,3],"1/10/50":[7,7,10,9,4,4,3],"1/10/75":[7,6,10,9,3,3,2],"1/10/100":[7,5,10,9,2,2,1],"1/15/0":[7,8,10,9,5,5,4],"1/15/10":[7,8,10,9,5,5,4],"1/15/25":[7,7,10,9,4,4,3],"1/15/50":[7,7,10,9,4,4,3],"1/15/75":[7,6,10,9,3,3,2],"1/15/100":[7,5,10,9,2,2,1],"2/0.5/0":[0,8,10,9,0,0,0],"2/0.5/10":[0,8,10,9,0,0,0],"2/0.5/25":[0,7,10,9,0,0,0],"2/0.5/50":[0,7,10,9,0,0,0],"2/0.5/75":[0,6,10,9,0,0,0],"2/0.5/100":[0,5,10,9,0,0,0],"2/1/0":[2,8,10,9,0,0,0],"2/1/10":[2,8,10,9,0,0,0],"2/1/25":[2,7,10,9,0,0,0],"2/1/50":[2,7,10,9,0,0,0],"2/1/75":[2,6,10,9,0,0,0],"2/1/100":[2,5,10,9,0,0,0],"2/2/0":[2,8,10,9,0,0,0],"2/2/10":[2,8,10,9,0,0,0],"2/2/25":[2,7,10,9,0,0,0],"2/2/50":[2,7,10,9,0,0,0],"2/2/75":[2,6,10,9,0,0,0],"2/2/100":[2,5,10,9,0,0,0],"2/3/0":[3,8,10,9,1,1,0],"2/3/10":[3,8,10,9,1,1,0],"2/3/25":[3,7,10,9,0,0,0],"2/3/50":[3,7,10,9,0,0,0],"2/3/75":[3,6,10,9,0,0,0],"2/3/100":[3,5,10,9,0,0,0],"2/4/0":[4,8,10,9,2,2,1],"2/4/10":[4,8,10,9,2,2,1],"2/4/25":[4,7,10,9,1,1,0],"2/4/50":[4,7,10,9,1,1,0],"2/4/75":[4,6,10,9,0,0,0],"2/4/100":[4,5,10,9,0,0,0],"2/5/0":[5,8,10,9,3,3,2],"2/5/10":[5,8,10,9,3,3,2],"2/5/25":[5,7,10,9,2,2,1],"2/5/50":[5,7,10,9,2,2,1],"2/5/75":[5,6,10,9,1,1,0],"2/5/100":[5,5,10,9,0,0,0],"2/6/0":[6,8,10,9,4,4,3],"2/6/10":[6,8,10,9,4,4,3],"2/6/25":[6,7,10,9,3,3,2],"2/6/50":[6,7,10,9,3,3,2],"2/6/75":[6,6,10,9,2,2,1],"2/6/100":[6,5,10,9,1,1,0],"2/8/0":[7,8,10,9,5,5,4],"2/8/10":[7,8,10,9,5,5,4],"2/8/25":[7,7,10,9,4,4,3],"2/8/50":[7,7,10,9,4,4,3],"2/8/75":[7,6,10,9,3,3,2],"2/8/100":[7,5,10,9,2,2,1],"2/10/0":[7,8,10,9,5,5,4],"2/10/10":[7,8,10,9,5,5,4],"2/10/25":[7,7,10,9,4,4,3],"2/10/50":[7,7,10,9,4,4,3],"2/10/75":[7,6,10,9,3,3,2],"2/10/100":[7,5,10,9,2,2,1],"2/15/0":[7,8,10,9,5,5,4],"2/15/10":[7,8,10,9,5,5,4],"2/15/25":[7,7,10,9,4,4,3],"2/15/50":[7,7,10,9,4,4,3],"2/15/75":[7,6,10,9,3,3,2],"2/15/100":[7,5,10,9,2,2,1],"3/0.5/0":[0,8,10,9,0,0,0],"3/0.5/10":[0,8,10,9,0,0,0],"3/0.5/25":[0,7,10,9,0,0,0],"3/0.5/50":[0,6,10,9,0,0,0],"3/0.5/75":[0,6,10,9,0,0,0],"3/0.5/100":[0,5,10,9,0,0,0],"3/1/0":[1,8,10,9,0,0,0],"3/1/10":[1,8,10,9,0,0,0],"3/1/25":[1,7,10,9,0,0,0],"3/1/50":[1,6,10,9,0,0,0],"3/1/75":[1,6,10,9,0,0,0],"3/1/100":[1,5,10,9,0,0,0],"3/2/0":[2,8,10,9,0,0,0],"3/2/10":[2,8,10,9,0,0,0],"3/2/25":[2,7,10,9,0,0,0],"3/2/50":[2,6,10,9,0,0,0],"3/2/75":[2,6,10,9,0,0,0],"3/2/100":[2,5,10,9,0,0,0],"3/3/0":[3,8,10,9,1,1,0],"3/3/10":[3,8,10,9,1,1,0],"3/3/25":[3,7,10,9,0,0,0],"3/3/50":[3,6,10,9,0,0,0],"3/3/75":[3,6,10,9,0,0,0],"3/3/100":[3,5,10,9,0,0,0],"3/4/0":[4,8,10,9,2,2,1],"3/4/10":[4,8,10,9,2,2,1],"3/4/25":[4,7,10,9,1,1,0],"3/4/50":[4,6,10,9,0,0,0],"3/4/75":[4,6,10,9,0,0,0],"3/4/100":[4,5,10,9,0,0,0],"3/5/0":[4,8,10,9,2,2,1],"3/5/10":[4,8,10,9,2,2,1],"3/5/25":[4,7,10,9,1,1,0],"3/5/50":[4,6,10,9,0,0,0],"3/5/75":[4,6,10,9,0,0,0],"3/5/100":[4,5,10,9,0,0,0],"3/6/0":[5,8,10,9,3,3,2],"3/6/10":[5,8,10,9,3,3,2],"3/6/25":[5,7,10,9,2,2,1],"3/6/50":[5,6,10,9,1,1,0],"3/6/75":[5,6,10,9,1,1,0],"3/6/100":[5,5,10,9,0,0,0],"3/8/0":[7,8,10,9,5,5,4],"3/8/10":[7,8,10,9,5,5,4],"3/8/25":[7,7,10,9,4,4,3],"3/8/50":[7,6,10,9,3,3,2],"3/8/75":[7,6,10,9,3,3,2],"3/8/100":[7,5,10,9,2,2,1],"3/10/0":[7,8,10,9,5,5,4],"3/10/10":[7,8,10,9,5,5,4],"3/10/25":[7,7,10,9,4,4,3],"3/10/50":[7,6,10,9,3,3,2],"3/10/75":[7,6,10,9,3,3,2],"3/10/100":[7,5,10,9,2,2,1],"3/15/0":[7,8,10,9,5,5,4],"3/15/10":[7,8,10,9,5,5,4],"3/15/25":[7,7,10,9,4,4,3],"3/15/50":[7,6,10,9,3,3,2],"3/15/75":[7,6,10,9,3,3,2],"3/15/100":[7,5,10,9,2,2,1],"4/0.5/0":[0,8,10,9,0,0,0],"4/0.5/10":[0,7,10,9,0,0,0],"4/0.5/25":[0,7,10,9,0,0,0],"4/0.5/50":[0,6,10,9,0,0,0],"4/0.5/75":[0,6,10,9,0,0,0],"4/0.5/100":[0,5,10,9,0,0,0],"4/1/0":[0,8,10,9,0,0,0],"4/1/10":[0,7,10,9,0,0,0],"4/1/25":[0,7,10,9,0,0,0],"4/1/50":[0,6,10,9,0,0,0],"4/1/75":[0,6,10,9,0,0,0],"4/1/100":[0,5,10,9,0,0,0],"4/2/0":[2,8,10,9,0,0,0],"4/2/10":[2,7,10,9,0,0,0],"4/2/25":[2,7,10,9,0,0,0],"4/2/50":[2,6,10,9,0,0,0],"4/2/75":[2,6,10,9,0,0,0],"4/2/100":[2,5,10,9,0,0,0],"4/3/0":[2,8,10,9,0,0,0],"4/3/10":[2,7,10,9,0,0,0],"4/3/25":[2,7,10,9,0,0,0],"4/3/50":[2,6,10,9,0,0,0],"4/3/75":[2,6,10,9,0,0,0],"4/3/100":[2,5,10,9,0,0,0],"4/4/0":[3,8,10,9,1,1,0],"4/4/10":[3,7,10,9,0,0,0],"4/4/25":[3,7,10,9,0,0,0],"4/4/50":[3,6,10,9,0,0,0],"4/4/75":[3,6,10,9,0,0,0],"4/4/100":[3,5,10,9,0,0,0],"4/5/0":[4,8,10,9,2,2,1],"4/5/10":[4,7,10,9,1,1,0],"4/5/25":[4,7,10,9,1,1,0],"4/5/50":[4,6,10,9,0,0,0],"4/5/75":[4,6,10,9,0,0,0],"4/5/100":[4,5,10,9,0,0,0],"4/6/0":[5,8,10,9,3,3,2],"4/6/10":[5,7,10,9,2,2,1],"4/6/25":[5,7,10,9,2,2,1],"4/6/50":[5,6,10,9,1,1,0],"4/6/75":[5,6,10,9,1,1,0],"4/6/100":[5,5,10,9,0,0,0],"4/8/0":[7,8,10,9,5,5,4],"4/8/10":[7,7,10,9,4,4,3],"4/8/25":[7,7,10,9,4,4,3],"4/8/50":[7,6,10,9,3,3,2],"4/8/75":[7,6,10,9,3,3,2],"4/8/100":[7,5,10,9,2,2,1],"4/10/0":[7,8,10,9,5,5,4],"4/10/10":[7,7,10,9,4,4,3],"4/10/25":[7,7,10,9,4,4,3],"4/10/50":[7,6,10,9,3,3,2],"4/10/75":[7,6,10,9,3,3,2],"4/10/100":[7,5,10,9,2,2,1],"4/15/0":[7,8,10,9,5,5,4],"4/15/10":[7,7,10,9,4,4,3],"4/15/25":[7,7,10,9,4,4,3],"4/15/50":[7,6,10,9,3,3,2],"4/15/75":[7,6,10,9,3,3,2],"4/15/100":[7,5,10,9,2,2,1],"5/0.5/0":[0,8,10,9,0,0,0],"5/0.5/10":[0,7,10,9,0,0,0],"5/0.5/25":[0,7,10,9,0,0,0],"5/0.5/50":[0,6,10,9,0,0,0],"5/0.5/75":[0,6,10,9,0,0,0],"5/0.5/100":[0,4,10,9,0,0,0],"5/1/0":[0,8,10,9,0,0,0],"5/1/10":[0,7,10,9,0,0,0],"5/1/25":[0,7,10,9,0,0,0],"5/1/50":[0,6,10,9,0,0,0],"5/1/75":[0,6,10,9,0,0,0],"5/1/100":[0,4,10,9,0,0,0],"5/2/0":[2,8,10,9,0,0,0],"5/2/10":[2,7,10,9,0,0,0],"5/2/25":[2,7,10,9,0,0,0],"5/2/50":[2,6,10,9,0,0,0],"5/2/75":[2,6,10,9,0,0,0],"5/2/100":[2,4,10,9,0,0,0],"5/3/0":[2,8,10,9,0,0,0],"5/3/10":[2,7,10,9,0,0,0],"5/3/25":[2,7,10,9,0,0,0],"5/3/50":[2,6,10,9,0,0,0],"5/3/75":[2,6,10,9,0,0,0],"5/3/100":[2,4,10,9,0,0,0],"5/4/0":[3,8,10,9,1,1,0],"5/4/10":[3,7,10,9,0,0,0],"5/4/25":[3,7,10,9,0,0,0],"5/4/50":[3,6,10,9,0,0,0],"5/4/75":[3,6,10,9,0,0,0],"5/4/100":[3,4,10,9,0,0,0],"5/5/0":[4,8,10,9,2,2,1],"5/5/10":[4,7,10,9,1,1,0],"5/5/25":[4,7,10,9,1,1,0],"5/5/50":[4,6,10,9,0,0,0],"5/5/75":[4,6,10,9,0,0,0],"5/5/100":[4,4,10,9,0,0,0],"5/6/0":[5,8,10,9,3,3,2],"5/6/10":[5,7,10,9,2,2,1],"5/6/25":[5,7,10,9,2,2,1],"5/6/50":[5,6,10,9,1,1,0],"5/6/75":[5,6,10,9,1,1,0],"5/6/100":[5,4,10,9,0,0,0],"5/8/0":[7,8,10,9,5,5,4],"5/8/10":[7,7,10,9,4,4,3],"5/8/25":[7,7,10,9,4,4,3],"5/8/50":[7,6,10,9,3,3,2],"5/8/75":[7,6,10,9,3,3,2],"5/8/100":[7,4,10,9,1,1,0],"5/10/0":[7,8,10,9,5,5,4],"5/10/10":[7,7,10,9,4,4,3],"5/10/25":[7,7,10,9,4,4,3],"5/10/50":[7,6,10,9,3,3,2],"5/10/75":[7,6,10,9,3,3,2],"5/10/100":[7,4,10,9,1,1,0],"5/15/0":[7,8,10,9,5,5,4],"5/15/10":[7,7,10,9,4,4,3],"5/15/25":[7,7,10,9,4,4,3],"5/15/50":[7,6,10,9,3,3,2],"5/15/75":[7,6,10,9,3,3,2],"5/15/100":[7,4,10,9,1,1,0]},"distribution":{"uniform/any/0":[0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"uniform/any/1":[0.01388888889,1.0,0.9861111111,0.01388888889,0.0,0.0,0.0,0.0,0.0,0.0],"uniform/any/2":[0.02721445221,1.0,0.9729386547,0.02690823837,0.0001531069239,0.0,0.0,0.0,0.0,0.0],"uniform/any/3":[0.03999228471,1.0,0.960447195,0.03911457934,0.0004369717398,1.253962522e-06,0.0,0.0,0.0,0.0],"uniform/any/4":[0.05223775991,1.0,0.9486032699,0.05056040088,0.000831635536,4.686957789e-06,6.771074222e-09,0.0,0.0,0.0],"uniform/any/5":[0.06396603014,1.0,0.9373752616,0.06129445927,0.001319297739,1.095027738e-05,3.111734504e-08,1.804657309e-11,0.0,0.0],"uniform/any/6":[0.07519202653,1.0,0.9267332758,0.07136206289,0.001884106353,2.046908607e-05,8.579724177e-08,9.868229692e-11,0.0,0.0],"uniform/any/7":[0.08593045901,1.0,0.9166490294,0.0808053347,0.00251196815,3.348350295e-05,1.839836836e-07,3.14639323e-10,7.902784586e-15,0.0],"uniform/any/8":[0.0961958163,1.0,0.907095746,0.0896634543,0.003190376912,5.008390527e-05,3.381608618e-07,7.640326344e-10,5.565201154e-14,0.0],"uniform/any/9":[0.1060023659,1.0,0.8980480588,0.0979728811,0.003908258017,7.024116047e-05,5.593710608e-07,1.5648074e-09,2.203733388e-13,1.357283742e-18],"uniform/any/10":[0.1153641542,1.0,0.8894819201,0.1057675601,0.004655827825,9.383241305e-05,8.567386912e-07,2.847772362e-09,6.461995319e-13,1.166258622e-17],"uniform/any/11":[0.1242950063,1.0,0.8813745168,0.1130791118,0.00542446644,0.0001206629825,1.237210616e-06,4.749200367e-09,1.562787224e-12,5.509041389e-17],"uniform/any/12":[0.132808526,1.0,0.8737041923,0.1199370073,0.006206602587,0.0001504848651,1.705462149e-06,7.403690349e-09,3.297555171e-12,1.89171834e-16],"uniform/high/0":[0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"uniform/high/1":[0.0214461463,1.0,0.9785538537,0.0214461463,0.0,0.0,0.0,0.0,0.0,0.0],"uniform/high/2":[0.04202866293,1.0,0.9583387643,0.04129380838,0.0003674272737,0.0,0.0,0.0,0.0,0.0],"uniform/high/3":[0.06178150136,1.0,0.9392709879,0.05968123845,0.001043057984,4.71565004e-06,0.0,0.0,0.0,0.0],"uniform/high/4":[0.08073793381,1.0,0.921272785,0.07673410952,0.001975532415,1.753274618e-05,4.030594022e-08,0.0,0.0,0.0],"uniform/high/5":[0.09893055325,1.0,0.9042719317,0.09256671868,0.003120398756,4.076665654e-05,1.840566229e-07,1.720632796e-10,0.0,0.0],"uniform/high/6":[0.1163912734,1.0,0.8882012736,0.107283071,0.004439270085,7.587986535e-05,5.044893732e-07,9.314467369e-10,0.0,0.0],"uniform/high/7":[0.1331513288,1.0,0.8729983196,0.1209778565,0.005899081421,0.0001236636722,1.07595677e-06,2.94169251e-09,9.58767009e-14,0.0],"uniform/high/8":[0.1492412748,1.0,0.8586048709,0.1337373296,0.007471435196,0.0001843892882,1.967877285e-06,7.079877473e-09,6.810566479e-13,0.0],"uniform/high/9":[0.1646909873,1.0,0.8449666836,0.1456401034,0.009132024771,0.0002579328697,3.240948264e-06,1.438115215e-08,2.720737241e-12,1.817322192e-17],"uniform/high/10":[0.1795296631,1.0,0.8320331598,0.1567578639,0.01086012683,0.0003438784184,4.94507342e-06,2.597604966e-08,8.05003899e-12,1.603686005e-16],"uniform/high/11":[0.1937858198,1.0,0.8197570665,0.1671560155,0.01263815448,0.0004416019347,7.118561567e-06,4.302960495e-08,1.964890565e-11,7.780799716e-16],"uniform/high/12":[0.2074872957,1.0,0.8080942794,0.176894262,0.01445126391,0.0005503397431,9.788241264e-06,6.668790762e-08,4.185697151e-11,2.744801851e-15],"uniform/fall/0":[0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"uniform/fall/1":[0.04706721295,1.0,0.9529327871,0.04706721295,0.0,0.0,0.0,0.0,0.0,0.0],"uniform/fall/2":[0.09318558834,1.0,0.908615169,0.08958407373,0.001800757309,0.0,0.0,0.0,0.0,0.0],"uniform/fall/3":[0.1383551262,1.0,0.8668912968,0.1279148529,0.005141277659,5.257265805e-05,0.0,0.0,0.0,0.0],"uniform/fall/4":[0.1825758265,1.0,0.8276131224,0.1624005432,0.009784762629,0.0002005293676,1.042488144e-06,0.0,0.0,0.0],"uniform/fall/5":[0.2258476892,1.0,0.7906400997,0.1933599357,0.0155171616,0.0004777922085,5.000230763e-06,1.05440325e-08,0.0,0.0],"uniform/fall/6":[0.2681707144,1.0,0.7558388901,0.22109068,0.02214575319,0.0009102411133,1.437374633e-05,6.194543425e-08,0.0,0.0],"uniform/fall/7":[0.309544902,1.0,0.7230830713,0.2458703236,0.02949776101,0.001516531801,3.210050848e-05,2.117556402e-07,3.216262161e-11,0.0],"uniform/fall/8":[0.3499702521,1.0,0.692252852,0.2679573311,0.03741900823,0.002308880739,6.137751331e-05,5.501580428e-07,2.443170551e-10,0.0],"uniform/fall/9":[0.3894467646,1.0,0.6632347909,0.287592078,0.04577261447,0.003293814062,0.0001054984647,1.20307791e-06,1.042294002e-09,3.415377121e-14],"uniform/fall/10":[0.4279744396,1.0,0.6359215221,0.3049978191,0.0544377382,0.004472877978,0.0001677064785,2.332898719e-06,3.288302568e-09,3.212538021e-13],"uniform/fall/11":[0.465553277,1.0,0.6102114862,0.3203816296,0.06330836714,0.005843308808,0.0002510628834,4.136764357e-06,8.543775982e-09,1.659257224e-12],"uniform/fall/12":[0.5021832768,1.0,0.5860086686,0.3339353171,0.07229215876,0.007398661298,0.0003583324004,6.84252538e-06,1.933787864e-08,6.221909504e-12],"uniform/cross/0":[0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"uniform/cross/1":[0.05102280586,1.0,0.9489771941,0.05102280586,0.0,0.0,0.0,0.0,0.0,0.0],"uniform/cross/2":[0.1001998373,1.0,0.9016425785,0.09651500573,0.001842415771,0.0,0.0,0.0,0.0,0.0],"uniform/cross/3":[0.1475310942,1.0,0.8578081883,0.1368935136,0.005257313706,4.098441758e-05,0.0,0.0,0.0,0.0],"uniform/cross/4":[0.1930165768,1.0,0.8172842771,0.1725746489,0.009981718448,0.0001589310113,4.244739068e-07,0.0,0.0,0.0],"uniform/cross/5":[0.2366562848,1.0,0.7798802748,0.203971203,0.01576266756,0.0003836719287,2.182733118e-06,0.0,0.0,0.0],"uniform/cross/6":[0.2784502185,1.0,0.7454056984,0.2314897018,0.02235995213,0.000737981204,6.663569617e-06,2.90601152e-09,0.0,0.0],"uniform/cross/7":[0.3183983777,1.0,0.713671016,0.2555278694,0.02954854143,0.001236886846,1.566694657e-05,1.942089803e-08,0.0,0.0],"uniform/cross/8":[0.3565007624,1.0,0.6844884615,0.2764722928,0.03712069155,0.001887203954,3.127639239e-05,7.37988919e-08,7.458679015e-12,0.0],"uniform/cross/9":[0.3927573727,0.9999999998,0.6576728009,0.2946962902,0.04488773947,0.00268728369,5.56765737e-05,2.09170071e-07,6.256058956e-11,0.0],"uniform/cross/10":[0.4271682091,0.9999999947,0.6330420488,0.3105579815,0.0526815857,0.003626971441,9.092127404e-05,4.909959207e-07,2.899653413e-10,0.0],"uniform/cross/11":[0.4597332795,0.999999915,0.6104181335,0.3243985606,0.06035587377,0.004687766399,0.0001386576969,1.007099423e-06,9.794684331e-10,0.0],"uniform/cross/12":[0.490452683,0.9999989928,0.5896274852,0.3365407502,0.06778690824,0.005843177361,0.0001998137639,1.862624114e-06,2.687194083e-09,0.0],"together/any/0":[0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"together/any/1":[0.02430555556,1.0,0.9756944444,0.02430555556,0.0,0.0,0.0,0.0,0.0,0.0],"together/any/2":[0.04762682851,1.0,0.9528399115,0.04669334841,0.0004667400501,0.0,0.0,0.0,0.0,0.0],"together/any/3":[0.0699910447,1.0,0.9313459982,0.06732359919,0.0013237623,6.640301535e-06,0.0,0.0,0.0,0.0],"together/any/4":[0.09142504377,1.0,0.9111287275,0.08634234479,0.002504146283,2.471913108e-05,6.225345852e-08,0.0,0.0,0.0],"together/any/5":[0.1119552792,1.0,0.8921100402,0.1038827382,0.003949409882,5.752577541e-05,2.856047057e-07,2.887451694e-10,0.0,0.0],"together/any/6":[0.1316078183,1.0,0.874217328,0.1200662269,0.005608533274,0.000107124118,7.861485035e-07,1.580622583e-09,0.0,0.0],"together/any/7":[0.1504083421,1.0,0.8573830059,0.1350036204,0.00743709246,0.0001745931579,1.683029834e-06,5.044396084e-09,2.312837349e-13,0.0],"together/any/8":[0.1683821456,1.0,0.8415441196,0.1487960591,0.009396490392,0.0002602302939,3.088382086e-06,1.2259121e-08,1.629592606e-12,0.0],"together/any/9":[0.1855541375,1.0,0.8266419845,0.1615358924,0.01145327495,0.0003637224474,5.100559525e-06,2.512515922e-08,6.456158953e-12,7.664661129e-17],"together/any/10":[0.2019488404,1.0,0.8126218557,0.1733074749,0.01357853423,0.0004842894646,7.799957311e-06,4.575176596e-08,1.894016245e-11,6.585931044e-16],"together/any/11":[0.2175903907,1.0,0.7994326232,0.1841878894,0.01574736049,0.00062080368,1.124683136e-05,7.633723388e-08,4.582524909e-11,3.110988079e-15],"together/any/12":[0.2325025385,1.0,0.7870265334,0.1942476026,0.01793837526,0.0007718890269,1.548063293e-05,1.190530087e-07,9.673242139e-11,1.068264474e-14],"together/high/0":[0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"together/high/1":[0.03585301822,1.0,0.9641469818,0.03585301822,0.0,0.0,0.0,0.0,0.0,0.0],"together/high/2":[0.07025222595,1.0,0.9307641866,0.06821940083,0.001016412556,0.0,0.0,0.0,0.0,0.0],"together/high/3":[0.1032535953,1.0,0.8996472552,0.09747334781,0.002857943443,2.14535244e-05,0.0,0.0,0.0,0.0],"together/high/4":[0.1349118844,1.0,0.8706104505,0.123946988,0.00536308873,7.917204843e-05,3.007101439e-07,0.0,0.0,0.0],"together/high/5":[0.1652806377,1.0,0.8434848081,0.1479352455,0.008395817396,0.0001827606849,1.366186667e-06,2.105076013e-09,0.0,0.0],"together/high/6":[0.1944121854,1.0,0.8181164814,0.1697001298,0.01184185931,0.0003377923351,3.725785978e-06,1.137436977e-08,0.0,0.0],"together/high/7":[0.2223576441,1.0,0.7943652619,0.1894745162,0.01560551623,0.0005467631387,7.906706159e-06,3.584882643e-08,2.071362793e-12,0.0],"together/high/8":[0.2491669164,1.0,0.7721032535,0.2074654805,0.01960692425,0.0008098656476,1.438999759e-05,8.608594811e-08,1.467240782e-11,0.0],"together/high/9":[0.274888691,1.0,0.7512136864,0.2238572389,0.02377970532,0.001125610603,2.358428637e-05,1.744420961e-07,5.844359904e-11,7.893717152e-16],"together/high/10":[0.2995704426,1.0,0.7315898539,0.2388137417,0.02806895394,0.001491323419,3.581259739e-05,3.14271938e-07,1.723994368e-10,6.938804013e-15],"together/high/11":[0.3232584321,1.0,0.7131341594,0.2524809628,0.03242951222,0.001903537367,5.130861647e-05,5.191584285e-07,4.194855491e-10,3.353235131e-14],"together/high/12":[0.3459977066,1.0,0.695757262,0.2649889207,0.03682449268,0.002358301941,7.021951957e-05,8.022432065e-07,8.907138881e-10,1.178095779e-13],"together/fall/0":[0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"together/fall/1":[0.1142277674,1.0,0.8857722326,0.1142277674,0.0,0.0,0.0,0.0,0.0,0.0],"together/fall/2":[0.2253003645,1.0,0.7852908177,0.2041180001,0.01059118218,0.0,0.0,0.0,0.0,0.0],"together/fall/3":[0.3332177912,1.0,0.6970198523,0.2734943961,0.02873385958,0.0007518919619,0.0,0.0,0.0,0.0],"together/fall/4":[0.4379800475,1.0,0.6195623278,0.3257334158,0.05190266681,0.002765060512,3.652914327e-05,0.0,0.0,0.0],"together/fall/5":[0.5395871334,1.0,0.5516526927,0.3637944732,0.07803969164,0.006340208336,0.0001720186245,9.154791664e-07,0.0,0.0],"together/fall/6":[0.638039049,1.0,0.4921490854,0.3902512814,0.1055061976,0.01160379722,0.0004842116073,5.426879018e-06,0.0,0.0],"together/fall/7":[0.7333357941,1.0,0.4400253618,0.4073237517,0.133034075,0.01854200302,0.001056170016,1.862769185e-05,1.081013054e-08,0.0],"together/fall/8":[0.8254773689,1.0,0.3943630338,0.4169099163,0.1596780152,0.02703325223,0.001967328338,4.837260993e-05,8.153683176e-08,0.0],"together/fall/9":[0.9144637733,1.0,0.3543432209,0.4206174022,0.1847692569,0.03687857579,0.003285935849,0.0001052637407,3.445863375e-07,4.889263067e-11],"together/fall/10":[1.000295007,1.0,0.3192387053,0.4197940522,0.2078716162,0.04782918053,0.00506312312,0.0002022480404,1.074227823e-06,4.537288878e-10],"together/fall/11":[1.082971071,1.0,0.2884061719,0.4155573478,0.2287403701,0.05961079734,0.007328728154,0.0003538318869,2.750450975e-06,2.307733825e-09],"together/fall/12":[1.162491964,1.0,0.2612786998,0.4088223523,0.2472844348,0.07194451624,0.01008892382,0.0005749482476,6.116261306e-06,8.503078049e-09],"together/cross/0":[0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"together/cross/1":[0.1126719225,1.0,0.8873280775,0.1126719225,0.0,0.0,0.0,0.0,0.0,0.0],"together/cross/2":[0.2173159652,1.0,0.7904060895,0.2018718559,0.007722054648,0.0,0.0,0.0,0.0,0.0],"together/cross/3":[0.3139321279,1.0,0.7079415746,0.2704301638,0.02138282073,0.0002454409011,0.0,0.0,0.0,0.0],"together/cross/4":[0.4025204109,1.0,0.6385481661,0.321359264,0.03911921244,0.0009707076624,2.649753841e-06,0.0,0.0,0.0],"together/cross/5":[0.483080814,1.0,0.5807781321,0.3577528017,0.05909564207,0.002356968301,1.645582012e-05,0.0,0.0,0.0],"together/cross/6":[0.5556133372,1.0,0.5331533666,0.3826916529,0.07959998956,0.004498330357,5.658895601e-05,7.167358794e-08,0.0,0.0],"together/cross/7":[0.6201181588,0.9999993402,0.4941945895,0.3991575643,0.09912701909,0.007377236523,0.0001431063713,4.842631885e-07,0.0,0.0],"together/cross/8":[0.6765994007,0.9999835064,0.4624482928,0.4099525782,0.1164507991,0.01084993034,0.0002965653656,1.83350413e-06,7.315502418e-10,0.0],"together/cross/9":[0.7250993097,0.9998090533,0.4365074847,0.4176083996,0.1307028738,0.01464491058,0.0005312315016,5.093982376e-06,5.813855288e-09,0.0],"together/cross/10":[0.7658676893,0.9986346777,0.4150083593,0.4242327037,0.1415117836,0.01838874604,0.0008468817612,1.150034993e-05,2.524269802e-08,0.0],"together/cross/11":[0.7998424313,0.9932129324,0.3965742402,0.4312197575,0.1492629414,0.02169781522,0.001222961936,2.220492259e-05,7.882839896e-08,0.0],"together/cross/12":[0.8293560722,0.974949993,0.3797371605,0.4388970227,0.1553378677,0.0243667238,0.001623181236,3.78465019e-05,1.975287301e-07,0.0],"aligned/any/0":[0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"aligned/any/1":[0.0282686319,1.0,0.9717313681,0.0282686319,0.0,0.0,0.0,0.0,0.0,0.0],"aligned/any/2":[0.05536128648,1.0,0.9452748069,0.05408909969,0.0006360933977,0.0,0.0,0.0,0.0,0.0],"aligned/any/3":[0.08131094733,1.0,0.9205069132,0.07768588473,0.001796543715,1.065838944e-05,0.0,0.0,0.0,0.0],"aligned/any/4":[0.1061501302,1.0,0.8973139086,0.09926176893,0.003384724097,3.948054058e-05,1.178614813e-07,0.0,0.0,0.0],"aligned/any/5":[0.129910883,1.0,0.8755908085,0.1190000081,0.005317213528,9.143260616e-05,5.367088404e-07,6.423176337e-10,0.0,0.0],"aligned/any/6":[0.1526247857,1.0,0.855240666,0.1370662811,0.007522127439,0.0001694554884,1.466501853e-06,3.456947157e-09,0.0,0.0],"aligned/any/7":[0.1743229506,1.0,0.8361738851,0.1536104392,0.009937654317,0.0002748937364,3.116820519e-06,1.085040375e-08,1.465265532e-13,0.0],"aligned/any/8":[0.1950360219,1.0,0.8183075946,0.1687680756,0.01251077332,0.0004078520796,5.678427718e-06,2.594193469e-08,1.028207293e-12,0.0],"aligned/any/9":[0.2147941762,1.0,0.8015650798,0.1826619349,0.01519613084,0.0005674905248,9.311617095e-06,5.232203039e-08,4.057107587e-12,1.466126416e-17],"aligned/any/10":[0.2336271222,1.0,0.7858752637,0.1954031787,0.01795505669,0.0007522674016,1.413972504e-05,9.378553292e-08,1.185429435e-11,1.259782698e-16],"aligned/any/11":[0.2515641005,1.0,0.771172235,0.2070925232,0.02075470276,0.0009601384032,2.024649661e-05,1.540741949e-07,2.856632809e-11,5.950819907e-16],"aligned/any/12":[0.268633884,1.0,0.7573948179,0.2178212614,0.02356728921,0.001188718514,2.767625471e-05,2.366503277e-07,6.006010479e-11,2.043418149e-15],"aligned/high/0":[0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"aligned/high/1":[0.04553182628,1.0,0.9544681737,0.04553182628,0.0,0.0,0.0,0.0,0.0,0.0],"aligned/high/2":[0.08921668654,1.0,0.9124440577,0.08589519801,0.001660744266,0.0,0.0,0.0,0.0,0.0],"aligned/high/3":[0.1311260856,1.0,0.8736043508,0.1217106412,0.004639579662,4.542836189e-05,0.0,0.0,0.0,0.0],"aligned/high/4":[0.1713300932,1.0,0.8376581672,0.1535221074,0.008652017123,0.0001668816101,8.266931014e-07,0.0,0.0,0.0],"aligned/high/5":[0.2098973438,1.0,0.8043435277,0.1818066094,0.0134626087,0.0003835069844,3.739652206e-06,7.483283984e-09,0.0,0.0],"aligned/high/6":[0.2468950367,1.0,0.7734242478,0.2069826292,0.01887719603,0.0007057326114,1.015440687e-05,4.000689308e-08,0.0,0.0],"aligned/high/7":[0.282388936,1.0,0.7446871778,0.2294174518,0.0247363317,0.001137458557,2.145535562e-05,1.247385241e-07,2.065314015e-12,0.0],"aligned/high/8":[0.3164433706,1.0,0.7179397553,0.2494335652,0.03090970248,0.00167780403,3.887673169e-05,2.962805142e-07,1.4638808e-11,0.0],"aligned/high/9":[0.3491212343,1.0,0.6930078319,0.2673142424,0.03729140708,0.002322490629,6.343422812e-05,5.937272528e-07,5.834697179e-11,2.523777889e-16],"aligned/high/10":[0.3804839856,1.0,0.669733745,0.2833084134,0.04379596195,0.003064928394,9.589351876e-05,1.057595362e-06,1.722249588e-10,2.227342179e-15],"aligned/high/11":[0.4105916478,1.0,0.6479746042,0.2976349167,0.05035492648,0.003897060274,0.0001367648949,1.727031421e-06,4.193313727e-10,1.080789691e-14],"aligned/high/12":[0.4395028091,1.0,0.6276007695,0.3104862106,0.05691405463,0.004810011182,0.0001863156729,2.637526879e-06,8.90962705e-10,3.813097977e-14],"aligned/fall/0":[0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"aligned/fall/1":[0.1466749938,1.0,0.8533250062,0.1466749938,0.0,0.0,0.0,0.0,0.0,0.0],"aligned/fall/2":[0.2893995841,1.0,0.7283397041,0.2539210076,0.01773928824,0.0,0.0,0.0,0.0,0.0],"aligned/fall/3":[0.428173771,1.0,0.6219752637,0.3295351479,0.04683014205,0.001659446352,0.0,0.0,0.0,0.0],"aligned/fall/4":[0.5629975545,1.0,0.5315472367,0.3800744487,0.08231858783,0.005952976804,0.0001067499339,0.0,0.0,0.0],"aligned/fall/5":[0.6938709346,1.0,0.4547170477,0.4110050745,0.1204643072,0.01332057675,0.0004894538864,3.539976377e-06,0.0,0.0],"aligned/fall/6":[0.8207939113,1.0,0.3894559662,0.4268403639,0.1585403194,0.02380054598,0.001342752297,2.005230376e-05,0.0,0.0],"aligned/fall/7":[0.9437664845,1.0,0.334011552,0.4312677742,0.194652296,0.03714542326,0.002856935739,6.600712546e-05,1.165936114e-08,0.0],"aligned/fall/8":[1.062788654,1.0,0.2868765516,0.4272648622,0.2275771907,0.05292122213,0.005195209301,0.0001648770734,8.694978174e-08,0.0],"aligned/fall/9":[1.177860421,1.0,0.2467602095,0.4172045104,0.2566207017,0.07059052301,0.008477702248,0.000345989619,3.63428434e-07,1.704428352e-11],"aligned/fall/10":[1.288981784,1.0,0.2125619475,0.402949677,0.2814929328,0.08958014471,0.01277180425,0.0006423728384,1.12077216e-06,1.577572517e-10],"aligned/fall/11":[1.396152743,1.0,0.1833473495,0.3859380133,0.3022014759,0.1093342808,0.0180883075,0.001087733181,2.839039879e-06,8.000115459e-10],"aligned/fall/12":[1.499373299,1.0,0.1583263821,0.3672567509,0.3189610095,0.1293541328,0.0243827443,0.001712731665,6.245843537e-06,2.937902312e-09],"aligned/cross/0":[0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"aligned/cross/1":[0.1539321131,1.0,0.8460678869,0.1539321131,0.0,0.0,0.0,0.0,0.0,0.0],"aligned/cross/2":[0.2989159406,1.0,0.7180912476,0.2649015643,0.01700718815,0.0,0.0,0.0,0.0,0.0],"aligned/cross/3":[0.4349514823,1.0,0.612260992,0.3416581103,0.04494932119,0.001131576532,0.0,0.0,0.0,0.0],"aligned/cross/4":[0.5620387382,1.0,0.5250719287,0.3919835869,0.07881127361,0.004100238956,3.297181333e-05,0.0,0.0,0.0],"aligned/cross/5":[0.6801777085,1.0,0.4533259721,0.4226918045,0.1146161088,0.009210772009,0.0001553425984,0.0,0.0,0.0],"aligned/cross/6":[0.789368393,1.0,0.3941328758,0.4396385837,0.1493903602,0.01640384333,0.0004341263575,2.10716526e-07,0.0,0.0],"aligned/cross/7":[0.8896107966,0.9999999758,0.3449086047,0.4477413613,0.1811146908,0.02530266067,0.0009313409391,1.341600223e-06,0.0,0.0],"aligned/cross/8":[0.9809051992,0.9999988113,0.3033716861,0.4510071102,0.2086615632,0.03526842255,0.001686395577,4.821831669e-06,5.929374518e-10,0.0],"aligned/cross/9":[1.063258058,0.9999746526,0.2675404684,0.4525581689,0.2317270451,0.04546428398,0.002697226123,1.280278798e-05,4.761766322e-09,0.0],"aligned/cross/10":[1.136746855,0.9996900013,0.2357485105,0.4545822029,0.2508006217,0.05493908603,0.003901765248,2.77927256e-05,2.094079424e-08,0.0],"aligned/cross/11":[1.20190223,0.9975729685,0.2067257631,0.4579393388,0.2673125482,0.06280357961,0.00516686184,5.184214555e-05,6.638249521e-08,0.0],"aligned/cross/12":[1.260857221,0.9870776544,0.1797596194,0.4611868011,0.2839708656,0.06868806386,0.006308922814,8.555803164e-05,1.692419327e-07,0.0],"balanced/any/0":[0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"balanced/any/1":[0.02580433114,1.0,0.9741956689,0.02580433114,0.0,0.0,0.0,0.0,0.0,0.0],"balanced/any/2":[0.05064537386,1.0,0.9498790287,0.0495965688,0.0005244025278,0.0,0.0,0.0,0.0,0.0],"balanced/any/3":[0.07454858118,1.0,0.9269596681,0.07153994152,0.001492531503,7.8588876e-06,0.0,0.0,0.0,0.0],"balanced/any/4":[0.09753904513,1.0,0.9053532681,0.09178407973,0.002833068282,2.95066966e-05,7.718533165e-08,0.0,0.0,0.0],"balanced/any/5":[0.1196414967,1.0,0.8849811627,0.110466145,0.00448308682,6.924436402e-05,3.607717939e-07,3.729669094e-10,0.0,0.0],"balanced/any/6":[0.1408803057,1.0,0.865769931,0.1277118691,0.006387178458,0.0001300080793,1.011179592e-06,2.142605666e-09,0.0,0.0],"balanced/any/7":[0.1612794812,1.0,0.8476510188,0.1436365102,0.008496659455,0.000213601204,2.203177368e-06,7.152027416e-09,1.004009375e-12,0.0],"balanced/any/8":[0.180862671,1.0,0.8305603873,0.1583457306,0.01076885464,0.0003208966939,4.112589751e-06,1.812631806e-08,7.160273784e-12,0.0],"balanced/any/9":[0.1996531619,1.0,0.8144381878,0.1719364036,0.01316645086,0.0004520128567,6.906142872e-06,3.864214441e-08,2.870512785e-11,1.118120836e-15],"balanced/any/10":[0.2176738797,1.0,0.7992284595,0.1844973538,0.01565691436,0.0006064651453,1.07340243e-05,7.302277948e-08,8.519002391e-11,9.607556815e-15],"balanced/any/11":[0.2349473892,1.0,0.7848788503,0.1961100357,0.01821196635,0.000783296525,1.572475055e-05,1.261787597e-07,2.084597511e-10,4.538309696e-14],"balanced/any/12":[0.251495894,1.0,0.771340357,0.2068491567,0.02080711167,0.0009811887822,2.198196181e-05,2.034139393e-07,4.44939629e-10,1.558384314e-13],"balanced/high/0":[0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"balanced/high/1":[0.03498425876,1.0,0.9650157412,0.03498425876,0.0,0.0,0.0,0.0,0.0,0.0],"balanced/high/2":[0.06875997197,1.0,0.932206992,0.06682604402,0.0009669639716,0.0,0.0,0.0,0.0,0.0],"balanced/high/3":[0.1013809717,1.0,0.9014022046,0.09583447989,0.002743454726,1.986077084e-05,0.0,0.0,0.0,0.0],"balanced/high/4":[0.1328999006,1.0,0.8724441146,0.1222870366,0.005193952737,7.462582061e-05,2.702638476e-07,0.0,0.0,0.0],"balanced/high/5":[0.1633682122,1.0,0.8451884728,0.146432771,0.008202104356,0.0001753766185,1.273357782e-06,1.832262331e-09,0.0,0.0],"balanced/high/6":[0.1928361706,1.0,0.8195028953,0.168495238,0.01166828865,0.0003299676488,3.599563564e-06,1.083032934e-08,0.0,0.0],"balanced/high/7":[0.2213528508,1.0,0.7952658203,0.1886751037,0.01550746989,0.0005436542636,7.914695938e-06,3.713232014e-08,1.057899042e-11,0.0],"balanced/high/8":[0.2489661383,1.0,0.7723655622,0.207152491,0.01964730551,0.0008196256091,1.491909236e-05,9.65390293e-08,7.684100175e-11,0.0],"balanced/high/9":[0.2757227295,1.0,0.7506994546,0.2240890822,0.02402648145,0.001159454073,2.531641796e-05,2.109277765e-07,3.138280408e-10,2.640924956e-14],"balanced/high/10":[0.3016681314,1.0,0.7301730726,0.2396300056,0.02859324987,0.001563471795,3.979090284e-05,4.082715472e-07,9.491358783e-10,2.326326284e-13],"balanced/high/11":[0.3268466617,1.0,0.7106995283,0.2539055254,0.03330414606,0.002031083841,5.899167198e-05,7.223384571e-07,2.367743599e-09,1.126506234e-12],"balanced/high/12":[0.3513014488,1.0,0.6921988315,0.2670325578,0.03812286375,0.002561026708,8.352291673e-05,1.192155944e-06,5.15440892e-09,3.965524859e-12],"balanced/fall/0":[0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"balanced/fall/1":[0.1016103294,1.0,0.8983896706,0.1016103294,0.0,0.0,0.0,0.0,0.0,0.0],"balanced/fall/2":[0.2023781799,1.0,0.8059521723,0.1857174755,0.008330352237,0.0,0.0,0.0,0.0,0.0],"balanced/fall/3":[0.3023035516,1.0,0.7221620693,0.2538912842,0.0234276723,0.0005189742565,0.0,0.0,0.0,0.0],"balanced/fall/4":[0.4013864443,1.0,0.6464569256,0.3077684982,0.04372772129,0.002024916178,2.193872811e-05,0.0,0.0,0.0],"balanced/fall/5":[0.4996268581,1.0,0.5782540266,0.3489960248,0.06773480056,0.00489983416,0.0001148399258,4.740019029e-07,0.0,0.0],"balanced/fall/6":[0.597024793,1.0,0.5169645938,0.3791848485,0.09407354594,0.009418741848,0.00035472249,3.547423389e-06,0.0,0.0],"balanced/fall/7":[0.693580249,1.0,0.4620055975,0.3998739946,0.1215244887,0.01574104325,0.0008402606647,1.458720098e-05,2.810138233e-08,0.0],"balanced/fall/8":[0.7892932261,1.0,0.412809316,0.4125037294,0.1490451744,0.02391229138,0.001685398049,4.386277214e-05,2.279292737e-07,0.0],"balanced/fall/9":[0.8841637243,1.0,0.3688308222,0.4183970413,0.1757788901,0.03387408651,0.003010185377,0.0001079460187,1.027701453e-06,7.616565618e-10],"balanced/fall/10":[0.9781917436,1.0,0.3295535995,0.4187483565,0.2010531689,0.04547983854,0.004931060246,0.0002305722322,3.396949295e-06,7.110684383e-09],"balanced/fall/11":[1.071377284,1.0,0.2944935014,0.4146184112,0.2243702482,0.0585142109,0.007551647539,0.0004427671322,9.177136534e-06,3.641209728e-08],"balanced/fall/12":[1.163720345,1.0,0.263201272,0.4069342069,0.2453915706,0.07271425947,0.01095495969,0.0007821436351,2.145260902e-05,1.352044417e-07],"balanced/cross/0":[0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"balanced/cross/1":[0.08563517052,1.0,0.9143648295,0.08563517052,0.0,0.0,0.0,0.0,0.0,0.0],"balanced/cross/2":[0.1712465592,1.0,0.8324989417,0.1637555573,0.003745500977,0.0,0.0,0.0,0.0,0.0],"balanced/cross/3":[0.2568341662,1.0,0.7555515509,0.2320921576,0.01232686606,2.942549651e-05,0.0,0.0,0.0,0.0],"balanced/cross/4":[0.3423979913,1.0,0.6842498639,0.2893940023,0.02606441245,0.0002917212494,7.709372979e-11,0.0,0.0,0.0],"balanced/cross/5":[0.4279380346,1.0,0.6189256743,0.3353459434,0.04459548783,0.00113046243,2.432072679e-06,0.0,0.0,0.0],"balanced/cross/6":[0.5134542961,1.0,0.5595588321,0.370430454,0.06702824887,0.002962515768,1.994925455e-05,9.511490486e-12,0.0,0.0],"balanced/cross/7":[0.5989467759,1.0,0.5058338272,0.3957486161,0.09213907641,0.006194037304,8.43200414e-05,1.229698765e-07,0.0,0.0],"balanced/cross/8":[0.6844154738,0.9999999997,0.4572058088,0.4128150428,0.1185914062,0.01113424905,0.0002525940498,8.990562924e-07,6.353457205e-13,0.0],"balanced/cross/9":[0.7698603938,0.9999999879,0.4129724469,0.4233410632,0.1451546008,0.01792109278,0.0006071308957,3.665393071e-06,5.220838024e-12,0.0],"balanced/cross/10":[0.8552816414,0.9999996698,0.3723481046,0.4290200366,0.1709023781,0.0264720252,0.001246504717,1.095078849e-05,2.361782999e-11,0.0],"balanced/cross/11":[0.940681065,0.9999942288,0.3345365348,0.4313277984,0.1953717264,0.03647257883,0.002264730731,2.663079526e-05,7.748244728e-11,0.0],"balanced/cross/12":[1.026079269,0.9999312993,0.2987953378,0.4313473444,0.2186680183,0.04741686682,0.003716875735,5.555673254e-05,2.051100624e-10,0.0]},"costs":[0,1,2,3,4,5,7,9],"example":{"archive":"animal,eye,visit,vitreous,structure,visibility,reason,erg,erg_quality\nSYNTH_A,L,0,3,0,clear,none,100,good\nSYNTH_A,L,7,2,1,clear,none,80,good\nSYNTH_A,L,14,1,2,partial,unknown,90,good\nSYNTH_A,R,0,3,1,partial,technical,25,good\nSYNTH_A,R,7,2,2,clear,none,0,good\nSYNTH_A,R,14,2,2,clear,none,10,good\nSYNTH_B,L,0,4,1,partial,unknown,90,poor\nSYNTH_B,L,7,3,2,partial,detachment,45,good\nSYNTH_B,L,14,2,3,partial,unknown,,missing\nSYNTH_B,R,0,4,0,clear,none,80,good\nSYNTH_B,R,7,,,missing,absent,60,good\nSYNTH_B,R,14,1,2,clear,none,40,good\nSYNTH_C,L,0,4,,ungradable,whiteout,,missing\nSYNTH_C,L,7,2,2,clear,none,75,good\nSYNTH_C,L,14,,3,clear,none,50,good\nSYNTH_D,L,0,3,0,partial,unknown,0,good\nSYNTH_D,L,7,2,2,partial,unknown,10,good\nSYNTH_D,L,14,3,1,clear,none,10,good\nSYNTH_E,R,0,2,2,clear,none,1,good\nSYNTH_E,R,7,1,2,clear,none,0.8,good\nSYNTH_E,R,14,1,3,clear,none,0.64,good\n","persistence":"animal,eye,visit,vitreous,structure,visibility,reason,erg,erg_quality\nFICTION_A,L,0,3,0,clear,none,100,good\nFICTION_A,L,7,2,2,clear,none,80,good\nFICTION_A,L,14,,1,clear,none,,missing\nFICTION_A,R,0,3,0,clear,none,100,good\nFICTION_A,R,7,2,1,clear,none,90,good\nFICTION_A,R,14,2,0,clear,none,90,good\nFICTION_B,L,0,4,1,clear,none,100,good\nFICTION_B,L,7,3,2,clear,none,78,poor\nFICTION_B,L,14,2,,ungradable,whiteout,,missing\n","intervals":"animal,eye,visit,vitreous,structure,visibility,reason,erg,erg_quality\nSYNTH_1,L,0,4,0,partial,unknown,100,good\nSYNTH_1,L,7,3,1,partial,unknown,70,good\nSYNTH_1,L,14,2,2,partial,unknown,50,good\nSYNTH_2,R,0,4,0,clear,none,100,good\nSYNTH_2,R,7,3,0,partial,technical,100,good\nSYNTH_2,R,14,2,1,clear,none,60,good\nSYNTH_3,L,0,3,1,partial,unknown,,missing\nSYNTH_3,L,7,2,2,clear,none,85,good\nSYNTH_3,L,14,1,2,clear,none,60,good\n"}};
+/* Purely local views. All untrusted file content goes directly to the validated library. */
+(function () {
+  "use strict";
+  const el = id => document.getElementById(id);
+  const get = id => el(id).value;
+  const set = (id, value) => { el(id).textContent = value; };
+  const att = (parent, tag, text, cls) => {
+    const item = document.createElement(tag);
+    if (cls) item.className = cls;
+    if (text !== undefined) item.textContent = text;
+    parent.append(item);
+    return item;
+  };
+  const percent = x => (x*100).toFixed(1) + "%";
+  const pc = x => x === 0 ? "0%" : x < 0.0005 ? "<0.05%" :
+    (x > 0.9995 && x < 1 ? ">99.95%" : percent(x));
+  const minmax = (lo,hi) => lo===hi ? String(lo) : lo+"–"+hi;
+  const pair = x => x[0]+" / "+x[1];
+  function meter(host, label, n, total, tag, cls) {
+    const row = att(host, "div", undefined, "metric "+(cls||""));
+    const top = att(row,"div");
+    att(top,"span",label);
+    att(top,"b",tag);
+    const track = att(row,"div",undefined,"track");
+    track.setAttribute("aria-hidden","true");
+    const bar = att(track,"i");
+    bar.style.width = 100*n/total+"%";
+  }
+  function table(host, labels, rows, desc) {
+    const scroller = att(host,"div",undefined,"narrow");
+    const tbl = att(scroller,"table");
+    if (desc) att(tbl,"caption",desc);
+    const head = att(att(tbl,"thead"),"tr");
+    for (const name of labels) att(head,"th",name).scope = "col";
+    const b = att(tbl,"tbody");
+    for (const [first, ...cells] of rows) {
+      const row = att(b,"tr");
+      att(row,"th",first).scope = "row";
+      for (const x of cells) att(row,"td",x);
+    }
+  }
+  function note(host, msg) { return att(host,"p",msg,"note"); }
+  function metric(host, num, label) {
+    att(host, "p",num,"badge");
+    att(host, "p",label,"caption");
+  }
+  for (const s of document.querySelectorAll("select[data-list]")) {
+    for (const key of s.dataset.list.split(" ")) {
+      const label = (s.dataset.prefix||"")+key+(s.dataset.unit||"");
+      s.add(new Option(label, key, key === s.dataset.default, key === s.dataset.default));
+    }
+  }
+  for (const a of document.querySelectorAll("a")) {
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+  }
+
+  const choices = [
+    ["any","Anywhere · control"],["high","V is at least 2"],
+    ["fall","V ≥ 2 and falls next week"],["cross","V ≥ 2 and crosses below 2"]
+  ];
+  const laws = {
+    together:"For each grade, neither eye moves against the other. Weight all such histories equally.",
+    uniform:"Include histories where the eyes move in opposite directions. Give each history equal weight.",
+    aligned:"No opposing changes. Give fourfold weight to each visit with both higher grades on one side.",
+    balanced:"No opposing changes. Halve the weight per category of difference between eyes in either grade."
+  };
+  function visible() {
+    const k = +get("budget"), law = get("law");
+    set("missNum",k); set("lawNote",laws[law]);
+    const best = el("best");
+    best.replaceChildren();
+    const possible = tables.costs.filter(n => n<=k).length-1;
+    att(best,"strong",possible+" of 7");
+    att(best,"p","Maximum explained with up to "+k+" strategically placed "+(k===1?"miss":"misses")+" at V ≥ 2.","caption");
+    note(best,"This ceiling uses the full set of histories, independent of the selected weighting rule.");
+    const means=el("means"), chances=el("chances");
+    means.replaceChildren(); chances.replaceChildren();
+    const rows=[];
+    for(const [id,label] of choices){
+      const [avg,mass,p0,p1,...rest] = tables.distribution[[law,id,k].join("/")];
+      meter(means,label,avg,7,avg.toFixed(2)+" / 7",id==="any"?"sky":"");
+      rows.push([label,pc(p0),pc(p1),pc(rest.reduce((a,b)=>a+b,0))]);
+    }
+    table(chances,["Placement","Zero","One","Two or more"],rows,
+      "Probabilities within each hypothetical model. Rounded values may not sum to 100%.");
+    const weight=tables.distribution[[law,"cross",k].join("/")][1];
+    set("weights","The last two rules use a future vitreous change. "+
+      (k<=6?"All selected histories have enough eligible visits.":
+        "The crossing rule retains "+(weight>0.99999?"over 99.999":(weight*100).toFixed(3))+"% of the selected weight after requiring enough eligible visits.")+
+      " These averages depend on assumed histories and error placement.");
+  }
+
+  function thickness(){
+    const band=get("band"),loss=get("loss"),px=get("px"),fund=get("fund");
+    const [a,b,f,t,two,plot,text] = tables.snapshot[[px,band,loss].join("/")];
+    const n = fund==="none"?two:fund==="plot"?plot:text;
+    const third = fund==="plot"?f:t;
+    const bound=el("bound"), marks=el("boundmarks");
+    bound.replaceChildren();marks.replaceChildren();
+    metric(bound,n+" of 10",n?"Minimum number of eyes meeting the selected criteria.":"No positive overlap is guaranteed for these settings.");
+    meter(marks,"Within ±"+band+" µm of baseline",a,10,a+" / 10");
+    meter(marks,+loss===0?"ERG below baseline":"ERG loss > "+loss+" µV",b,10,b+" / 10","sky");
+    if(fund!=="none")meter(marks,"Positive fundus grade",third,10,third+" / 10","accent");
+    set("formula","Lower limit = max(0, "+a+" + "+b+(fund==="none"?" − 10":" + "+third+" − 20")+") = "+n);
+  }
+
+  const examples = { repeat:23.8/30.7,later:23.8/36.1,eg:0.8 };
+  function light(){
+    const r=examples[get("ratio")],s=+get("sat")/100,n=+get("slope"),e=+get("err")/100;
+    set("satNum",Math.round(100*s)+"%");
+    function loss(ratio){
+      const v=Math.min(1,ratio);
+      return 1-Math.pow(v*(1-s)/(1-s*v),1/n);
+    }
+    const lo=loss(r*(1+e)/(1-e)),hi=loss(r*(1-e)/(1+e));
+    const bars=el("optBars"), result=el("lightResult");
+    bars.replaceChildren();result.replaceChildren();
+    metric(result,e?percent(lo)+"–"+percent(hi):percent(lo),
+      "Less effective light for a "+percent(1-r)+" smaller recorded response, under this assumption.");
+    meter(bars,"Smaller amplitude relative to reference",r,1,percent(r),"sky");
+    meter(bars,"Required relative light at zero error",1-loss(r),1,percent(1-loss(r)));
+    set("equalError","With unchanged input and a fixed response curve, the minimum worst-case error allowance is approximately ±"+
+        percent((1-r)/(1+r))+" per reading. The ranges show compatibility only.");
+  }
+
+  function drawAudit(report, bounds, later, source){
+    const host=el("answer"), x=report.all, z=report.by_visibility.clear, l=later.all;
+    host.replaceChildren();
+    set("dataBadge",source==="own"?"Local input":"Fictional example");
+    att(host,"h3",source==="own"?"Local record summary":"Fictional record summary");
+    note(host,report.animals+" animals · "+report.eyes+" eyes · "+report.rows+" scheduled eye-visits. Counts below are eye-windows / distinct animals. Repeated observations share eyes and animals.");
+    att(host,"h4","1. Same-eye changes");
+    table(host,["Scheduled comparisons","All views","Both clear"],[
+      ["Windows",pair(x.scheduled),pair(z.scheduled)],
+      ["Both grades at both visits",pair(x.paired),pair(z.paired)],
+      ["V fell among grade pairs",pair(x.v_drop),pair(z.v_drop)],
+      ["V fell and structure rose",pair(x.both),pair(z.both)],
+      ["Both changes with usable ERG",pair(x.both_assessable),pair(z.both_assessable)],
+      ["Both changes and ERG fell",pair(x.joint),pair(z.joint)]
+    ]);
+    note(host,"Of "+x.both[0]+" windows with both grade changes, "+x.both_unknown[0]+" lack a usable ERG comparison. "+
+      (x.both_assessable[0]?x.joint[0]+" of "+x.both_assessable[0]+" usable pairs also meet the ERG criterion.":"No usable denominator for the three-way comparison."));
+    if(!z.paired[0]) att(host,"p","No clear-to-clear pairs with both grades. Do not interpret the empty comparison as zero events.","warning");
+    const detail = att(host,"details");
+    att(detail,"summary","Visibility and missing measurements");
+    const groups=[["clear","Clear → clear"],["partial","Partial → partial"],["improved","Partial → clear"],["worsened","Clear → partial"],["unavailable","Lost or missing"]];
+    table(detail,["View","All","Paired","Both","Triple"],groups.map(([id,name])=>{
+      const g=report.by_visibility[id];return [name,pair(g.scheduled),pair(g.paired),pair(g.both),pair(g.joint)];
+    }),"All counts scheduled comparisons. Paired requires V and S at both visits. Both means both grade changes. Triple adds an ERG fall.");
+    note(detail,"From "+x.scheduled[0]+" windows exclude "+x.imaging_missing[0]+" with missing imaging, then "+
+      x.ungradable[0]+" ungradable and "+x.v_blank[0]+" missing V. Among "+x.paired[0]+" grade pairs, "+
+      x.erg_missing[0]+" have missing ERG, "+x.erg_poor[0]+" poor ERG and "+x.erg_zero[0]+" an earlier zero. Categories use this priority order.");
+    table(detail,["Visit labels","Paired","Both","Triple"],report.by_interval.map(row=>[
+      row.start+" → "+row.end,pair(row.counts.paired),pair(row.counts.both),pair(row.counts.joint)]));
+    att(host,"h4","2. Next scheduled view");
+    note(host,"Start with clear pairs showing both grade changes. Require the structural grade to remain above its original value by the selected amount at the very next scheduled visit.");
+    table(host,["Follow-up after a clear pair","Windows / animals"],[
+      ["No later visit scheduled",pair(l.no_next)],["Next visit scheduled",pair(l.eligible)],
+      ["Next view clear",pair(l.next_clear)],["Still elevated",pair(l.retained)],
+      ["Below criterion",pair(l.below)],["Still elevated with initial ERG fall",pair(l.retained_joint)]
+    ]);
+    note(host,l.eligible[0]?"Next views missing "+l.next_missing[0]+", ungradable "+l.next_ungradable[0]+", partial "+l.next_partial[0]+". Counting all uncertain next views first negative and then positive gives "+minmax(l.retained[0],l.retained_upper[0])+" of "+l.eligible[0]+" windows. The ERG criterion refers to the first two visits.":"No eligible follow-up. A final-window rise cannot establish persistence.");
+    att(host,"h4","3. Reread uncertain grades");
+    note(host,"Keep V and ERG fixed. Allow each partial view to conceal up to "+bounds.hidden+" structural categories, with a separate ±"+bounds.reader+" allowance on every recorded structural grade. Reuse one value per visit across adjacent windows.");
+    const labels=[["any_rise","Across all V falls"],["retained_rise","At original rises"],["with_erg_drop","V and ERG falls"],["retained_with_erg_drop","At original triples"]];
+    table(host,["Scope","Eligible","Seen","Possible"],labels.map(([key,label])=>{
+      const row=bounds.counts[key];
+      return [label,row.eligible,row.recorded,minmax(row.min_windows,row.max_windows)];
+    }),"Window counts only. Each row can require different corrections.");
+    const rr=bounds.counts.any_rise;
+    note(host,rr.eligible?"The minimum across V falls requires "+rr.min_changed_at_min+" changed eye-visits. Across the possible histories, "+
+        minmax(rr.min_animals,rr.max_animals)+" animals contribute. A correction can move an apparent rise into another week.":"No eligible V falls with both imaging grades observed at both visits.");
+    if (x.both[1]===1)att(host,"p","One animal accounts for all measured paired grade changes. The records cannot demonstrate replication across animals.","warning");
+  }
+  let serial=0, first=true;
+  function invalidate(msg){
+    serial++;
+    el("error").hidden=true;
+    set("error","");set("msg",msg||"");
+    set("dataBadge",get("fixture")==="own"?"Local input":"Fictional");
+    el("answer").replaceChildren();
+    note(el("answer"),msg||"Choose a source and select Check records.");
+  }
+  async function checkRecords(){
+    invalidate("Checking…");
+    const ticket=serial, source=get("fixture");
+    const params=["schedule","vd","sr","ed"].map(get);
+    let text;
+    try{
+      if(source==="own"){
+        const f=el("csv").files[0];
+        if(!f) throw new Error("Select a local CSV first.");
+        if(f.size>5000000) throw new Error("The file is larger than 5,000,000 bytes.");
+        let bytes;
+        try { bytes=new Uint8Array(await f.arrayBuffer()); }
+        catch { throw new Error("Could not read the selected file."); }
+        if(ticket!==serial) return;
+        if(bytes.some(v=>v>127)) throw new Error("Use only ASCII characters, without a byte-order mark.");
+        text=new TextDecoder("utf-8",{fatal:true,ignoreBOM:true}).decode(bytes);
+      }else{
+        text=tables.example[source];
+      }
+      const report=window.sameEyeAudit(text,...params);
+      const bounds=window.sameEyeUncertainty(text,...params,get("hd"),get("rg"));
+      const follow=window.sameEyePersistence(text,...params);
+      if(ticket!==serial) return;
+      drawAudit(report,bounds,follow,source);
+      set("msg","Checked locally. No file sent.");
+    }catch(e){
+      if(ticket!==serial) return;
+      invalidate("No results. Check the format and settings.");
+      set("error",e instanceof Error?e.message:"Input could not be checked.");
+      el("error").hidden=false;
+    }
+  }
+  function reset(){
+    for(const [id,value] of Object.entries({fixture:"persistence",csv:"",schedule:"0,7,14",vd:"1",sr:"1",ed:"20",hd:"1",rg:"0"})) el(id).value=value;
+    el("local").hidden=true;
+    first=false;invalidate("Cleared. Choose a source and select Check records.");
+  }
+  function activate(next){
+    for(const b of document.querySelectorAll("nav button")){
+      const on=b.dataset.view===next;
+      el(b.dataset.view).hidden=!on;
+      b.setAttribute("aria-pressed",String(on));
+    }
+    if(next==="audit"&&first){first=false;checkRecords();}
+  }
+  for(const b of document.querySelectorAll("nav button")) b.addEventListener("click",()=>activate(b.dataset.view));
+  for(const [ids,fn] of [[["budget","law"],visible],[["band","loss","px","fund"],thickness],
+                         [["ratio","sat","slope","err"],light]]){
+    for(const id of ids) el(id).addEventListener("input",fn);
+    fn();
+  }
+  el("compute").addEventListener("click",checkRecords);
+  el("clear").addEventListener("click",reset);
+  el("fixture").addEventListener("change",()=>{
+    const own=get("fixture")==="own";
+    el("csv").value="";
+    el("local").hidden=!own;
+    if(own) invalidate("Choose a local file and verify the scheduled visits.");
+    else {el("schedule").value="0,7,14";checkRecords();}
+  });
+  for(const id of ["csv","schedule","vd","sr","ed","hd","rg"]){
+    el(id).addEventListener(id==="csv"?"change":"input",()=>invalidate("Inputs changed. Select Check records to recalculate."));
+  }
+  window.addEventListener("pagehide",reset);
+  activate("vis");
+}());
+</script>
+</body></html>

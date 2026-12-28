@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · An offline tool for the first lab discussion
+
+[Save the workbench](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Explore.html) and open the file in a browser. Vary the placement of missed grades, challenge the thickness result and explore the optical assumptions. The archive panel runs scheduled same-eye counts, a three-visit persistence check and consistent grade changes across consecutive windows. Start with the fictional inputs. The [display and browser checks](app/README.md) cover computed results, local input, error handling and five screen widths.
+
 ## 28 December 2026 · Check the grade boundary and the value of retaining side labels
 
 A single vitreous-grade reread can remove either illustrative guarantee in the Auckland figures only across [the grade 1 to 2 boundary](read/README.md). An artificial swap of two mouse totals can remove both despite preserving group summaries. No evidence suggests that this swap occurred.
