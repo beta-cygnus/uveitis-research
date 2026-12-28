@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · What a visibility-only explanation would cost
+
+One hypothetical missed category can erase the only forced same-eye example. In the selected reading, nine one-grade under-readings placed across seven specific mouse-weeks can make all seven marked rises consistent with stable structure in both eyes. At a minimum starting vitreous grade of three, at most five remain explainable. Nothing establishes that even one miss occurred. [Exact counts and histories](model/README.md) and the [independent proof](proof/README.md) agree across 384 settings. [Visibility evidence](clarity/README.md) includes Bristol’s special lost-view code and explains why no calibrated correction is applied.
+
 ## 28 December 2026 · Same-eye visibility study opened
 
 We preserved the [source trajectories](source/README.md) and [analysis plan](model/PLAN.md) before calculating eye-specific visibility scenarios. The priorities are complete eye histories, an independent computational check, and a search for separately measured inflammation, structural damage and retinal function linked to the same eye. The plotted vitreous score measures visible findings. It is not a calibrated opacity meter.

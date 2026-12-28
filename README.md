@@ -9,7 +9,7 @@ Independent computational project for discussion with ocular inflammation resear
 | Question | Evidence and next test |
 |---|---|
 | Does the same eye show both grade changes? | [Auckland reconstruction](source/README.md) documents a forced example and explains why frequency is uncertain. |
-| Could a clearer view explain the structural rise? | [Analysis plan](model/PLAN.md) separates a flat score in both eyes from a tie in the sum. |
+| Could a clearer view explain the structural rise? | [Exact visibility analysis](model/README.md) and [independent check](proof/README.md) give the minimum number of missed eye-visits for a flat score in both eyes. [Optical evidence](clarity/README.md) limits the interpretation. |
 | Is retinal function preserved? | Seek a separate eye-linked measurement of retinal function. Match by side and visit before comparing changes. |
 | What has changed? | [Research updates](UPDATES.md) summarize completed work, caveats and current priorities. |
 
