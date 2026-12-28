@@ -45,6 +45,13 @@ const textAt = async (p,key) => (await p.locator("#"+key).innerText()).replace(/
   await p.selectOption("#err","5");
   assert.match(await textAt(p,"lightResult"),/25\.0%–46\.0%/);
   await p.selectOption("#err","0");
+  await nav("region");
+  assert.match(await textAt(p,"maxHidden"),/74\.3%/);
+  await p.selectOption("#share","10");
+  await p.selectOption("#noise","0");
+  assert.match(await textAt(p,"maxHidden"),/100\.0%/);
+  assert.match(await textAt(p,"reverse"),/90\.0% to 100\.0%/);
+  await p.selectOption("#share","25");await p.selectOption("#noise","5");
   await nav("audit");
   assert.match(await textAt(p,"answer"),/Still elevated 1 \/ 1/);
   await p.selectOption("#fixture","intervals");
@@ -88,7 +95,7 @@ const textAt = async (p,key) => (await p.locator("#"+key).innerText()).replace(/
   await p.selectOption("#fixture","persistence");
   for(const w of [1440,1024,768,390,320]){
    await p.setViewportSize({width:w,height:940});
-   for(const v of ["vis","thick","light","audit","guide"]){
+   for(const v of ["vis","thick","light","region","audit","guide"]){
     await nav(v);
     const overflow=await p.evaluate(()=>[document.documentElement.scrollWidth,window.innerWidth]);
     assert.ok(overflow[0]<=overflow[1]+1,v+" "+overflow);
@@ -97,6 +104,6 @@ const textAt = async (p,key) => (await p.locator("#"+key).innerText()).replace(/
   }
   assert.deepEqual(errs,[]);
   await p.close();
-  console.log("PASS 5 views at 5 widths, offline controls, 4 fictional examples, local LF/CRLF input, byte checks, label 5, stale result clearing, no outside requests.");
+  console.log("PASS 6 views at 5 widths, offline controls, 4 fictional examples, local LF/CRLF input, byte checks, label 5, stale result clearing, no outside requests.");
  }finally{await b.close();}
 })().catch(e=>{console.error(e);process.exitCode=1});

@@ -61,6 +61,7 @@ h4{font-size:1.04rem;font-weight:650;line-height:1.38}
 .metric.sky b{color:var(--sky)}
 .badge{margin:1.3rem 0 .85rem;font:400 3.2rem/1.13 Georgia,serif;color:var(--sea);letter-spacing:-.035em}
 .caption{font-weight:500;font-size:1.06rem}
+#graphic{margin-top:1em}
 .math,code,.warning{display:block;padding:.75rem .9rem;background:var(--shade);border-radius:4px;margin:.9rem 0;font-variant-numeric:tabular-nums}
 code{overflow-wrap:anywhere;font-size:.9rem}
 .warning{background:var(--pale);font-size:.94rem}

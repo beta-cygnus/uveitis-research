@@ -21,6 +21,7 @@
 <button data-view="vis" aria-pressed="true">Visibility</button>
 <button data-view="thick" aria-pressed="false">Thickness &amp; ERG</button>
 <button data-view="light" aria-pressed="false">Optics</button>
+<button data-view="region" aria-pressed="false">Local function</button>
 <button data-view="audit" aria-pressed="false">Check records</button>
 <button data-view="guide" aria-pressed="false">Evidence</button>
 </nav>
@@ -108,6 +109,7 @@
 </div>
 <p class="refs">See the <a href="https://edoc.ub.uni-muenchen.de/8806/1/Eckenweiler_Judith.pdf#page=120">source table</a>, <a href="@@REPO@@optics/README.md">paired profile checks</a> and <a href="https://doi.org/10.1016/j.visres.2007.04.020">light-adapted response evidence</a>.</p>
 </section>
+@@SPATIAL@@
 @@ARCHIVE@@
 @@GUIDE@@
 </main>

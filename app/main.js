@@ -124,6 +124,8 @@
         percent((1-r)/(1+r))+" per reading. The ranges show compatibility only.");
   }
 
+  /* REGIONAL */
+
   function drawAudit(report, bounds, later, missing, source){
     const host=el("answer"), x=report.all, z=report.by_visibility.clear, l=later.all;
     host.replaceChildren();
@@ -241,11 +243,13 @@
       el(b.dataset.view).hidden=!on;
       b.setAttribute("aria-pressed",String(on));
     }
+    if(next==="region")regional();
     if(next==="audit"&&first){first=false;checkRecords();}
   }
   for(const b of document.querySelectorAll("nav button")) b.addEventListener("click",()=>activate(b.dataset.view));
   for(const [ids,fn] of [[["budget","law"],visible],[["band","loss","px","fund"],thickness],
-                         [["ratio","sat","slope","err"],light]]){
+                         [["ratio","sat","slope","err"],light],
+                         [["share","increase","startSat","power","noise","other"],regional]]){
     for(const id of ids) el(id).addEventListener("input",fn);
     fn();
   }
@@ -261,6 +265,7 @@
   for(const id of ["csv","schedule","vd","sr","ed","hd","rg"]){
     el(id).addEventListener(id==="csv"?"change":"input",()=>invalidate("Inputs changed. Select Check records to recalculate."));
   }
+  window.addEventListener("resize",()=>{ if(!el("region").hidden)regional(); });
   window.addEventListener("pagehide",reset);
   activate("vis");
 }());

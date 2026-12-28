@@ -1,6 +1,6 @@
 # Same-eye research tasks
 
-**2026-12-28 UTC** · 33 of 37 project tasks complete · 2 active · 2 planned · 3 independent evidence needs.
+**2026-12-28 UTC** · 35 of 37 project tasks complete · 2 active · 0 planned · 3 independent evidence needs.
 
 All four available workers contributed. The diagram groups related tasks. The register gives the specific dependencies, including cross-links. A completed calculation can rule out a proposed inference. External questions are separate from the completion count.
 
@@ -32,7 +32,7 @@ All four available workers contributed. The diagram groups related tasks. The re
 | F6 | done | **[Optical effect on ERG](optics/README.md)** · Quantify optical changes compatible with amplitude ratios and challenge a simple model | F4 | Methods |
 | F7 | done | **[Decision and prior work](value/README.md)** · Challenge novelty and define a decision worth changing | F1 T4 | Evidence |
 | F8 | done | **[Local versus global function](linked/README.md)** · Verify explicitly linked formal fields and full-field electrical follow-up in human reports | F5 | Evidence |
-| F9 | active | **Spatial response model** · Quantify when an unchanged global measurement can hide a local change | F6 F8 | Lead |
+| F9 | done | **[Spatial response model](spatial/README.md)** · Quantify when an unchanged global measurement can hide a local change | F6 F8 | Lead |
 
 ## Anatomy
 
@@ -65,10 +65,10 @@ All four available workers contributed. The diagram groups related tasks. The re
 | ID | Status | Work | Requires | Owner |
 |---|---|---|---|---|
 | H1 | done | **[Offline workbench](Explore.html)** · Exercise assumptions and a fictional archive offline on desktop and mobile | M4 V4 V6 F6 T2 T5 | Lead |
-| H5 | active | **[Expanded lab controls](app/README.md)** · Cross-check missing views and spatial response controls on synthetic examples | H1 T8 F9 | Lead |
+| H5 | done | **[Expanded lab controls](app/README.md)** · Cross-check missing views and spatial response controls on synthetic examples | H1 T8 F9 | Lead |
 | H2 | done | **[Reproduction and scaling](replay/README.md)** · Time identical work on one, two and four workers and test a held-out Amdahl prediction | V5 F5 M5 T2 | Lead |
-| H3 | planned | **Lab decision brief** · Provide a one-meeting archive proposal, alternatives and stopping criteria | V6 V7 F6 F7 M6 M7 T3 T4 T5 T6 T7 T8 T9 F8 F9 H1 H5 | Lead |
-| H4 | planned | **Release checks** · Check the extracted package, references and public repository | H2 H3 | Lead |
+| H3 | active | **Lab decision brief** · Provide a one-meeting archive proposal, alternatives and stopping criteria | V6 V7 F6 F7 M6 M7 T3 T4 T5 T6 T7 T8 T9 F8 F9 H1 H5 | Lead |
+| H4 | active | **Release checks** · Check the extracted package, references and public repository | H2 H3 | Lead |
 
 ## External
 

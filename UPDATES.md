@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Simulate when optical gain could hide a local response loss
+
+The [new local function view](app/README.md) asks how large a loss could leave the measured whole-eye amplitude unchanged. In one invented [scenario](spatial/README.md), complete loss of a region supplying 10% of the response is offset exactly by 25% more effective light at half saturation and unit exponent. Different gains, timing or changes elsewhere can break that calculation. [An exact ambiguity](evidence/Identification.md) also explains why additional uncalibrated strengths may not separate attenuation from response loss.
+
+We verified 1,665 common-gain cases, 324 unequal-gain scenarios and 1,260 finite reverse-direction checks. The [offline verification driver](verify.py) passed all 66 commands with the optional browser check. These tests establish computational consistency. None supplies empirical regional weights.
+
 ## 28 December 2026 · Replay the source choices
 
 The [source reconstruction](source/PROVENANCE.md) records the nine ambiguous readings and reproduces 27 candidate paths and 25 reading rows. Group summaries alone retain two OCT layer readings. Marker fragments and drawing order favor one under explicit assumptions. The wider 96 combinations meeting the structural limits remain in the sensitivity analysis. These are readings of the same published plots.

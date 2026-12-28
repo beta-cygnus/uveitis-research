@@ -22,6 +22,7 @@ Independent computational project for discussion with ocular inflammation resear
 | Is retinal function preserved? | [Rat evidence](ledger/README.md), [search record](ledger/SEARCH.md) and [eye-linked animal examples](adjacent/README.md) show what the data support. [Veterinary records](vet/README.md) illustrate the cost of unknown anatomy and changing clarity. |
 | Which other studies constrain the question? | [Disease cohorts](human/README.md) distinguish anterior relapse, retinal anatomy and functional classification. A [masked mouse study](zhu/README.md) shows why unknown units and chart uncertainty matter. |
 | Could a clearer eye change the recorded ERG? | [Optical sensitivity](optics/README.md) shows why the response curve and recording error can matter as much as light loss. |
+| Could full-field recovery hide focal loss? | [Regional response model](spatial/README.md) and [empirical caveats](evidence/README.md) show how optical gain might offset a local loss. [An exact counterexample](evidence/Identification.md) shows why multiple strengths may still leave that loss unidentified. |
 | Could field coverage change a measurement? | [Scar-area model](fields/README.md) tests obscuration, denominator choices and repeated coverage without assigning an anatomical grade. |
 | Can the comparison run locally? | [Offline auditor](archive/README.md) checks scheduled eye visits, grade thresholds, ERG and missingness. The [browser calculation](webcheck/README.md) has a matching interface. The example is fictional. |
 | Which declines are absent from complete cases? | [Measured vitreous falls](missing/README.md) keep lost structural views. A separate [joint calculation](denominator/README.md) varies missing grades when the total number of declines is itself uncertain. |
@@ -30,6 +31,10 @@ Independent computational project for discussion with ocular inflammation resear
 | Are the endpoints independent? | [A Bristol example](anchors/README.md) uses some of the same marked regions in two domains. [Same-eye human observations](linked/README.md) separate global recovery and local function. An [equal-slot comparison](reread/README.md) tests whether earlier mouse grades add value. |
 | Does more parallel work help? | [Timing study](replay/README.md) checks the same 80,000 simulations at one, two and four workers. |
 | What has changed? | [Research updates](UPDATES.md) summarize completed work, caveats and current priorities. |
+
+## Reproduce the calculations
+
+From a local copy of this project with Python 3.11 or newer, run `python -B verify.py --python-only`. Add Node 18+ and use `python -B verify.py --jobs 4` for the browser-calculation comparisons. The optional `--browser` also requires Playwright and local Chromium. No study images or new downloads are required for these checks.
 
 ## Evidence standards
 

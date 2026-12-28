@@ -43,9 +43,10 @@ for (const [,tag,id] of page.matchAll(/<(\w+)\b[^>]*?\sid="([^"]+)"/g)) {
 const get = id => items.get(id);
 const assign = values => Object.entries(values).forEach(([id,v]) => { get(id).value = String(v); });
 assign({budget:9, law:"together", band:5, loss:0, px:2, fund:"none",
-        ratio:"repeat", sat:50, slope:1, err:0});
+        ratio:"repeat", sat:50, slope:1, err:0, share:25, increase:25, startSat:50, power:1, noise:5, other:0});
 const document = {
   createElement: tag => new Item(tag),
+  createElementNS: (ns,tag) => new Item(tag),
   getElementById: get,
   querySelectorAll: () => []
 };
@@ -152,4 +153,17 @@ for (const [ratio, key, r] of [["repeat","t1_t2",238/307],["later","t1_t3",238/3
 }
 assert.equal(checked, 720);
 assert.equal(tableRows, 108);
-console.log("PASS 208 placement rows, 1080 overlap choices, 720 optical cases including 108 reference intervals.");
+const regionalRows=rows("spatial/scenarios.csv").filter(r=>r.loss==="1");
+for (const row of regionalRows) {
+  const pct=x=>Math.round(Number(x)*100);
+  render({share:pct(row.w),increase:pct(row.qhi)-100,startSat:pct(row.s),power:row.n,noise:pct(row.e),other:pct(row.c)});
+  checkPct(get("maxHidden").find("p")[0].textContent,+row.max_loss_at_one);
+  const force=get("force").textContent;
+  if(row.min_loss_forced_drop_20==="") assert(force.includes("not guarantee"));
+  else checkPct(force.match(/[0-9.]+%/)[0],+row.min_loss_forced_drop_20);
+  const ends=get("reverse").textContent.match(/[0-9.]+%/g);
+  checkPct(ends[0],+row.ratio_min);checkPct(ends[1],+row.ratio_max);
+  assert.equal(get("graphic").find("circle").length,1);
+}
+assert.equal(regionalRows.length,555);
+console.log("PASS 208 placement rows, 1080 overlap choices, 720 optical cases including 108 reference intervals, 555 regional settings.");

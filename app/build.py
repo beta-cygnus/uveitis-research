@@ -49,7 +49,7 @@ def data():
 def build():
     d = json.dumps(data(),ensure_ascii=True,allow_nan=False,separators=(',',':'))
     segments = [read('webcheck/same-eye.js').strip(),
-                "const tables = "+d.replace('<','\\u003c')+";\n"+read('app/main.js').strip()]
+                "const tables = "+d.replace('<','\\u003c')+";\n"+read('app/main.js').strip().replace('/* REGIONAL */',read('app/region.js').strip())]
     hashes = []
     scripts = []
     for raw in segments:
@@ -59,6 +59,7 @@ def build():
         hashes.append("'sha256-"+sha+"'")
         scripts.append('<script>'+code+'</script>')
     html = (read('app/page.template').replace('@@ARCHIVE@@\n@@GUIDE@@',read('app/records.template'))
+            .replace('@@SPATIAL@@',read('app/spatial.template'))
             .replace('@@SCRIPTS@@','\n'.join(scripts))
             .replace('@@HASHES@@',' '.join(hashes)).replace('@@CSS@@',read('app/style.css'))
             .replace('@@REPO@@','https://github.com/beta-cygnus/uveitis-research/blob/main/'))
