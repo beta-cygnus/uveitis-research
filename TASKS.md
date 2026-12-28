@@ -1,6 +1,6 @@
 # Bristol · Would a recording change alter the research conclusion?
 
-**2026-12-28 22:43 UTC** · 5 of 12 complete · 2 active · 5 planned. Three external validation questions remain open.
+**2026-12-28 22:45 UTC** · 6 of 12 complete · 3 active · 3 planned. Three external validation questions remain open.
 
 [Current analysis](validation/next/limits/PLAN.md) · [Complete task table](tasks.csv) · [Archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) · [Data requirements](validation/PLAN.md)
 
@@ -17,11 +17,11 @@ flowchart LR
     U01 --> U04
     U05["U05 · Revisit the three gaps"]:::done
     U01 --> U05
-    U06["U06 · Test the published comparison"]:::active
+    U06["U06 · Test the published comparison"]:::done
     U01 --> U06
     U07["U07 · Test independent recordings"]:::active
     U03 --> U07
-    U08["U08 · Stress the gain assumptions"]:::planned
+    U08["U08 · Stress the gain assumptions"]:::active
     U06 --> U08
     U03 --> U08
     U09["U09 · Verify numerical claims"]:::planned
@@ -34,7 +34,7 @@ flowchart LR
     U08 --> U10
     U04 --> U10
     U02 --> U10
-    U11["U11 · Check the schedule"]:::planned
+    U11["U11 · Check the schedule"]:::active
     U06 --> U11
     U12["U12 · Verify the public package"]:::planned
     U09 --> U12
@@ -52,12 +52,12 @@ flowchart LR
 | U03 | done | **[Look for measured gain](validation/next/limits/Gain.md)** · Distinguish electrical calibration from contact and biological variability. | U01 |
 | U04 | done | **[Measure trough sensitivity](validation/next/limits/markers/README.md)** · Compare readings of an independent stored waveform and check units. | U01 |
 | U05 | done | **[Revisit the three gaps](validation/next/limits/evidence/README.md)** · Check the other leads and independent series against the criteria. | U01 |
-| U06 | active | **Test the published comparison** · Bound the dark response contrast after removing a shared trough. | U01 |
+| U06 | done | **[Test the published comparison](validation/next/limits/Contrast.md)** · Bound the dark response contrast after removing a shared trough. | U01 |
 | U07 | active | **Test independent recordings** · Show what actual repeat measurements can constrain. | U03 |
-| U08 | planned | **Stress the gain assumptions** · Find recording differences needed to erase the group comparison. | U06 U03 |
+| U08 | active | **Stress the gain assumptions** · Find recording differences needed to erase the group comparison. | U06 U03 |
 | U09 | planned | **Verify numerical claims** · Reproduce the bounds and challenge the assumptions. | U04 U07 U08 U02 |
 | U10 | planned | **Evaluate value for Bristol** · Show an actionable use and when to stop. | U05 U08 U04 U02 |
-| U11 | planned | **Check the schedule** · Prove a feasible allocation and compare predicted and actual run times. | U06 |
+| U11 | active | **Check the schedule** · Prove a feasible allocation and compare predicted and actual run times. | U06 |
 | U12 | planned | **Verify the public package** · Check the release against the public commit. | U09 U10 U11 |
 
 Four researchers can cover the source, gain, waveform and evidence searches at once. The lead can also start the group comparison without waiting for the source searches. The unit-time path U01 → U03 → U07 → U09 → U12 needs at least five stages. A measured software speedup applies only to the timed calculation.

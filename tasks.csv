@@ -161,12 +161,12 @@ U02,Source,Check the Shayan records,"Verify public files, marker definitions and
 U03,Lead,Look for measured gain,Distinguish electrical calibration from contact and biological variability.,U01,done,2026-12-28 22:43:33,validation/next/limits/Gain.md
 U04,Waveforms,Measure trough sensitivity,Compare readings of an independent stored waveform and check units.,U01,done,2026-12-28 22:43:33,validation/next/limits/markers/README.md
 U05,Evidence,Revisit the three gaps,Check the other leads and independent series against the criteria.,U01,done,2026-12-28 22:43:33,validation/next/limits/evidence/README.md
-U06,Lead,Test the published comparison,Bound the dark response contrast after removing a shared trough.,U01,active,2026-12-28 22:37:50,validation/next/limits/Contrast.md
+U06,Lead,Test the published comparison,Bound the dark response contrast after removing a shared trough.,U01,done,2026-12-28 22:45:46,validation/next/limits/Contrast.md
 U07,Repeat data,Test independent recordings,Show what actual repeat measurements can constrain.,U03,active,2026-12-28 22:43:33,validation/next/limits/repeat/README.md
-U08,Methods,Stress the gain assumptions,Find recording differences needed to erase the group comparison.,U06 U03,planned,2026-12-28 22:37:50,validation/next/limits/Bounds.md
+U08,Methods,Stress the gain assumptions,Find recording differences needed to erase the group comparison.,U06 U03,active,2026-12-28 22:45:46,validation/next/limits/Bounds.md
 U09,Independent check,Verify numerical claims,Reproduce the bounds and challenge the assumptions.,U04 U07 U08 U02,planned,2026-12-28 22:37:50,validation/next/limits/Checks.md
 U10,Review,Evaluate value for Bristol,Show an actionable use and when to stop.,U05 U08 U04 U02,planned,2026-12-28 22:37:50,validation/next/limits/README.md
-U11,Performance,Check the schedule,Prove a feasible allocation and compare predicted and actual run times.,U06,planned,2026-12-28 22:37:50,validation/next/limits/Schedule.md
+U11,Performance,Check the schedule,Prove a feasible allocation and compare predicted and actual run times.,U06,active,2026-12-28 22:45:46,validation/next/limits/Schedule.md
 U12,Release,Verify the public package,Check the release against the public commit.,U09 U10 U11,planned,2026-12-28 22:37:50,validation/next/limits/Release.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md

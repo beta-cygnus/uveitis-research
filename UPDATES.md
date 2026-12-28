@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Test the reported Shayan group comparison
+
+After subtracting the a-wave change, the [peak change difference](validation/next/limits/Contrast.md) spans **+81.6 to +96.3 µV** at week 8 and **+68.3 to +82.2 µV** at week 12. This covers chart readings and rounding only. A shared trough shift cannot explain it under complete bilateral weighting with common traces. [Missing-eye stress cases](validation/next/limits/verify/README.md) show why the roster matters. [Independent mouse amplitudes](validation/next/limits/scales/README.md) set up a [gain simulation](validation/next/limits/Stress.md). All three external tests remain open.
+
 ## 28 December 2026 · Separate actual marking sensitivity from amplifier drift
 
 [Independent stored signals](validation/next/limits/markers/README.md) show that moving the positive peak alone can imply 7.52–9.16 µV of apparent trough movement. [Gain review](validation/next/limits/Gain.md) distinguishes impedance, electrode position, amplitude ratios and voltage checks. [Newly examined chronic mouse results](validation/next/limits/evidence/README.md) supply seven matched light levels at two times. A 20% summary depends on the chosen level. No linked eye key or new external validation.
