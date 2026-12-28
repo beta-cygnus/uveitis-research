@@ -26,6 +26,8 @@ Independent computational project for discussion with ocular inflammation resear
 
 **[Which score would trigger a review?](components/README.md)** The only forced example occurs while the overall score rises. A different interval has a flat score despite a two-point structural rise. [Two algorithms](components/independent/README.md) agree across 24 settings. The [second facility](outside-transfer/README.md) also shows why a fixed comparison side can matter even when the pattern across lighting conditions differs.
 
+**[A one-category stress](components/Visibility.md)** can remove the only disagreement with the total or create a new one. [Opposite eye changes](flip/README.md) are visible in another experimental record. The [human table](serial/README.md) links declining vitreous grades and repeated ERG amplitudes. The [matched selection check](outside-transfer/matched/README.md) compares assumptions across two mouse recording programs.
+
 ## Where to start
 
 | Question | Evidence and next test |

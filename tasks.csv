@@ -62,12 +62,18 @@ Y24,Lead,Separate clinical score components,Quantify whether one score could obs
 Y30,Animal,Missing cell grades,Check an example where absent flare and cell grading diverge,Y20,done,2026-12-28 06:54:43,partial-link/README.md
 Y25,Rodent,Independent score solution,Verify the exact same-eye limits with a second algorithm and bounded toy histories,Y19,done,2026-12-28 07:00:01,components/independent/README.md
 Y26,Animal,Design across facilities,Test the side assignment rule in an independent monitoring program and report sensitivity,Y20 Y22,done,2026-12-28 07:00:01,outside-transfer/README.md
-Y27,Evidence,Repeat amplitude search,Check additional longitudinal series for repeat quality-controlled absolute values and eye linkage,Y23,active,2026-12-28 06:54:43,validation/Serial.md
-Y28,Lead,Score and visibility,"Test earlier grade errors, caption exclusions and stability of whole-score decisions",Y24,active,2026-12-28 07:00:01,components/Visibility.md
-Y29,Lead,Offline decision aid,Explore score and side assumptions with no server or uploads and verify offline use,Y24 Y26 Y28,planned,2026-12-28 06:54:43,Validation.html
-Y31,Animal,Match sampling schemes,Test the two archives using the same selection rule and stress the effect of missing outcomes,Y26,active,2026-12-28 07:00:01,outside-transfer/matched/README.md
-Y32,Rodent,Check human timing and overlap,Independently verify timing and population overlap for the newly located human series,Y25,active,2026-12-28 07:00:01,validation/Overlap.md
-Y08,Lead,Cross-check linkage,"Verify best candidates, population independence, endpoint keys and exclusions",Y02 Y03 Y04 Y05 Y07 Y12 Y13 Y14 Y15 Y16 Y17 Y18 Y19 Y20 Y21 Y22 Y23 Y24 Y25 Y26 Y27 Y28 Y30 Y31 Y32,planned,2026-12-28 06:16:41,validation/evidence.csv
+Y27,Evidence,Repeat amplitude search,Check additional longitudinal series for repeat quality-controlled absolute values and eye linkage,Y23,done,2026-12-28 07:07:34,serial/README.md
+Y28,Lead,Score and visibility,"Test earlier grade errors, caption exclusions and stability of whole-score decisions",Y24,done,2026-12-28 07:07:34,components/Visibility.md
+Y31,Animal,Match sampling schemes,Test the two archives using the same selection rule and stress the effect of missing outcomes,Y26,done,2026-12-28 07:07:34,outside-transfer/matched/README.md
+Y32,Rodent,Check human timing and overlap,Independently verify timing and population overlap for the newly located human series,Y25,done,2026-12-28 07:07:34,validation/Overlap.md
+Y33,Rodent,Structure and ERG keys,Check whether public structure and function spreadsheets actually share animal and side identifiers,Y32,active,2026-12-28 07:07:34,function-check/README.md
+Y34,Animal,Lesion masks on unchanged images,"Check repeat reader markings on identical fields, independently of new lesions",Y31,active,2026-12-28 07:07:34,exposure/README.md
+Y35,Evidence,Separate replay and paired grades,Recompute possible visibility effects without the first algorithm and test opposing eye changes,Y27,done,2026-12-28 07:07:34,components/vcheck/README.md
+Y36,Lead,Rabbit repeatability,Test agreement of longitudinal and fellow-eye classifications on actual repeated ERGs,Y28,active,2026-12-28 07:07:34,repeat/README.md
+Y37,Rodent,Opposite eye movements,Check whether a steady bilateral sum conceals opposing eye movements in experimental uveitis,Y32,done,2026-12-28 07:07:34,flip/README.md
+Y38,Evidence,Repeatability audit,"Check rabbit time, strength, amplitude unit, quality evidence and joins independently",Y35,active,2026-12-28 07:07:34,repeat/Audit.md
+Y29,Lead,Offline decision aid,Explore score and side assumptions with no server or uploads and verify offline use,Y24 Y26 Y28 Y36,planned,2026-12-28 06:54:43,Validation.html
+Y08,Lead,Cross-check linkage,"Verify best candidates, population independence, endpoint keys and exclusions",Y02 Y03 Y04 Y05 Y07 Y12 Y13 Y14 Y15 Y16 Y17 Y18 Y19 Y20 Y21 Y22 Y23 Y24 Y25 Y26 Y27 Y28 Y30 Y31 Y32 Y33 Y34 Y35 Y36 Y37 Y38,planned,2026-12-28 06:16:41,validation/evidence.csv
 Y09,Lead,Decide lab value,State which external questions changed and specify the next test capable of changing a lab conclusion,Y08,planned,2026-12-28 06:16:41,validation/README.md
 Y10,Lead,Audit parallel work,Separate observed agent overlap from numerical speedup and identify serial dependencies,Y06 Y08,planned,2026-12-28 06:16:41,parallel/Work.md
 Y11,Lead,Verify and release,"Check calculations, public package, summaries and task dependencies",Y09 Y10 Y29,planned,2026-12-28 06:16:41,validation/Verification.md

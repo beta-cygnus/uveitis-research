@@ -2,6 +2,14 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Located repeated same-eye recordings and checked which visits could change the score result
+
+In [a historical birdshot series](serial/README.md), across 12 eyes in six people whose bilateral vitreous cells went from detectable to quiet, mean bright scotopic amplitude rose but five values fell. One fell at least 25%. [Independent reading](validation/Overlap.md) confirmed timing differences, cohort overlap and an ambiguous angiography label. No synchronized record of image and trace quality was recovered.
+
+[A single missed grade](components/Visibility.md) can take the whole-score disagreement from 1/12 to 0/12 or 2/12. An [independent calculation](components/vcheck/README.md) identifies a different route to 2/13 through a formerly tied total. [Opposing movements](flip/README.md) hidden by stable sums occur in one illustrated animal series. These anterior eye grades give no retinal replication.
+
+[Matching selection rules](outside-transfer/matched/README.md) preserves different dark–light orderings between the two mouse archives. Deleting seven extreme observations changes the ordering in Paris. [Current work](TASKS.md) includes a [planned rabbit repeatability comparison](repeat/PLAN.md), checks of cross-study keys and a repeated-reader analysis on unchanged photographs.
+
 ## 28 December 2026 · Tested all feasible eye histories under four definitions of a decline
 
 In these [six published mice](components/README.md), the vitreous score fell 23 times across 66 weekly intervals. S, a structural grade, rose in seven of the 23. The complete score fell 12 times with one S rise. That one disappears if we omit visits where the plot and caption conflict. The M4 interval forcing a same-eye event has a **rising** complete score. This is a comparison of ordinal grades. The data cannot date tissue damage.

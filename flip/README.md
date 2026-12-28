@@ -1,0 +1,14 @@
+# Two opposite eye changes hidden by a constant sum
+
+**One illustrated tree shrew time course, two selected intervals.** In Hu et al. (2022), [Figure 1, uppercase T](https://doi.org/10.3389/fimmu.2022.889596), the black left-eye trace moves from clinical score 1 to 0 as the green right-eye trace moves from 0 to 1. This happens at approximately days **18–21** and **67–75**. Each interval links adjacent plotted markers. The combined score remains 1 in both examples.
+
+Thus an unchanged sum can hide opposing movements of clinically graded inflammation in this experimental uveitis example. These are slit-lamp scores. They do not identify posterior structural damage, vitreous OCT grade, visibility or ERG. Both examples come from the same selected chart. Neither a frequency nor the likelihood of cancellation in another species can be estimated here. Keep the separate recorded sides when available.
+
+## Audit trail
+
+* [Article PDF, page 4](https://pmc-oa-opendata.s3.amazonaws.com/PMC9196886.1/PMC9196886.1.pdf#page=4) · [Publisher figure](https://www.frontiersin.org/files/Articles/889596/xml-images/fimmu-13-889596-g001.webp) · [Supplement](https://pmc-oa-opendata.s3.amazonaws.com/PMC9196886.1/DataSheet_1.pdf). The supplemental tables and figures do not provide a repeated eye-by-visit key for the other endpoints. The time-course examples cannot be joined to fundus or tissue illustrations by order.
+* The PDF contains one 4094 × 2197 JPEG for the whole figure. In panel T its local legend agrees with the figure caption. Some nearby panels show a different colour order. This check uses only T. Switching the labels globally would preserve the opposite movement.
+* With the top left of the embedded image as origin, days 0 and 90 are near x = 2299.5 and 2758.5 (5.1 pixels/day, 25.5 per labelled 5-day interval). Markers at x = 2391, 2406, 2641, 2682 give the four approximate days. The score 0 and 1 ticks are near y = 889.5 and 650.5. Independently moving points and ticks by one horizontal pixel preserves order. A three-pixel vertical perturbation preserves each grade when rounded to the nearest half-point. These are plotting checks. Dates are approximate and no missing visits are inferred.
+* Run `python -B flip/check.py` from the project root to check the recorded coordinates, directions and sums without dependencies. Add `--pdf PATH` with the unmodified local article PDF, pypdf and Pillow to verify the embedded image digest and inspect the black and green marker neighbourhoods. This optional check validates the selected pixel regions, leaving the legend interpretation and point selection to the reader. Neither mode downloads or writes files.
+
+Source credit belongs to Hu and colleagues, *Frontiers in Immunology* 13, 889596 (2022), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Derived chart readings only.

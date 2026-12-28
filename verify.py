@@ -48,8 +48,10 @@ CORE = (
     "outside/outside.py", "outside/test_outside.py", "partial-link/check.py",
     "theses/vectors.py", "components/input.py",
     "components/summary.py", "components/limits.py", "components/test_limits.py",
-    "components/independent/test_graph.py", "outside-transfer/transfer.py",
-    "outside-transfer/test_transfer.py",
+    "components/independent/test_graph.py", "components/visibility.py", "components/vcheck/check.py",
+    "outside-transfer/transfer.py",
+    "outside-transfer/test_transfer.py", "outside-transfer/matched/matched.py",
+    "outside-transfer/matched/test_matched.py", "flip/check.py",
 )
 EXAMPLES = {
     "archive/archive.py": ("same-eye-v1", {"all.joint": [2, 1], "all.joint_upper": [5, 3]}),
@@ -63,7 +65,7 @@ EXAMPLES = {
     "denominator/denominator.py": ("same-eye-denominator-v1", {"hypothetical.lower.fraction": "1/2",
                                                               "hypothetical.upper.fraction": "2/3"}),
 }
-NODE = ("webcheck/parity.py --page Explore.html", "webcheck/extended.py", "app/display.cjs", "webcheck/boundary.cjs")
+NODE = ("webcheck/parity.py --page Explore.html", "webcheck/extended.py", "app/display.cjs", "webcheck/boundary.cjs", "serial/check.cjs")
 
 
 def commands(python_only, browser):

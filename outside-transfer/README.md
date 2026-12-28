@@ -21,6 +21,8 @@ Eight dark pairs meet the right criterion and three the left. Light counts are 1
 
 The rule is illustrative. These probabilities cannot establish disease frequency, false-positive rates or an optical effect. Keep the observed side, condition and selection rule when comparing records.
 
+A [matched selection analysis](matched/README.md) checks whether the result is explained by the sampling rule, missing pairs or extreme values.
+
 ## Verification
 
 [Scenarios](scenarios.csv) cover all three cutoffs and group sizes. [Sensitivity](sensitivity.csv) reports extrema within each condition. Probabilities are fractions of one, differences in percentage points. [Code](transfer.py) enumerates selected counts from right-only, left-only and neither by multiplying binomial coefficients, then enumerates balanced assignments within each sample. A separate calculation tracks attainable paired counts after omissions. [Tests](test_transfer.py) invert factorial moments and exhaust small cases.

@@ -38,7 +38,7 @@ Only the vitreous definition forces an event. Its lower bound remains one if S m
 
 ## Reproduction
 
-[Analysis plan](PLAN.md) · [Numerical projection](projection.csv) · [Exact bounds](bounds.csv) · [Constructed histories](witnesses.csv) · [Second algorithm](independent/README.md) · [Visibility question](Visibility-plan.md)
+[Analysis plan](PLAN.md) · [Numerical projection](projection.csv) · [Exact bounds](bounds.csv) · [Constructed histories](witnesses.csv) · [Second algorithm](independent/README.md) · [Visibility sensitivity](Visibility.md) · [Independent check](vcheck/README.md)
 
 Use Python 3.10 or newer in the project root. The default commands read and compare existing files. The projection is checked against four panel fingerprints. Adding `--pdf PATH` to the first command with pypdf 6.21.4 installed recomputes the projection from the [original file](../theses/README.md). The underlying grading figures are also published in [Appendix A](https://www.mdpi.com/2227-9059/11/7/2022#app1-biomedicines-11-02022), CC BY 4.0. This project distributes calculated summaries and hypothetical allocations. It does not redistribute the thesis.
 
