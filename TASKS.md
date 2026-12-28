@@ -1,6 +1,6 @@
 # Bristol · Shayan and independent repeat measurements
 
-**2026-12-28 21:26 UTC** · 19 of 20 complete · 1 active · 0 planned · three external questions open.
+**2026-12-28 21:30 UTC** · 20 of 20 complete · 0 active · 0 planned · three external questions open.
 [Current task graph](SameEye.svg) · [Performance checks](validation/next/parallel/README.md)
 
 [Analysis decisions](validation/next/PLAN.md) · [Minipig addition](validation/next/pig/PLAN.md) · [Validation requirements](validation/PLAN.md) · [Prior graph](Mouse.svg) · [All dependencies](tasks.csv)
@@ -61,7 +61,7 @@ flowchart LR
     N13["N13 · Verify parallel speed"]:::done
     N10 --> N13
     N18 --> N13
-    N14["N14 · Publish verified kit"]:::active
+    N14["N14 · Publish verified kit"]:::done
     N12 --> N14
     N13 --> N14
     classDef done fill:#e3f4ef,color:#0c5049,stroke:#8fc7bb
@@ -90,7 +90,7 @@ flowchart LR
 | N11 | done | **[Cross-check simulations](validation/next/Checks.md)** · Independently verify arithmetic and source interpretations, including failures. | N08 N09 N10 N18 N20 |
 | N12 | done | **[Reassess impact](validation/next/README.md)** · State separately what an archive review can test and which questions remain open. | N02 N03 N04 N11 |
 | N13 | done | **[Verify parallel speed](validation/next/parallel/README.md)** · Check the schedule and Amdahl prediction against measured numerical work. | N10 N18 |
-| N14 | active | **Publish verified kit** · Replay clean published code, verify the deliverables and publish the handoff. | N12 N13 |
+| N14 | done | **[Publish verified kit](validation/next/Verification.md)** · Replay clean published code, verify the deliverables and publish the handoff. | N12 N13 |
 
 ## How much parallel work fits?
 

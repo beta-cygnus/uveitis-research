@@ -146,7 +146,7 @@ N20,Lead,Bound changes in detection,Calculate the visibility or field change nee
 N11,Audit,Cross-check simulations,"Independently verify arithmetic and source interpretations, including failures.",N08 N09 N10 N18 N20,done,2026-12-28 21:26:20,validation/next/Checks.md
 N12,Review,Reassess impact,State separately what an archive review can test and which questions remain open.,N02 N03 N04 N11,done,2026-12-28 21:26:20,validation/next/README.md
 N13,Performance,Verify parallel speed,Check the schedule and Amdahl prediction against measured numerical work.,N10 N18,done,2026-12-28 21:03:43,validation/next/parallel/README.md
-N14,Release,Publish verified kit,"Replay clean published code, verify the deliverables and publish the handoff.",N12 N13,active,2026-12-28 21:26:20,validation/next/Verification.md
+N14,Release,Publish verified kit,"Replay clean published code, verify the deliverables and publish the handoff.",N12 N13,done,2026-12-28 21:30:01,validation/next/Verification.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md
 Q3,External,Functional endpoint,Quality-qualified linked amplitudes with the same measure and units over time,F2 M3,external,2026-12-28 04:16:55,mouse/README.md

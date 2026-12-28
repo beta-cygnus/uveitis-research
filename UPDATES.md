@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Bristol archive kit
+
+[Download the kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-archive/Bristol-Archive-Kit.zip) or just [the offline explorer](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-archive/SameEye.html). The [release candidate](https://github.com/beta-cygnus/uveitis-research/tree/b314d07e9e348a18256f8ac267fd24e86a89d95a) was reproduced from GitHub. [Verification and complete project](validation/next/Verification.md) · [20-task graph](SameEye.svg) · [Evidence still needed](validation/PLAN.md)
+
+The archive pilot can now be tried entirely offline. Use the fictional example before considering a coded local file. The three independent evidence requirements remain open. No institution has endorsed the work or supplied private records.
+
 ## 28 December 2026 · Bristol discussion note and verification speed
 
 The [two-page note](SameEye.pdf) and [walkthrough](START-HERE.md) begin with a counterexample from Bristol's own shared volumes. The [six-view explorer](SameEye.html) and [current findings](validation/next/README.md) cover the three unanswered validation questions and four named leads.
