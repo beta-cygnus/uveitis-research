@@ -1,12 +1,149 @@
 # Bristol · Same-eye validation
 
-**2026-12-28 07:32 UTC** · 42 of 45 new tasks complete · 2 active · 1 planned · 40 earlier tasks complete · 3 evidence questions open.
+**2026-12-28 07:39 UTC** · 45 of 51 new tasks complete · 4 active · 2 planned · 40 earlier tasks complete · 3 evidence questions open.
 
 ![Four parallel assignments inform the lab decision and tool. Three external evidence questions remain open.](Task-Graph.svg)
 
 [Decision rules](validation/PLAN.md) · [Dependency register](tasks.csv) · [Updates](UPDATES.md) · [Project](README.md)
 
-Vertical arrows show each agent’s work sequence. The register gives cross-column dependencies. The lead also supervised [two local timing runs](parallel/Work.md) during the research. The performance audit could finish independently of the evidence review. The task count includes calculations, source checks and delivery. Evidence status changes only when the observations support a test.
+The four columns group related assignments. The lower rows group follow-up work. Arrows in the overview show the flow of work, without imposing a wait on concurrent tasks. The register gives the exact prerequisites, including checks that can run independently. The lead also supervised [two local timing runs](parallel/Work.md) during the research. The performance audit could finish independently of the evidence review. The task count includes calculations, source checks and delivery. Evidence status changes only when the observations support a test.
+
+<details>
+<summary>Show the dependency graph for all new tasks</summary>
+
+An arrow leads from a prerequisite to the task it enables. Repeated paths and earlier tasks are omitted. Every prerequisite appears in the register below. Green marks completed work, blue marks active work and white marks planned work. External evidence is tracked separately.
+
+```mermaid
+flowchart TB
+    Y01["Y01 · Freeze decision rules"]:::done
+    Y02["Y02 · Rodent sources"]:::done
+    Y03["Y03 · Other species"]:::done
+    Y04["Y04 · Human comparisons"]:::done
+    Y05["Y05 · Bristol and visibility"]:::done
+    Y06["Y06 · Time the fixed queue"]:::done
+    Y01 --> Y06
+    Y07["Y07 · Independent control"]:::done
+    Y01 --> Y07
+    Y12["Y12 · Independent graders"]:::done
+    Y02 --> Y12
+    Y13["Y13 · Repeated human recordings"]:::done
+    Y04 --> Y13
+    Y14["Y14 · Independent control replay"]:::done
+    Y03 --> Y14
+    Y01 --> Y14
+    Y15["Y15 · Repeated rat outcomes"]:::done
+    Y13 --> Y15
+    Y16["Y16 · Held-out side comparison"]:::done
+    Y01 --> Y16
+    Y17["Y17 · Publication overlap"]:::done
+    Y14 --> Y17
+    Y18["Y18 · Time and family checks"]:::done
+    Y12 --> Y18
+    Y16 --> Y18
+    Y19["Y19 · Thesis source records"]:::done
+    Y18 --> Y19
+    Y20["Y20 · Independent facility"]:::done
+    Y17 --> Y20
+    Y21["Y21 · Independent reading"]:::done
+    Y15 --> Y21
+    Y03 --> Y21
+    Y12 --> Y21
+    Y22["Y22 · Six-mouse scenarios"]:::done
+    Y16 --> Y22
+    Y23["Y23 · Independent thesis reading"]:::done
+    Y21 --> Y23
+    Y24["Y24 · Separate clinical score components"]:::done
+    Y22 --> Y24
+    Y30["Y30 · Missing cell grades"]:::done
+    Y20 --> Y30
+    Y25["Y25 · Independent score solution"]:::done
+    Y19 --> Y25
+    Y26["Y26 · Design across facilities"]:::done
+    Y20 --> Y26
+    Y22 --> Y26
+    Y27["Y27 · Repeat amplitude search"]:::done
+    Y23 --> Y27
+    Y28["Y28 · Score and visibility"]:::done
+    Y24 --> Y28
+    Y31["Y31 · Match sampling schemes"]:::done
+    Y26 --> Y31
+    Y32["Y32 · Check human timing and overlap"]:::done
+    Y25 --> Y32
+    Y33["Y33 · Structure and ERG keys"]:::done
+    Y32 --> Y33
+    Y34["Y34 · Lesion masks on unchanged images"]:::done
+    Y31 --> Y34
+    Y35["Y35 · Separate replay and paired grades"]:::done
+    Y27 --> Y35
+    Y36["Y36 · Rabbit repeatability"]:::done
+    Y28 --> Y36
+    Y37["Y37 · Opposite eye movements"]:::done
+    Y32 --> Y37
+    Y38["Y38 · Repeatability audit"]:::done
+    Y35 --> Y38
+    Y39["Y39 · Bristol comparison"]:::done
+    Y34 --> Y39
+    Y05 --> Y39
+    Y40["Y40 · Ties and visit budgets"]:::done
+    Y38 --> Y40
+    Y24 --> Y40
+    Y41["Y41 · Two-stage retrieval"]:::done
+    Y33 --> Y41
+    Y24 --> Y41
+    Y42["Y42 · Selection rules"]:::done
+    Y36 --> Y42
+    Y43["Y43 · Budget by eye events"]:::done
+    Y40 --> Y43
+    Y42 --> Y43
+    Y44["Y44 · Under-reading stress"]:::done
+    Y41 --> Y44
+    Y45["Y45 · Independent calculator checks"]:::done
+    Y39 --> Y45
+    Y29["Y29 · Offline decision aid"]:::done
+    Y43 --> Y29
+    Y45 --> Y29
+    Y08["Y08 · Cross-check linkage"]:::done
+    Y07 --> Y08
+    Y30 --> Y08
+    Y37 --> Y08
+    Y39 --> Y08
+    Y40 --> Y08
+    Y41 --> Y08
+    Y42 --> Y08
+    Y09["Y09 · Decide lab value"]:::active
+    Y08 --> Y09
+    Y43 --> Y09
+    Y44 --> Y09
+    Y10["Y10 · Audit parallel work"]:::done
+    Y06 --> Y10
+    Y46["Y46 · Retrieval costs"]:::done
+    Y43 --> Y46
+    Y44 --> Y46
+    Y47["Y47 · Independent page replay"]:::done
+    Y29 --> Y47
+    Y44 --> Y47
+    Y48["Y48 · Reopen uncertain records"]:::active
+    Y08 --> Y48
+    Y49["Y49 · Time the full queue"]:::active
+    Y10 --> Y49
+    Y47 --> Y49
+    Y50["Y50 · Test one report"]:::active
+    Y08 --> Y50
+    Y29 --> Y50
+    Y51["Y51 · Independent report replay"]:::planned
+    Y50 --> Y51
+    Y11["Y11 · Verify and release"]:::planned
+    Y09 --> Y11
+    Y46 --> Y11
+    Y48 --> Y11
+    Y49 --> Y11
+    Y51 --> Y11
+    classDef done fill:#e3f4ef,color:#0c5049,stroke:#8fc7bb
+    classDef active fill:#e4f0ff,color:#12559e,stroke:#90b8e4
+    classDef planned fill:#ffffff,color:#415a6d,stroke:#bdcfdc
+```
+
+</details>
 
 ## Independent validation
 
@@ -52,11 +189,17 @@ Vertical arrows show each agent’s work sequence. The register gives cross-colu
 | Y43 | done | **[Budget by eye events](bridge/Cost.md)** · Optimize the worst-case number of missed eye events separately from the number of missed intervals | Y40 Y42 | Lead |
 | Y44 | done | **[Under-reading stress](bridge/adaptive/Stress.md)** · Recheck the review burden when a single structural category might be missed | Y41 | Rodent |
 | Y45 | done | **[Independent calculator checks](decision/README.md)** · Compare grade allocations and amplitude decisions against an independent exhaustive calculation | Y39 | Animal |
-| Y29 | active | **Offline decision aid** · Explore score and side assumptions with no server or uploads and verify offline use | Y24 Y26 Y28 Y36 Y43 Y45 | Lead |
+| Y29 | done | **[Offline decision aid](Validation.html)** · Explore score and side assumptions with no server or uploads and verify offline use | Y24 Y26 Y28 Y36 Y43 Y45 | Lead |
 | Y08 | done | **[Cross-check linkage](validation/evidence.csv)** · Verify best candidates, population independence, endpoint keys and exclusions | Y02 Y03 Y04 Y05 Y07 Y12 Y13 Y14 Y15 Y16 Y17 Y18 Y19 Y20 Y21 Y22 Y23 Y24 Y25 Y26 Y27 Y28 Y30 Y31 Y32 Y33 Y34 Y35 Y36 Y37 Y38 Y39 Y40 Y41 Y42 | Evidence |
 | Y09 | active | **Decide lab value** · State which external questions changed and specify the next test capable of changing a lab conclusion | Y08 Y43 Y44 | Lead |
 | Y10 | done | **[Audit parallel work](parallel/Work.md)** · Separate observed agent overlap from numerical speedup and identify serial dependencies | Y06 | Lead |
-| Y11 | planned | **Verify and release** · Check calculations, public package, summaries and task dependencies | Y09 Y10 Y29 | Lead |
+| Y46 | done | **[Retrieval costs](bridge/value/README.md)** · Compare exact cost bounds and identify when screening is more expensive than reading everything | Y41 Y43 Y44 | Rodent |
+| Y47 | done | **[Independent page replay](decision/test-conditional.cjs)** · Verify all conditional menu states and transitions against an independent oracle | Y29 Y41 Y44 | Animal |
+| Y48 | active | **Reopen uncertain records** · Recheck at-risk leads and constrain the overlap of rat inflammation and terminal tissue scores | Y08 | Evidence |
+| Y49 | active | **Time the full queue** · Compare four worker counts and test a rearranged browser queue on the identical release snapshot | Y10 Y29 Y47 | Lead |
+| Y50 | active | **Test one report** · Reconcile the original roster, comparable fields, reader agreement and qualified same-eye function with the report | Y08 Y39 Y29 | Lead |
+| Y51 | planned | **Independent report replay** · Challenge the local report with missing, mismatched and contradictory rows without exposing any eye record | Y50 | Evidence |
+| Y11 | planned | **Verify and release** · Check calculations, public package, summaries and task dependencies | Y09 Y10 Y29 Y46 Y47 Y48 Y49 Y51 | Lead |
 
 ## External evidence still needed
 

@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-C3551vRMkPx2RouuNFa0d160zqnZSyZ2KJrjaB4nCK4='; script-src 'sha256-0vkRHgT83iM4IeLPv+H5y31W4OrVcn4wEw0R/rD2iQQ='; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Same-eye review | Preclinical uveitis</title>
+<style>:root{color-scheme:light;--paper:#fff;--bg:#f6f8f8;--ink:#122f42;--copy:#365165;--soft:#506b78;--accent:#086a61;--tint:#dcefe9;--rule:#cfdddf;--fog:#edf2f3;--amber:#8b490e;--honey:#fff2d8;--bad:#a22826}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{font-family:"Segoe UI",system-ui,sans-serif;font-size:16px;background:var(--bg);color:var(--ink);line-height:1.52}
+body,h1,h2,p{margin:0}
+.wrap{max-width:1090px;margin:0 auto;padding-inline:clamp(16px,5vw,50px)}
+header{background:var(--ink);color:var(--paper)}
+.top,.brand,.legend,.heading,nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.top,.heading{justify-content:space-between}
+.top{padding-block:16px;gap:6px 18px}
+.brand{gap:12px;font-size:1.18rem;font-weight:600;letter-spacing:-.02em}
+svg{color:#78d2bc}
+.context,.kicker,.eyebrow{font-weight:650;letter-spacing:.105em;font-size:.72rem}
+.context{color:#c3d7e0}
+.kicker,.eyebrow{color:var(--accent)}
+nav{padding-block:8px;gap:4px 20px;border-bottom:1px solid var(--rule);margin-bottom:30px}
+button,input,select{font:inherit;color:var(--ink);max-width:100%;min-width:0}
+nav button{font-weight:550;border:0;border-bottom:3px solid transparent;padding:12px 4px 9px;cursor:pointer;background:none;color:var(--copy)}
+button[aria-pressed=true]{color:var(--accent);border-color:currentColor}
+button:hover,a:hover{color:var(--ink);text-decoration:underline}
+:focus-visible{outline:3px solid #3467ba;outline-offset:3px}
+a{color:var(--accent);text-underline-offset:.15em;text-decoration-thickness:1px;font-weight:560}
+h1{font-size:clamp(1.65rem,4.1vw,2.65rem);line-height:1.14;font-weight:640;letter-spacing:-.036em;margin-block:8px 12px}
+h2{font-size:1.15rem;line-height:1.32;font-weight:650;letter-spacing:-.018em}
+p{color:var(--copy)}
+.intro{max-width:78ch;font-size:1.025rem;text-wrap:pretty}
+.controls{margin-block:23px 10px}
+label,.inputs>span{font-size:.89rem;font-weight:600;display:block}
+select,input:not([type=range]){margin-top:7px;padding:9px 11px;width:100%;border:1px solid #99b0b7;background:var(--paper);border-radius:6px;min-height:45px}
+select{cursor:pointer;font-size:1rem;text-overflow:ellipsis}
+#assume{max-width:445px}
+#limit{display:block;margin:5px 0 0;accent-color:var(--accent);height:45px;width:100%}
+output{float:right;color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums}
+.double,.columns,.working{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.double{gap:12px 20px}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-block:24px}
+.metrics>div{border-left:2px solid #9dc6c0;padding:0 12px}
+.metrics small,.metrics span{display:block;color:var(--soft);font-size:.85rem}
+.metrics span{font-weight:600;color:var(--ink);font-size:.94rem}
+.metrics strong,.answer{font-variant-numeric:tabular-nums;font-size:clamp(1.8rem,3.5vw,2.5rem);letter-spacing:-.034em;line-height:1.24;display:block;margin:3px 0;font-weight:620;color:var(--accent)}
+.paper{background:var(--paper);border:1px solid var(--rule);border-radius:13px;padding:clamp(15px,3vw,26px)}
+.heading{gap:5px}
+#costLabel,.help,footer,.legend,.sub{font-size:.86rem;color:var(--soft)}
+table{table-layout:fixed;border-spacing:5px;font-variant-numeric:tabular-nums;width:100%;margin:12px 0 8px}
+th{font-size:.82rem;font-weight:600;color:var(--soft);padding:0}
+th[scope=row]{text-align:left;color:var(--ink)}
+td{height:29px;line-height:1;padding:0;text-align:center;font-size:.9rem;font-weight:650;border-radius:4px}
+.v1,.v0,.v2,.v3{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.v1{color:var(--paper);background:var(--accent)}
+.v2{color:var(--amber);background:var(--honey);box-shadow:inset 0 0 0 1px #d4ae71}
+.v3{color:var(--copy);background:var(--tint)}
+.v0{background:var(--fog);color:var(--soft)}
+.legend{gap:8px 20px;margin:14px 0 18px}
+.legend span{display:flex;gap:7px;align-items:center}
+.legend i{display:inline-grid;place-items:center;font-style:normal;font-weight:700;width:20px;height:20px;border-radius:4px}
+.note{padding-top:16px;border-top:1px solid var(--rule);font-size:.94rem}
+.columns{gap:20px 42px;margin-block:25px}
+.columns p,.help,.finding p{margin:8px 0}
+.columns p{font-size:.947rem}
+.working{margin-top:24px;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.inputs{display:grid;grid-template-columns: .72fr 1fr 1fr;align-items:center;gap:6px 9px;margin:20px 0}
+.inputs span{text-align:center;line-height:1.25}
+.inputs input{font-variant-numeric:tabular-nums;margin:0;text-align:center}
+.inputpane .double{gap:10px}
+.inputpane .help{margin:14px 0 0}
+.finding{border-top:4px solid var(--accent);overflow-wrap:anywhere}
+.finding h2{margin:16px 0 6px}
+.finding>.answer{margin:10px 0}
+.finding table{border-collapse:collapse;margin-block:20px}
+.finding tr{border-block:1px solid var(--rule)}
+.finding td,.finding th{height:auto;padding:11px 5px;text-align:right;border-radius:0;font-size:.92rem}
+.finding tr>:first-child{text-align:left;width:36%;padding-left:0}
+.finding td{line-height:1.3;font-weight:500}
+.finding td.marked{background:var(--honey);color:var(--amber);font-weight:650}
+.finding p:last-child{margin-bottom:0}
+.divider{border-top:1px solid var(--rule);margin-top:20px}
+[role=alert]{color:var(--bad);font-weight:580}
+details{background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:14px 20px;margin-block:19px}
+summary{font-weight:650;cursor:pointer}
+details[open] summary{margin-bottom:10px}
+details p{font-size:.94rem;margin-block:8px}
+details .double{margin-block:15px}
+footer{border-top:1px solid var(--rule);padding-block:21px 38px;line-height:1.7}
+@media(max-width:820px){
+ .working{grid-template-columns:1fr}
+ .inputpane .inputs{grid-template-columns:.68fr 1fr 1fr}
+ #map table{border-spacing:3px}
+ #map td{height:26px}
+}
+@media(max-width:710px){
+ nav{display:grid;grid-template-columns:repeat(2,1fr);gap:0 8px;margin-bottom:20px}
+ nav button{text-align:left;font-size:.93rem}
+ .columns,.controls.double,details .double{grid-template-columns:1fr}
+ .metrics{gap:9px}
+ .metrics>div{padding:0 5px 0 8px}
+ .metrics span{font-size:.83rem;min-height:2.9em;line-height:1.35}
+ .metrics small{font-size:.79rem;line-height:1.35}
+ .controls,.metrics{margin-block:18px}
+ .context{font-size:.66rem}
+ #map table{border-spacing:2px}
+ #map th{font-size:.74rem}
+ #map th:first-child{width:28px}
+ .legend{font-size:.79rem;gap:7px 13px}
+}
+@media(max-width:480px){
+ .wrap{padding-inline:14px}
+ .context{margin-left:1px;font-size:.62rem}
+ .top{padding-block:11px}
+ .metrics{grid-template-columns:1fr;gap:10px}
+ .metrics>div{display:grid;grid-template-columns:30% 1fr;align-items:center;column-gap:8px}
+ .metrics span{min-height:0;grid-column:2}
+ .metrics strong{grid-row:1/3;grid-column:1;font-size:1.62rem}
+ .metrics small{grid-column:2}
+ .metrics span{font-size:.9rem}
+ .inputs{gap:6px}
+ .inputpane .double{grid-template-columns:1fr}
+ .inputs input:not([type=range]){padding-inline:3px}
+ .paper{padding:14px 11px}
+ #map table{border-spacing:2px 4px}
+ .finding td,.finding th{font-size:.83rem}
+ .finding td{padding-inline:3px}
+ nav button{font-size:.88rem;padding-inline:0}
+ .intro{font-size:1rem}
+}
+@media print{
+ body,html{background:#fff}
+ header{background:none;color:var(--ink)}
+ .context{color:var(--copy)}
+ nav,footer{display:none}
+ section,.paper,.columns,.metrics{break-inside:avoid}
+ .wrap{padding-inline:0}
+ .columns,.working{grid-template-columns:repeat(2,minmax(0,1fr))}
+ html{font-size:13px}
+ h1{font-size:26px}
+ .metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .top,.paper{padding-block:12px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><div class="brand"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6"><path d="M3 20Q20 -2 37 20Q20 42 3 20Z"/><circle cx="20" cy="20" r="7"/><path d="M20 5V1M20 39V35"/></g></svg>Same-eye review</div><span class="context">PRECLINICAL UVEITIS &nbsp; / &nbsp; 28 DEC 2026</span></div></header>
+<main class="wrap">
+<nav aria-label="Analysis"><button aria-pressed="true" data-page="retrieval">Review plan</button><button aria-pressed="false" data-page="budget">Fixed budget</button><button aria-pressed="false" data-page="grades">Paired grades</button><button aria-pressed="false" data-page="amplitudes">ERG comparison</button></nav>
+<noscript><p>Enable JavaScript locally to explore the calculations. With exact published sums, 58 of 72 visits cover all 50 possible intervals in this six-mouse example. One possible under-reading raises the requirement to 65. Neither count is a frequency of damage.</p></noscript>
+<div id="planning">
+<section id="retrieval" class="unit">
+<p class="kicker">01 &nbsp; / &nbsp; RETRIEVAL FROM PUBLISHED SUMS</p>
+<h1>Which visits need both eye records?</h1>
+<p class="intro">Six mice, 12 weeks and 66 consecutive intervals. Keep every interval where one eye could have a falling vitreous grade and a rising structural grade. Each visit covers both eyes of one mouse.</p>
+<div class="controls"><label for="assume">Assumption about the structural score</label><select id="assume">
+<option value="0">Recorded grades · cap 3</option>
+<option value="1">One possible under-read</option>
+<option value="2">Cap 4 · no final count</option>
+</select></div>
+<div class="metrics" id="fullStats" aria-live="polite"></div>
+</section>
+<section id="budget" class="unit" hidden>
+<p class="kicker">02 &nbsp; / &nbsp; FIXED BUDGET</p>
+<h1>What might a smaller review miss?</h1>
+<p class="intro">Choose a limit for the same six mice. The schedule minimizes the largest possible number of missed eye events. A single interval can have two. These limits assume exact recorded grades.</p>
+<div class="double controls"><div><label for="policy">What must the plan include?</label><select id="policy"><option value="all_seven">All seven bilateral pairs</option><option value="all_mice">One pair per mouse</option><option value="force_M4">M4 weeks 7–8</option><option value="unrestricted">No requirement</option></select></div>
+<div><label for="limit">Bilateral visit budget <output id="budgetLabel" for="limit"></output></label><input id="limit" type="range" min="14" max="58" step="1" value="24"></div></div>
+<div class="metrics" id="budgetStats" aria-live="polite"></div>
+</section>
+<section class="paper" aria-label="Visit schedule">
+<div class="heading"><h2>Visits by mouse and week</h2><span id="costLabel"></span></div>
+<div id="map"></div><div class="legend" id="key"></div>
+<p id="interpret" class="note" aria-live="polite"></p>
+</section>
+<details id="demo">
+<summary>Try a deferred visit with hypothetical eye grades</summary>
+<p>Choose a marked week, then assign each available neighbor a split of its published sums. Each side shows vitreous then structural grade. These are possible allocations, with no side inferred from the paper.</p>
+<label for="deferred">Week to test</label><select id="deferred"></select>
+<div class="double" id="splits"></div><p id="verdict" class="note" aria-live="polite"></p>
+</details>
+<div id="planDetails" class="columns">
+<section><h2>How the two passes work</h2><p id="assumption"></p><p>Read the check marks first. Retrieve a marked neighbor if a qualifying change remains possible for either eye on either adjacent comparison. Keep all candidate visits if that test cannot be made.</p></section>
+<section><h2>When to keep every record</h2><p>Use the full roster if estimating frequency, the original sums are unreliable or fields are missing. Never fill an ungradable score with zero. A cheaper check cannot establish when a lesion appeared.</p><p><a id="planSource" href="https://github.com/beta-cygnus/uveitis-research/tree/main/bridge/adaptive">Assumptions and proof ↗</a></p></section>
+</div>
+<div id="budgetDetails" class="columns" hidden>
+<section><h2>What counts as covered?</h2><p>Two adjacent weeks for one mouse must both be retrieved. The calculation reuses every available pair. A gap never becomes a new comparison. At 58 visits all candidates are covered. Unused budget cannot improve that guarantee.</p></section>
+<section><h2>A targeted list cannot estimate risk</h2><p>This list deliberately selects intervals. Use the original complete study roster for any frequency estimate. At small budgets the most efficient list can concentrate on a few animals.</p><p><a href="https://github.com/beta-cygnus/uveitis-research/blob/main/bridge/Cost.md">Optimization and constraints ↗</a></p></section>
+</div>
+</div>
+<section id="grades" class="unit" hidden>
+<p class="kicker">03 &nbsp; / &nbsp; TWO BILATERAL GRADE SUMS</p>
+<h1>Must both changes occur in one eye?</h1>
+<p class="intro">Enter sums of two eye grades, once per visit. The calculation checks every allocation of the sums. Use comparable, fully scored visits only. It uses no information from other weeks.</p>
+<div class="working"><div class="paper inputpane">
+<label for="case">Start with a published example</label>
+<select id="case"><option value="0">M4 · weeks 7 to 8</option><option value="1">M4 · weeks 9 to 10</option><option value="2">M6 · weeks 5–6 (disputed)</option><option value="3">Custom totals</option></select>
+<div id="gradeInputs" class="inputs"></div>
+<div class="double"><div><label for="cap">Structural cap per eye</label><select id="cap"><option>3</option><option>4</option></select></div><div><label for="threshold">Minimum change</label><select id="threshold"><option value="1">1 grade</option><option value="2">2 grades</option></select></div></div>
+<p class="help">Vitreous grades range from 0 to 4 per eye. Use a structural cap justified by the scale. Stop if either eye has no view.</p></div>
+<div class="paper finding" id="gradeResult" aria-live="polite"></div></div>
+<div class="columns"><section><h2>What the range means</h2><p>It counts eyes where vitreous falls and structure rises by at least the selected threshold. A minimum of one forces a same-eye example. It does not identify the side or establish damage.</p></section>
+<section><h2>A separate visibility question</h2><p>Could both structural grades stay flat if each eye missed up to one earlier category? The test requires an earlier vitreous grade of at least 2 and a strict fall in each affected eye. It ignores the selected change threshold.</p><a href="https://github.com/beta-cygnus/uveitis-research/blob/main/components/Visibility.md">What a missed grade can change ↗</a></section></div>
+</section>
+<section id="amplitudes" class="unit" hidden>
+<p class="kicker">04 &nbsp; / &nbsp; ELECTRORETINOGRAPHY</p>
+<h1>Which comparison changed?</h1>
+<p class="intro">Use the same wave, adaptation, stimulus and units with accepted recordings at both visits. Each cell shows a percentage change. A marked cell meets the illustrative threshold.</p>
+<div class="working"><div class="paper inputpane"><label for="example">Example</label><select id="example"><option value="0">Rabbit · workbook example</option><option value="1">Both fall equally · demo</option><option value="2">One eye rises · demo</option><option value="3">Custom amplitudes</option></select>
+<div id="ampInputs" class="inputs"></div>
+<label for="pct">Shortfall threshold</label><select id="pct"><option value="0">Any strict decrease</option><option value="10">At least 10%</option><option value="20" selected>At least 20%</option><option value="25">At least 25%</option><option value="30">At least 30%</option></select>
+<p class="help">Enter positive decimals up to 1,000,000 µV with at most six decimal places. No names or identifiers.</p></div>
+<div id="ampResult" class="paper finding" aria-live="polite"></div></div>
+<div class="columns"><section><h2>Different denominators</h2><p>Same eye compares final with initial amplitude. Fellow eye compares the two eyes at the final visit. Ratio change compares the final and initial index-to-fellow ratios. Thresholds use exact decimals before rounding for display.</p></section>
+<section><h2>Read the source caveat</h2><p>The rabbit workbook’s selected dates differ from the paper. The featured animal also has an unusual timing difference. The public file lacks the traces needed to adjudicate it. No threshold here establishes functional loss.</p><a href="https://github.com/beta-cygnus/uveitis-research/tree/main/repeat">Study and independent audit ↗</a></section></div>
+</section>
+</main>
+<footer class="wrap"><strong>Independent research illustration.</strong> No institutional endorsement or clinical use. Calculations run locally with no upload. Links open public notes online. <a href="https://github.com/beta-cygnus/uveitis-research/tree/main/bridge">Review methods</a> · <a href="https://doi.org/10.3390/biomedicines11072022">Shome et al.</a> · <a href="https://doi.org/10.6084/m9.figshare.4246982.v1">Bach data</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 source adaptations</a></footer>
+<script>"use strict";
+const SameEyeMath = (() => {
+  function grade(v0, v1, s0, s1, cap, k) {
+    if (![v0,v1,s0,s1,cap,k].every(Number.isInteger) || ![3,4].includes(cap) ||
+        ![1,2].includes(k) || Math.min(v0,v1,s0,s1) < 0 || Math.max(v0,v1)>8 ||
+        Math.max(s0,s1)>2*cap) throw new RangeError("Infeasible grade or threshold.");
+    let minimum = 3, maximum = -1, canFlat = false;
+    const repairs = (ds, oldV, drop) => ds===0 || (ds===1 && oldV>=2 && drop>0);
+    for(let a=Math.max(0,v0-4); a<=Math.min(4,v0); a++)
+      for(let b=Math.max(0,v1-4); b<=Math.min(4,v1); b++)
+        for(let c=Math.max(0,s0-cap); c<=Math.min(cap,s0); c++)
+          for(let d=Math.max(0,s1-cap); d<=Math.min(cap,s1); d++){
+            const va=a-b, vb=v0-v1-va, sa=d-c, sb=s1-s0-sa;
+            const n=Number(va>=k && sa>=k)+Number(vb>=k && sb>=k);
+            minimum = Math.min(minimum,n);
+            maximum = Math.max(maximum,n);
+            if(s1>s0 && repairs(sa,a,va) && repairs(sb,v0-a,vb)) canFlat=true;
+          }
+    return [minimum,maximum,canFlat];
+  }
+
+  function micro(value) {
+    if (typeof value!=="string" || !/^[0-9]{1,7}(\.[0-9]{1,6})?$/.test(value) ||
+        /[\r\n]/.test(value)) throw new RangeError("Enter a positive decimal, up to six places.");
+    const [whole,part=""]=value.split(".");
+    const fixed=BigInt(whole)*1000000n + BigInt(part.padEnd(6,"0"));
+    if(fixed<=0n || fixed>1000000000000n) throw new RangeError("Enter a positive value up to 1,000,000.");
+    return fixed;
+  }
+
+  function erg(r0,l0,r1,l1,pct) {
+    if(![0,10,20,25,30].includes(pct)) throw new RangeError("Unknown shortfall threshold.");
+    const [a,b,c,d]=[r0,l0,r1,l1].map(micro);
+    const hit=(x,y)=>pct===0 ? x<y : 100n*x<=BigInt(100-pct)*y;
+    return [[hit(c,a), hit(c,d), hit(c*b,d*a)], [hit(d,b), hit(d,c), hit(d*a,c*b)]];
+  }
+  function percent(n,d) {
+    if (n===d) return "0.0%";
+    const down=n<d, gap=down?d-n:n-d;
+    const tenths = (2000n*gap+d)/(2n*d);
+    if(tenths===0n) return (down?"↓":"↑")+" <0.05%";
+    if(tenths>=1000000n)return ">99,999%";
+    if(down && tenths===1000n)return "↓ >99.9%";
+    return (down?"−":"+")+String(tenths/10n)+"."+String(tenths%10n)+"%";
+  }
+  function display(r0,l0,r1,l1) {
+    const [a,b,c,d]=[r0,l0,r1,l1].map(micro);
+    return [[percent(c,a),percent(c,d),percent(c*b,d*a)],
+            [percent(d,b),percent(d,c),percent(d*a,c*b)]];
+  }
+  return {grade,erg,display};
+})();
+if(typeof module!=="undefined" && module.exports) module.exports=SameEyeMath;
+
+const project = {"plans":[{"visits":{"M1":[0,0,1,2,0,2,1,1,1,2,1,1],"M2":[0,1,1,1,1,2,1,1,2,1,1,2],"M3":[0,0,0,1,2,1,1,1,2,1,1,1],"M4":[0,2,1,1,1,2,1,1,1,2,0,0],"M5":[0,2,1,1,1,2,1,2,1,1,1,2],"M6":[0,0,0,2,1,1,1,2,1,2,1,2]},"windows":{"M1":[3,6,7,8,9,10,11],"M2":[2,3,4,5,6,7,8,9,10,11],"M3":[4,5,6,7,8,9,10,11],"M4":[2,3,4,5,6,7,8,9],"M5":[2,3,4,5,6,7,8,9,10,11],"M6":[4,5,7,8,9,10,11]},"counts":[50,58,39,50]},{"visits":{"M1":[0,0,1,2,1,2,1,1,1,1,1,1],"M2":[0,1,1,1,1,2,1,1,2,1,1,1],"M3":[0,1,1,1,2,1,1,1,2,1,1,1],"M4":[0,2,1,1,1,1,1,1,1,2,1,1],"M5":[0,2,1,1,1,1,1,1,1,1,1,2],"M6":[0,2,1,2,1,1,1,1,1,2,1,2]},"windows":{"M1":[3,4,6,7,8,9,10,11],"M2":[2,3,4,5,6,7,8,9,10,11],"M3":[2,3,4,5,6,7,8,9,10,11],"M4":[2,3,4,5,6,7,8,9,11],"M5":[2,3,4,5,6,7,8,9,10,11],"M6":[2,4,5,7,8,9,10,11]},"counts":[55,65,51,51]},{"visits":{"M1":[0,0,1,2,0,2,1,1,1,2,1,1],"M2":[0,1,1,1,1,2,1,1,2,1,1,2],"M3":[0,0,0,1,2,1,1,1,2,1,1,1],"M4":[0,2,1,1,1,2,1,1,1,2,1,1],"M5":[0,2,1,1,1,2,1,2,1,1,1,2],"M6":[0,0,0,2,1,1,1,2,1,2,1,2]},"windows":{"M1":[3,6,7,8,9,10,11],"M2":[2,3,4,5,6,7,8,9,10,11],"M3":[4,5,6,7,8,9,10,11],"M4":[2,3,4,5,6,7,8,9,11],"M5":[2,3,4,5,6,7,8,9,10,11],"M6":[4,5,7,8,9,10,11]},"counts":[51,60,41,51]}],"budgets":{"unrestricted":{"0":[0,51,0,0,0,0,0,0,0,0,0,0],"1":[0,51,0,0,0,0,0,0,0,0,0,0],"2":[2,49,1,1,1,0,0,6,0,0,0,0],"3":[3,48,2,1,1,0,0,14,0,0,0,0],"4":[4,47,3,1,1,0,0,30,0,0,0,0],"5":[5,46,4,1,1,0,0,62,0,0,0,0],"6":[6,45,5,1,1,0,0,126,0,0,0,0],"7":[7,44,6,1,1,0,0,254,0,0,0,0],"8":[8,43,7,1,1,0,0,510,0,0,0,0],"9":[9,42,8,1,1,0,0,1022,0,0,0,0],"10":[10,41,9,1,1,0,0,2046,0,0,0,0],"11":[11,40,10,1,1,0,0,4094,0,0,0,0],"12":[12,40,10,2,3,1,0,14,0,1022,0,0],"13":[13,39,11,2,3,1,0,30,0,1022,0,0],"14":[14,38,12,2,3,1,0,62,0,1022,0,0],"15":[15,37,13,2,3,1,0,126,0,1022,0,0],"16":[16,36,14,2,3,1,0,254,0,1022,0,0],"17":[17,35,15,2,3,1,0,510,0,1022,0,0],"18":[18,34,16,2,3,1,0,1022,0,1022,0,0],"19":[19,33,17,2,3,1,0,2046,0,1022,0,0],"20":[20,32,18,2,3,1,0,4094,0,1022,0,0],"21":[21,31,19,2,2,0,0,2046,0,0,4094,0],"22":[22,30,20,2,2,0,0,4094,0,0,4094,0],"23":[23,30,20,3,4,1,0,14,0,1022,4094,0],"24":[24,29,21,3,4,1,0,30,0,1022,4094,0],"25":[25,28,22,3,4,1,0,62,0,1022,4094,0],"26":[26,27,23,3,4,1,0,126,0,1022,4094,0],"27":[27,26,24,3,4,1,0,254,0,1022,4094,0],"28":[28,25,25,3,4,1,0,510,0,1022,4094,0],"29":[29,24,26,3,4,1,0,1022,0,1022,4094,0],"30":[30,23,27,3,4,1,0,2046,0,1022,4094,0],"31":[31,22,28,3,4,1,0,4094,0,1022,4094,0],"32":[32,22,28,4,5,1,0,14,4088,1022,4094,0],"33":[33,21,29,4,5,1,0,30,4088,1022,4094,0],"34":[34,20,30,4,5,1,0,62,4088,1022,4094,0],"35":[35,19,31,4,5,1,0,126,4088,1022,4094,0],"36":[36,18,32,4,5,1,0,254,4088,1022,4094,0],"37":[37,17,33,4,5,1,0,510,4088,1022,4094,0],"38":[38,16,34,4,5,1,0,1022,4088,1022,4094,0],"39":[39,15,35,4,5,1,0,2046,4088,1022,4094,0],"40":[40,14,36,4,5,1,0,4094,4088,1022,4094,0],"41":[41,14,36,5,6,1,0,1022,4088,1022,4094,56],"42":[42,13,37,5,6,1,0,2046,4088,1022,4094,56],"43":[43,12,38,5,6,1,0,4094,4088,1022,4094,56],"44":[44,11,39,5,6,1,3840,4094,4088,1022,4094,0],"45":[45,10,40,5,6,1,3968,4094,4088,1022,4094,0],"46":[46,9,41,5,6,1,4032,4094,4088,1022,4094,0],"47":[47,8,42,5,6,1,4064,4094,4088,1022,4094,0],"48":[48,8,42,6,7,1,3968,4094,4088,1022,4094,56],"49":[49,7,43,6,7,1,4032,4094,4088,1022,4094,56],"50":[50,6,44,6,7,1,4064,4094,4088,1022,4094,56],"51":[51,5,45,6,6,1,3968,4094,4088,1022,4094,4032],"52":[52,4,46,6,6,1,4032,4094,4088,1022,4094,4032],"53":[53,3,47,6,6,1,4064,4094,4088,1022,4094,4032],"54":[54,3,47,6,7,1,3968,4094,4088,1022,4094,4088],"55":[55,2,48,6,7,1,4032,4094,4088,1022,4094,4088],"56":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"57":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"58":[58,0,50,6,7,1,4076,4094,4088,1022,4094,4088]},"force_M4":{"2":[2,50,1,1,1,1,0,0,0,192,0,0],"3":[3,49,2,1,1,1,0,0,0,224,0,0],"4":[4,48,3,1,2,1,0,0,0,960,0,0],"5":[5,47,4,1,2,1,0,0,0,992,0,0],"6":[6,46,5,1,2,1,0,0,0,1008,0,0],"7":[7,45,6,1,2,1,0,0,0,1016,0,0],"8":[8,44,7,1,2,1,0,0,0,1020,0,0],"9":[9,43,8,1,2,1,0,0,0,1022,0,0],"10":[10,42,8,2,3,1,0,6,0,1020,0,0],"11":[11,41,9,2,3,1,0,6,0,1022,0,0],"12":[12,40,10,2,3,1,0,14,0,1022,0,0],"13":[13,39,11,2,3,1,0,30,0,1022,0,0],"14":[14,38,12,2,3,1,0,62,0,1022,0,0],"15":[15,37,13,2,3,1,0,126,0,1022,0,0],"16":[16,36,14,2,3,1,0,254,0,1022,0,0],"17":[17,35,15,2,3,1,0,510,0,1022,0,0],"18":[18,34,16,2,3,1,0,1022,0,1022,0,0],"19":[19,33,17,2,3,1,0,2046,0,1022,0,0],"20":[20,32,18,2,3,1,0,4094,0,1022,0,0],"21":[21,32,18,3,4,1,0,6,0,1020,4094,0],"22":[22,31,19,3,4,1,0,6,0,1022,4094,0],"23":[23,30,20,3,4,1,0,14,0,1022,4094,0],"24":[24,29,21,3,4,1,0,30,0,1022,4094,0],"25":[25,28,22,3,4,1,0,62,0,1022,4094,0],"26":[26,27,23,3,4,1,0,126,0,1022,4094,0],"27":[27,26,24,3,4,1,0,254,0,1022,4094,0],"28":[28,25,25,3,4,1,0,510,0,1022,4094,0],"29":[29,24,26,3,4,1,0,1022,0,1022,4094,0],"30":[30,23,27,3,4,1,0,2046,0,1022,4094,0],"31":[31,22,28,3,4,1,0,4094,0,1022,4094,0],"32":[32,22,28,4,5,1,0,14,4088,1022,4094,0],"33":[33,21,29,4,5,1,0,30,4088,1022,4094,0],"34":[34,20,30,4,5,1,0,62,4088,1022,4094,0],"35":[35,19,31,4,5,1,0,126,4088,1022,4094,0],"36":[36,18,32,4,5,1,0,254,4088,1022,4094,0],"37":[37,17,33,4,5,1,0,510,4088,1022,4094,0],"38":[38,16,34,4,5,1,0,1022,4088,1022,4094,0],"39":[39,15,35,4,5,1,0,2046,4088,1022,4094,0],"40":[40,14,36,4,5,1,0,4094,4088,1022,4094,0],"41":[41,14,36,5,6,1,0,1022,4088,1022,4094,56],"42":[42,13,37,5,6,1,0,2046,4088,1022,4094,56],"43":[43,12,38,5,6,1,0,4094,4088,1022,4094,56],"44":[44,11,39,5,6,1,3840,4094,4088,1022,4094,0],"45":[45,10,40,5,6,1,3968,4094,4088,1022,4094,0],"46":[46,9,41,5,6,1,4032,4094,4088,1022,4094,0],"47":[47,8,42,5,6,1,4064,4094,4088,1022,4094,0],"48":[48,8,42,6,7,1,3968,4094,4088,1022,4094,56],"49":[49,7,43,6,7,1,4032,4094,4088,1022,4094,56],"50":[50,6,44,6,7,1,4064,4094,4088,1022,4094,56],"51":[51,5,45,6,6,1,3968,4094,4088,1022,4094,4032],"52":[52,4,46,6,6,1,4032,4094,4088,1022,4094,4032],"53":[53,3,47,6,6,1,4064,4094,4088,1022,4094,4032],"54":[54,3,47,6,7,1,3968,4094,4088,1022,4094,4088],"55":[55,2,48,6,7,1,4032,4094,4088,1022,4094,4088],"56":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"57":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"58":[58,0,50,6,7,1,4076,4094,4088,1022,4094,4088]},"all_mice":{"12":[12,44,6,6,6,1,3072,6,3072,192,768,48],"13":[13,43,7,6,6,1,3072,6,3072,192,768,56],"14":[14,42,8,6,7,1,3072,6,3072,960,768,48],"15":[15,41,9,6,7,1,3072,6,3072,960,768,56],"16":[16,40,10,6,7,1,3072,6,3072,960,896,56],"17":[17,39,11,6,7,1,3072,6,3072,960,960,56],"18":[18,38,12,6,7,1,3072,6,3072,960,992,56],"19":[19,37,13,6,7,1,3072,6,3072,960,1008,56],"20":[20,36,14,6,7,1,3072,6,3072,960,1016,56],"21":[21,35,15,6,7,1,3072,6,3072,960,1020,56],"22":[22,34,16,6,7,1,3072,6,3072,960,1022,56],"23":[23,33,17,6,7,1,3072,6,3072,960,2046,56],"24":[24,32,18,6,7,1,3072,6,3072,960,4094,56],"25":[25,31,19,6,7,1,3072,6,3072,992,4094,56],"26":[26,30,20,6,7,1,3072,6,3072,1008,4094,56],"27":[27,29,21,6,7,1,3072,6,3072,1016,4094,56],"28":[28,28,22,6,7,1,3072,6,3072,1020,4094,56],"29":[29,27,23,6,7,1,3072,6,3072,1022,4094,56],"30":[30,26,24,6,7,1,3072,6,3584,1022,4094,56],"31":[31,25,25,6,7,1,3072,6,3840,1022,4094,56],"32":[32,24,26,6,7,1,3072,6,3968,1022,4094,56],"33":[33,23,27,6,7,1,3072,6,4032,1022,4094,56],"34":[34,22,28,6,7,1,3072,6,4064,1022,4094,56],"35":[35,21,29,6,7,1,3072,6,4080,1022,4094,56],"36":[36,20,30,6,7,1,3072,6,4088,1022,4094,56],"37":[37,19,31,6,7,1,3072,14,4088,1022,4094,56],"38":[38,18,32,6,7,1,3072,30,4088,1022,4094,56],"39":[39,17,33,6,7,1,3072,62,4088,1022,4094,56],"40":[40,16,34,6,7,1,3072,126,4088,1022,4094,56],"41":[41,15,35,6,7,1,3072,254,4088,1022,4094,56],"42":[42,14,36,6,7,1,3072,510,4088,1022,4094,56],"43":[43,13,37,6,7,1,3072,1022,4088,1022,4094,56],"44":[44,12,38,6,7,1,3072,2046,4088,1022,4094,56],"45":[45,11,39,6,7,1,3072,4094,4088,1022,4094,56],"46":[46,10,40,6,7,1,3584,4094,4088,1022,4094,56],"47":[47,9,41,6,7,1,3840,4094,4088,1022,4094,56],"48":[48,8,42,6,7,1,3968,4094,4088,1022,4094,56],"49":[49,7,43,6,7,1,4032,4094,4088,1022,4094,56],"50":[50,6,44,6,7,1,4064,4094,4088,1022,4094,56],"51":[51,5,45,6,6,1,3968,4094,4088,1022,4094,4032],"52":[52,4,46,6,6,1,4032,4094,4088,1022,4094,4032],"53":[53,3,47,6,6,1,4064,4094,4088,1022,4094,4032],"54":[54,3,47,6,7,1,3968,4094,4088,1022,4094,4088],"55":[55,2,48,6,7,1,4032,4094,4088,1022,4094,4088],"56":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"57":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"58":[58,0,50,6,7,1,4076,4094,4088,1022,4094,4088]},"all_seven":{"14":[14,42,8,6,7,1,3072,6,3072,960,768,48],"15":[15,41,9,6,7,1,3072,6,3072,960,768,56],"16":[16,40,10,6,7,1,3072,6,3072,960,896,56],"17":[17,39,11,6,7,1,3072,6,3072,960,960,56],"18":[18,38,12,6,7,1,3072,6,3072,960,992,56],"19":[19,37,13,6,7,1,3072,6,3072,960,1008,56],"20":[20,36,14,6,7,1,3072,6,3072,960,1016,56],"21":[21,35,15,6,7,1,3072,6,3072,960,1020,56],"22":[22,34,16,6,7,1,3072,6,3072,960,1022,56],"23":[23,33,17,6,7,1,3072,6,3072,960,2046,56],"24":[24,32,18,6,7,1,3072,6,3072,960,4094,56],"25":[25,31,19,6,7,1,3072,6,3072,992,4094,56],"26":[26,30,20,6,7,1,3072,6,3072,1008,4094,56],"27":[27,29,21,6,7,1,3072,6,3072,1016,4094,56],"28":[28,28,22,6,7,1,3072,6,3072,1020,4094,56],"29":[29,27,23,6,7,1,3072,6,3072,1022,4094,56],"30":[30,26,24,6,7,1,3072,6,3584,1022,4094,56],"31":[31,25,25,6,7,1,3072,6,3840,1022,4094,56],"32":[32,24,26,6,7,1,3072,6,3968,1022,4094,56],"33":[33,23,27,6,7,1,3072,6,4032,1022,4094,56],"34":[34,22,28,6,7,1,3072,6,4064,1022,4094,56],"35":[35,21,29,6,7,1,3072,6,4080,1022,4094,56],"36":[36,20,30,6,7,1,3072,6,4088,1022,4094,56],"37":[37,19,31,6,7,1,3072,14,4088,1022,4094,56],"38":[38,18,32,6,7,1,3072,30,4088,1022,4094,56],"39":[39,17,33,6,7,1,3072,62,4088,1022,4094,56],"40":[40,16,34,6,7,1,3072,126,4088,1022,4094,56],"41":[41,15,35,6,7,1,3072,254,4088,1022,4094,56],"42":[42,14,36,6,7,1,3072,510,4088,1022,4094,56],"43":[43,13,37,6,7,1,3072,1022,4088,1022,4094,56],"44":[44,12,38,6,7,1,3072,2046,4088,1022,4094,56],"45":[45,11,39,6,7,1,3072,4094,4088,1022,4094,56],"46":[46,10,40,6,7,1,3584,4094,4088,1022,4094,56],"47":[47,9,41,6,7,1,3840,4094,4088,1022,4094,56],"48":[48,8,42,6,7,1,3968,4094,4088,1022,4094,56],"49":[49,7,43,6,7,1,4032,4094,4088,1022,4094,56],"50":[50,6,44,6,7,1,4064,4094,4088,1022,4094,56],"51":[50,6,44,6,7,1,4064,4094,4088,1022,4094,56],"52":[52,5,45,6,7,1,3584,4094,4088,1022,4094,4088],"53":[53,4,46,6,7,1,3840,4094,4088,1022,4094,4088],"54":[54,3,47,6,7,1,3968,4094,4088,1022,4094,4088],"55":[55,2,48,6,7,1,4032,4094,4088,1022,4094,4088],"56":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"57":[56,1,49,6,7,1,4064,4094,4088,1022,4094,4088],"58":[58,0,50,6,7,1,4076,4094,4088,1022,4094,4088]}},"sums":{"M1":[[0,0],[0,0],[3,0],[6,1],[2,0],[7,2],[4,2],[7,3],[7,4],[7,4],[7,4],[6,5]],"M2":[[0,0],[4,0],[2,2],[3,3],[3,3],[6,4],[5,3],[4,3],[7,5],[4,5],[5,5],[5,5]],"M3":[[0,0],[4,0],[3,0],[3,0],[6,1],[5,1],[4,1],[6,3],[7,4],[4,4],[7,4],[5,5]],"M4":[[0,0],[2,0],[5,2],[2,2],[4,2],[3,2],[6,3],[1,4],[4,4],[1,6],[5,6],[3,6]],"M5":[[0,0],[5,0],[5,1],[3,1],[6,2],[6,2],[6,3],[6,3],[6,3],[5,4],[6,4],[7,5]],"M6":[[0,0],[4,0],[2,0],[2,0],[3,1],[0,2],[3,2],[2,2],[4,2],[1,2],[1,3],[2,3]]}};
+"use strict";
+(() => {
+  const el = id => document.getElementById(id);
+  const node = (tag, text, cls) => {
+    const e = document.createElement(tag);
+    if (text !== undefined) e.textContent = text;
+    if (cls) e.className = cls;
+    return e;
+  };
+  const val = id => Number(el(id).value);
+  const label = (id, text) => {
+    const l = node("label", text);
+    l.htmlFor = id;
+    return l;
+  };
+  const mice = Object.keys(project.sums);
+  const weeks = Array.from({length:12}, (_,i) => i+1);
+  const notes = [
+    "Both recorded totals are exact. Each eye can score up to 4 for vitreous and 3 for structure. The final week has six eyes at structural grade 3.",
+    "Both recorded totals remain exact. Across the archive, one eye at one visit with vitreous grade 2 or higher may have a structural grade one category higher than recorded. The record cannot tell us which one.",
+    "An alternative specification allows a recorded structural grade up to 4. It drops the final count of eyes at grade 3. No recording error is assumed."
+  ];
+  function stats(id, rows) {
+    el(id).replaceChildren(...rows.map(([l,v,d]) => {
+      const entry = node("div");
+      entry.append(node("span",l),node("strong",v),node("small",d));
+      return entry;
+    }));
+  }
+  function draw(visits, legend) {
+    const th=(s,scope) => {
+      const cell=node("th",s);
+      cell.scope=scope;
+      return cell;
+    };
+    const table=node("table"), top=table.createTHead().insertRow(), body=table.createTBody();
+    table.setAttribute("aria-label","Both eyes of each mouse by week, weeks 1 to 12");
+    top.append(th("ID","col"),...weeks.map(w=>th(w,"col")));
+    for (const m of mice) {
+      const row=body.insertRow();
+      row.append(th(m,"row"));
+      visits[m].forEach((c,i)=>{
+        const [symbol,status]=legend[c];
+        const cell=node("td",symbol,"v"+c);
+        cell.setAttribute("aria-label",m+" week "+(i+1)+", "+status);
+        row.append(cell);
+      });
+    }
+    el("map").replaceChildren(table);
+    el("key").replaceChildren(...Object.entries(legend).reverse().map(([c,[symbol,status]])=>{
+      const item=node("span");
+      item.append(node("i",symbol,"v"+c),status);
+      return item;
+    }));
+  }
+
+  // Show a candidate when any single legal allocation permits it. There is
+  // no need for the same hypothetical under-read to explain different rows.
+  function states(m,w,mode) {
+    const [v,s] = project.sums[m][w-1], cap=mode===2 ? 4 : 3, list=[];
+    for(let a=Math.max(0,v-4); a<=Math.min(4,v); a++)
+      for(let b=Math.max(0,s-cap); b<=Math.min(cap,s); b++) {
+        if (mode!==2 && m==="M6" && w===12 && (b===3 || s-b===3)) continue;
+        list.push([[a,b],[v-a,s-b]]);
+      }
+    return list;
+  }
+  function possible(first,last,mode) {
+    return first.some(([v,s],i)=>{
+      const [b,t]=last[i];
+      return v>b && (t>s || (mode===1 && t===s && b>=2 && t<4));
+    });
+  }
+  function demo(){
+    const mode=val("assume"), p=project.plans[mode];
+    const [m,n]=el("deferred").value.split("/"), w=Number(n);
+    const options=states(m,w,mode), starts=p.windows[m];
+    const neighbors=[w-1,w+1].filter(j=>starts.includes(Math.min(w,j)));
+    const fields=neighbors.map(j=>{
+      const box=node("div"), select=node("select"), choices=states(m,j,mode);
+      select.id="w"+j;
+      select.add(new Option("Unknown split",""));
+      choices.forEach(([a,b],i)=>select.add(new Option("R ("+a.join(", ")+")   L ("+b.join(", ")+")",i)));
+      box.append(label(select.id,"Week "+j+" · (V, S)"),select);
+      return {box,select,choices,j};
+    });
+    function check(){
+      const reasons=[];
+      for(const {select,choices,j} of fields){
+        if(select.value===""){reasons.push("week "+j+" is unknown");continue;}
+        const x=choices[Number(select.value)];
+        if(options.some(y=>j<w?possible(x,y,mode):possible(y,x,mode)))
+          reasons.push("weeks "+Math.min(j,w)+"–"+Math.max(j,w)+" could qualify");
+      }
+      const start=m+" week "+w;
+      const text=reasons.length?"Keep "+start+" because "+reasons.join(" and ")+"."
+        :"May omit "+start+". The selected splits rule out the change for both eyes over every relevant adjacent interval.";
+      el("verdict").textContent=text;
+    }
+    for(const field of fields) field.select.onchange=check;
+    el("splits").replaceChildren(...fields.map(f=>f.box));
+    check();
+  }
+  function review(){
+    const mode=val("assume"), p=project.plans[mode];
+    const [count,all,first,peak]=p.counts;
+    stats("fullStats",[
+      ["Possible intervals",count,"of 66 consecutive pairs"],
+      ["Fixed list",all,"of 72 bilateral visits"],
+      ["Two-pass review",first+"–"+all,"visits including follow-up"]
+    ]);
+    draw(p.visits,{0:["·","May omit"],1:["✓","Read first"],2:["?","Depends on adjacent grades"]});
+    el("costLabel").textContent=first+" first · "+(all-first)+" conditional · "+(72-all)+" omitted";
+    el("assumption").textContent=notes[mode];
+    el("interpret").textContent=(mode===1
+      ?"The 55 intervals need different possible error locations. No single history permits more than "+peak+" positive intervals. "
+      :"A single hypothetical history could contain all "+peak+" intervals. The number observed in individual eyes is unknown. ")+
+      "The fixed list avoids "+(72-all)+" visits. It saves time only if checking the totals costs less than those visits.";
+    const sel=el("deferred");
+    sel.replaceChildren();
+    for(const m of mice) for(const w of weeks) if(p.visits[m][w-1]===2) sel.add(new Option(m+" · week "+w,m+"/"+w));
+    if (p.visits.M5[5]===2) sel.value="M5/6";
+    demo();
+  }
+  function budget(){
+    const plans=project.budgets[el("policy").value], low=Math.min(...Object.keys(plans).map(Number));
+    el("limit").min=low;
+    const b=val("limit"), [used,missed,covered,represented,examples,anchor,...masks]=plans[b];
+    const visits={};
+    mice.forEach((m,i)=>{
+      visits[m]=weeks.map(w=>masks[i]&(1<<(w-1))?1:0);
+    });
+    el("budgetLabel").textContent=b+" of 58";
+    stats("budgetStats",[
+      ["Intervals covered",covered,"of 50 candidates"],
+      ["Most eye events missed",missed,"over compatible histories"],
+      ["Mice represented",represented,"of 6 mice"]
+    ]);
+    draw(visits,{0:["·","Outside list"],1:["✓","Retrieve both eyes"]});
+    el("costLabel").textContent=used+" visits used · "+low+" minimum under this rule";
+    el("interpret").textContent="This covers "+examples+" of 7 bilateral examples. M4 weeks 7–8, the only forced interval, "+
+      (anchor?"is included.":"is omitted.")+" A missed event is counted per eye and interval. The bound is a worst case, with no estimated probability.";
+  }
+  const gradeExamples=[[6,1,3,4],[4,1,4,6],[3,0,1,2]];
+  const ergExamples=[["130.98","117.01","181.81","127.11"],["100","100","80","80"],["100","100","140","100"]];
+  function inputs(name,headers,labels,ids,choice,examples,refresh){
+    const panel=el(name);
+    panel.append(node("span",""),...headers.map(t=>node("span",t)));
+    for(let i=0;i<4;i++){
+      if (i%2===0) panel.append(node("span",labels[i/2]));
+      const input=node("input");
+      input.id=ids[i];
+      input.type="text";
+      input.autocomplete="off";
+      input.spellcheck=false;
+      input.inputMode=choice==="case"?"numeric":"decimal";
+      input.setAttribute("aria-label",labels[Math.floor(i/2)]+" "+headers[i%2]);
+      input.oninput=()=>{el(choice).value="3";refresh();};
+      panel.append(input);
+    }
+    el(choice).onchange=()=>{
+      const example=examples[val(choice)];
+      if(example) ids.forEach((id,i)=>{el(id).value=example[i];});
+      refresh();
+    };
+    el(choice).onchange();
+  }
+  function error(target,message){
+    const e=node("p",message);
+    e.setAttribute("role","alert");
+    el(target).replaceChildren(e);
+  }
+  function grades(){
+    const values=["v0","v1","s0","s1"].map(id=>el(id).value), cap=val("cap");
+    const msg="Enter whole bilateral totals. Vitreous accepts 0–8 and structure accepts 0–"+(2*cap)+". All four totals are required.";
+    if(!values.every(v=>/^[0-8]$/.test(v)))return error("gradeResult",msg);
+    const data=values.map(Number);
+    let result;
+    try{result=SameEyeMath.grade(...data,cap,val("threshold"));}catch{return error("gradeResult",msg);}
+    const [lo,hi,flat]=result;
+    const answer=lo===hi?(hi===1?"1 eye":hi+" eyes"):lo+"–"+hi+" eyes";
+    const desc=lo>0?"Every allowed split of these sums requires "+(lo===2?"both eyes":"at least one eye")+" to qualify."
+      :hi===0?"No allowed split meets both changes in the same eye.":"A qualifying eye is possible. Another allocation produces none.";
+    const visible=data[3]<=data[2]?"No rise in the structural total to explain here.":flat?
+      "Yes. At least one allocation allows the structural grades to stay flat after accounting for an earlier missed grade.":
+      "No. The specified earlier under-reading rule cannot keep both grades flat. Other measurement errors are still possible.";
+    el("gradeResult").replaceChildren(node("p","COMPATIBLE SAME-EYE EVENTS","eyebrow"),node("strong",answer,"answer"),
+      node("p",desc),node("div","","divider"),node("h2","Could a clearer view explain the full rise?"),node("p",visible),
+      node("p","Hypothetical visibility test. The scores do not measure image clarity.","help"));
+  }
+  function amplitudes(){
+    const a=["r0","l0","r1","l1"].map(id=>el(id).value), pct=val("pct");
+    let marks;
+    try{marks=SameEyeMath.erg(...a,pct);}catch{return error("ampResult","Enter all four positive amplitudes up to 1,000,000. Use a decimal point and at most six decimal places.");}
+    const ratios=SameEyeMath.display(...a);
+    const table=node("table");
+    table.setAttribute("aria-label","Change by comparison and chosen index eye");
+    const row=table.createTHead().insertRow(), body=table.createTBody();
+    for(const n of ["Compare","Right","Left"]){
+      const h=node("th",n);h.scope="col";row.append(h);
+    }
+    ["Same eye","Fellow eye","Ratio change"].forEach((t,i)=>{
+      const tr=body.insertRow(), title=node("th",t);
+      title.scope="row";tr.append(title);
+      for(let j=0;j<2;j++){
+        const hit=marks[j][i];
+        const value=ratios[j][i];
+        const cell=node("td",(hit?"◆ ":"")+value,hit?"marked":"");
+        cell.setAttribute("aria-label",value+(hit?", meets threshold":", does not meet threshold"));
+        tr.append(cell);
+      }
+    });
+    const criterion=pct===0?"any strict decrease":"a decrease of at least "+pct+"%";
+    const detail=marks.some(([t,f,d])=>t!==f||f!==d)
+      ?"The comparisons disagree for at least one eye. A difference from the fellow eye need not indicate a drop from that eye’s own baseline."
+      :"Each eye gives the same threshold result across the three comparisons in this example. The comparisons still have different meanings.";
+    el("ampResult").replaceChildren(node("p","AMPLITUDE CHANGE","eyebrow"),table,node("p","◆ marks "+criterion+". Values are rounded.","help"),node("h2","Does the comparison matter?"),node("p",detail));
+  }
+  const buttons=[...document.querySelectorAll("nav button")];
+  function show(id){
+    for(const btn of buttons){
+      const target=btn.dataset.page, active=target===id;
+      btn.setAttribute("aria-pressed",String(active));
+      el(target).hidden=!active;
+    }
+    el("planning").hidden=!["retrieval","budget"].includes(id);
+    el("planDetails").hidden=el("demo").hidden=id!=="retrieval";
+    el("budgetDetails").hidden=id!=="budget";
+    if(id==="retrieval")review();
+    if(id==="budget")budget();
+  }
+  for(const b of buttons)b.onclick=()=>show(b.dataset.page);
+  inputs("gradeInputs",["Earlier","Later"],["Vitreous","Structure"],["v0","v1","s0","s1"],"case",gradeExamples,grades);
+  inputs("ampInputs",["Right (µV)","Left (µV)"],["Earlier","Later"],["r0","l0","r1","l1"],"example",ergExamples,amplitudes);
+  el("assume").onchange=review;
+  el("deferred").onchange=demo;
+  el("policy").onchange=el("limit").oninput=budget;
+  el("cap").onchange=el("threshold").onchange=grades;
+  el("pct").onchange=amplitudes;
+  show("retrieval");
+})();
+</script>
+</body></html>

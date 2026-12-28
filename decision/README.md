@@ -1,4 +1,15 @@
-# Two small offline calculations
+# How to use the same-eye review tool
+
+Save [Validation.html](../Validation.html) and open it in a browser. The self-contained file needs no server or external code. It uses no storage or uploads. The source links require an internet connection. Use only scores and amplitudes with no identifiers. Close the tab to discard the session. All examples illustrate research decisions. No institution or diagnostic use is implied.
+
+## Review plan and fixed budget
+
+The first two views are locked to the [Auckland six-mouse example](../bridge/README.md). They assume two eyes are scored at every visit and the [projected sums](../components/projection.csv) are exact. Do not use these schedules for other cohorts. The assumptions are independent of any changes in the last two views.
+
+* **Review plan.** Choose the recorded grade cap, a possible [under-read](../bridge/adaptive/Stress.md), or the alternative cap of 4. Read both sides of a mouse-week once per check mark. Question marks indicate [visits that may still be needed](../bridge/adaptive/README.md). Expand the example under the map to see which preceding and following eye scores would rule out a particular visit. Unknown neighboring allocations keep the visit. Permitting one under-read anywhere tests an underlying change, distinct from the earlier-only illustration in Paired grades.
+* **Fixed budget.** For exact grades, choose a [selection requirement and a budget](../bridge/Cost.md). The slider starts at the minimum feasible number of visits for that policy. After 58 the covered candidates cannot increase. The largest possible missed count refers to eye events. A pair can have two. The display covers 208 policy and budget combinations. The full 264-row CSV includes budgets 59–72, which add no coverage. Use the [cost calculator](../bridge/value/README.md) to account for overhead.
+
+## Paired grades and ERG comparison
 
 The first calculation addresses a pair of visits when only the sums of the two eyes are known. The second compares recorded amplitudes with the fellow eye and with baseline. The functions in [math.js](math.js) neither collect data nor contact a server.
 
@@ -19,4 +30,9 @@ Supply positive right and left amplitudes at two visits, in matching units with 
 ```text
 python -B -S decision/fixtures.py --full
 node decision/exhaust.cjs
+python -B -S decision/build.py
+node decision/test-page.cjs
+node decision/test-conditional.cjs
 ```
+
+The last two tests require Playwright and an installed Chromium. The full [verifier](../verify.py) supplies the Python interpreter to the browser checks. Use `--browser` to include them. The [independent conditional test](conditional.py) enumerates the legal menu options, the 4,332 filled and 681 incomplete combinations, and 8,388 single-field reset checks in the rendered page. The [navigation test](test-page.cjs) checks all 208 displayed budgets against the saved schedules, exact decimal edge cases, errors and five screen widths. Both reject network activity. `python -B decision/build.py --write` explicitly rebuilds the single file. Normal verification never overwrites it.

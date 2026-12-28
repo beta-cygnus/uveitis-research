@@ -12,6 +12,8 @@ Independent computational project for discussion with ocular inflammation resear
 
 **[Download the offline workbench](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28/Explore.html)** and open the saved HTML file. [Instructions and checks](app/README.md) cover four invented datasets and approved local animal records. No server or cloud subscription is required.
 
+**[New offline review tool](Validation.html)** · [Save the standalone file](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Validation.html) and open it locally. Explore the review list, choose a fixed budget, test paired grades and compare ERG denominators. [Instructions](decision/README.md) · [Unequal retrieval costs](bridge/value/README.md)
+
 [Research updates](UPDATES.md) · [Task graph](Task-Graph.svg) · [Dependency register](TASKS.md) · [Reproduction checks](VERIFICATION.md) · [Next evidence checks](NEXT.md)
 
 ## What to bring to a lab
@@ -55,7 +57,9 @@ If a lab has only bilateral component scores handy, [which original eye records 
 | Why retain the side and the original grade? | [Single-grade changes](read/README.md) test the crucial boundary. [Paired histology](side/README.md) distinguishes informative from tied mice. [Value to Bristol](value/README.md) sets a practical stopping rule. |
 | Are the endpoints independent? | [A Bristol example](anchors/README.md) uses some of the same marked regions in two domains. [Same-eye human observations](linked/README.md) separate global recovery and local function. An [equal-slot comparison](reread/README.md) tests whether earlier mouse grades add value. |
 | Does more parallel work help? | [Timing study](replay/README.md) checks the same 80,000 simulations at one, two and four workers. |
-| What has changed? | [Research updates](UPDATES.md) summarize completed work, caveats and current priorities. |
+| What has changed? | **[New offline review tool](Validation.html)** · [Save the standalone file](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Validation.html) and open it locally. Explore the review list, choose a fixed budget, test paired grades and compare ERG denominators. [Instructions](decision/README.md) · [Unequal retrieval costs](bridge/value/README.md)
+
+[Research updates](UPDATES.md) summarize completed work, caveats and current priorities. |
 
 ## Reproduce the calculations
 

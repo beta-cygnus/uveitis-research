@@ -23,7 +23,7 @@ Coverage counts all consecutive candidate pairs whose endpoints are present, eve
 
 ## When does the list stop being useful?
 
-The [exact model](Possible.md) assumes that the observed grade caps, week labels, reported sums and final count hold. One possible [hidden category](adaptive/Stress.md) can increase the list to 65. Allow two uncertain nonterminal totals and it can reach [71 of 72](quality/README.md). With equal marginal visit costs, a fixed screen saves effort only if screening and verification cost less than the omitted reads. When the archive is reliable but retrieval is expensive, [an adaptive order](adaptive/README.md) might reduce the list after seeing the first 39 visits. It has the same 58-visit worst case.
+The [exact model](Possible.md) assumes that the observed grade caps, week labels, reported sums and final count hold. One possible [hidden category](adaptive/Stress.md) can increase the list to 65. Allow two uncertain nonterminal totals and it can reach [71 of 72](quality/README.md). With equal marginal visit costs, a fixed screen saves effort only if screening and verification cost less than the omitted reads. The [cost calculator](value/README.md) allows different costs by visit and side. When the archive is reliable but retrieval is expensive, [an adaptive order](adaptive/README.md) might reduce the list after seeing the first 39 visits. It has the same 58-visit worst case.
 
 ## Replay
 

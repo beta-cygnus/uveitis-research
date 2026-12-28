@@ -34,6 +34,20 @@ const SameEyeMath = (() => {
     const hit=(x,y)=>pct===0 ? x<y : 100n*x<=BigInt(100-pct)*y;
     return [[hit(c,a), hit(c,d), hit(c*b,d*a)], [hit(d,b), hit(d,c), hit(d*a,c*b)]];
   }
-  return {grade,erg};
+  function percent(n,d) {
+    if (n===d) return "0.0%";
+    const down=n<d, gap=down?d-n:n-d;
+    const tenths = (2000n*gap+d)/(2n*d);
+    if(tenths===0n) return (down?"↓":"↑")+" <0.05%";
+    if(tenths>=1000000n)return ">99,999%";
+    if(down && tenths===1000n)return "↓ >99.9%";
+    return (down?"−":"+")+String(tenths/10n)+"."+String(tenths%10n)+"%";
+  }
+  function display(r0,l0,r1,l1) {
+    const [a,b,c,d]=[r0,l0,r1,l1].map(micro);
+    return [[percent(c,a),percent(c,d),percent(c*b,d*a)],
+            [percent(d,b),percent(d,c),percent(d*a,c*b)]];
+  }
+  return {grade,erg,display};
 })();
 if(typeof module!=="undefined" && module.exports) module.exports=SameEyeMath;

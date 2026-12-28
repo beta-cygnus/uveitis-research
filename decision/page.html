@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-%%HASH_CSS%%'; script-src 'sha256-%%HASH_JS%%'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Same-eye review | Preclinical uveitis</title>
+<style>%%CSS%%</style>
+</head>
+<body>
+<header><div class="wrap top"><div class="brand"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6"><path d="M3 20Q20 -2 37 20Q20 42 3 20Z"/><circle cx="20" cy="20" r="7"/><path d="M20 5V1M20 39V35"/></g></svg>Same-eye review</div><span class="context">PRECLINICAL UVEITIS &nbsp; / &nbsp; 28 DEC 2026</span></div></header>
+<main class="wrap">
+<nav aria-label="Analysis"><button aria-pressed="true" data-page="retrieval">Review plan</button><button aria-pressed="false" data-page="budget">Fixed budget</button><button aria-pressed="false" data-page="grades">Paired grades</button><button aria-pressed="false" data-page="amplitudes">ERG comparison</button></nav>
+<noscript><p>Enable JavaScript locally to explore the calculations. With exact published sums, 58 of 72 visits cover all 50 possible intervals in this six-mouse example. One possible under-reading raises the requirement to 65. Neither count is a frequency of damage.</p></noscript>
+<div id="planning">
+<section id="retrieval" class="unit">
+<p class="kicker">01 &nbsp; / &nbsp; RETRIEVAL FROM PUBLISHED SUMS</p>
+<h1>Which visits need both eye records?</h1>
+<p class="intro">Six mice, 12 weeks and 66 consecutive intervals. Keep every interval where one eye could have a falling vitreous grade and a rising structural grade. Each visit covers both eyes of one mouse.</p>
+<div class="controls"><label for="assume">Assumption about the structural score</label><select id="assume">
+<option value="0">Recorded grades · cap 3</option>
+<option value="1">One possible under-read</option>
+<option value="2">Cap 4 · no final count</option>
+</select></div>
+<div class="metrics" id="fullStats" aria-live="polite"></div>
+</section>
+<section id="budget" class="unit" hidden>
+<p class="kicker">02 &nbsp; / &nbsp; FIXED BUDGET</p>
+<h1>What might a smaller review miss?</h1>
+<p class="intro">Choose a limit for the same six mice. The schedule minimizes the largest possible number of missed eye events. A single interval can have two. These limits assume exact recorded grades.</p>
+<div class="double controls"><div><label for="policy">What must the plan include?</label><select id="policy"><option value="all_seven">All seven bilateral pairs</option><option value="all_mice">One pair per mouse</option><option value="force_M4">M4 weeks 7–8</option><option value="unrestricted">No requirement</option></select></div>
+<div><label for="limit">Bilateral visit budget <output id="budgetLabel" for="limit"></output></label><input id="limit" type="range" min="14" max="58" step="1" value="24"></div></div>
+<div class="metrics" id="budgetStats" aria-live="polite"></div>
+</section>
+<section class="paper" aria-label="Visit schedule">
+<div class="heading"><h2>Visits by mouse and week</h2><span id="costLabel"></span></div>
+<div id="map"></div><div class="legend" id="key"></div>
+<p id="interpret" class="note" aria-live="polite"></p>
+</section>
+<details id="demo">
+<summary>Try a deferred visit with hypothetical eye grades</summary>
+<p>Choose a marked week, then assign each available neighbor a split of its published sums. Each side shows vitreous then structural grade. These are possible allocations, with no side inferred from the paper.</p>
+<label for="deferred">Week to test</label><select id="deferred"></select>
+<div class="double" id="splits"></div><p id="verdict" class="note" aria-live="polite"></p>
+</details>
+<div id="planDetails" class="columns">
+<section><h2>How the two passes work</h2><p id="assumption"></p><p>Read the check marks first. Retrieve a marked neighbor if a qualifying change remains possible for either eye on either adjacent comparison. Keep all candidate visits if that test cannot be made.</p></section>
+<section><h2>When to keep every record</h2><p>Use the full roster if estimating frequency, the original sums are unreliable or fields are missing. Never fill an ungradable score with zero. A cheaper check cannot establish when a lesion appeared.</p><p><a id="planSource" href="https://github.com/beta-cygnus/uveitis-research/tree/main/bridge/adaptive">Assumptions and proof ↗</a></p></section>
+</div>
+<div id="budgetDetails" class="columns" hidden>
+<section><h2>What counts as covered?</h2><p>Two adjacent weeks for one mouse must both be retrieved. The calculation reuses every available pair. A gap never becomes a new comparison. At 58 visits all candidates are covered. Unused budget cannot improve that guarantee.</p></section>
+<section><h2>A targeted list cannot estimate risk</h2><p>This list deliberately selects intervals. Use the original complete study roster for any frequency estimate. At small budgets the most efficient list can concentrate on a few animals.</p><p><a href="https://github.com/beta-cygnus/uveitis-research/blob/main/bridge/Cost.md">Optimization and constraints ↗</a></p></section>
+</div>
+</div>
+<section id="grades" class="unit" hidden>
+<p class="kicker">03 &nbsp; / &nbsp; TWO BILATERAL GRADE SUMS</p>
+<h1>Must both changes occur in one eye?</h1>
+<p class="intro">Enter sums of two eye grades, once per visit. The calculation checks every allocation of the sums. Use comparable, fully scored visits only. It uses no information from other weeks.</p>
+<div class="working"><div class="paper inputpane">
+<label for="case">Start with a published example</label>
+<select id="case"><option value="0">M4 · weeks 7 to 8</option><option value="1">M4 · weeks 9 to 10</option><option value="2">M6 · weeks 5–6 (disputed)</option><option value="3">Custom totals</option></select>
+<div id="gradeInputs" class="inputs"></div>
+<div class="double"><div><label for="cap">Structural cap per eye</label><select id="cap"><option>3</option><option>4</option></select></div><div><label for="threshold">Minimum change</label><select id="threshold"><option value="1">1 grade</option><option value="2">2 grades</option></select></div></div>
+<p class="help">Vitreous grades range from 0 to 4 per eye. Use a structural cap justified by the scale. Stop if either eye has no view.</p></div>
+<div class="paper finding" id="gradeResult" aria-live="polite"></div></div>
+<div class="columns"><section><h2>What the range means</h2><p>It counts eyes where vitreous falls and structure rises by at least the selected threshold. A minimum of one forces a same-eye example. It does not identify the side or establish damage.</p></section>
+<section><h2>A separate visibility question</h2><p>Could both structural grades stay flat if each eye missed up to one earlier category? The test requires an earlier vitreous grade of at least 2 and a strict fall in each affected eye. It ignores the selected change threshold.</p><a href="https://github.com/beta-cygnus/uveitis-research/blob/main/components/Visibility.md">What a missed grade can change ↗</a></section></div>
+</section>
+<section id="amplitudes" class="unit" hidden>
+<p class="kicker">04 &nbsp; / &nbsp; ELECTRORETINOGRAPHY</p>
+<h1>Which comparison changed?</h1>
+<p class="intro">Use the same wave, adaptation, stimulus and units with accepted recordings at both visits. Each cell shows a percentage change. A marked cell meets the illustrative threshold.</p>
+<div class="working"><div class="paper inputpane"><label for="example">Example</label><select id="example"><option value="0">Rabbit · workbook example</option><option value="1">Both fall equally · demo</option><option value="2">One eye rises · demo</option><option value="3">Custom amplitudes</option></select>
+<div id="ampInputs" class="inputs"></div>
+<label for="pct">Shortfall threshold</label><select id="pct"><option value="0">Any strict decrease</option><option value="10">At least 10%</option><option value="20" selected>At least 20%</option><option value="25">At least 25%</option><option value="30">At least 30%</option></select>
+<p class="help">Enter positive decimals up to 1,000,000 µV with at most six decimal places. No names or identifiers.</p></div>
+<div id="ampResult" class="paper finding" aria-live="polite"></div></div>
+<div class="columns"><section><h2>Different denominators</h2><p>Same eye compares final with initial amplitude. Fellow eye compares the two eyes at the final visit. Ratio change compares the final and initial index-to-fellow ratios. Thresholds use exact decimals before rounding for display.</p></section>
+<section><h2>Read the source caveat</h2><p>The rabbit workbook’s selected dates differ from the paper. The featured animal also has an unusual timing difference. The public file lacks the traces needed to adjudicate it. No threshold here establishes functional loss.</p><a href="https://github.com/beta-cygnus/uveitis-research/tree/main/repeat">Study and independent audit ↗</a></section></div>
+</section>
+</main>
+<footer class="wrap"><strong>Independent research illustration.</strong> No institutional endorsement or clinical use. Calculations run locally with no upload. Links open public notes online. <a href="https://github.com/beta-cygnus/uveitis-research/tree/main/bridge">Review methods</a> · <a href="https://doi.org/10.3390/biomedicines11072022">Shome et al.</a> · <a href="https://doi.org/10.6084/m9.figshare.4246982.v1">Bach data</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 source adaptations</a></footer>
+<script>%%JS%%</script>
+</body></html>

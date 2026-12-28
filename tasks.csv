@@ -79,11 +79,17 @@ Y42,Lead,Selection rules,Bound the missed same-eye changes and the cost of inter
 Y43,Lead,Budget by eye events,Optimize the worst-case number of missed eye events separately from the number of missed intervals,Y40 Y42,done,2026-12-28 07:32:05,bridge/Cost.md
 Y44,Rodent,Under-reading stress,Recheck the review burden when a single structural category might be missed,Y41,done,2026-12-28 07:32:05,bridge/adaptive/Stress.md
 Y45,Animal,Independent calculator checks,Compare grade allocations and amplitude decisions against an independent exhaustive calculation,Y39,done,2026-12-28 07:24:26,decision/README.md
-Y29,Lead,Offline decision aid,Explore score and side assumptions with no server or uploads and verify offline use,Y24 Y26 Y28 Y36 Y43 Y45,active,2026-12-28 07:32:05,Validation.html
+Y29,Lead,Offline decision aid,Explore score and side assumptions with no server or uploads and verify offline use,Y24 Y26 Y28 Y36 Y43 Y45,done,2026-12-28 07:39:14,Validation.html
 Y08,Evidence,Cross-check linkage,"Verify best candidates, population independence, endpoint keys and exclusions",Y02 Y03 Y04 Y05 Y07 Y12 Y13 Y14 Y15 Y16 Y17 Y18 Y19 Y20 Y21 Y22 Y23 Y24 Y25 Y26 Y27 Y28 Y30 Y31 Y32 Y33 Y34 Y35 Y36 Y37 Y38 Y39 Y40 Y41 Y42,done,2026-12-28 07:32:05,validation/evidence.csv
 Y09,Lead,Decide lab value,State which external questions changed and specify the next test capable of changing a lab conclusion,Y08 Y43 Y44,active,2026-12-28 07:32:05,validation/README.md
 Y10,Lead,Audit parallel work,Separate observed agent overlap from numerical speedup and identify serial dependencies,Y06,done,2026-12-28 07:23:46,parallel/Work.md
-Y11,Lead,Verify and release,"Check calculations, public package, summaries and task dependencies",Y09 Y10 Y29,planned,2026-12-28 06:16:41,validation/Verification.md
+Y46,Rodent,Retrieval costs,Compare exact cost bounds and identify when screening is more expensive than reading everything,Y41 Y43 Y44,done,2026-12-28 07:39:14,bridge/value/README.md
+Y47,Animal,Independent page replay,Verify all conditional menu states and transitions against an independent oracle,Y29 Y41 Y44,done,2026-12-28 07:39:14,decision/test-conditional.cjs
+Y48,Evidence,Reopen uncertain records,Recheck at-risk leads and constrain the overlap of rat inflammation and terminal tissue scores,Y08,active,2026-12-28 07:39:14,validation/Rechecks.md
+Y49,Lead,Time the full queue,Compare four worker counts and test a rearranged browser queue on the identical release snapshot,Y10 Y29 Y47,active,2026-12-28 07:39:14,parallel/schedule/Results.md
+Y50,Lead,Test one report,"Reconcile the original roster, comparable fields, reader agreement and qualified same-eye function with the report",Y08 Y39 Y29,active,2026-12-28 07:39:14,window/README.md
+Y51,Evidence,Independent report replay,"Challenge the local report with missing, mismatched and contradictory rows without exposing any eye record",Y50,planned,2026-12-28 07:39:14,window/Independent.md
+Y11,Lead,Verify and release,"Check calculations, public package, summaries and task dependencies",Y09 Y10 Y29 Y46 Y47 Y48 Y49 Y51,planned,2026-12-28 06:16:41,validation/Verification.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md
 Q3,External,Functional endpoint,Quality-qualified linked amplitudes with the same measure and units over time,F2 M3,external,2026-12-28 04:16:55,mouse/README.md

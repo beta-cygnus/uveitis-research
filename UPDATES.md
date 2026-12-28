@@ -2,6 +2,14 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · An offline review tool and a separate check of every conditional choice
+
+[Validation.html](Validation.html) works as one offline file. Three score assumptions, 208 budget choices, paired-grade limits and exact ERG thresholds are available without a server. A [separate browser replay](decision/README.md) matched 5,013 decisions about a deferred visit and 8,388 single-input resets. The complete queue passed 137 commands and 214 unit tests. These verify the software.
+
+The [cost calculation](bridge/value/README.md) tests when a second retrieval would actually save time. The [Shayan recheck](validation/Shayan.md) supports ten eyes as the intended denominator. The unresolved 3.1 versus 3.5 discrepancy cannot be explained by averaging five complete pairs. A [Zhang conference report](validation/Zhang.md) may overlap the journal study. Neither finding supplies missing eye keys.
+
+The [task graph](TASKS.md) now distinguishes checks of costs, browser behavior, uncertain publications, full-queue timing and a one-window lab report. The three external questions remain open.
+
 ## 28 December 2026 · What can a limited archive review guarantee?
 
 [All 264 fixed schedules](bridge/Cost.md) matched a [second calculation](bridge/proof/README.md). Fourteen visits can cover 12 candidate intervals in two mice, or eight across all six while retaining all seven bilateral examples. The worst-case missed eye counts are 38 and 42 respectively. These limits concern the original six mice only.
