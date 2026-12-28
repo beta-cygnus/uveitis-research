@@ -1,0 +1,20 @@
+# Uveitis research · Same-eye outcomes
+
+**When inflammatory signs fall, does damage in the same eye stop increasing?** A clearer view could reveal old lesions. A quieter eye could still have poor retinal function. We are testing how much of that distinction can be resolved using existing measurements alone.
+
+Independent computational project for discussion with ocular inflammation researchers, including groups in Bristol. No institutional affiliation or endorsement is implied. Exploratory preclinical research only. No clinical decisions, treatment effects or new animal work.
+
+## Where to start
+
+| Question | Evidence and next test |
+|---|---|
+| Does the same eye show both grade changes? | [Auckland reconstruction](source/README.md) documents a forced example and explains why frequency is uncertain. |
+| Could a clearer view explain the structural rise? | [Analysis plan](model/PLAN.md) separates a flat score in both eyes from a tie in the sum. |
+| Is retinal function preserved? | Seek a separate eye-linked measurement of retinal function. Match by side and visit before comparing changes. |
+| What has changed? | [Research updates](UPDATES.md) summarize completed work, caveats and current priorities. |
+
+## Evidence standards
+
+Keep the individual animal, eye, visit and experiment distinct. Never link measurements by row order, shared group or a convenient match of sample sizes. Preserve ungradable observations and actual visit gaps. A visible structural lesion, tissue damage and an altered electrical response are different endpoints.
+
+Only public study derivatives with attribution, project code and synthetic examples belong in this repository. Keep archive rows and identifiers outside a public checkout. Do not submit individual records in issues.
