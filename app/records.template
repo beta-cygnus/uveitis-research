@@ -9,7 +9,7 @@
 <div id="local" hidden><label for="csv">Approved animal records only</label><input type="file" accept=".csv,text/csv" id="csv">
 <p class="note">Up to 5 MB. Select an approved, pseudonymous export with no personal details. No uploads. Close or clear after use.</p></div>
 <label for="schedule">Scheduled visits</label>
-<input type="text" id="schedule" value="0,7,14" autocomplete="off" autocapitalize="off" spellcheck="false">
+<input type="text" id="schedule" value="0,7,14" placeholder="e.g. 0,7,14" autocomplete="off" autocapitalize="off" spellcheck="false">
 <div class="twocol">
 <div><label for="vd">V drop ≥</label><select id="vd" data-list="1 2 3 4" data-default="1"></select></div>
 <div><label for="sr">S rise ≥</label><select id="sr" data-list="1 2 3 4" data-default="1"></select></div>

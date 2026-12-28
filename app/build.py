@@ -49,7 +49,8 @@ def data():
 def build():
     d = json.dumps(data(),ensure_ascii=True,allow_nan=False,separators=(',',':'))
     segments = [read('webcheck/same-eye.js').strip(),
-                "const tables = "+d.replace('<','\\u003c')+";\n"+read('app/main.js').strip().replace('/* REGIONAL */',read('app/region.js').strip())]
+                "const tables = "+d.replace('<','\\u003c')+";\n"+read('app/main.js').strip().replace('/* REGIONAL */',read('app/region.js').strip())
+                .replace('/* WINDOW */',read('app/comparison.js').strip())]
     hashes = []
     scripts = []
     for raw in segments:

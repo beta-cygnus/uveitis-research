@@ -125,6 +125,7 @@
   }
 
   /* REGIONAL */
+  /* WINDOW */
 
   function drawAudit(report, bounds, later, missing, source){
     const host=el("answer"), x=report.all, z=report.by_visibility.clear, l=later.all;
@@ -132,7 +133,8 @@
     set("dataBadge",source==="own"?"Local input":"Fictional example");
     att(host,"h3",source==="own"?"Local record summary":"Fictional record summary");
     note(host,report.animals+" animals · "+report.eyes+" eyes · "+report.rows+" scheduled eye-visits. Counts below are eye-windows / distinct animals. Repeated observations share eyes and animals.");
-    att(host,"h4","1. Same-eye changes");
+    comparison(host,report,later);
+    att(host,"h4","1. Same-eye changes across all visits");
     table(host,["Scheduled comparisons","All views","Both clear"],[
       ["Windows",pair(x.scheduled),pair(z.scheduled)],
       ["Both grades at both visits",pair(x.paired),pair(z.paired)],
@@ -208,6 +210,7 @@
       if(source==="own"){
         const f=el("csv").files[0];
         if(!f) throw new Error("Select a local CSV first.");
+        if(!params[0])throw new Error("Enter the original scheduled visit labels, separated by commas.");
         if(f.size>5000000) throw new Error("The file is larger than 5,000,000 bytes.");
         let bytes;
         try { bytes=new Uint8Array(await f.arrayBuffer()); }
@@ -259,7 +262,7 @@
     const own=get("fixture")==="own";
     el("csv").value="";
     el("local").hidden=!own;
-    if(own) invalidate("Choose a local file and verify the scheduled visits.");
+    if(own){el("schedule").value="";invalidate("Choose a local file and enter the original scheduled visits.");}
     else {el("schedule").value="0,7,14";checkRecords();}
   });
   for(const id of ["csv","schedule","vd","sr","ed","hd","rg"]){

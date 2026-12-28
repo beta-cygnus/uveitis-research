@@ -65,6 +65,54 @@ class TestArchive(unittest.TestCase):
         for raw in (reverse, reverse + b"\r\n", reverse.replace(b"\r\n", b"\n")):
             self.assertEqual(audit(raw, "0,7,14"), original)
 
+    def test_window_views_recover_margins(self):
+        for drop in (1, 2, 4):
+            report = audit(SYNTH, "0,7,14", v_drop=drop)
+            windows = report["by_window_view"]
+            keys = set(report["all"])
+            self.assertEqual([(w["start"], w["end"]) for w in windows], [(0, 7), (7, 14)])
+            self.assertNotIn("no_v_drop", keys)
+            for w, margin in zip(windows, report["by_interval"]):
+                groups = w["by_visibility"]
+                self.assertEqual(set(groups), set(report["by_visibility"]))
+                self.assertEqual(set(margin["counts"]), keys)
+                for k in keys:
+                    self.assertEqual(sum(c[k][0] for c in groups.values()), margin["counts"][k][0])
+                for cell in groups.values():
+                    self.assertEqual(set(cell), keys | {"no_v_drop", "s_rise_no_v_drop"})
+                    self.assertEqual(cell["paired"][0], cell["v_drop"][0]+cell["no_v_drop"][0])
+                    self.assertEqual(cell["s_rise"][0], cell["both"][0]+cell["s_rise_no_v_drop"][0])
+            for name, margin in report["by_visibility"].items():
+                self.assertEqual(set(margin), keys)
+                for k in keys:
+                    self.assertEqual(sum(w["by_visibility"][name][k][0] for w in windows), margin[k][0])
+
+    def test_window_comparator_bilateral(self):
+        # A contributes on opposite sides of the threshold. Both of B's eyes miss it.
+        raw = data("A,L,0,3,0,clear,none,100,good", "A,R,0,3,0,clear,none,100,good",
+                   "B,L,0,3,1,clear,none,100,good", "B,R,0,1,1,clear,none,100,good",
+                   "C,L,0,,0,clear,none,100,good", "C,R,0,3,,ungradable,unknown,,missing",
+                   "A,L,7,1,2,clear,none,80,good", "B,L,7,3,3,clear,none,70,good",
+                   "A,R,7,2,2,clear,none,90,good", "B,R,7,2,2,clear,none,95,good",
+                   "C,L,7,1,2,clear,none,80,good", "C,R,7,0,2,clear,none,10,good")
+        cells = audit(raw, "0,7", v_drop=2, s_rise=2)["by_window_view"][0]["by_visibility"]
+        for key, value in dict(scheduled=[5,3], paired=[4,2], v_blank=[1,1], both=[1,1],
+                               v_drop=[1,1], no_v_drop=[3,2], s_rise_no_v_drop=[2,2],
+                               s_rise=[3,2], joint=[1,1]).items():
+            self.assertEqual(cells["clear"][key], value)
+        self.assertEqual(cells["unavailable"]["ungradable"], [1, 1])
+        for name in ("unavailable", "partial", "improved", "worsened"):
+            self.assertEqual(cells[name]["no_v_drop"], [0, 0])
+            self.assertEqual(cells[name]["s_rise_no_v_drop"], [0, 0])
+
+    def test_clear_comparators_separated_by_time(self):
+        windows = audit(SYNTH, "0,7,14")["by_window_view"]
+        x, y = [w["by_visibility"]["clear"] for w in windows]
+        self.assertEqual((x["paired"], x["v_drop"], x["both"]), ([2,2], [2,2], [1,1]))
+        self.assertEqual((x["no_v_drop"], x["s_rise_no_v_drop"]), ([0,0], [0,0]))
+        self.assertEqual((y["paired"], y["v_drop"], y["v_blank"]), ([2,2], [0,0], [1,1]))
+        self.assertEqual((y["no_v_drop"], y["s_rise_no_v_drop"]), ([2,2], [1,1]))
+
     def test_missing_and_ungradable_are_not_bridged(self):
         absent = "Fake_1,L,3,,,missing,absent,,missing"
         lost = "Fake_1,L,3,4,,ungradable,whiteout,,missing"

@@ -61,7 +61,14 @@ const textAt = async (p,key) => (await p.locator("#"+key).innerText()).replace(/
   await p.selectOption("#fixture","missing");
   assert.match(await textAt(p,"answer"),/Every measured V fall 5 1–2/);
   assert.match(await textAt(p,"answer"),/With measured ERG fall 2 1/);
+  await p.selectOption("#fixture","archive");
+  assert.match(await textAt(p,"selectedWindow"),/Meets cutoff 2 \/ 2 1 \/ 1/);
+  await p.selectOption("#visitPair","1");
+  assert.match(await textAt(p,"selectedWindow"),/Below cutoff 2 \/ 2 1 \/ 1/);
+  await p.selectOption("#visitView","improved");
+  assert.match(await textAt(p,"selectedWindow"),/A comparison group is empty/);
   await p.selectOption("#fixture","own");
+  assert.equal(await p.inputValue("#schedule"),"");
   const header="animal,eye,visit,vitreous,structure,visibility,reason,erg,erg_quality";
   const csv=header+"\nSYNTH_TEST,L,0,2,1,clear,none,100,good\nSYNTH_TEST,L,7,1,2,clear,none,80,good\nSYNTH_TEST,L,14,0,3,clear,none,80,good\n";
   const upload=async bytes=>{
@@ -69,6 +76,9 @@ const textAt = async (p,key) => (await p.locator("#"+key).innerText()).replace(/
     await p.click("#compute");
     await p.waitForFunction(()=>!document.getElementById("msg").textContent.startsWith("Checking"));
   };
+  await upload(csv);
+  assert.match(await textAt(p,"error"),/scheduled visit labels/);
+  await p.fill("#schedule","0,7,14");
   for(const valid of [csv,csv.replaceAll("\n","\r\n")]){
    await upload(valid);
    assert.match(await textAt(p,"answer"),/Still elevated with initial ERG fall 1 \/ 1/);

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-HNFw0RMdE5bZg+ykOLKtkSLSpZYew1kgCoOG4UY02SU=' 'sha256-QRbvKif8ErAQv1wbjt84x3kCewDIbiKlUgpuEV5OHjU='; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'; img-src data:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-eGSvcUgWL4tTdBs3RZo5qWJsRmuBEXoo/hE01EJgGqM=' 'sha256-2KWj33njBhefOl4QdQmCrwrafvXIohb6oulFAEuJFmM='; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'; img-src data:">
 <meta name="referrer" content="no-referrer">
 <title>Same eye · Evidence and archive checks for uveitis</title>
 <style>
@@ -297,7 +297,7 @@ a{text-decoration:none}
 <div id="local" hidden><label for="csv">Approved animal records only</label><input type="file" accept=".csv,text/csv" id="csv">
 <p class="note">Up to 5 MB. Select an approved, pseudonymous export with no personal details. No uploads. Close or clear after use.</p></div>
 <label for="schedule">Scheduled visits</label>
-<input type="text" id="schedule" value="0,7,14" autocomplete="off" autocapitalize="off" spellcheck="false">
+<input type="text" id="schedule" value="0,7,14" placeholder="e.g. 0,7,14" autocomplete="off" autocapitalize="off" spellcheck="false">
 <div class="twocol">
 <div><label for="vd">V drop ≥</label><select id="vd" data-list="1 2 3 4" data-default="1"></select></div>
 <div><label for="sr">S rise ≥</label><select id="sr" data-list="1 2 3 4" data-default="1"></select></div>
@@ -534,6 +534,8 @@ a{text-decoration:none}
     const byVisit = counts(visitKeys), all = counts();
     const intervals = schedule.slice(1).map(() => counts());
     const groups = new Map(strata.map(name => [name, counts()]));
+    const windowKeys = [...intervalKeys, "no_v_drop", "s_rise_no_v_drop"];
+    const cells = intervals.map(() => new Map(strata.map(name => [name, counts(windowKeys)])));
     for (const [animal, sides] of animals) {
       for (const timeline of sides.values()) {
         const ordered = schedule.map(t => timeline.get(t));
@@ -543,7 +545,14 @@ a{text-decoration:none}
           const result = events(x, y, v, s, percent);
           all.add(animal, result);
           intervals[i].add(animal, result);
-          groups.get(stratum(x, y)).add(animal, result);
+          const view = stratum(x, y);
+          groups.get(view).add(animal, result);
+          // Add comparator tags only to this cross-tabulation, after the original margins.
+          if (result.includes("paired") && !result.includes("v_drop")) {
+            result.push("no_v_drop");
+            if (result.includes("s_rise")) result.push("s_rise_no_v_drop");
+          }
+          cells[i].get(view).add(animal, result);
         }
       }
     }
@@ -554,7 +563,11 @@ a{text-decoration:none}
       by_interval: intervals.map((x, i) => ({
         start: schedule[i], end: schedule[i + 1], counts: x.data
       })),
-      by_visibility: Object.fromEntries(strata.map(name => [name, groups.get(name).data]))
+      by_visibility: Object.fromEntries(strata.map(name => [name, groups.get(name).data])),
+      by_window_view: cells.map((group, i) => ({
+        start: schedule[i], end: schedule[i + 1],
+        by_visibility: Object.fromEntries(strata.map(name => [name, group.get(name).data]))
+      }))
     };
   };
 
@@ -921,6 +934,60 @@ const tables = {"snapshot":{"0/0.5/0":[2,8,10,9,0,0,0],"0/0.5/10":[2,8,10,9,0,0,
     addLine(x(hidden),y(1),x(hidden),y(0),"var(--ink)",1,"2 4");
     svg(root,"circle",{cx:x(hidden),cy:y(1),r:5.4,fill:"var(--ink)"});
   }
+  function comparison(host,report,later){
+    att(host,"h4","Compare one scheduled pair");
+    note(host,"Choose the prespecified interval and visibility group. Recheck retinal landmarks in the original archive. This page can verify matching labels only.");
+    const pick=att(host,"div",undefined,"twocol");
+    function choices(id,title,labels){
+      const wrap=att(pick,"div");
+      att(wrap,"label",title).htmlFor=id;
+      const control=att(wrap,"select");
+      control.id=id;
+      for(const [key,label] of labels)control.add(new Option(label,String(key)));
+      return control;
+    }
+    const visit=choices("visitPair","Visits",report.by_window_view.map((w,i)=>[i,w.start+" → "+w.end]));
+    const view=choices("visitView","Visibility",[["clear","Clear → clear"],["improved","Partial → clear"],
+      ["partial","Partial → partial"],["worsened","Clear → partial"]]);
+    const target=att(host,"div");
+    target.id="selectedWindow";
+    target.setAttribute("aria-live","polite");
+    function describe(){
+      target.replaceChildren();
+      const i=+visit.value;
+      const w=report.by_window_view[i], g=w.by_visibility[view.value];
+      const all=report.by_interval[i].counts;
+      note(target,"Across all views in this interval, "+all.scheduled[0]+" scheduled, "+
+        all.imaging_missing[0]+" missing, "+all.ungradable[0]+" ungradable, "+
+        all.v_blank[0]+" lacking V after those exclusions. "+g.paired[0]+" complete pairs in the selected group.");
+      table(target,["Measured V fall","Eligible","S rose"],[
+        ["Meets cutoff",pair(g.v_drop),pair(g.both)],
+        ["Below cutoff",pair(g.no_v_drop),pair(g.s_rise_no_v_drop)]
+      ],"Each entry is eye pairs / distinct animals. The second group includes ties, increases and smaller falls.");
+      const a=g.v_drop[0],b=g.no_v_drop[0];
+      if(!a||!b){
+        att(target,"p","A comparison group is empty. No rate comparison is available for these visits and views.","warning");
+      }else{
+        note(target,"Structural rise among qualifying falls "+g.both[0]+" of "+a+", versus "+
+          g.s_rise_no_v_drop[0]+" of "+b+" in the comparison group. Animals can contribute to both groups.");
+      }
+      if(g.both[0]){
+        note(target,"Of "+g.both[0]+" pairs meeting both grade criteria, "+g.both_assessable[0]+
+          " have comparable ERGs, "+g.joint[0]+" meet the electrical fall criterion and "+g.both_unknown[0]+" have unusable or missing comparisons.");
+      }
+      if(view.value==="clear"&&g.both[0]){
+        const f=later.by_interval[i], c=f.counts;
+        note(target,f.next===null?"No follow-up visit was scheduled for this pair.":
+          "Next scheduled visit "+f.next+" among these clear pairs with both changes. "+
+          c.retained[0]+" still elevated, "+c.below[0]+" below criterion, "+
+          c.next_missing[0]+" missing, "+c.next_ungradable[0]+" ungradable and "+c.next_partial[0]+" partial. "+
+          c.retained[1]+" distinct animals had a confirmed elevation.");
+      }
+    }
+    visit.addEventListener("change",describe);
+    view.addEventListener("change",describe);
+    describe();
+  }
 
   function drawAudit(report, bounds, later, missing, source){
     const host=el("answer"), x=report.all, z=report.by_visibility.clear, l=later.all;
@@ -928,7 +995,8 @@ const tables = {"snapshot":{"0/0.5/0":[2,8,10,9,0,0,0],"0/0.5/10":[2,8,10,9,0,0,
     set("dataBadge",source==="own"?"Local input":"Fictional example");
     att(host,"h3",source==="own"?"Local record summary":"Fictional record summary");
     note(host,report.animals+" animals · "+report.eyes+" eyes · "+report.rows+" scheduled eye-visits. Counts below are eye-windows / distinct animals. Repeated observations share eyes and animals.");
-    att(host,"h4","1. Same-eye changes");
+    comparison(host,report,later);
+    att(host,"h4","1. Same-eye changes across all visits");
     table(host,["Scheduled comparisons","All views","Both clear"],[
       ["Windows",pair(x.scheduled),pair(z.scheduled)],
       ["Both grades at both visits",pair(x.paired),pair(z.paired)],
@@ -1004,6 +1072,7 @@ const tables = {"snapshot":{"0/0.5/0":[2,8,10,9,0,0,0],"0/0.5/10":[2,8,10,9,0,0,
       if(source==="own"){
         const f=el("csv").files[0];
         if(!f) throw new Error("Select a local CSV first.");
+        if(!params[0])throw new Error("Enter the original scheduled visit labels, separated by commas.");
         if(f.size>5000000) throw new Error("The file is larger than 5,000,000 bytes.");
         let bytes;
         try { bytes=new Uint8Array(await f.arrayBuffer()); }
@@ -1055,7 +1124,7 @@ const tables = {"snapshot":{"0/0.5/0":[2,8,10,9,0,0,0],"0/0.5/10":[2,8,10,9,0,0,
     const own=get("fixture")==="own";
     el("csv").value="";
     el("local").hidden=!own;
-    if(own) invalidate("Choose a local file and verify the scheduled visits.");
+    if(own){el("schedule").value="";invalidate("Choose a local file and enter the original scheduled visits.");}
     else {el("schedule").value="0,7,14";checkRecords();}
   });
   for(const id of ["csv","schedule","vd","sr","ed","hd","rg"]){

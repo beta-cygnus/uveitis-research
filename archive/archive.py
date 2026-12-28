@@ -15,6 +15,7 @@ COUNTS = ("scheduled imaging_missing ungradable v_blank paired v_drop s_rise bot
           "erg_missing erg_poor erg_zero assessable erg_drop both_assessable joint "
           "both_unknown joint_upper").split()
 STRATA = ("clear", "partial", "improved", "worsened", "unavailable")
+WINDOW_KEYS = COUNTS + ["no_v_drop", "s_rise_no_v_drop"]
 REASONS = ("whiteout", "detachment", "technical", "unknown")
 
 
@@ -206,6 +207,7 @@ def audit(data, schedule, v_drop=1, s_rise=1, erg_drop=20):
     visits, total = Counts(VISITS), Counts()
     intervals = [Counts() for _ in schedule[1:]]
     strata = {name: Counts() for name in STRATA}
+    cells = [{name: Counts(WINDOW_KEYS) for name in STRATA} for _ in intervals]
     for animal, side in sorted(eyes):
         timeline = eyes[animal, side]
         for t in schedule:
@@ -213,8 +215,15 @@ def audit(data, schedule, v_drop=1, s_rise=1, erg_drop=20):
         for i, (start, end) in enumerate(zip(schedule, schedule[1:])):
             x, y = timeline[start], timeline[end]
             events = tuple(tags(x, y, v_drop, s_rise, erg_drop))
-            for target in (total, intervals[i], strata[stratum(x, y)]):
+            view = stratum(x, y)
+            for target in (total, intervals[i], strata[view]):
                 target.add(animal, events)
+            # Count each comparator animal directly. Fellow eyes can be on opposite sides.
+            if "paired" in events and "v_drop" not in events:
+                events += ("no_v_drop",)
+                if "s_rise" in events:
+                    events += ("s_rise_no_v_drop",)
+            cells[i][view].add(animal, events)
     return {
         "schema": "same-eye-v1", "schedule": schedule,
         "thresholds": dict(v_drop=v_drop, s_rise=s_rise, erg_drop=erg_drop),
@@ -226,6 +235,10 @@ def audit(data, schedule, v_drop=1, s_rise=1, erg_drop=20):
             for start, end, c in zip(schedule, schedule[1:], intervals)
         ],
         "by_visibility": {name: c.data for name, c in strata.items()},
+        "by_window_view": [
+            dict(start=start, end=end, by_visibility={name: c.data for name, c in group.items()})
+            for start, end, group in zip(schedule, schedule[1:], cells)
+        ],
     }
 
 

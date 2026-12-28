@@ -1,10 +1,12 @@
 # Uveitis research · Same-eye outcomes
 
-**When the vitreous grade falls, can the same eye receive a higher structural grade?** In [one published mouse interval](source/README.md) the reported totals require exactly that, if the reconstructed grades and animal labels are correct. A single missed category on the earlier image can erase the discrepancy. The available evidence cannot establish new damage or a corresponding decline in electrical function.
+**When the vitreous grade falls, can the same eye receive a higher structural grade?** In [one published mouse interval](source/README.md) the reported totals require exactly that, if the reconstructed grades and animal labels are correct. In one compatible assignment, one missed earlier fundus category explains the rise without any change in the underlying grade. The available evidence cannot establish new damage or a corresponding decline in electrical function.
 
 The [question for a lab](value/README.md) is whether a report based on inflammation alone should also show structure and function. Existing work already distinguishes these outcomes. The contribution here is a way to recheck original records, test whether improved visibility could account for changes and identify what still requires individual eye data.
 
 Independent computational project for discussion with ocular inflammation researchers, including groups in Bristol. No institutional affiliation or endorsement is implied. Exploratory preclinical research only. No clinical decisions, treatment effects or new animal work.
+
+[Four-page brief](Brief.pdf) · [Start here](Start.md) · [Blank review plan](Review-plan.md) · [Empty CSV header](Columns.csv)
 
 **[Download the offline workbench](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Explore.html)** and open the saved HTML file. [Instructions and checks](app/README.md) cover four invented datasets and approved local animal records. No server or cloud subscription is required.
 

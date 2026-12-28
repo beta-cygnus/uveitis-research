@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · A brief and a comparison that can run at the lab
+
+The [four-page brief](Brief.pdf), [local review form](Review-plan.md), [empty CSV header](Columns.csv) and [short walkthrough](Start.md) are ready. In Check records, select one scheduled interval and visibility group. Compare structural rises among eyes meeting the vitreous fall criterion and those below it. Both groups get their own distinct-animal counts. Enter the original study schedule when selecting local data.
+
+A 50,000-row fictional test checked both thresholds, including a mouse contributing to both comparison groups. The expanded verification run passed 67 commands and 134 unit tests. We have not run an independent Bristol archive or established laboratory demand.
+
 ## 28 December 2026 · Simulate when optical gain could hide a local response loss
 
 The [new local function view](app/README.md) asks how large a loss could leave the measured whole-eye amplitude unchanged. In one invented [scenario](spatial/README.md), complete loss of a region supplying 10% of the response is offset exactly by 25% more effective light at half saturation and unit exponent. Different gains, timing or changes elsewhere can break that calculation. [An exact ambiguity](evidence/Identification.md) also explains why additional uncalibrated strengths may not separate attenuation from response loss.

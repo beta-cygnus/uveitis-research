@@ -176,6 +176,8 @@
     const byVisit = counts(visitKeys), all = counts();
     const intervals = schedule.slice(1).map(() => counts());
     const groups = new Map(strata.map(name => [name, counts()]));
+    const windowKeys = [...intervalKeys, "no_v_drop", "s_rise_no_v_drop"];
+    const cells = intervals.map(() => new Map(strata.map(name => [name, counts(windowKeys)])));
     for (const [animal, sides] of animals) {
       for (const timeline of sides.values()) {
         const ordered = schedule.map(t => timeline.get(t));
@@ -185,7 +187,14 @@
           const result = events(x, y, v, s, percent);
           all.add(animal, result);
           intervals[i].add(animal, result);
-          groups.get(stratum(x, y)).add(animal, result);
+          const view = stratum(x, y);
+          groups.get(view).add(animal, result);
+          // Add comparator tags only to this cross-tabulation, after the original margins.
+          if (result.includes("paired") && !result.includes("v_drop")) {
+            result.push("no_v_drop");
+            if (result.includes("s_rise")) result.push("s_rise_no_v_drop");
+          }
+          cells[i].get(view).add(animal, result);
         }
       }
     }
@@ -196,7 +205,11 @@
       by_interval: intervals.map((x, i) => ({
         start: schedule[i], end: schedule[i + 1], counts: x.data
       })),
-      by_visibility: Object.fromEntries(strata.map(name => [name, groups.get(name).data]))
+      by_visibility: Object.fromEntries(strata.map(name => [name, groups.get(name).data])),
+      by_window_view: cells.map((group, i) => ({
+        start: schedule[i], end: schedule[i + 1],
+        by_visibility: Object.fromEntries(strata.map(name => [name, group.get(name).data]))
+      }))
     };
   };
 

@@ -48,7 +48,7 @@ EXAMPLES = {
     "denominator/denominator.py": ("same-eye-denominator-v1", {"hypothetical.lower.fraction": "1/2",
                                                               "hypothetical.upper.fraction": "2/3"}),
 }
-NODE = ("webcheck/parity.py --page Explore.html", "webcheck/extended.py", "app/display.cjs")
+NODE = ("webcheck/parity.py --page Explore.html", "webcheck/extended.py", "app/display.cjs", "webcheck/boundary.cjs")
 
 
 def commands(python_only, browser):
@@ -102,14 +102,15 @@ def check_output(script, stdout, stderr):
 def execute(task, root, node, env):
     js = task[0].endswith(".cjs")
     cmd = [node, *task] if js else [sys.executable, "-B", "-S", *task]
-    if task[0].startswith("webcheck/"):
+    if not js and task[0].startswith("webcheck/"):
         cmd.extend(("--node", node))
     try:
         proc = subprocess.run(cmd, cwd=root, env=env, stdin=subprocess.DEVNULL,
                               capture_output=True, text=True, encoding="utf-8", errors="replace")
         if proc.returncode:
             detail = (proc.stderr or proc.stdout).strip().splitlines()
-            return 0, f"exit {proc.returncode}. " + (detail[-1][:240] if detail else "No diagnostic.")
+            hint = next((line for line in detail if "Error:" in line or "AssertionError" in line), detail[-1] if detail else "No diagnostic.")
+            return 0, f"exit {proc.returncode}. " + hint[:240]
         return check_output(task[0], proc.stdout, proc.stderr), None
     except (OSError, ValueError, KeyError, IndexError, TypeError) as exc:
         return 0, str(exc)[:240]

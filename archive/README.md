@@ -60,6 +60,7 @@ Schema `same-eye-v1` records `schedule`, `thresholds` (`v_drop`, `s_rise`, `erg_
 
 * `visits` counts individual eye-visits. The four visibility labels, six `reason_*` and three `erg_*` quality labels each partition the rows within their own family. Additional `v_blank`, `s_blank` and `erg_zero` count missing grades and all recorded amplitude zeros, including poor recordings.
 * `all` counts scheduled eye-intervals. `by_interval` lists `start`, `end` and `counts` for each window. `by_visibility` splits the same intervals into `clear` and `partial` for unchanged views, `improved` for partial→clear, `worsened` for clear→partial and `unavailable` otherwise. A missing V can still occur in either clear or partial views.
+* `by_window_view` intersects the two margins. Its entries list `start`, `end` and `by_visibility` in scheduled order. Each of the five visibility groups contains the interval keys below plus two comparison counts. This field extends v1 without changing the original counts.
 
 | Interval keys | Interpretation |
 |---|---|
@@ -72,3 +73,16 @@ Schema `same-eye-v1` records `schedule`, `thresholds` (`v_drop`, `s_rise`, `erg_
 | both_unknown, joint_upper | Both grade changes but ERG unassessable. The upper count includes all of these plus observed joint events, counting each animal once in the union. |
 
 Compare `joint` with `both_assessable` to describe co-occurrence given both grade changes and a reliable pair. Use `joint` and `joint_upper` over `both` to show sensitivity to assigning every unassessable ERG flag first negative, then positive. Report an empty denominator as unavailable. The positive assignment includes zero baselines as a deliberately permissive administrative bound. A relative fall from a true zero is undefined. This exercise does not recover missing amplitudes or bound events among lost imaging views. Large exclusions, absent clear pairs or concentration in a single animal weaken the case for follow-up.
+
+## Compare within a scheduled window
+
+Choose one comparison and a visibility rule before inspecting the results. For example, `by_window_view[0].by_visibility.clear` selects the first scheduled window with clear structural views at both ends. Both V and S must be observed twice for either denominator. Use the first count in each pair for window fractions.
+
+| Same window and visibility | Denominator | S rises meeting the criterion |
+|---|---|---|
+| V decline reaches threshold | `v_drop` | `both` |
+| V decline falls short, V stays level or V increases | `no_v_drop` | `s_rise_no_v_drop` |
+
+The two additional keys appear only inside `by_window_view`. A blank grade enters neither group. Each count includes its own distinct animal total. One animal can contribute an eye to each group, so subtracting animal totals can give the wrong answer. These are descriptive comparisons, with no matching on starting grade or independent control arm.
+
+**Fictional example.** At default thresholds, two clear pairs from 0→7 both meet the V criterion and one shows an S rise. There are no clear comparison pairs without a qualifying fall. From 7→14, two clear pairs have both grades available, neither meets the V criterion and one has an S rise. A third clear pair lacks V. Pooling would give 1/2 in each group, but the groups come from different visits. Neither window supports the intended comparison. Report it as unavailable.
