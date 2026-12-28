@@ -2,6 +2,14 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Test what a global response or combined score can hide
+
+In [one Bristol scoring example](anchors/README.md), ten of 40 abnormal structural sectors also contain the ten marked abnormal vessels. Overlap does not prove which finding caused a sector to be counted. Do not subtract it or call the structural and vascular terms independent.
+
+[Individually followed human eyes](linked/README.md) demonstrate residual field defects despite recovery of the full-field electrical response. The repeat inflammatory grade needed to test the whole sequence was unavailable. This motivates an explicit local-versus-global sensitivity calculation.
+
+We also tested a [fixed budget for rereading mouse images](reread/README.md). Where earlier grades appeared informative, resolving ties differently or removing a single mouse could remove the advantage. We stopped before fitting a predictor.
+
 ## 28 December 2026 · An offline tool for the first lab discussion
 
 [Save the workbench](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Explore.html) and open the file in a browser. Vary the placement of missed grades, challenge the thickness result and explore the optical assumptions. The archive panel runs scheduled same-eye counts, a three-visit persistence check and consistent grade changes across consecutive windows. Start with the fictional inputs. The [display and browser checks](app/README.md) cover computed results, local input, error handling and five screen widths.

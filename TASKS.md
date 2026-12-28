@@ -1,6 +1,6 @@
 # Same-eye research tasks
 
-**2026-12-28 UTC** · 28 of 33 project tasks complete · 3 active · 2 planned · 3 independent evidence needs.
+**2026-12-28 UTC** · 31 of 37 project tasks complete · 4 active · 2 planned · 3 independent evidence needs.
 
 All four available workers contributed. The diagram groups related tasks. The register gives the specific dependencies, including cross-links. A completed calculation can rule out a proposed inference. External questions are separate from the completion count.
 
@@ -31,6 +31,8 @@ All four available workers contributed. The diagram groups related tasks. The re
 | F5 | done | **[Human evidence](human/README.md)** · Bound recorded anterior relapses and fibrosis in the later abnormal ERG stratum | F1 | Methods |
 | F6 | done | **[Optical effect on ERG](optics/README.md)** · Quantify optical changes compatible with amplitude ratios and challenge a simple model | F4 | Methods |
 | F7 | done | **[Decision and prior work](value/README.md)** · Challenge novelty and define a decision worth changing | F1 T4 | Evidence |
+| F8 | done | **[Local versus global function](linked/README.md)** · Verify explicitly linked formal fields and full-field electrical follow-up in human reports | F5 | Evidence |
+| F9 | active | **Spatial response model** · Quantify when an unchanged global measurement can hide a local change | F6 F8 | Lead |
 
 ## Anatomy
 
@@ -42,7 +44,7 @@ All four available workers contributed. The diagram groups related tasks. The re
 | M4 | done | **[Calibration challenge](critique/README.md)** · Cross-check thickness and reproduce 360 settings with a counterexample | M2 M3 | Anatomy |
 | M5 | done | **[Masked grade report](zhu/README.md)** · Verify whether changes remain informative at wider chart tolerances | M1 | Evidence |
 | M6 | done | **[Two structural readouts](joint/README.md)** · Test if one visibility explanation works for both structural series | V1 V2 | Anatomy |
-| M7 | active | **Shared score components** · Identify whether the same features enter two nominally separate measurements | F1 | Anatomy |
+| M7 | done | **[Shared score components](anchors/README.md)** · Identify whether the same features enter two nominally separate measurements | F1 | Anatomy |
 
 ## Archive
 
@@ -54,16 +56,18 @@ All four available workers contributed. The diagram groups related tasks. The re
 | T4 | done | **[Bristol archive fit](external/README.md)** · Check original eye identifiers in candidate records and decision value | F1 T1 | Evidence |
 | T5 | done | **[Next scheduled visit](persistence/README.md)** · Check persistence without skipping unavailable follow-up | T1 | Evidence |
 | T6 | done | **[Laterality check](side/README.md)** · Test whether within-mouse orientation predicts later histology beyond tied outcomes | T1 | Evidence |
-| T7 | active | **[Fixed review budget](reread/README.md)** · Compare dates under a fixed review budget with all feasible ties | T6 | Evidence |
+| T7 | done | **[Fixed review budget](reread/README.md)** · Compare dates under a fixed review budget with all feasible ties | T6 | Evidence |
 | T8 | active | **Lost structural views** · Account for all measured vitreous falls even when the structural image is ungradable | T1 | Methods |
+| T9 | active | **Unknown V and S** · Bound the rate of joint change when the number of eligible windows itself is unknown | T1 | Evidence |
 
 ## Integration
 
 | ID | Status | Work | Requires | Owner |
 |---|---|---|---|---|
 | H1 | done | **[Offline workbench](Explore.html)** · Exercise assumptions and a fictional archive offline on desktop and mobile | M4 V4 V6 F6 T2 T5 | Lead |
+| H5 | active | **[Expanded lab controls](app/README.md)** · Cross-check missing views and spatial response controls on synthetic examples | H1 T8 F9 | Lead |
 | H2 | done | **[Reproduction and scaling](replay/README.md)** · Time identical work on one, two and four workers and test a held-out Amdahl prediction | V5 F5 M5 T2 | Lead |
-| H3 | planned | **Lab decision brief** · Provide a one-meeting archive proposal, alternatives and stopping criteria | V6 V7 F6 F7 M6 M7 T3 T4 T5 T6 T7 T8 H1 | Lead |
+| H3 | planned | **Lab decision brief** · Provide a one-meeting archive proposal, alternatives and stopping criteria | V6 V7 F6 F7 M6 M7 T3 T4 T5 T6 T7 T8 T9 F8 F9 H1 H5 | Lead |
 | H4 | planned | **Release checks** · Check the extracted package, references and public repository | H2 H3 | Lead |
 
 ## External

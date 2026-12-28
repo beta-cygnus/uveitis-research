@@ -24,6 +24,7 @@ Independent computational project for discussion with ocular inflammation resear
 | Can the comparison run locally? | [Offline auditor](archive/README.md) checks scheduled eye visits, grade thresholds, ERG and missingness. The [browser calculation](webcheck/README.md) has a matching interface. The example is fictional. |
 | Does a rise move or persist? | [Linked grade bounds](intervals/README.md) reuse each visit across adjacent windows. [Follow-up](persistence/README.md) checks whether the higher grade persists to the next scheduled visit. The [Bristol and veterinary sources](external/README.md) illustrate why linkage matters. |
 | Why retain the side and the original grade? | [Single-grade changes](read/README.md) test the crucial boundary. [Paired histology](side/README.md) distinguishes informative from tied mice. [Value to Bristol](value/README.md) sets a practical stopping rule. |
+| Are the endpoints independent? | [A Bristol example](anchors/README.md) uses some of the same marked regions in two domains. [Same-eye human observations](linked/README.md) separate global recovery and local function. A [fixed review budget](reread/README.md) tests whether earlier mouse grades add value. |
 | Does more parallel work help? | [Timing study](replay/README.md) checks the same 80,000 simulations at one, two and four workers. |
 | What has changed? | [Research updates](UPDATES.md) summarize completed work, caveats and current priorities. |
 
