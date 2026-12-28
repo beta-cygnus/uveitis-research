@@ -1,6 +1,6 @@
 # Same-eye research tasks
 
-**2026-12-28 UTC** · 20 of 27 project tasks complete · 5 active · 2 planned · 3 independent evidence needs.
+**2026-12-28 UTC** · 23 of 30 project tasks complete · 5 active · 2 planned · 3 independent evidence needs.
 
 All four available workers contributed. The diagram groups related tasks. The register gives the specific dependencies, including cross-links. A completed calculation can rule out a proposed inference. External questions are separate from the completion count.
 
@@ -17,7 +17,8 @@ All four available workers contributed. The diagram groups related tasks. The re
 | V3 | done | **[Independent enumeration](proof/README.md)** · Check the full grid with separate state enumeration | V1 | Methods |
 | V4 | done | **[Fixed miss counts](model/Simulation.md)** · Compare random placement, directed placement and correlated errors | V2 V3 | Lead |
 | V5 | done | **[Structural persistence](sensitivity/README.md)** · Condition complete paths on no latent decline and report support | V4 | Methods |
-| V6 | active | **[Linked grade uncertainty](intervals/README.md)** · Compute exact bounds for an archive when only partial views may hide one category | V4 T1 | Lead |
+| V6 | done | **[Linked grade uncertainty](intervals/README.md)** · Compute exact bounds for an archive when only partial views may hide one category | V4 T1 | Lead |
+| V7 | active | **Vitreous grade sensitivity** · Test how local grading errors affect the two illustrative mice | V2 M6 | Anatomy |
 
 ## Function
 
@@ -29,6 +30,7 @@ All four available workers contributed. The diagram groups related tasks. The re
 | F4 | done | **[Veterinary comparisons](vet/README.md)** · Audit paired b-wave responses and missing anatomy in seven horses | F1 | Anatomy |
 | F5 | done | **[Human evidence](human/README.md)** · Bound recorded anterior relapses and fibrosis in the later abnormal ERG stratum | F1 | Methods |
 | F6 | done | **[Optical effect on ERG](optics/README.md)** · Quantify optical changes compatible with amplitude ratios and challenge a simple model | F4 | Methods |
+| F7 | active | **Decision and prior work** · Challenge novelty and define a decision worth changing | F1 T4 | Evidence |
 
 ## Anatomy
 
@@ -48,16 +50,17 @@ All four available workers contributed. The diagram groups related tasks. The re
 | T1 | done | **[Archive contract](archive/README.md)** · Reject invalid grades and report schedule, attrition and ERG quality | — | Methods |
 | T2 | done | **[Browser parity](webcheck/README.md)** · Compare browser and Python aggregate counts and error handling | T1 | Methods |
 | T3 | done | **[Visibility coding](clarity/README.md)** · Keep a lost view distinct from the worst score and model field coverage | T1 | Methods |
-| T4 | active | **[Bristol archive fit](external/README.md)** · Check original eye identifiers in candidate records and decision value | F1 T1 | Evidence |
-| T5 | active | **[Next scheduled visit](persistence/README.md)** · Check persistence without skipping unavailable follow-up | T1 | Evidence |
+| T4 | done | **[Bristol archive fit](external/README.md)** · Check original eye identifiers in candidate records and decision value | F1 T1 | Evidence |
+| T5 | done | **[Next scheduled visit](persistence/README.md)** · Check persistence without skipping unavailable follow-up | T1 | Evidence |
+| T6 | active | **Laterality check** · Test whether within-mouse orientation predicts later histology beyond tied outcomes | T1 | Evidence |
 
 ## Integration
 
 | ID | Status | Work | Requires | Owner |
 |---|---|---|---|---|
-| H1 | active | **Offline workbench** · Exercise assumptions and a fictional archive offline on desktop and mobile | M4 V4 T2 | Lead |
+| H1 | active | **Offline workbench** · Exercise assumptions and a fictional archive offline on desktop and mobile | M4 V4 V6 F6 T2 T5 | Lead |
 | H2 | active | **Reproduction and scaling** · Time identical work on one, two and four workers and test a held-out Amdahl prediction | V5 F5 M5 T2 | Lead |
-| H3 | planned | **Lab decision brief** · Provide a one-meeting archive proposal, alternatives and stopping criteria | V6 F6 M6 T3 T4 T5 H1 | Lead |
+| H3 | planned | **Lab decision brief** · Provide a one-meeting archive proposal, alternatives and stopping criteria | V6 V7 F6 F7 M6 T3 T4 T5 T6 H1 | Lead |
 | H4 | planned | **Release checks** · Check the extracted package, references and public repository | H2 H3 | Lead |
 
 ## External

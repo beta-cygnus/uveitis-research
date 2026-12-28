@@ -1,4 +1,4 @@
-/* Offline aggregate-only mirror of archive.py, schema same-eye-v1. */
+/* Offline aggregate-only mirrors of archive.py, linked.py and persist.py. */
 (function () {
   "use strict";
   const header = "animal,eye,visit,vitreous,structure,visibility,reason,erg,erg_quality";
@@ -20,10 +20,10 @@
       /^(0|[1-9][0-9]{0,5})$/.test(token) && String(Number(token)) === token;
   }
 
-  function threshold(token, max) {
+  function threshold(token, max, min = 1) {
     const n = uint(token) ? Number(token) : token;
-    if (!Number.isInteger(n) || n < 1 || n > max) {
-      fail("Threshold must be an integer from 1 to " + max + ".");
+    if (!Number.isInteger(n) || n < min || n > max) {
+      fail("Threshold must be an integer from " + min + " to " + max + ".");
     }
     return n;
   }
@@ -198,5 +198,124 @@
       })),
       by_visibility: Object.fromEntries(strata.map(name => [name, groups.get(name).data]))
     };
+  };
+
+  const objectives = ["any_rise", "retained_rise", "with_erg_drop", "retained_with_erg_drop"];
+  const nextKeys = ("clear_both no_next eligible next_missing next_ungradable next_partial " +
+    "next_clear retained below retained_upper retained_assessable retained_joint retained_unknown").split(" ");
+
+  function grades(x, hidden, reader) {
+    if (x.s === null) return [null];
+    const first = Math.max(0, x.s - reader);
+    const last = Math.min(4, x.s + reader + (x.view === "partial" ? hidden : 0));
+    return Array.from({length: last - first + 1}, (_, i) => first + i);
+  }
+
+  function optimize(seq, choices, include, rise) {
+    // A visit has a single grade shared by both adjacent intervals. At each final
+    // grade keep the least count, least changes at that count, and greatest count.
+    let states = choices[0].map(g => [g, 0, Number(g !== seq[0].s), 0]);
+    for (let i = 1; i < seq.length; i++) {
+      states = choices[i].map(g => {
+        let low = Infinity, cost = Infinity, high = -1;
+        const changed = Number(g !== seq[i].s);
+        for (const [prev, min, edits, max] of states) {
+          const hit = Number(include[i - 1] && g - prev >= rise);
+          if (min + hit < low || (min + hit === low && edits + changed < cost)) {
+            low = min + hit;
+            cost = edits + changed;
+          }
+          high = Math.max(high, max + hit);
+        }
+        return [g, low, cost, high];
+      });
+    }
+    const low = Math.min(...states.map(x => x[1]));
+    const cost = Math.min(...states.filter(x => x[1] === low).map(x => x[2]));
+    return [low, cost, Math.max(...states.map(x => x[3]))];
+  }
+
+  window.sameEyeUncertainty = function sameEyeUncertainty(text, scheduleStr, vDrop, sRise, ergDrop, hidden, reader) {
+    const v = threshold(vDrop, 4), s = threshold(sRise, 4), e = threshold(ergDrop, 100);
+    hidden = threshold(hidden, 4, 0);
+    reader = threshold(reader, 4, 0);
+    const percent = BigInt(e);
+    const schedule = parseSchedule(scheduleStr);
+    const {animals, eyes} = parse(text, schedule);
+    const totals = {};
+    for (const name of objectives) {
+      totals[name] = {eligible: 0, recorded: 0, min_windows: 0, max_windows: 0,
+        min_changed_at_min: 0, min_eyes: 0, max_eyes: 0, min_animals: 0, max_animals: 0};
+    }
+    for (const sides of animals.values()) {
+      const required = new Set(), possible = new Set();
+      for (const timeline of sides.values()) {
+        const seq = schedule.map(t => timeline.get(t));
+        const choices = seq.map(x => grades(x, hidden, reader));
+        const flags = seq.slice(1).map((y, i) => events(seq[i], y, v, s, percent));
+        objectives.forEach((name, j) => {
+          const use = flags.map(f => f.includes("v_drop") &&
+            (j % 2 === 0 || f.includes("both")) && (j < 2 || f.includes("erg_drop")));
+          if (!use.some(Boolean)) return;
+          const m = totals[name];
+          for (let i = 0; i < use.length; i++) {
+            if (use[i]) {
+              m.eligible++;
+              if (flags[i].includes("both")) m.recorded++;
+            }
+          }
+          const [lo, changes, hi] = optimize(seq, choices, use, s);
+          m.min_changed_at_min += changes;
+          m.min_windows += lo;
+          m.max_windows += hi;
+          if (lo > 0) { m.min_eyes++; required.add(name); }
+          if (hi > 0) { m.max_eyes++; possible.add(name); }
+        });
+      }
+      for (const name of required) totals[name].min_animals++;
+      for (const name of possible) totals[name].max_animals++;
+    }
+    return {schema: "same-eye-uncertainty-v1", schedule,
+      thresholds: {v_drop: v, s_rise: s, erg_drop: e}, hidden, reader,
+      animals: animals.size, eyes, rows: eyes * schedule.length, counts: totals};
+  };
+
+  function nextTags(x, y, z, v, s, percent) {
+    if (stratum(x, y) !== "clear") return [];
+    const flags = events(x, y, v, s, percent);
+    if (!flags.includes("both")) return [];
+    const tags = ["clear_both"];
+    if (z === undefined) return tags.concat("no_next");
+    tags.push("eligible", "next_" + z.view);
+    if (z.view !== "clear") return tags.concat("retained_upper");
+    if (z.s - x.s < s) return tags.concat("below");
+    tags.push("retained", "retained_upper",
+      flags.includes("both_assessable") ? "retained_assessable" : "retained_unknown");
+    if (flags.includes("joint")) tags.push("retained_joint");
+    return tags;
+  }
+
+  window.sameEyePersistence = function sameEyePersistence(text, scheduleStr, vDrop, sRise, ergDrop) {
+    const v = threshold(vDrop, 4), s = threshold(sRise, 4), e = threshold(ergDrop, 100);
+    const percent = BigInt(e);
+    const schedule = parseSchedule(scheduleStr);
+    const {animals, eyes} = parse(text, schedule);
+    const all = counts(nextKeys);
+    const intervals = schedule.slice(1).map(() => counts(nextKeys));
+    for (const [animal, sides] of animals) {
+      for (const timeline of sides.values()) {
+        const seq = schedule.map(t => timeline.get(t));
+        for (let i = 0; i < intervals.length; i++) {
+          const keys = nextTags(seq[i], seq[i + 1], seq[i + 2], v, s, percent);
+          all.add(animal, keys);
+          intervals[i].add(animal, keys);
+        }
+      }
+    }
+    return {schema: "same-eye-persistence-v1", schedule,
+      thresholds: {v_drop: v, s_rise: s, erg_drop: e},
+      animals: animals.size, eyes, rows: eyes * schedule.length, all: all.data,
+      by_interval: intervals.map((item, i) => ({start: schedule[i], end: schedule[i + 1],
+        next: i + 2 < schedule.length ? schedule[i + 2] : null, counts: item.data}))};
   };
 }());

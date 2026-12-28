@@ -1,0 +1,10 @@
+animal,eye,visit,vitreous,structure,visibility,reason,erg,erg_quality
+SYNTH_1,L,0,4,0,partial,unknown,100,good
+SYNTH_1,L,7,3,1,partial,unknown,70,good
+SYNTH_1,L,14,2,2,partial,unknown,50,good
+SYNTH_2,R,0,4,0,clear,none,100,good
+SYNTH_2,R,7,3,0,partial,technical,100,good
+SYNTH_2,R,14,2,1,clear,none,60,good
+SYNTH_3,L,0,3,1,partial,unknown,,missing
+SYNTH_3,L,7,2,2,clear,none,85,good
+SYNTH_3,L,14,1,2,clear,none,60,good

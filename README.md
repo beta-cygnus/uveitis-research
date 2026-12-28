@@ -20,6 +20,7 @@ Independent computational project for discussion with ocular inflammation resear
 | Could a clearer eye change the recorded ERG? | [Optical sensitivity](optics/README.md) shows why the response curve and recording error can matter as much as light loss. |
 | Could field coverage change a measurement? | [Scar-area model](fields/README.md) tests obscuration, denominator choices and repeated coverage without assigning an anatomical grade. |
 | Can the comparison run locally? | [Offline auditor](archive/README.md) checks scheduled eye visits, grade thresholds, ERG and missingness. The [browser calculation](webcheck/README.md) has a matching interface. The example is fictional. |
+| Does a rise move or persist? | [Linked grade bounds](intervals/README.md) reuse each visit across adjacent windows. [Follow-up](persistence/README.md) checks whether the higher grade persists to the next scheduled visit. The [Bristol and veterinary sources](external/README.md) illustrate why linkage matters. |
 | What has changed? | [Research updates](UPDATES.md) summarize completed work, caveats and current priorities. |
 
 ## Evidence standards

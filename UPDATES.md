@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 28 December 2026 · Compare each eye through the next scheduled visit
+
+[A Bristol thesis, Fig. 4.3](https://research-information.bris.ac.uk/ws/portalfiles/portal/297442143/Amy_Ward_Thesis_Final_Edits_.pdf#page=149) illustrates late scarring and improved visibility using different eyes. The [new archive analysis](persistence/README.md) keeps the eye and schedule fixed, tracks losses of view and asks whether the grade is still elevated. Verify comparable retinal fields in the original images before interpreting this output.
+
+The [uncertainty calculation](intervals/README.md) avoids correcting the same visit two different ways. In a fictional six-window example, only one original rise must survive, yet at least two rises remain when every window is checked. [Python and browser tests](webcheck/README.md) now compare all three analyses. The [task graph](TASKS.md) adds vitreous-grade error, laterality and a review of prior work to the remaining checks.
+
 ## 28 December 2026 · A second structural measure limits the visibility explanation
 
 Of 23 bilateral vitreous declines, ten coincide with a higher fundus structural score or OCT retinal-layer score in the nominated reading. Allow a single missed category per measurement in eyes starting at vitreous grade 2 or higher. [At most nine of ten can avoid worsening in both measures across both eyes](joint/README.md). Requiring both corrected measures to stay flat leaves eight.

@@ -5,7 +5,7 @@ V2,Lead,Possible eye histories,Establish the forced example and exact cost by vi
 V3,Methods,Independent enumeration,Check the full grid with separate state enumeration,V1,done,2026-12-28 04:16:55,proof/README.md
 V4,Lead,Fixed miss counts,"Compare random placement, directed placement and correlated errors",V2 V3,done,2026-12-28 04:16:55,model/Simulation.md
 V5,Methods,Structural persistence,Condition complete paths on no latent decline and report support,V4,done,2026-12-28 04:16:55,sensitivity/README.md
-V6,Lead,Linked grade uncertainty,Compute exact bounds for an archive when only partial views may hide one category,V4 T1,active,2026-12-28 04:16:55,intervals/README.md
+V6,Lead,Linked grade uncertainty,Compute exact bounds for an archive when only partial views may hide one category,V4 T1,done,2026-12-28 04:24:04,intervals/README.md
 F1,Evidence,Direct data search,"Separate indexed papers, retrievable files and verified eye keys",,done,2026-12-28 04:16:55,ledger/SEARCH.md
 F2,Evidence,Rat endpoints,"Check inflammation, photoreceptor loss and ERG at animal level",F1,done,2026-12-28 04:16:55,ledger/README.md
 F3,Anatomy,Labelled primate eyes,"Compare localized findings, thickness and ratio versus amplitude",F1,done,2026-12-28 04:16:55,adjacent/README.md
@@ -20,11 +20,14 @@ M5,Evidence,Masked grade report,Verify whether changes remain informative at wid
 M6,Anatomy,Two structural readouts,Test if one visibility explanation works for both structural series,V1 V2,done,2026-12-28 04:22:56,joint/README.md
 T2,Methods,Browser parity,Compare browser and Python aggregate counts and error handling,T1,done,2026-12-28 04:16:55,webcheck/README.md
 T3,Methods,Visibility coding,Keep a lost view distinct from the worst score and model field coverage,T1,done,2026-12-28 04:16:55,clarity/README.md
-T4,Evidence,Bristol archive fit,Check original eye identifiers in candidate records and decision value,F1 T1,active,2026-12-28 04:16:55,external/README.md
-T5,Evidence,Next scheduled visit,Check persistence without skipping unavailable follow-up,T1,active,2026-12-28 04:16:55,persistence/README.md
-H1,Lead,Offline workbench,Exercise assumptions and a fictional archive offline on desktop and mobile,M4 V4 T2,active,2026-12-28 04:16:55,Explore.html
+T4,Evidence,Bristol archive fit,Check original eye identifiers in candidate records and decision value,F1 T1,done,2026-12-28 04:24:04,external/README.md
+T5,Evidence,Next scheduled visit,Check persistence without skipping unavailable follow-up,T1,done,2026-12-28 04:24:04,persistence/README.md
+V7,Anatomy,Vitreous grade sensitivity,Test how local grading errors affect the two illustrative mice,V2 M6,active,2026-12-28 04:24:04,read/README.md
+F7,Evidence,Decision and prior work,Challenge novelty and define a decision worth changing,F1 T4,active,2026-12-28 04:24:04,value/README.md
+T6,Evidence,Laterality check,Test whether within-mouse orientation predicts later histology beyond tied outcomes,T1,active,2026-12-28 04:24:04,side/README.md
+H1,Lead,Offline workbench,Exercise assumptions and a fictional archive offline on desktop and mobile,M4 V4 V6 F6 T2 T5,active,2026-12-28 04:16:55,Explore.html
 H2,Lead,Reproduction and scaling,"Time identical work on one, two and four workers and test a held-out Amdahl prediction",V5 F5 M5 T2,active,2026-12-28 04:16:55,replay/README.md
-H3,Lead,Lab decision brief,"Provide a one-meeting archive proposal, alternatives and stopping criteria",V6 F6 M6 T3 T4 T5 H1,planned,2026-12-28 04:16:55,Brief.pdf
+H3,Lead,Lab decision brief,"Provide a one-meeting archive proposal, alternatives and stopping criteria",V6 V7 F6 F7 M6 T3 T4 T5 T6 H1,planned,2026-12-28 04:16:55,Brief.pdf
 H4,Lead,Release checks,"Check the extracted package, references and public repository",H2 H3,planned,2026-12-28 04:16:55,VERIFICATION.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md
