@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · An offline paired-eye review with three real archive checks
+
+[Download the worksheet](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Review.html) and [open the walkthrough](validation/retrospective/Use.md). The Oxford example shows a [small sign change when image eligibility changes](validation/retrospective/grades/sourd/Selection.md) that is unstable across repeats. Calculations reproduced the [Melbourne subsets](validation/retrospective/Coverage.md) and [macaque matched results](validation/retrospective/foci/Matched.md). Four widths and all nine source settings passed browser tests, with [880 extended comparisons](validation/retrospective/tool/qa.cjs), four hand examples and 20 rejected inputs. No server is required.
+
+In a [second Oxford archive](validation/retrospective/grades/orlans/README.md), b and estimated peak went in the same direction in 62/62 DA10 mouse eyes. Under a common roster at least 48 of 60 electrical declines coincide with thinning after accounting for ambiguous zeros and rounding. With no roster constraint the lower bound is zero. The [MUST reading-center evidence](validation/retrospective/quality/README.md) shows why eligibility must be specific to the feature.
+
 ## 30 December 2026 · New paired evidence from Oxford and from 24 macaque eyes
 
 [Sourd et al. reanalysis](validation/retrospective/grades/sourd/README.md) identifies a DA10 b-wave fall with a higher calculated peak in both eyes of one of two primates. The [24 plotting panels](validation/retrospective/grades/sourd/Markers.md) support the trough reference. A [test allowing separate eye and response multipliers](validation/retrospective/grades/sourd/Ratios.md) survives all displayed repeat choices. A week-10 eye-level measurement cannot establish function at the week-12 focal atrophy finding. A coauthor is on the [Bristol–Oxford award](https://www.fightforsight.org.uk/news/research/2026-resvrn2603-coplandxuedick/). This independent work uses only the published sources.

@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<title>Paired eye review · Bristol research brief</title>
+<style>*{box-sizing:border-box} :root{--ink:#122f40;--muted:#486271;--line:#cbd9dc;--bg:#eff4f4;--paper:#fff;--teal:#006e62;--light:#e0f3ee;--cold:#3f62a5;--warm:#a34421;--warn:#fff3e3;--edge:#98c8be;--type:"Segoe UI",system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.52 var(--type);font-variant-numeric:tabular-nums}
+main,header>div,footer{max-width:1120px;padding:0 32px;margin:auto}header{background:#0e3546;color:#e7f5f3;border-top:4px solid #65cbb5}header>div{display:flex;align-items:center;gap:14px;min-height:70px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:600;font-size:16px;letter-spacing:.01em}.lock{margin-left:auto;font-size:13px;color:#cde4e7;display:flex;gap:8px;align-items:center}.lock:before{content:'';width:8px;height:8px;background:#75ddba;border-radius:50%}
+h1,h2,h3,p{margin:0}p+p{margin-top:.6rem}h1{font:500 clamp(34px,4.5vw,48px)/1.12 Georgia,serif;letter-spacing:-.026em}h2{font-size:23px;line-height:1.28;font-weight:630;letter-spacing:-.025em}h3{font-size:17px;font-weight:630;line-height:1.35}
+.caption,.meta,.caption p,.note,footer{color:var(--muted);font-size:14px}.eyebrow{font-size:12px;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.11em}
+.intro{padding:30px 0 22px;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}.intro p{margin-top:9px;max-width:700px;color:var(--muted)}
+button,select{font:600 14px/1.3 var(--type);cursor:pointer;border:1px solid var(--line);border-radius:7px;color:var(--ink);background:var(--paper);min-height:40px;padding:9px 15px;transition:background-color .15s}
+button:hover{background:#e2f1f0}button:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #e69f41;outline-offset:3px}button.primary,button[aria-pressed=true]{color:white;border-color:var(--teal);background:var(--teal)}button.primary:hover,button[aria-pressed=true]:hover{background:#004f48}
+nav{display:flex;gap:28px;border-bottom:1px solid var(--line);margin-bottom:19px}nav button{border:0;border-bottom:3px solid transparent;font-size:16px;background:transparent;color:var(--muted);border-radius:0;padding:12px 1px}nav button[aria-pressed=true],nav button[aria-pressed=true]:hover{color:var(--teal);background:transparent;border-color:var(--teal)}
+[hidden]{display:none!important}.block{background:var(--paper);border:1px solid var(--line);border-radius:13px;margin-bottom:16px;padding:24px}
+.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:13px}.pile{display:grid;gap:8px}.buttons{display:flex;flex-wrap:wrap;gap:7px}.buttons button{min-width:64px}.meta{margin-top:6px}
+.casegrid{display:grid;grid-template-columns:1.55fr 1fr;gap:28px;align-items:start;margin:23px 0 8px}
+.graph{display:grid;grid-template-columns:80px minmax(0,1fr) minmax(0,1fr) 68px;align-items:center;font-size:14px}
+.graph>*{padding:10px;border-top:1px solid var(--line)}.graph .gh{border:none;font-size:12px;line-height:1.22;color:var(--muted);text-align:center;padding:6px}.graph .gh:first-child,.graph .who{text-align:left;padding-left:0}.who{font-weight:650;white-space:nowrap}
+.barchart{text-align:center;position:relative}.barchart b{font-size:17px;line-height:1.1;font-weight:600;letter-spacing:-.025em}.rail{position:relative;height:7px;margin-top:5px;background:#edf2f5}.rail:after{position:absolute;content:'';left:50%;height:13px;top:-3px;width:1px;background:#68828a}.fill{position:absolute;height:100%;background:var(--cold)}.peak .fill{background:var(--teal)}.graph .depth{text-align:center;font-size:15px;padding:17px 4px}
+.note,.warn,.positive,.scope{padding:14px 16px;border-radius:8px}.note{background:var(--bg)}.positive{background:var(--light);color:#184b44;border-left:4px solid var(--teal)}.warn{background:var(--warn);color:#763d1d;border-left:4px solid #d8824d}.warn strong,.positive strong{display:block;margin-bottom:4px}.scope{background:#f1f5fb;color:#223f6e}.summary{font-size:15px}.tag{display:inline-block;font-size:12px;font-weight:650;padding:3px 10px;border-radius:20px;background:var(--light);color:#13554d;overflow-wrap:anywhere}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);column-gap:20px;margin-top:18px}.moment{position:relative;border-top:2px solid var(--line);padding-top:12px;font-size:14px}.moment:before{content:'';display:block;position:absolute;left:0;top:-6px;background:var(--teal);width:10px;height:10px;border-radius:50%}.moment b{display:block;margin-bottom:4px}.moment p{color:var(--muted)}
+details{margin-top:14px}summary{color:var(--teal);font-weight:620;cursor:pointer}details p,details ul{font-size:14px;margin:9px 0}.inset{border-top:1px solid var(--line);margin-top:18px;padding-top:16px}code{overflow-wrap:anywhere;font:13px/1.55 Consolas,monospace}
+textarea{width:100%;font:14px/1.5 Consolas,monospace;resize:vertical;min-height:140px;background:#f9fbfb;border:1px solid #aabfc6;color:var(--ink);border-radius:7px;padding:12px;margin:12px 0 2px;white-space:pre;overflow:auto}
+label{font-size:14px;font-weight:600}label select{margin:4px 0 4px 6px;max-width:100%}
+#error{margin-top:12px}small{font-size:13px}.twrap{overflow-x:auto;margin:11px 0}table{width:100%;border-collapse:collapse;color:var(--ink);font-size:14px}th,td{padding:10px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line);word-break:normal}th{font-weight:620}thead th{font-size:13px;background:#f0f6f7;color:var(--muted)}td:first-child,th:first-child{text-align:left}tr.diff{background:#eff8f6;font-weight:600}
+section[aria-label] .block>p{margin-top:8px} .resultline{margin:12px 0}#answers h3{margin-top:14px}footer{padding-top:5px;padding-bottom:36px;line-height:1.55;overflow-wrap:anywhere}footer div{border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:850px){.casegrid{grid-template-columns:1fr;gap:16px}.intro{gap:12px}.timeline{grid-template-columns:1fr 1fr;row-gap:19px}.lock{font-size:12px}th,td{padding:9px 6px}}
+@media(max-width:560px){main,header>div,footer{padding-left:14px;padding-right:14px}.block{padding:15px}.intro{padding:22px 0 13px}h2{font-size:20px}.intro p{font-size:15px}header>div{min-height:59px}.brand{font-size:14px;gap:7px}.brand svg{width:26px}.lock span{display:none}nav{gap:18px}nav button{font-size:15px}.buttons button,button,select{min-height:44px}.graph{grid-template-columns:47px 1fr 1fr 44px;font-size:13px}.graph .gh,.graph .depth,.graph>*{padding-left:3px;padding-right:3px}.graph .depth{font-size:13px}.barchart b{font-size:15px}.timeline{column-gap:12px}.moment{font-size:13px}.note,.warn,.positive,.scope{padding:12px}.meta,.caption{font-size:13px}.row{align-items:flex-start;gap:10px}label select{display:block;margin-left:0}textarea{font-size:16px}table{font-size:13px}th,td{padding:8px 5px}thead th{font-size:12px}.twrap table{min-width:480px}}
+@media print{body{font-size:11pt;background:white}header,nav,.noPrint,#inputBlock,button,textarea,details,select{display:none!important}main,footer{max-width:100%;padding:0}.block{padding:10px;border:0;margin-bottom:5px}h1{font-size:24pt}h2{font-size:15pt}.intro{padding:6px 0}p,.meta,.caption,footer{font-size:9.5pt}table{font-size:9pt}.twrap{overflow:visible}.note,.positive,.scope,.warn{padding:6px}th,td{padding:4px}.graph,table,.timeline,.note,.positive,.scope,.warn,.casegrid,h2{break-inside:avoid}h2,h3{break-after:avoid}.casegrid{display:grid;grid-template-columns:1.4fr 1fr}.timeline{grid-template-columns:repeat(4,1fr)}.barchart .rail{display:none}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+.graph>*:not(.gh){align-self:stretch;display:flex;flex-direction:column;justify-content:center}.rail{margin-top:7px}.graph .who{padding-block:15px}.twrap thead th{vertical-align:middle} .twrap tr{break-inside:avoid}</style></head><body>
+<header><div><div class="brand"><svg width="37" height="30" viewBox="0 0 44 32" aria-hidden="true"><path d="M2 16Q22-10 42 16Q22 42 2 16Z" stroke="#cef7eb" stroke-width="2" fill="none"/><circle cx="22" cy="16" r="9" fill="#70d8c2"/><path d="M6 16h8l3 5 4-12 4 14 4-7h9" stroke="#0e3546" fill="none" stroke-width="2.2"/></svg>Uveitis research <span style="color:#8ab6c4">/</span> Bristol</div><div class="lock">Offline <span>· no uploads</span></div></div></header>
+<main>
+<div class="intro"><div><h1>Paired eye review</h1><p>Check how the waveform reference, scan coverage and choice of eyes change a two-visit comparison.</p></div><button type="button" class="noPrint" id="print">Print summary</button></div>
+<nav aria-label="Review mode"><button type="button" id="reference" aria-pressed="true" aria-controls="study">Oxford example</button><button type="button" id="review" aria-pressed="false" aria-controls="desk">Review a table</button></nav>
+<section id="study" aria-label="Published Oxford example">
+<div class="block">
+<div class="row"><div class="pile"><div class="eyebrow">Sourd et al. 2026 · two primates · four eyes</div><h2>What changed by week 10?</h2></div><div id="choose" class="buttons" role="group" aria-label="Response"><button data-signal="DA10" aria-pressed="true">DA10</button><button data-signal="DA3" aria-pressed="false">DA3</button><button data-signal="LA3" aria-pressed="false">LA3</button></div></div>
+<p class="meta" id="signal"></p>
+<div id="case" aria-live="polite"></div>
+<div class="inset">
+<div class="row"><h3>Which eyes have images at both ERG dates?</h3><div class="buttons" id="coverage" role="group" aria-label="OCT requirement"><button data-coverage="all" aria-pressed="true">All ERGs</button><button data-coverage="central" aria-pressed="false">Central OCT</button><button data-coverage="both" aria-pressed="false">Both local fields</button></div></div>
+<div id="selection" aria-live="polite" class="resultline"></div>
+<p class="caption">Coverage means that the panel is shown. Registration, masked readability and trace acceptance remain unverified. Animal means give equal weight to each eligible eye, then each animal.</p>
+</div></div>
+<div class="block"><div class="row"><h2>The local lesion and the ERG are on different dates</h2><span class="tag">Animal 2 · left eye · region 3</span></div>
+<div class="timeline">
+<div class="moment"><b>Baseline</b><p>ERG and central OCT shown. This local strip is missing.</p></div>
+<div class="moment"><b>Week 8</b><p>The authors mark a local infiltrate. No ERG is shown.</p></div>
+<div class="moment"><b>Week 10</b><p>The later ERG and OCT strip are shown.</p></div>
+<div class="moment"><b>Week 12</b><p>Focal atrophy is marked. No ERG is shown.</p></div>
+</div>
+<div class="inset caption">The week-10 recording has no regional readout. A change in it cannot date the local injury or measure its contribution. These observations concern ocular inflammation after gene therapy. They do not replicate autoimmune uveitis.</div>
+<details><summary>Source, calculations and limits</summary>
+<p>Adapted from Sourd et al., DOI 10.1016/j.omta.2026.201726, Figure 2 and Figures S1–S4, © 2026 The Authors, CC BY 4.0. We transcribed amplitudes, subtracted dates and compared coverage. No endorsement is implied.</p>
+<p>For each eye use the printed summary below the numbered recordings. Depth is the magnitude of signed a. The b-wave runs from the trough to the peak. If both use the same trough, estimated peak P = b + signed a. The plotted guides support this reference. P is derived from the same pair of measurement labels.</p>
+<p>See the linked project report for the full numbered repeats, display rounding and gain sensitivity. The charts here use summary values. The two eyes of one animal are related.</p>
+</details>
+</div></section>
+<section id="desk" aria-label="Local table review" hidden>
+<div class="block" id="inputBlock">
+<div class="row"><div class="pile"><div class="eyebrow">Local calculation</div><h2>One row per eye</h2></div><div class="buttons"><button id="demo">Load fictional example</button><button id="clear">Clear</button></div></div>
+<p class="meta">Use coded records for one interval, one predefined field and one compatible response. Keep missing values. Paste only records permitted for local review. The page sends and saves no data.</p>
+<details id="help"><summary>Columns, required checks and blank templates</summary>
+<p>Include the header. Plain comma-separated fields only. Use globally unique, case-sensitive codes of 1–40 letters, numbers, hyphens or underscores starting with a letter or number. Use a decimal point and up to six decimal places. Blank numeric cells stay missing.</p>
+<div class="pile"><code id="shortHead"></code><button id="blank">Use short header</button></div>
+<ul><li><b>group</b> A or B. Use A alone for one roster. B minus A compares groups. Each unit belongs to one group. Each animal belongs to one unit. Use a known assignment unit, such as a cage, or the subject code in an observational series. Eye is L or R. Confirm identity, dates and pairing at the source.</li>
+<li><b>a0,b0,a1,b1</b> in µV at earlier and later visits. Signed a is nonpositive. Trough-to-peak b is positive. Use blank for unavailable amplitudes. Apply only to compatible settings with the same waveform convention.</li>
+<li><b>scan0,scan1</b> indicate whether a scan meets the chosen availability rule. Use 1 for yes, 0 for no and ? for unknown. A present scan does not certify a clear field.</li></ul>
+<div class="pile"><code id="longHead"></code><button id="full">Use extended header</button></div>
+<ul><li><b>i0,i1</b> are the two separate inflammation readings. A fall is strictly lower. <b>s0,s1</b> are readings of one structural measure. Select the direction to count below. <b>early</b> is an optional earlier reference for that structural measure.</li>
+<li><b>matched</b> confirms the same field. <b>v0a,v0b,v1a,v1b</b> are the two independent masked readability calls per date. <b>trace</b> confirms acceptance of both recordings and compatibility. Enter 1, 0 or ? for each flag. Preserve disagreement. Use ? if independence, masking, quality or matching is unverified.</li></ul>
+<p>The reviewer must verify those flags. Entering them does not validate a cohort. No dates, study labels, notes or personal identifiers are needed. If using proxies, interpret the results only for those measurements.</p>
+</details>
+<label for="raw" style="display:block;margin-top:12px">Coded CSV</label>
+<textarea id="raw" rows="6" autocapitalize="off" spellcheck="false" aria-label="Coded CSV" autocomplete="off" placeholder="Paste the header and coded rows, or load the fictional example."></textarea>
+<div class="row"><label>Structural change counted<select id="direction"><option value="higher">Increase</option><option value="lower">Decrease</option></select></label><button class="primary" id="run">Calculate comparison</button></div>
+<div role="alert" class="warn" id="error" hidden></div>
+</div>
+<div aria-live="polite" id="answers"></div>
+</section>
+<noscript>This offline review needs JavaScript enabled.</noscript>
+</main>
+<footer><div>Independent retrospective research · 30 December 2026 · beta-cygnus/uveitis-research<br>Oxford data adapted from Sourd et al. (2026) · DOI 10.1016/j.omta.2026.201726 · CC BY 4.0<br>Use source records to resolve discrepancies. No clinical advice, treatment effects or institutional endorsement.</div></footer>
+<script id="engine">
+function engine() {
+  'use strict';
+  const core='group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1';
+  const extended=core+',i0,i1,s0,s1,early,matched,v0a,v0b,v1a,v1b,trace';
+  const formatKeys=['a0','b0','a1','b1','i0','i1','s0','s1','early'];
+  const numKeys=extended.split(',').slice(4);
+  const has=(o,...keys)=>keys.every(k=>o[k]!==null&&o[k]!==undefined);
+  const groups=['A','B'];
+  const by=(list,key)=>{const m=new Map(); for(const r of list){if(!m.has(r[key]))m.set(r[key],[]);m.get(r[key]).push(r);}return m;};
+  const uniq=(a,k)=>new Set(a.map(r=>r[k]));
+  const count=(a,k)=>uniq(a,k).size;
+  // All amplitude inputs have at most six decimals. An animal contributes
+  // one or two eyes. Keep twice its mean in integer millionths, then retain
+  // exact fractions through unit and group aggregation and subtraction.
+  const millionths=v=>Math.round(v*1e6);
+  const pair=(v,n=1n)=>[v,n];
+  function gcd(a,b){a=a<0n?-a:a;while(b){const r=a%b;a=b;b=r;}return a;}
+  function addRat([x,n],[y,m]){
+    const a=x*m+y*n,b=n*m,g=gcd(a,b);return [a/g,b/g];
+  }
+  function averageRat(values) {
+    const [x,n]=values.reduce(addRat,[0n,1n]);
+    return [x,n*BigInt(values.length)];
+  }
+  const minus=([a,n],[b,m])=>[a*m-b*n,n*m];
+  const uv=([v,n])=>Number(v)/Number(n)/2e6;
+  const subtract=(b,a)=>b&&a?b.map((q,i)=>uv(minus(q,a[i]))):null;
+  function parse(text) {
+    if(text.length>2400000)throw Error('Use one comparison with at most 2.4 million characters.');
+    const lines=text.replace(/^\uFEFF/,'').trimEnd().split(/\r\n?|\n/);
+    const head=lines.shift().trim();
+    if(head!==core&&head!==extended)throw Error('Use the exact short or extended header below. Keep columns in order.');
+    if(!lines.length||lines.length>12000)throw Error('Include 1 to 12,000 eye rows below the header.');
+    const names=head.split(','),detail=head===extended,units=new Map(),animals=new Map(),keys=new Set();
+    const rows=lines.map((line,i)=>{
+      function fail(s){throw Error('Line '+(i+2)+' · '+s);}
+      const cells=line.split(',').map(v=>v.trim());
+      if(cells.length!==names.length)fail('Check the field count. Use plain comma-separated cells.');
+      const row=Object.fromEntries(names.map((n,j)=>[n,cells[j]]));
+      const {group,unit,animal,eye}=row;
+      if(!groups.includes(group))fail('Group must be A or B.');
+      if(!['R','L'].includes(eye))fail('Use L or R as the verified eye.');
+      if(![unit,animal].every(v=>/^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$/.test(v)))fail('Use short coded IDs for unit and animal. Do not enter names.');
+      if(units.has(unit)&&units.get(unit)!==group)fail('One assignment unit occurs in both groups.');
+      if(animals.has(animal)&&animals.get(animal)!==unit)fail('One animal occurs in different units or groups.');
+      if(keys.has(animal+'|'+eye))fail('Repeated animal and eye. Use only one interval, field and response.');
+      units.set(unit,group); animals.set(animal,unit);keys.add(animal+'|'+eye);
+      for(const k of numKeys) {
+        if(!(k in row))continue;
+        if(!formatKeys.includes(k)){
+          if(!['0','1','?'].includes(row[k]))fail(k+' must be 0, 1 or ?.');
+          continue;
+        }
+        const v=row[k];
+        if(v===''){row[k]=null;continue;}
+        if(!/^-?(?:\d{1,8}(?:\.\d{1,6})?|\.\d{1,6})$/.test(v))fail(k+' needs a decimal number with at most six decimal places or a blank.');
+        row[k]=Number(v);
+        if((k==='a0'||k==='a1')&&row[k]>0)fail('Use a signed, nonpositive a-wave value.');
+        if((k==='b0'||k==='b1')&&row[k]<=0)fail('Use a positive trough-to-peak b-wave, or leave it blank if unavailable.');
+      }
+      row.pair=row.scan0==='1'&&row.scan1==='1';
+      row.complete=has(row,'a0','b0','a1','b1');
+      row.allowed=row.complete&&row.trace!=='0';
+      row.matchedViews=detail&&row.pair&&['matched','v0a','v0b','v1a','v1b'].every(k=>row[k]==='1');
+      row.knownI=detail&&has(row,'i0','i1'); row.knownS=detail&&has(row,'s0','s1');
+      row.qualified=row.complete&&row.trace==='1'&&row.matchedViews&&row.knownI&&row.knownS;
+      if(row.complete) {
+        const D=millionths(row.a0)-millionths(row.a1), B=millionths(row.b1)-millionths(row.b0);
+        row.v=[D,B,B-D];
+      }
+      return row;
+    });
+    return {rows,detail};
+  }
+  function summarize(items){
+    const animals=Array.from(by(items,'animal').values(),xs=>({unit:xs[0].unit,
+      v:[0,1,2].map(i=>BigInt(xs.reduce((s,x)=>s+x.v[i],0)*(xs.length===1?2:1)))}));
+    const units=[...by(animals,'unit').values()];
+    if(!animals.length)return {eyes:0,animals:0,units:0,changes:null,unitChanges:null,span:null};
+    const sums=[0,1,2].map(i=>animals.reduce((s,x)=>s+x.v[i],0n));
+    const n=BigInt(animals.length);
+    const avg=sums.map(s=>pair(s,n));
+    const alt=[0,1,2].map(i=>averageRat(units.map(xs=>pair(xs.reduce((s,x)=>s+x.v[i],0n),BigInt(xs.length)))));
+    let extrema=null;
+    if(n>1n){
+      let lo=animals[0].v[2],hi=lo;
+      for(const a of animals){if(a.v[2]<lo)lo=a.v[2];if(a.v[2]>hi)hi=a.v[2];}
+      extrema=[pair(sums[2]-hi,n-1n),pair(sums[2]-lo,n-1n)];
+    }
+    const o={eyes:items.length,animals:animals.length,units:units.length,changes:avg.map(uv),unitChanges:alt.map(uv),span:extrema&&extrema.map(uv)};
+    Object.defineProperty(o,'exact',{value:{avg,alt,extrema}});
+    return o;
+  }
+  function split(items){
+    const [A,B]=groups.map(g=>summarize(items.filter(r=>r.group===g)));
+    const BA=subtract(B.exact?.avg,A.exact?.avg);
+    const unitBA=subtract(B.exact?.alt,A.exact?.alt);
+    const extremes=[];
+    if(BA){
+      if(A.span)extremes.push(...A.exact.extrema.map(x=>uv(minus(B.exact.avg[2],x))));
+      if(B.span)extremes.push(...B.exact.extrema.map(x=>uv(minus(x,A.exact.avg[2]))));
+    }
+    return {A,B,BA,unitBA,span:extremes.length?[Math.min(...extremes),Math.max(...extremes)]:null};
+  }
+  function structure(items,direction,reference='s0'){
+    const sign=direction==='lower'?-1:1;
+    const kept=items.filter(r=>r.knownI&&has(r,reference,'s1'));
+    const status=r=>r.i1<r.i0;
+    const outcome=r=>sign*(r.s1-r[reference])>0;
+    const fall=kept.filter(status),other=kept.filter(r=>!status(r));
+    const rate=xs=>[xs.filter(outcome).length,xs.length];
+    const pairs=[0,0,0,0]; // neither, other only, fall only, both
+    for(const xs of by(kept,'animal').values()){
+      if(xs.length!==2||status(xs[0])===status(xs[1]))continue;
+      const a=xs.find(status),b=xs.find(r=>!status(r));
+      pairs[2*Number(outcome(a))+Number(outcome(b))]++;
+    }
+    return {n:kept.length,animals:count(kept,'animal'),fall:rate(fall),other:rate(other),pairs,
+      ties:kept.filter(r=>r.i0===r.i1).length,
+      sTies:kept.filter(r=>r[reference]===r.s1).length};
+  }
+  function bounds(xs,direction){
+    const byGroup=[true,false].map(fall=>{
+      const group=xs.filter(r=>r.knownI&&(r.i1<r.i0)===fall);
+      const good=group.filter(r=>r.knownS&&r.matchedViews);
+      const Hits=good.filter(r=>direction==='lower'?r.s1<r.s0:r.s1>r.s0).length;
+      return [Hits,Hits+group.length-good.length,group.length];
+    });
+    const [a,b]=byGroup;
+    const end=a[2]&&b[2]?[a[0]/a[2]-b[1]/b[2],a[1]/a[2]-b[0]/b[2]]:null;
+    return {counts:byGroup,end};
+  }
+  function run(text,direction='higher'){
+    if(!['higher','lower'].includes(direction))throw Error('Choose a structural direction.');
+    const {rows,detail}=parse(text),all=rows.filter(r=>r.allowed),joined=all.filter(r=>r.pair),omitted=all.filter(r=>!r.pair);
+    const result={detail,n:rows.length,direction,all:split(all),joined:split(joined),omitted:split(omitted),
+      qualified:split(rows.filter(r=>r.qualified)),total:{},incomplete:{},sharedUnits:{},sharedAnimals:{},excluded:{},traceUnknown:{},unknownScans:{}};
+    for(const g of groups){
+      const sub=rows.filter(r=>r.group===g);
+      result.total[g]={eyes:sub.length,animals:count(sub,'animal'),units:count(sub,'unit')};
+      result.incomplete[g]=sub.filter(r=>!r.complete).length;
+      result.excluded[g]=sub.filter(r=>r.complete&&r.trace==='0').length;
+      result.traceUnknown[g]=sub.filter(r=>r.allowed&&r.trace!=='1').length;
+      result.unknownScans[g]=sub.filter(r=>r.allowed&&(r.scan0==='?'||r.scan1==='?')).length;
+      for(const [key,attr] of [['sharedUnits','unit'],['sharedAnimals','animal']]){
+        const left=uniq(joined.filter(r=>r.group===g),attr),right=uniq(omitted.filter(r=>r.group===g),attr);
+        result[key][g]=[...left].filter(x=>right.has(x)).length;
+      }
+    }
+    if(detail){
+      const paired=rows.filter(r=>r.knownI&&r.knownS);
+      const comparable=rows.filter(r=>r.matchedViews);
+      const qualified=rows.filter(r=>r.qualified);
+      result.fields={all:structure(rows,direction),pairedScans:structure(rows.filter(r=>r.pair),direction),
+        comparable:structure(comparable,direction),qualified:structure(qualified,direction),
+        A:structure(rows.filter(r=>r.group==='A'),direction),B:structure(rows.filter(r=>r.group==='B'),direction),
+        prior:structure(paired.filter(r=>has(r,'early')),direction,'early'),
+        sameRoster:structure(paired.filter(r=>has(r,'early')),direction),
+        missingI:rows.filter(r=>!r.knownI).length,unresolved:rows.filter(r=>r.knownI&&!(r.knownS&&r.matchedViews)).length,
+        bounds:bounds(rows,direction),counts:{verified:comparable.length,missing:rows.filter(r=>!r.pair).length,
+          mismatch:rows.filter(r=>r.pair&&r.matched!=='1').length,
+          readerGap:rows.filter(r=>r.pair&&r.matched==='1'&&!r.matchedViews).length},
+        overlap:structure(qualified.filter(r=>r.v[1]<0),direction),
+        triple:qualified.filter(r=>r.i1<r.i0&&(direction==='lower'?r.s1<r.s0:r.s1>r.s0)&&r.v[1]<0).length,
+        tAnimals:count(qualified.filter(r=>r.i1<r.i0&&(direction==='lower'?r.s1<r.s0:r.s1>r.s0)&&r.v[1]<0),'animal')};
+    }
+    return result;
+  }
+  return {core,extended,run};
+}
+</script>
+<script>
+'use strict';
+const refs={"DA10":[[-244.0,418.0,-245.0,509.0],[-241.0,401.0,-222.0,423.0],[-198.0,274.0,-123.0,221.0],[-214.0,291.0,-131.0,222.0]],"DA3":[[-168.0,358.0,-196.0,459.0],[-186.0,378.0,-187.0,439.0],[-142.0,246.0,-82.2,189.0],[-169.0,299.0,-74.8,212.0]],"LA3":[[-28.7,147.0,-30.5,172.0],[-32.2,168.0,-36.5,227.0],[-22.9,118.0,-12.2,48.7],[-24.0,121.0,-16.9,92.6]]};
+const $=id=>document.getElementById(id), api=engine();
+const fmt=(n,d=2)=>n==null?'—':n===0?'0':(n<0?'−':'+')+(Math.abs(n)<.5*10**-d?'<'+(10**-d).toFixed(d):new Intl.NumberFormat('en-US',{maximumFractionDigits:d,useGrouping:false}).format(Math.abs(n)));
+const qty=(n,k)=>n+' '+k+(n===1?'':'s');
+const num=n=>n<0?'−'+Math.abs(n):String(n);
+const head=(labels,rows)=>'<div class="twrap"><table><thead><tr>'+labels.map(t=>'<th scope="col">'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr'+(r[0].startsWith('B − A')?' class="diff"':'')+'>'+r.map((v,i)=>i?'<td>'+v+'</td>':'<th scope="row">'+v+'</th>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const p=(msg,c='caption')=>'<p class="'+c+'">'+msg+'</p>';
+const box=(title,text)=>'<div class="block"><h2>'+title+'</h2>'+text+'</div>';
+const rate=pair=>pair[1]?pair[0]+'/'+pair[1]:'—';
+const plus=(a,b)=>a+b;
+const pp=x=>fmt(x*100,1);
+const sumBlock=b=>b.A.eyes+b.B.eyes;
+const cellList=v=>(v||[null,null,null]).map(x=>fmt(x));
+const keys=['1R','1L','2R','2L'];
+let response='DA10',scans='all',example=false;
+function press(id,what,value){
+  for(const el of $(id).querySelectorAll('button'))el.setAttribute('aria-pressed',String(el.dataset[what]===value));
+}
+function renderExample(){
+  press('choose','signal',response);press('coverage','coverage',scans);
+  $('signal').textContent=(response==='LA3'?'Light adapted':'Dark adapted')+' · '+response+' · change from baseline in µV';
+  let chart='<div class="graph"><div class="gh">Eye</div><div class="gh">b-wave</div><div class="gh">Peak P</div><div class="gh">Depth</div>';
+  const details=[],tab=[api.core];
+  const bar=(v,kind)=>'<div class="barchart '+kind+'"><b>'+fmt(v,1)+'</b><div class="rail" aria-hidden="true"><span class="fill" style="left:'+(50+Math.min(0,v)/2.2)+'%;width:'+Math.abs(v)/2.2+'%"></span></div></div>';
+  const cover=keys.map((k,i)=>scans==='both'&&k==='2L'?'0':'1');
+  for(const [i,k] of keys.entries()){
+    const [a,b,c,d]=refs[response][i],depth=a-c,y=d-b,z=y-depth;
+    tab.push(['A','N'+k[0],'N'+k[0],k[1],a,b,c,d,cover[i],'1'].join(','));
+    chart+='<div class="who">'+k+'</div>'+bar(y,'b')+bar(z,'peak')+'<div class="depth">'+fmt(depth,1)+'</div>';
+    details.push([k,num(a),b,num(c),d,num(Math.round(10*(a+b))/10),num(Math.round(10*(c+d))/10)]);
+  }
+  chart+='</div><p class="caption">All four eyes · changes in µV · R right, L left. Depth is |a|. The estimated peak P is b minus that depth.</p>';
+  const texts={
+    DA10:['A lower b-wave can coincide with a higher peak.','In 2L the b-wave fell 69 µV. The trough became 83 µV shallower. The estimated peak rose 14 µV. Both this direction and the one in 2R survive all displayed repeat choices and rounding.'],
+    DA3:['The repeat matters at this setting.','In 2R and 2L the printed peak estimates rose slightly. Other combinations of the numbered repeats permit the opposite direction. The b-wave still fell.'],
+    LA3:['Both measures fell in animal 2.','The b-wave fell more in the right eye than in the left. The later regional atrophy was marked in the left eye. This response cannot localize that finding.']
+  }[response];
+  $('case').innerHTML='<div class="casegrid"><div>'+chart+'</div><div class="pile"><div class="positive summary"><strong>'+texts[0]+'</strong>'+texts[1]+'</div><p class="caption">Assumes b is measured from the same trough as a. Changes in the estimated peak do not establish retinal recovery.</p></div></div><details><summary>Inspect the printed amplitudes</summary>'+head(['Eye','a₀','b₀','a₁','b₁','P₀','P₁'],details)+'<p>Subscripts 0 and 1 denote baseline and week 10, respectively. All amplitudes are in µV.</p></details>';
+  const s=api.run(tab.join('\n')).joined.A;
+  const ranges={DA10:['−16.75 to +12.75','−13.50 to +16.75'],DA3:['−13.50 to +22.25','−3.50 to +26.75'],LA3:['−8.80 to +1.75','−18.83 to −8.68']};
+  const choice=response==='DA10'?' Requiring both local fields changes the summary from −2.25 to +1.75 µV. Both ranges span zero.':'';
+  $('selection').innerHTML='<div class="scope summary"><strong>'+s.eyes+'/4 eyes · '+s.animals+' animals</strong> &nbsp; Mean b change '+fmt(s.changes[1])+' µV &nbsp; · &nbsp; Mean P change '+fmt(s.changes[2])+' µV'+p('Mean b change across repeat choices and rounding runs from '+ranges[response][scans==='both'?1:0]+' µV.'+choice)+p(scans==='both'?'Eye 2L drops out because one local baseline strip is missing. Only 2R now represents the second animal.':scans==='central'?'All four eyes have central OCT panels at both times. One central scan cannot replace a missing peripheral field.':'No image requirement is applied. Each animal contributes its bilateral mean.')+'</div>';
+}
+function showDesk(active){
+  $('desk').hidden=!active;$('study').hidden=active;
+  $('review').setAttribute('aria-pressed',String(active));$('reference').setAttribute('aria-pressed',String(!active));
+  $('print').hidden=active&&!$('answers').textContent;
+}
+function updateTable(o,given){
+ const pair=o.total.B.eyes&&o.total.A.eyes;
+ const rows=[],flags=[];
+ const a=o.all,b=o.joined,c=o.omitted;
+ const active=['A','B'].filter(k=>o.total[k].eyes);
+ const known=(u,k)=>u[k].eyes>0;
+ const names={all:'All reported',joined:'Both scans',omitted:'Without both',qualified:'Full criteria'};
+ const scopes=o.detail?['all','joined','omitted','qualified']:['all','joined','omitted'];
+ for(const s of scopes) {
+   const u=o[s];
+   for(const k of active){
+     const v=u[k];
+     rows.push([names[s]+' · '+k,v.eyes,v.animals,v.units,...cellList(v.changes)]);
+   }
+   if(pair)rows.push(['B − A · '+names[s].toLowerCase(),'','','',...cellList(u.BA)]);
+ }
+ const binary=pair?'Contrast in mean P change, B minus A':'Mean P change in group '+active[0];
+ const seq=[a,b,c].map(y=>pair?y.BA:y[active[0]].changes).map(z=>z?z[2]:null);
+ const risk=seq.some(v=>v>0)&&seq.some(v=>v<0);
+ let main='<div class="row"><h2>Which records enter the comparison?</h2><span class="tag">'+(given?'Fictional example':'Local table')+' · '+qty(o.n,'eye')+'</span></div>';
+ main+=p('Counts use every submitted eye before amplitude exclusions. Unit and animal counts refer to distinct codes.');
+ main+=head(['Roster','Eyes','Animals','Units','Missing ERG pair','Trace excluded¹','Trace unknown²'],active.map(k=>[k,o.total[k].eyes,o.total[k].animals,o.total[k].units,o.incomplete[k],o.excluded[k],o.traceUnknown[k]]));
+ main+=p('¹ Complete but flagged 0. ² Complete with unverified acceptance. Included only in descriptive results. No trace field means unknown.');
+ if(sumBlock(a)){
+   main+='<div class="'+(risk?'warn':'scope')+' resultline"><strong>'+binary+' (µV)</strong> '+['All reported','Both scans','Without both'].map((v,i)=>v+' '+fmt(seq[i])).join(' &nbsp; · &nbsp; ');
+   if(risk)main+='<p>Direction differs across subsets. Keep the omitted eyes visible and check why scans were missing.</p>';
+   main+='</div>';
+ } else main+=p('No complete, non-excluded ERG pair. Electrical results are withheld.','warn resultline');
+ for(const g of active){
+   if(o.total[g].units===1)flags.push(g+' has one unit in the roster.');
+   else if(scopes.some(key=>o[key][g].units===1))flags.push('At least one ERG subset in '+g+' has just one unit.');
+   if(o.sharedAnimals[g]||o.sharedUnits[g])flags.push(g+' has '+qty(o.sharedAnimals[g],'animal')+' and '+qty(o.sharedUnits[g],'unit')+' shared by the two scan subsets.');
+   if(o.unknownScans[g])flags.push(g+' includes '+qty(o.unknownScans[g],'reported ERG pair')+' with an unknown scan flag.');
+ }
+ if(flags.length)main+=p(flags.join(' ')+' Shared animals or units make subset summaries dependent. One unit cannot separate its own trajectory from the group.','warn resultline');
+ let body='<div class="block">'+main+'</div>';
+ if(sumBlock(a)){
+    let t=p('Mean changes in µV. Average eligible eyes within each animal, then average animals. Each subset is reweighted separately. A dash indicates no comparison.');
+    t+=head(['Subset','Eyes','Animals','Units','Δ depth','Δ b','Δ P'],rows);
+    t+=p('Depth = −signed a. P = b + signed a assumes the same trough. All reported includes complete, non-excluded amplitude pairs. Both scans requires 1 twice. Without both includes 0 or ? on either date.');
+    if(o.detail)t+=p('Full criteria additionally require both grading pairs, matching field, four affirmative readability calls and trace acceptance. This depends on your source checks.');
+    const ranges=scopes.map(s=>{
+      const v=o[s],z=pair?v.span:v[active[0]].span;
+      const h=pair?v.unitBA:v[active[0]].unitChanges;
+      return [names[s],fmt(h?h[2]:null),z?fmt(z[0])+' to '+fmt(z[1]):'—'];
+    });
+    t+='<h3>Sensitivity of the peak comparison</h3>'+p(binary+' in µV. For equal-unit weighting, first average animals within each represented unit. Leave out one animal at a time from the original animal-weighted result, skipping deletions that empty a group. The range is descriptive.');
+    t+=head(['Subset','Equal-unit weights','Omit one animal'],ranges);
+    body+=box('Do the amplitudes agree?',t);
+ }
+ if(o.detail)body+=fieldResults(o,active);
+ else body+=box('Additional evidence needed',p('The short table can check scan coverage and electrical selection only. Use the extended header to include separate inflammation and structure observations, masked readability calls and trace eligibility.'));
+ body+=p('Eligibility is reported from the submitted fields. This page cannot verify source identity, independent grading, acquisition settings or the cause of a change. All results are descriptive.','note resultline');
+ return body;
+}
+function fieldResults(o,active){
+  const f=o.fields,lower=o.direction==='lower',what=lower?'decrease':'increase';
+  const sets=[['All graded',f.all],...active.map(k=>['Group '+k,f[k]]),['Both scans',f.pairedScans],['Comparable views',f.comparable],['Full criteria',f.qualified]];
+  const diffRow=([name,t])=>[name,t.n,t.animals,t.ties,rate(t.fall),rate(t.other),t.fall[1]&&t.other[1]?pp(t.fall[0]/t.fall[1]-t.other[0]/t.other[1]):'—'];
+  const headings=['Subset','Eyes','Animals','Infl. ties','With fall','Other','Gap, pp'];
+  let txt=p('Count a structural '+what+' when inflammation fell versus when it did not. A tie is a non-fall. Gap = first proportion minus second, in percentage points. These are eye counts.');
+  txt+=head(headings,sets.map(diffRow));
+  txt+=p('Missing inflammation pairs · '+f.missingI+'  |  Structural ties among all graded eyes · '+f.all.sTies+'. Ties do not count as a structural change.');
+  const pairRow=([name,t])=>[name,t.pairs.reduce(plus,0),t.pairs[2],t.pairs[1],t.pairs[3],t.pairs[0]];
+  txt+='<h3>What changes within an animal?</h3>'+p('Retain animals with readings in both eyes and a fall in only one. Only the two “only” columns distinguish a direction. Between-eye exposure can still differ.');
+  txt+=head(['Subset','Pairs','Fall eye only','Other only','Both','Neither'],sets.filter(([n])=>!n.startsWith('Group')).map(pairRow));
+  if(f.prior.n){
+    txt+='<h3>Does the reference date matter?</h3>'+p('On the same eyes, keep the inflammation dates fixed and move just the structural reference earlier. The second comparison uses a different interval.');
+    txt+=head(headings,[['Aligned',f.sameRoster],['Earlier',f.prior]].map(diffRow));
+    txt+=head(['Reference','Pairs','Fall eye only','Other only','Both','Neither'],[['Aligned',f.sameRoster],['Earlier',f.prior]].map(pairRow));
+  }
+  let visibility=p('Across the entire roster, apply these checks in order. The first failing step counts each unavailable eye once.');
+  const ct=f.counts;
+  visibility+=head(['Check','Eyes'],[['Scan missing or uncertain',ct.missing],['Field match unverified',ct.mismatch],['Missing, negative or disputed readability',ct.readerGap],['Comparable views',ct.verified]]);
+  const intervals=f.bounds.counts.map(([lo,hi,n])=>n?lo+'–'+hi+' of '+n:'—');
+  visibility+=p('When inflammation is known, count every missing or noncomparable structural outcome as unknown. Among '+(o.n-f.missingI)+' eyes there are '+f.unresolved+' such outcomes. Let each be either direction.','meta');
+  visibility+=head(['Structural '+what,'Possible event count'],[['Inflammation fell',intervals[0]],['Other',intervals[1]]]);
+  visibility+=p(f.bounds.end?'Possible gap from '+pp(f.bounds.end[0])+' to '+pp(f.bounds.end[1])+' percentage points. These are missing-data limits.':'Both groups need an inflammation record to bound the gap.','scope resultline');
+  const q=f.qualified;
+  let outcome=p(q.n?'Of '+qty(q.n,'eligible eye')+' in '+qty(q.animals,'animal')+', '+qty(f.triple,'eye')+' in '+qty(f.tAnimals,'animal')+(f.triple===1?' shows':' show')+' all three changes.':'No eye meets the full criteria. There is no joint estimate.','positive resultline');
+  outcome+=p('The counted pattern is a fall in inflammation, a structural '+what+' and a fall in b-wave amplitude. It requires a comparable field, separate readings and accepted ERGs. Those criteria cannot turn a proxy into an injury grade.');
+  return box('Does structure change when inflammation falls?',txt)+box('Could missing views change the result?',visibility)+box('What overlaps in the same eye?',outcome);
+}
+const fake=api.extended+'\n'+[
+'A,G1,M1,R,-12,44,-9,37,1,1,3,1,1,2,2,1,1,1,1,1,1',
+'A,G1,M1,L,-15,48,-15,58,1,0,2,2,2,2,1,?,1,1,0,?,1',
+'A,G1,M2,L,-11,35,-10,38,1,1,2,1,3,3,2,1,1,1,1,0,1',
+'A,G2,M3,L,-14,44,-8,52,?,1,1,1,,1,,?,?,?,1,1,?',
+'A,G2,M3,R,-16,52,,51,1,1,1,0,2,3,1,1,1,1,1,1,?',
+'B,G3,M4,R,-11,45,-9,48,1,1,4,2,1,3,1,1,1,1,1,1,1',
+'B,G3,M4,L,-15,45,-12,50,1,1,1,2,2,3,2,1,1,1,1,1,1',
+'B,G4,M5,R,-21,70,-16,42,0,1,2,1,,4,2,?,0,0,1,1,1',
+'B,G4,M6,L,-13,54,-9,49,1,1,3,1,2,1,1,1,1,1,1,1,1',
+'B,G4,M6,R,-15,47,-13,40,1,1,1,1,1,2,2,1,1,1,1,1,0'
+].join('\n');
+function dirty(){
+  $('answers').replaceChildren();$('error').hidden=true;$('error').textContent='';$('print').hidden=true;
+}
+function calculate() {
+  dirty();
+  try{
+    const result=api.run($('raw').value,$('direction').value);
+    $('answers').innerHTML=updateTable(result,example);
+    $('print').hidden=false;
+  }catch(e){$('error').hidden=false;$('error').textContent=e.message;}
+}
+function replace(value){
+  if($('raw').value.trim()&&!example&&![$('shortHead').textContent,$('longHead').textContent].includes($('raw').value.trim())&&!confirm('Replace the current table in this window?'))return;
+  $('raw').value=value;example=value===fake;dirty();
+  if(example){$('direction').value='higher';calculate();}
+  if(!example&&value)$('raw').focus();
+}
+$('raw').value='';$('shortHead').textContent=api.core;$('longHead').textContent=api.extended;
+$('raw').oninput=()=>{example=false;dirty();};$('direction').onchange=()=>{if($('raw').value.trim())calculate();else dirty();};
+$('demo').onclick=()=>replace(fake);$('clear').onclick=()=>{replace('');};$('run').onclick=calculate;
+$('blank').onclick=()=>replace(api.core+'\n');$('full').onclick=()=>replace(api.extended+'\n');
+$('review').onclick=()=>showDesk(true);$('reference').onclick=()=>showDesk(false);$('print').onclick=()=>window.print();
+for(const b of $('choose').querySelectorAll('button'))b.onclick=()=>{response=b.dataset.signal;renderExample();};
+for(const b of $('coverage').querySelectorAll('button'))b.onclick=()=>{scans=b.dataset.coverage;renderExample();};
+window.addEventListener('pagehide',()=>{$('raw').value='';example=false;dirty();});
+window.addEventListener('pageshow',()=>showDesk(!$('desk').hidden));
+renderExample();
+</script></body></html>

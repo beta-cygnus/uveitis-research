@@ -60,3 +60,7 @@ The authors reported no clinical media opacity or anterior chamber or vitreous c
 [Plan](Plan.md) · [Source checks and calculations](Methods.md) · [All changes](changes.csv) · [OCT coverage](coverage.csv) · [Exact gain results](gains.json)
 
 [Direct check of the trough reference on all 24 graphs](Markers.md) · [Fellow-eye comparison allowing separate eye and response multipliers](Ratios.md) · [Stricter shared model](Common.md)
+
+[A separate Oxford mouse comparison](../orlans/README.md) has the same direction for b and P in 62/62 coded eyes at DA10. A change in direction in the illustrated primate should not be generalized.
+
+[Which eyes change the summary when both local strips are required?](Selection.md)

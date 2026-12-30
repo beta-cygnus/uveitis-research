@@ -1,6 +1,8 @@
 # Same-eye evidence in preclinical uveitis
 
-**[Current retrospective comparison](validation/retrospective/Plan.md) · [Active tasks](TASKS.md)**
+**[Download Paired eye review](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Review.html) · [How to use it](validation/retrospective/Use.md) · [Study plan](validation/retrospective/Plan.md) · [Active tasks](TASKS.md)**
+
+Open the saved HTML locally. Its [Oxford example](validation/retrospective/grades/sourd/README.md) shows why a smaller b-wave can coincide with a higher estimated peak. The mean b change switches from −2.25 to +1.75 µV with a different [image requirement](validation/retrospective/grades/sourd/Selection.md). Both signs are unstable across repeats. In a [separate 62-eye mouse comparison](validation/retrospective/grades/orlans/README.md) the peak and b-wave changes agree in direction at DA10. A [24-eye within-animal analysis](validation/retrospective/foci/Matched.md) tests whether a change in two OCT measurements coincides in the same eye. These checks support retrospective review. All three [external requirements](validation/PLAN.md) remain open.
 
 [Shayan’s publisher supplement](validation/retrospective/shayan/README.md) contains no eye roster. The [assignment check](validation/retrospective/Assignment.md) confirms one cage per condition, a limitation the authors acknowledge. Compare recorded changes descriptively. An eye key would improve the measurement analysis, but the two cages cannot identify a diet effect independently of cage differences.
 

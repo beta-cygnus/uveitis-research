@@ -1,0 +1,75 @@
+{
+  "header": "group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1",
+  "valid": [
+    {
+      "name": "Bilateral split and reversal after requiring both eligible scans",
+      "csv": "group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-16,48,1,1\nA,U1,M1,R,-10,40,-8,34,1,0\nA,U1,M2,R,-10,40,-13,37,1,1\nA,U2,M3,L,-10,40,-6,51,?,1\nA,U3,M4,R,-10,40,,70,1,1\nB,U4,M5,L,-10,40,-10,34,1,1\nB,U4,M5,R,-10,40,-14,50,1,1\nB,U5,M6,L,-10,40,-17,49,0,0\nB,U5,M6,R,-10,40,-7,39,1,1\nB,U6,M7,R,-10,,-17,45,1,1\n",
+      "expected": {
+        "all": {"A":{"units":2,"animals":3,"eyes":4,"changes":["1/3","3","8/3"]},"B":{"units":2,"animals":2,"eyes":4,"changes":["2","3","1"]},"BA":["5/3","0","-5/3"]},
+        "joined": {"A":{"units":1,"animals":2,"eyes":2,"changes":["9/2","5/2","-2"]},"B":{"units":2,"animals":2,"eyes":3,"changes":["-1/2","1/2","1"]},"BA":["-5","-2","3"]},
+        "omitted": {"A":{"units":2,"animals":2,"eyes":2,"changes":["-3","5/2","11/2"]},"B":{"units":1,"animals":1,"eyes":1,"changes":["7","9","2"]},"BA":["10","13/2","-7/2"]},
+        "sharedAnimals": {"A":1,"B":1},
+        "sharedUnits": {"A":1,"B":1},
+        "incomplete": {"A":1,"B":1}
+      }
+    },
+    {
+      "name": "Zero a, negative estimated peak, one unit per group, no overlap of groups within scan strata",
+      "csv": "group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,0,2,-3.5,1,1,1\nA,U1,M1,R,-7,3,0,6,1,1\nA,U1,M2,L,-1,4,-1,4,1,1\nB,U2,M3,L,-2,1,-2,1.25,?,?\nB,U2,M4,R,-3.25,2,-2,1.25,0,1\n",
+      "expected": {
+        "all": {"A":{"units":1,"animals":2,"eyes":3,"changes":["-7/8","1/2","11/8"]},"B":{"units":1,"animals":2,"eyes":2,"changes":["-5/8","-1/4","3/8"]},"BA":["1/4","-3/4","-1"]},
+        "joined": {"A":{"units":1,"animals":2,"eyes":3,"changes":["-7/8","1/2","11/8"]},"B":{"units":0,"animals":0,"eyes":0,"changes":null},"BA":null},
+        "omitted": {"A":{"units":0,"animals":0,"eyes":0,"changes":null},"B":{"units":1,"animals":2,"eyes":2,"changes":["-5/8","-1/4","3/8"]},"BA":null},
+        "sharedAnimals": {"A":0,"B":0},
+        "sharedUnits": {"A":0,"B":0},
+        "incomplete": {"A":0,"B":0}
+      }
+    },
+    {
+      "name": "One missing amplitude at a time, complete fellow eye retained, omitted subset empty",
+      "csv": "group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-5,9,-5,9,1,1\nA,U1,M1,R,,9,-4,12,1,1\nA,U1,M2,L,-4,,-4,9,?,?\nA,U1,M3,L,-4,4,,12,1,1\nA,U1,M4,R,-3,6,0,,1,1\nB,U2,M5,L,-10,8,-9,7,1,1\nB,U3,M6,L,-10,8,-13,11,1,1\n",
+      "expected": {
+        "all": {"A":{"units":1,"animals":1,"eyes":1,"changes":["0","0","0"]},"B":{"units":2,"animals":2,"eyes":2,"changes":["1","1","0"]},"BA":["1","1","0"]},
+        "joined": {"A":{"units":1,"animals":1,"eyes":1,"changes":["0","0","0"]},"B":{"units":2,"animals":2,"eyes":2,"changes":["1","1","0"]},"BA":["1","1","0"]},
+        "omitted": {"A":{"units":0,"animals":0,"eyes":0,"changes":null},"B":{"units":0,"animals":0,"eyes":0,"changes":null},"BA":null},
+        "sharedAnimals": {"A":0,"B":0},
+        "sharedUnits": {"A":0,"B":0},
+        "incomplete": {"A":4,"B":0}
+      }
+    },
+    {
+      "name": "Distinct animals across subsets, assignment units shared, two units per group in every subset",
+      "csv": "group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nA,U2,M2,R,-10,40,-15,39,1,1\nA,U1,M3,R,-10,40,-6,39,0,1\nA,U2,M4,L,-10,40,-10,43,1,?\nB,U3,M5,L,-10,40,-12,42,1,1\nB,U4,M6,R,-10,40,-10,40,1,1\nB,U3,M7,L,-10,40,-13,45,?,?\nB,U4,M8,R,-10,40,-9,37,0,0\n",
+      "expected": {
+        "all": {"A":{"units":2,"animals":4,"eyes":4,"changes":["1/2","1","1/2"]},"B":{"units":2,"animals":4,"eyes":4,"changes":["1","1","0"]},"BA":["1/2","0","-1/2"]},
+        "joined": {"A":{"units":2,"animals":2,"eyes":2,"changes":["3","1","-2"]},"B":{"units":2,"animals":2,"eyes":2,"changes":["1","1","0"]},"BA":["-2","0","2"]},
+        "omitted": {"A":{"units":2,"animals":2,"eyes":2,"changes":["-2","1","3"]},"B":{"units":2,"animals":2,"eyes":2,"changes":["1","1","0"]},"BA":["3","0","-3"]},
+        "sharedAnimals": {"A":0,"B":0},
+        "sharedUnits": {"A":2,"B":2},
+        "incomplete": {"A":0,"B":0}
+      }
+    }
+  ],
+  "invalid": [
+    {"name":"duplicate","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nA,U1,M1,L,-10,40,-11,43,1,1\n","reason":"An eye can appear once only"},
+    {"name":"duplicate even if incomplete","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nA,U1,M1,L,-10,40,,43,0,1\n","reason":"An incomplete duplicate still conflicts with the complete row"},
+    {"name":"cross-group unit","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nB,U1,M3,R,-10,40,-10,40,1,1\n","reason":"One assignment unit belongs to multiple groups"},
+    {"name":"cross-unit animal","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nA,U3,M1,R,-10,40,-10,40,1,1\n","reason":"The two eyes of an animal belong to different units"},
+    {"name":"cross-group animal","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nB,U2,M1,R,-10,40,-10,40,1,1\n","reason":"One animal has different groups and units"},
+    {"name":"positive a0","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nA,U1,M3,R,10,40,-10,40,1,1\n","reason":"Baseline a must be nonpositive"},
+    {"name":"positive a1","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nA,U1,M3,R,-10,40,10,40,1,1\n","reason":"Follow-up a must be nonpositive"},
+    {"name":"zero b0","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nA,U1,M3,R,-10,0,-10,40,1,1\n","reason":"Baseline b must be positive"},
+    {"name":"negative b1","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nA,U1,M3,R,-10,40,-10,-1,1,1\n","reason":"Follow-up b must be positive"},
+    {"name":"missing amplitude and malformed companion","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nA,U1,M3,R,,40,10,40,?,0\n","reason":"Present fields must be valid even if another field is missing"},
+    {"name":"unknown status encoded as text","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nA,U1,M3,R,-10,40,-10,40,1,yes\n","reason":"Use only 1, 0, or ? for scan eligibility"},
+    {"name":"blank scan status","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nA,U1,M3,R,-10,40,-10,40,,1\n","reason":"Unknown scan status uses ?"},
+    {"name":"empty unit","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nA,,M3,R,-10,40,-10,40,1,1\n","reason":"Assignment unit required"},
+    {"name":"empty animal","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nA,U1,,R,-10,40,-10,40,1,1\n","reason":"Animal required"},
+    {"name":"invalid eye","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nA,U1,M3,OU,-10,40,-10,40,1,1\n","reason":"One side per record"},
+    {"name":"invalid group","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nC,U3,M3,R,-10,40,-10,40,1,1\n","reason":"Only groups A and B"},
+    {"name":"not a number","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nA,U1,M3,R,NaN,40,-10,40,1,1\n","reason":"Blanks are the only missing amplitude token"},
+    {"name":"infinite amplitude","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nA,U1,M3,R,-10,40,-10,Infinity,1,1\n","reason":"All present amplitudes must be finite"},
+    {"name":"extra field","csv":"group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\nA,U1,M3,R,-10,40,-10,40,1,1,0\n","reason":"Ten fields per row"},
+    {"name":"reordered timepoints","csv":"group,unit,animal,eye,a1,b1,a0,b0,scan0,scan1\nA,U1,M1,L,-10,40,-11,43,1,1\nB,U2,M2,R,-10,40,-10,40,1,1\n","reason":"Fixed header and order required"}
+  ]
+}
