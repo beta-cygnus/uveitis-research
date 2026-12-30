@@ -24,6 +24,8 @@ For a pilot, write down the original report sentence and expected decision befor
 
 **Independent measurements constrain interpretation.** In [nine right-eye rat pairs matched by report code](intraday/README.md), the mean signed peak change was −0.06 µV while the mean absolute change was 22.33 µV. [Matching rules](intraday/Matching.md) matter. In another archive, 13 control eyes had repeat ERGs and OCT summaries. A [stored waveform check](markers/README.md) shows that moving the positive peak can look like a trough shift. None provides a transferable bound on gain, optical transmission or reader disagreement for Shayan.
 
+**The baseline and positive peak deserve separate checks.** In the [brighter control simulation](third/Peak.md), G = 1.10 and four-pixel chart tolerance, allowing 3 µV of independent peak error per recording leaves at least 0.60 µV of separation at week 8 even with separate eye gains. Around 3.15 µV a deliberately coordinated example fits both waves at weeks 8 and 12. This assumes separate trough errors on each date, including baseline. The [earlier limit](third/README.md) applies to the net shift. [Both archived control sides](third/Paired.md) were checked. These values do not estimate an error tolerance for Shayan.
+
 ## What remains external
 
 [Shayan remains first](recheck/README.md). The original roster and calibration are unverified. [An expert-graded series](recheck/Near.md) illustrates why the direction of structural injury cannot be inferred from combined scores. The other three leads remain conditional on accessible original records. Do not join by row order or pair those studies to one another.

@@ -8,7 +8,8 @@ from replay import job, queue
 
 EXTRA = """queuebench.py recheck/near.py third/history.py third/movement.py
 third/third.py intraday/matching.py test-four.cjs bristol/interaction_check.py
-crosscheck/oracle.py""".split()
+crosscheck/oracle.py third/fouraudit/peak.py third/fouraudit/both.py third/fouraudit/replay.py
+third/sides.py third/peak_floor.py third/peak_fit.py""".split()
 
 
 def main():

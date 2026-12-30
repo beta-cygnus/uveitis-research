@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Bound peak error with both recorded control eyes
+
+[A new sensitivity test](validation/next/limits/third/Peak.md) uses 120 real control eye measurements as hypothetical starts for 6,070,680 assignments. With G = 1.10 and four-pixel chart allowance, a separate peak error of 3 µV per recording still leaves a positive week-8 contrast. Around 3.15 µV a constructed example fits both waves at two visits, with trough errors allowed separately at baseline and follow-up. This differs from the previous net-shift limit. No transferable error measurement is available.
+
+[All 1,024 control side orientations](validation/next/limits/third/Paired.md) preserve the two-visit examples for reading 1. Requiring [simultaneous agreement between transcriptions](validation/next/limits/third/fouraudit/README.md) changes the answer. The [current software replay](validation/next/limits/Checks.md) passed 72 checks. Numerical review continues on the narrow positive-peak case. All three external questions remain open.
+
 ## 30 December 2026 · Prepare the offline Bristol review and check all three views
 
 The [lab guide](START-WAVES.md), [decision summary](validation/next/limits/README.md) and [replay instructions](validation/next/limits/Checks.md) now cover the three worksheet views together. The browser check covers 144 layouts and verifies that reloading replaces entries in all three views. The local Clear action affects only one view. The [task list](TASKS.md) keeps the four-pixel Mdx sensitivity question under numerical verification. It has no bearing on the separate need for external eye records.
