@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · A direct Shayan comparison with and without bilateral pairs
+
+The [dark minus light contrast](validation/retrospective/Adaptation.md) is about +80.6 and +60.4 µV at weeks 8 and 12. Both signs persist at the selected pixel allowances and after any [one hypothetical mouse omission](validation/retrospective/Influence.md). With one omitted in **each** group there are [explicit reversing assignments](validation/retrospective/directcheck/README.md) within two pixels at both weeks. The study reports no exclusions. Individual mouse labels are unknown. One cage per group still limits interpretation. [Linked data records](validation/retrospective/shayan/Links.md) do not supply the missing labels.
+
 ## 30 December 2026 · Compare the original uveitis observations and the ERG inclusion rules
 
 A [direct publisher check](validation/retrospective/shayan/Figures.md) confirms the two Shayan figure means that differ from the NIH manuscript. The original eye roster remains unavailable. In an [independent longitudinal uveitis archive](validation/retrospective/grades/README.md), a baseline fellow eye reverses seven of 35 change directions when deliberately used as a substitute. In another series, six of 21 [fully negative opacity and cell records](validation/retrospective/Visibility.md) with a leakage result had recorded leakage.

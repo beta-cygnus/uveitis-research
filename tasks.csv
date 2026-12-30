@@ -183,12 +183,12 @@ RA05,Lead,Identify the assignment unit,"Reconcile the allocation, analysis and s
 RA06,Sources,Recheck the publisher figures,Compare display versions and any eye linkage.,RA02,done,2026-12-30 08:58:11,validation/retrospective/shayan/Figures.md
 RA07,Grading,Check visibility and missing views,Preserve exclusions and independently rated fields.,RA03,done,2026-12-30 08:58:11,validation/retrospective/Visibility.md
 RA08,Function,Test completeness of the ERG and OCT join,Compare the full roster to matched and complete rows.,RA04,done,2026-12-30 08:58:11,validation/retrospective/Coverage.md
-RA09,Lead,Compare dark and light responses,Directly compare the reported changes and sensitivity to scaling.,RA05,active,2026-12-30 08:51:24,validation/retrospective/Adaptation.md
+RA09,Lead,Compare dark and light responses,Directly compare the reported changes and sensitivity to scaling.,RA05,done,2026-12-30 09:09:00,validation/retrospective/Adaptation.md
 RA10,Sources,Screen independent preclinical records,"Record actual fields, study overlap and limits.",RA06,active,2026-12-30 08:58:11,validation/retrospective/Search.md
 RA11,Grading,Recheck the three evidence requirements,Assess all three criteria in each independent source.,RA07 RA08 RA10,planned,2026-12-30 08:51:24,validation/retrospective/Evidence.md
 RA12,Function,Check linked preclinical responses,Compare raw and relative changes within keyed right eyes.,RA05,active,2026-12-30 08:58:11,validation/retrospective/Animal.md
-RA13,Methods,Test individual mouse influence,Check whether an admissible bilateral deletion changes the direction.,RA09,planned,2026-12-30 08:51:24,validation/retrospective/Influence.md
-RA14,Lead,Build a retrospective review for Bristol,"Run a local comparison with explicit eligibility, weights and exclusions.",RA05 RA07 RA08,planned,2026-12-30 08:51:24,validation/retrospective/Use.md
+RA13,Methods,Test individual mouse influence,Check whether an admissible bilateral deletion changes the direction.,RA09,done,2026-12-30 09:09:00,validation/retrospective/Influence.md
+RA14,Lead,Build a retrospective review for Bristol,"Run a local comparison with explicit eligibility, weights and exclusions.",RA05 RA07 RA08,active,2026-12-30 09:09:00,validation/retrospective/Use.md
 RA15,Methods,Check the independent calculations,Replay the public results and test the tool on withheld cases.,RA11 RA12 RA13 RA14,planned,2026-12-30 08:51:24,validation/retrospective/Checks.md
 RA16,Lead,Decide which Bristol question to take forward,Give one bounded use case and stopping rule.,RA11 RA12 RA13 RA14,planned,2026-12-30 08:51:24,validation/retrospective/README.md
 RA17,Release,Verify the public handoff,Test the exact public download and retain the three open questions unless met.,RA15 RA16,planned,2026-12-30 08:51:24,validation/retrospective/Release.md

@@ -1,0 +1,5 @@
+id,time_utc,status,format,bytes,sha256,url
+pub_preprint,2026-12-30T08:49:42+00:00,200,json,107,4bc69f5c1467516c11ba22c3618a8ab9431e62bf0e0abcee735d1577a7ca2203,https://api.biorxiv.org/pubs/biorxiv/10.1016/j.exer.2026.111312
+pub_medrxiv,2026-12-30T08:49:43+00:00,200,json,107,4bc69f5c1467516c11ba22c3618a8ab9431e62bf0e0abcee735d1577a7ca2203,https://api.biorxiv.org/pubs/medrxiv/10.1016/j.exer.2026.111312
+euro_datalinks,2026-12-30T08:49:43+00:00,200,json,1995,7bd14917622c241d4374727d8b40c9b213a3cb551e5f2061ab269e9e4df3ae2f,https://www.ebi.ac.uk/europepmc/webservices/rest/MED/42988249/datalinks?format=json
+open_searchpair,2026-12-30T08:49:59+00:00,200,json,13917,7509eaef2d5308c3278ef120079aabefab472dc6d942b23a1bc97b7f798fd44d,https://api.openalex.org/works?filter=author.id%3AA5080943824%2Cauthor.id%3AA5042050339&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Ctype%2Clocations&per_page=100

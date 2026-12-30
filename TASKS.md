@@ -1,10 +1,10 @@
 # Bristol · Retrospective comparisons in the same eye
 
-**2026-12-30 08:58 UTC** · 8 of 17 complete · 3 active · 6 planned · 0 of 3 external requirements met.
+**2026-12-30 09:09 UTC** · 10 of 17 complete · 3 active · 4 planned · 0 of 3 external requirements met.
 
 [Review criteria](validation/PLAN.md) · [Study plan](validation/retrospective/Plan.md) · [Supplement](validation/retrospective/shayan/README.md) · [Assignment unit](validation/retrospective/Assignment.md) · [Register](tasks.csv) · [Updates](UPDATES.md)
 
-This register has 184 completed tasks and 3 external entries among 196 records. Earlier entries appear below as dated history.
+This register has 186 completed tasks and 3 external entries among 196 records. Earlier entries appear below as dated history.
 
 Q1 needs separate expert ratings of inflammation and injury at both visits. Q2 needs independently masked visibility assessments of comparable fields. Q3 needs qualified absolute ERGs repeated in those same eyes. A different species or cohort can test a method without satisfying this joint target.
 
@@ -29,7 +29,7 @@ flowchart LR
     RA03 --> RA07
     RA08["RA08 · Test completeness of the ERG and OCT join"]:::done
     RA04 --> RA08
-    RA09["RA09 · Compare dark and light responses"]:::active
+    RA09["RA09 · Compare dark and light responses"]:::done
     RA05 --> RA09
     RA10["RA10 · Screen independent preclinical records"]:::active
     RA06 --> RA10
@@ -39,9 +39,9 @@ flowchart LR
     RA10 --> RA11
     RA12["RA12 · Check linked preclinical responses"]:::active
     RA05 --> RA12
-    RA13["RA13 · Test individual mouse influence"]:::planned
+    RA13["RA13 · Test individual mouse influence"]:::done
     RA09 --> RA13
-    RA14["RA14 · Build a retrospective review for Bristol"]:::planned
+    RA14["RA14 · Build a retrospective review for Bristol"]:::active
     RA05 --> RA14
     RA07 --> RA14
     RA08 --> RA14
@@ -73,12 +73,12 @@ flowchart LR
 | RA06 | done | Sources | **[Recheck the publisher figures](validation/retrospective/shayan/Figures.md)** · Compare display versions and any eye linkage. | RA02 |
 | RA07 | done | Grading | **[Check visibility and missing views](validation/retrospective/Visibility.md)** · Preserve exclusions and independently rated fields. | RA03 |
 | RA08 | done | Function | **[Test completeness of the ERG and OCT join](validation/retrospective/Coverage.md)** · Compare the full roster to matched and complete rows. | RA04 |
-| RA09 | active | Lead | **Compare dark and light responses** · Directly compare the reported changes and sensitivity to scaling. | RA05 |
+| RA09 | done | Lead | **[Compare dark and light responses](validation/retrospective/Adaptation.md)** · Directly compare the reported changes and sensitivity to scaling. | RA05 |
 | RA10 | active | Sources | **Screen independent preclinical records** · Record actual fields, study overlap and limits. | RA06 |
 | RA11 | planned | Grading | **Recheck the three evidence requirements** · Assess all three criteria in each independent source. | RA07 RA08 RA10 |
 | RA12 | active | Function | **Check linked preclinical responses** · Compare raw and relative changes within keyed right eyes. | RA05 |
-| RA13 | planned | Methods | **Test individual mouse influence** · Check whether an admissible bilateral deletion changes the direction. | RA09 |
-| RA14 | planned | Lead | **Build a retrospective review for Bristol** · Run a local comparison with explicit eligibility, weights and exclusions. | RA05 RA07 RA08 |
+| RA13 | done | Methods | **[Test individual mouse influence](validation/retrospective/Influence.md)** · Check whether an admissible bilateral deletion changes the direction. | RA09 |
+| RA14 | active | Lead | **Build a retrospective review for Bristol** · Run a local comparison with explicit eligibility, weights and exclusions. | RA05 RA07 RA08 |
 | RA15 | planned | Methods | **Check the independent calculations** · Replay the public results and test the tool on withheld cases. | RA11 RA12 RA13 RA14 |
 | RA16 | planned | Lead | **Decide which Bristol question to take forward** · Give one bounded use case and stopping rule. | RA11 RA12 RA13 RA14 |
 | RA17 | planned | Release | **Verify the public handoff** · Test the exact public download and retain the three open questions unless met. | RA15 RA16 |
