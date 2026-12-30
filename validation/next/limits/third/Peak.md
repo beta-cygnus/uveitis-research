@@ -6,6 +6,8 @@
 
 [Analysis record](SidePlan.md) · [Control sides](Paired.md) · [All 96 cases](peak_floor.csv) · [Independent enumeration](fouraudit/README.md) · [Previous net-shift calculation](README.md)
 
+**What happens in one independent exam?** The [stored trial comparison](peakmarks/README.md) changes P by at most 1.56 µV when the highest of three neighboring samples replaces the original mark. Holding time fixed and dropping one trial at a time gives a minimum covering radius of 3.33–8.67 µV across four signals. Those alternatives overlap, and no such trial exclusion was established in Shayan. This suggests checking accepted trial membership first.
+
 ## Which errors are allowed?
 
 Let a be the positive depth of the a-wave trough below pre-flash reference. Let b run from the same trough to the b-wave peak. The signed peak P = b − a removes the shared trough. For each eye at a date the adjusted values are

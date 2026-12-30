@@ -4,7 +4,7 @@ Use a full checkout or research archive. The small lab kit runs without Python o
 
 ## One local command
 
-From this folder, use Python 3.12 and Node.js 24 on PATH. The first command runs 71 checks, including both full population searches. The second adds the browser check for a total of 72. For that check install Playwright for Node with Chromium accessible to it or set OCT_CHROME to a local compatible Chromium executable.
+From this folder, use Python 3.12 and Node.js 24 on PATH. The first command runs 74 checks, including both full population searches. The second adds the browser check for a total of 75. For that check install Playwright for Node with Chromium accessible to it or set OCT_CHROME to a local compatible Chromium executable.
 
 ```
 python -B -S check_all.py
@@ -21,7 +21,7 @@ Four worker slots are used by default. Add `--workers 1` for a serial replay or 
 | Is the two-group minimum correct? | [3,210 synthetic cases and 283 rejected inputs](differential/README.md) against independent rational arithmetic | A mathematical optimum does not calibrate a device. |
 | Do grouping and animal weights matter? | [214 small rosters and 856 decisions](profilecheck/README.md) by an independent geometric method | This checks the defined equal-animal convention. Other study weights require a separate analysis. |
 | Does the four-group comparison cancel simultaneously in both waves? | [24 synthetic tables and 144 decisions](crosscheck/README.md) plus label swaps, omitted-cell rejection and [direct arithmetic](bristol/Interaction.md) | No observed four-group archive was supplied. |
-| Does the simulation cover its stated family? | [All disjoint control splits](Population.md), [constructed examples](mixedwitness/Dots.md), [week 10](third/README.md) and [necessary gain changes](third/Movement.md), [both recorded sides](third/Paired.md) and [an extra peak-error example](third/Peak.md) | The baseline panels come from a separate study. These are sensitivity tests. |
+| Does the simulation cover its stated family? | [All disjoint control splits](Population.md), [constructed examples](mixedwitness/Dots.md), [week 10](third/README.md) and [necessary gain changes](third/Movement.md), [both recorded sides](third/Paired.md) and [an extra peak-error example](third/Peak.md), [the four-pixel boundary](third/Edge.md) and [trial selection](third/peakmarks/README.md) | The baseline panels come from a separate study. These are sensitivity tests. |
 | Does the lab worksheet work offline? | [Browser checks](browser.cjs) across 144 example and width combinations, including 320 px, error handling, reset, print mode and network monitoring | Local Chromium only. This does not test all browsers or authorize sensitive data entry. |
 | Could another agent shorten the schedule? | [Independent enumeration](speedreview/README.md), [task dependencies](Schedule.md) and [15 timed queue runs](Queue.md) | Equal-duration tasks and measured computer work are separate comparisons. |
 

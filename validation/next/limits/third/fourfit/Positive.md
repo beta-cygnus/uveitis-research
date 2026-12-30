@@ -9,6 +9,8 @@
 
 Minima cover all 20 eyes before and after adjustment. Variation is half the sum of absolute differences between normalized shares of final measured a and P. **This example exceeds 0.181 in V at week 8.** There is no upper limit on variation in this test. The earlier variation-limited example allowed gain to change by visit.
 
+[How dissimilar the two signals must be](Shares.md) gives a necessary condition for the one surviving allocation.
+
 ## Why the original precision matters
 
 The [published means](https://pmc-oa-opendata.s3.amazonaws.com/PMC13842756.1/PMC13842756.1.xml) appear to one decimal place in Results P21. At week 8 use candidate means −101.2500001 and +6.6500001 µV. They round to the printed −101.3 and +6.7 µV. The two shifts from the printed values are opposite and each is only 0.0000001 µV inside the half-unit rounding limit. Use the printed week-12 values exactly. These extra decimals specify the construction. They convey no measurement precision.

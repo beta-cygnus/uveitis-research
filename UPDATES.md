@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Close the numerical review and fix the workload for the release check
+
+The complete [75-command verification](validation/next/limits/Checks.md) passed locally. With a fixed gain per mouse and a net shift limit of 20 µV, [one hypothetical allocation](validation/next/limits/third/Edge.md) of mice with nonnegative peaks survives the first chart reading at the four-pixel tolerance and G = 1.15. None survives the second, even allowing signed peaks. This is a sensitivity result. The [accepted trial list](validation/next/limits/third/peakmarks/README.md) matters when examining a separate source of peak error.
+
+**18 of 19 tasks complete.** The [expanded timing plan](validation/next/limits/ReleaseTimingPlan.md) fixes the work, comparison and reporting criteria before the timed rounds. Release verification remains. The [three external questions](validation/PLAN.md) remain independent of software completion.
+
 ## 30 December 2026 · Bound peak error with both recorded control eyes
 
 [A new sensitivity test](validation/next/limits/third/Peak.md) uses 120 real control eye measurements as hypothetical starts for 6,070,680 assignments. With G = 1.10 and four-pixel chart allowance, a separate peak error of 3 µV per recording still leaves a positive week-8 contrast. Around 3.15 µV a constructed example fits both waves at two visits, with trough errors allowed separately at baseline and follow-up. This differs from the previous net-shift limit. No transferable error measurement is available.

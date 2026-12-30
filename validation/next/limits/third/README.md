@@ -4,7 +4,7 @@
 
 These are deliberately constructed sensitivity tests. The [control panel](../scales/README.md) supplies hypothetical starting values. Neither the original roster nor its calibration is known. The calculation cannot tell whether gain changed in the study or what caused the observed contrast.
 
-**Four-pixel follow-up.** The [signed construction](fourfit/README.md) holds gains fixed at weeks 8 and 12 with exact printed b means. The [positive construction](fourfit/Positive.md) needs rounding freedom. Both use reading 1. [Using both measured control sides](Paired.md) checks all 1,024 orientations of each example. The [separate error analysis](Peak.md) asks what changes if the positive peak or baseline can move independently of the trough.
+**[Four-pixel follow-up](Edge.md).** The [signed construction](fourfit/README.md) holds gains fixed at weeks 8 and 12 with exact printed b means. The [positive construction](fourfit/Positive.md) needs rounding freedom. Both use reading 1. [Using both measured control sides](Paired.md) checks all 1,024 orientations of each example. The [separate error analysis](Peak.md) asks what changes if the positive peak or baseline can move independently of the trough.
 
 ## Adding week 10
 

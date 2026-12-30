@@ -6,11 +6,11 @@
 <text x="40" y="39" text-anchor="start" fill="#a6e2d9" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="650" letter-spacing="1">PRECLINICAL UVEITIS    /    BRISTOL    /    30 DEC 2026</text>
 <text x="38" y="100" text-anchor="start" fill="white" font-family="Segoe UI,Arial,sans-serif" font-size="47" font-weight="680" letter-spacing="0">Same-eye research plan</text>
 <text x="41" y="142" text-anchor="start" fill="#cde1e7" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="500" letter-spacing="0">Seven equal stages if Methods takes U06. Keeping the original owners takes eight.</text>
-<text x="1278" y="81" text-anchor="middle" fill="#9aeadb" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="700" letter-spacing="0">17</text>
+<text x="1278" y="81" text-anchor="middle" fill="#9aeadb" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="700" letter-spacing="0">18</text>
 <text x="1278" y="110" text-anchor="middle" fill="#9aeadb" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="1">COMPLETE</text>
 <text x="1425" y="81" text-anchor="middle" fill="#abd5ff" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="700" letter-spacing="0">1</text>
 <text x="1425" y="110" text-anchor="middle" fill="#abd5ff" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="1">ACTIVE</text>
-<text x="1572" y="81" text-anchor="middle" fill="#dfebf0" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="700" letter-spacing="0">1</text>
+<text x="1572" y="81" text-anchor="middle" fill="#dfebf0" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="700" letter-spacing="0">0</text>
 <text x="1572" y="110" text-anchor="middle" fill="#dfebf0" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="1">PLANNED</text>
 <text x="35" y="211" text-anchor="start" fill="#577180" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="1">STAGE 1</text>
 <g data-task="U01" data-state="done">
@@ -150,10 +150,10 @@
 <text x="984" y="631" text-anchor="start" fill="#425f70" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="500" letter-spacing="0">After 08</text>
 </g>
 <text x="1205" y="211" text-anchor="start" fill="#577180" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="1">STAGE 6</text>
-<g data-task="U09" data-state="active">
-<rect x="1204" y="237" width="208" height="128" rx="12" fill="#e0edff" stroke="#86b2e4" stroke-width="1.5"/>
-<text x="1218" y="262" text-anchor="start" fill="#144e95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="720" letter-spacing="0">U09</text>
-<text x="1398" y="262" text-anchor="end" fill="#144e95" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="670" letter-spacing="0.6">ACTIVE</text>
+<g data-task="U09" data-state="done">
+<rect x="1204" y="237" width="208" height="128" rx="12" fill="#e5f4ef" stroke="#badad2" stroke-width="1.5"/>
+<text x="1218" y="262" text-anchor="start" fill="#155c55" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="720" letter-spacing="0">U09</text>
+<text x="1398" y="262" text-anchor="end" fill="#155c55" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="670" letter-spacing="0.6">DONE</text>
 <text x="1218" y="291" text-anchor="start" fill="#173246" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="640" letter-spacing="0">Verify the</text>
 <text x="1218" y="315" text-anchor="start" fill="#173246" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="640" letter-spacing="0">calculations</text>
 <text x="1218" y="347" text-anchor="start" fill="#425f70" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="500" letter-spacing="0">After 04 · 15 · 02 · 16 · 19</text>
@@ -169,10 +169,10 @@
 <text x="1218" y="497" text-anchor="start" fill="#425f70" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="500" letter-spacing="0">         17 · 18 · 16</text>
 </g>
 <text x="1439" y="211" text-anchor="start" fill="#577180" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="1">STAGE 7</text>
-<g data-task="U12" data-state="planned">
-<rect x="1438" y="237" width="208" height="128" rx="12" fill="#f4f6f8" stroke="#cbd6df" stroke-width="1.5"/>
-<text x="1452" y="262" text-anchor="start" fill="#476272" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="720" letter-spacing="0">U12</text>
-<text x="1632" y="262" text-anchor="end" fill="#476272" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="670" letter-spacing="0.6">PLANNED</text>
+<g data-task="U12" data-state="active">
+<rect x="1438" y="237" width="208" height="128" rx="12" fill="#e0edff" stroke="#86b2e4" stroke-width="1.5"/>
+<text x="1452" y="262" text-anchor="start" fill="#144e95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="720" letter-spacing="0">U12</text>
+<text x="1632" y="262" text-anchor="end" fill="#144e95" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="670" letter-spacing="0.6">ACTIVE</text>
 <text x="1452" y="291" text-anchor="start" fill="#173246" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="640" letter-spacing="0">Verify public</text>
 <text x="1452" y="315" text-anchor="start" fill="#173246" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="640" letter-spacing="0">downloads</text>
 <text x="1452" y="347" text-anchor="start" fill="#425f70" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="500" letter-spacing="0">After 09 · 10 · 11</text>
