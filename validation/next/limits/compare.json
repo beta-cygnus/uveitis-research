@@ -1,0 +1,72 @@
+{
+  "files": {
+    "population.py": "9b0991b5054a3142804979cb9a0cf75459d26b2dd1e1973c58238cb8e1f3db66",
+    "joint.py": "bb68b981cf87f32f079de1ebb089ad9e2488e61ab848e64a9cb7a5045da5842e",
+    "contrast.py": "bbddffd10bc02869ff84bbdee8e779ae6846d61ed4cd7678afa02e2e8ef37a69",
+    "scales/scales.csv": "a0e564e7d35ab9dc79f6ac0f386a87d7db25a055c1b34737df6d9053a56d8a5a",
+    "population.csv": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d",
+    "batch.py": "031755b9d026901bb59244628a02e10228deda97415e754a26f955769cb16737",
+    "scan.cjs": "af2c33ba3f37982f0f79bf3a36c0dbebe2c7e21ce8dd346357990f7afb0bb45f",
+    "quick.cjs": "f592a99b8869778403bbc26a92dcb5f35dcb7e89d21bd356db42de0b189ead40"
+  },
+  "python": "3.12.14",
+  "node": "v24.15.0",
+  "runs": [
+    {
+      "kernel": "quick.cjs",
+      "p": 4,
+      "ns": 2732915200,
+      "serial_ns": 36207200,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "scan.cjs",
+      "p": 4,
+      "ns": 4638468900,
+      "serial_ns": 28484500,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "scan.cjs",
+      "p": 4,
+      "ns": 4784634800,
+      "serial_ns": 27584000,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "quick.cjs",
+      "p": 4,
+      "ns": 2850370200,
+      "serial_ns": 36491800,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "quick.cjs",
+      "p": 4,
+      "ns": 2903795700,
+      "serial_ns": 32458000,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "scan.cjs",
+      "p": 4,
+      "ns": 4690050400,
+      "serial_ns": 33631500,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "scan.cjs",
+      "p": 4,
+      "ns": 4684489500,
+      "serial_ns": 34996000,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "quick.cjs",
+      "p": 4,
+      "ns": 2860600300,
+      "serial_ns": 26638900,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    }
+  ]
+}

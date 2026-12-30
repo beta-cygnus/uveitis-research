@@ -1,0 +1,3 @@
+# Test the faster worker and use it for routine checks
+
+The full four-worker comparison kept the same 144 rows and took a median 2.86 seconds after the change, versus 4.69 seconds in the paired original runs. This follow-up checks how the revised program scales, independently of that first comparison. Use the same fresh-process schedule, three rotated blocks of one through four workers, one four-worker preparation run and the same checks from [the batch plan](BatchPlan.md). Keep 1/2-worker prediction and four-worker observations separate. Run the slower full audit to verify the revision and exact examples. Use the faster result replay as the default speed check only once it agrees.

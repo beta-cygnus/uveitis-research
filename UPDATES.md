@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Speed up all 6,070,680 control assignments and challenge the result
+
+[Revised timing](validation/next/limits/Batch.md) · [Joint control results](validation/next/limits/Population.md) · [Independent proof](validation/next/limits/popreview/README.md) · [Current graph](Limits.svg). Four workers achieved 3.59× on the revised replay. At G=1.15 and a net 20 µV allowance, zero assignments at the brighter setting and 222,350 at the adjacent setting fit both weeks using the first nominal chart reading. The [time restriction](validation/next/limits/drift/README.md) is sensitive to chart precision. The [latest source checks](validation/next/limits/recheck/README.md) found no direct closure. Retain the original eye keys and the status of zero entries.
+
 ## 30 December 2026 · Prove the four-slot schedule and test a Bristol ERG example
 
 [Current graph](Limits.svg) · [Task list](TASKS.md) · [Audit and timings](validation/next/limits/Schedule.md). Four slots attain seven equal-duration stages. A local rerun was 2.96× faster with four reused workers. [Ou et al. worked example](validation/next/limits/clinic/README.md) shows how an earlier record could constrain a recording explanation in diabetic retina. [Signed peak check](validation/next/limits/sign/README.md) shows why the level at which gain can vary matters. [Population timing plan](validation/next/limits/BatchPlan.md) covers the new two-wave calculation.

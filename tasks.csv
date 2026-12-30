@@ -167,9 +167,9 @@ U08,Methods,Stress the gain assumptions,Find recording differences needed to era
 U13,Methods,Use one gain for both waves,Check a single explanation against both contrasts.,U07 U08,done,2026-12-30 04:13:24,validation/next/limits/Joint.md
 U14,Evidence,Test scan coverage in Bristol,Use fixed positions across the eligible archive and count exceptions.,U05,done,2026-12-30 04:13:24,validation/next/limits/fit/README.md
 U15,Tool,Make a local decision check,Enable a lab to test two measured groups without uploading data.,U13,active,2026-12-30 04:13:24,validation/next/limits/Use.md
-U16,Methods,Extend to every control split,Compare the common two-wave test with separate endpoints.,U13,active,2026-12-30 04:13:24,validation/next/limits/Population.md
-U17,Source,Recheck access and new records,Document any source change and identify which questions it could answer.,U02 U05,active,2026-12-30 04:13:24,validation/next/limits/recheck/README.md
-U18,Lab fit,Check a Bristol ERG precedent,Test what a Bristol archive could resolve and what would duplicate prior work.,U14,active,2026-12-30 04:13:24,validation/next/limits/clinic/README.md
+U16,Methods,Extend to every control split,Compare the common two-wave test with separate endpoints.,U13,done,2026-12-30 04:29:36,validation/next/limits/Population.md
+U17,Source,Recheck access and new records,Document any source change and identify which questions it could answer.,U02 U05,done,2026-12-30 04:29:36,validation/next/limits/recheck/README.md
+U18,Lab fit,Check a Bristol ERG precedent,Test what a Bristol archive could resolve and what would duplicate prior work.,U14,done,2026-12-30 04:29:36,validation/next/limits/clinic/README.md
 U19,Audit,Test signed signals and edge cases,Verify a counterexample and independent calculator cases.,U08,done,2026-12-30 04:19:02,validation/next/limits/sign/README.md
 U09,Independent check,Verify numerical claims,Reproduce the bounds and challenge the assumptions.,U04 U15 U02 U16 U19,planned,2026-12-28 22:37:50,validation/next/limits/Checks.md
 U10,Review,Evaluate value for Bristol,Show an actionable use and when to stop.,U14 U15 U04 U02 U17 U18 U16,planned,2026-12-28 22:37:50,validation/next/limits/README.md

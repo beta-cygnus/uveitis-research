@@ -1,0 +1,101 @@
+{
+  "files": {
+    "population.py": "9b0991b5054a3142804979cb9a0cf75459d26b2dd1e1973c58238cb8e1f3db66",
+    "joint.py": "bb68b981cf87f32f079de1ebb089ad9e2488e61ab848e64a9cb7a5045da5842e",
+    "contrast.py": "bbddffd10bc02869ff84bbdee8e779ae6846d61ed4cd7678afa02e2e8ef37a69",
+    "scales/scales.csv": "a0e564e7d35ab9dc79f6ac0f386a87d7db25a055c1b34737df6d9053a56d8a5a",
+    "population.csv": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d",
+    "batch.py": "031755b9d026901bb59244628a02e10228deda97415e754a26f955769cb16737",
+    "scan.cjs": "af2c33ba3f37982f0f79bf3a36c0dbebe2c7e21ce8dd346357990f7afb0bb45f",
+    "quick.cjs": "f592a99b8869778403bbc26a92dcb5f35dcb7e89d21bd356db42de0b189ead40",
+    "fast.py": "9253014840fc4fd90c8f8a5ac9ccdb622882fc0bd93c060e405fc9640848ad90"
+  },
+  "python": "3.12.14",
+  "node": "v24.15.0",
+  "runs": [
+    {
+      "kernel": "quick.cjs",
+      "p": 1,
+      "ns": 10371545900,
+      "serial_ns": 29999000,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "quick.cjs",
+      "p": 2,
+      "ns": 5680868600,
+      "serial_ns": 34713100,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "quick.cjs",
+      "p": 3,
+      "ns": 3740034200,
+      "serial_ns": 36052200,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "quick.cjs",
+      "p": 4,
+      "ns": 3116213600,
+      "serial_ns": 36274200,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "quick.cjs",
+      "p": 2,
+      "ns": 5474736400,
+      "serial_ns": 38023400,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "quick.cjs",
+      "p": 3,
+      "ns": 3766291300,
+      "serial_ns": 37968400,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "quick.cjs",
+      "p": 4,
+      "ns": 3042430000,
+      "serial_ns": 39255300,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "quick.cjs",
+      "p": 1,
+      "ns": 12265387000,
+      "serial_ns": 42401300,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "quick.cjs",
+      "p": 3,
+      "ns": 4506908300,
+      "serial_ns": 47338700,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "quick.cjs",
+      "p": 4,
+      "ns": 3424330700,
+      "serial_ns": 43900300,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "quick.cjs",
+      "p": 1,
+      "ns": 11182141100,
+      "serial_ns": 41447300,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    },
+    {
+      "kernel": "quick.cjs",
+      "p": 2,
+      "ns": 5894901200,
+      "serial_ns": 33717800,
+      "sha": "e696dc1cedefe1bd4bb81cc41ce79ab844156232e0aa3559c72b3e096369390d"
+    }
+  ]
+}

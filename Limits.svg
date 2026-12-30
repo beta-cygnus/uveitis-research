@@ -6,9 +6,9 @@
 <text x="40" y="39" text-anchor="start" fill="#a6e2d9" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="650" letter-spacing="1">PRECLINICAL UVEITIS    /    BRISTOL    /    30 DEC 2026</text>
 <text x="38" y="100" text-anchor="start" fill="white" font-family="Segoe UI,Arial,sans-serif" font-size="47" font-weight="680" letter-spacing="0">Same-eye research plan</text>
 <text x="41" y="142" text-anchor="start" fill="#cde1e7" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="500" letter-spacing="0">Four slots reach the seven-stage minimum if tasks take equal time. Arrows mark one longest path.</text>
-<text x="1278" y="81" text-anchor="middle" fill="#9aeadb" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="700" letter-spacing="0">12</text>
+<text x="1278" y="81" text-anchor="middle" fill="#9aeadb" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="700" letter-spacing="0">15</text>
 <text x="1278" y="110" text-anchor="middle" fill="#9aeadb" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="1">COMPLETE</text>
-<text x="1425" y="81" text-anchor="middle" fill="#abd5ff" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="700" letter-spacing="0">4</text>
+<text x="1425" y="81" text-anchor="middle" fill="#abd5ff" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="700" letter-spacing="0">1</text>
 <text x="1425" y="110" text-anchor="middle" fill="#abd5ff" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="1">ACTIVE</text>
 <text x="1572" y="81" text-anchor="middle" fill="#dfebf0" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="700" letter-spacing="0">3</text>
 <text x="1572" y="110" text-anchor="middle" fill="#dfebf0" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="1">PLANNED</text>
@@ -81,10 +81,10 @@
 <text x="516" y="599" text-anchor="start" fill="#173246" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="640" letter-spacing="0">scan positions</text>
 <text x="516" y="631" text-anchor="start" fill="#425f70" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="500" letter-spacing="0">After 05</text>
 </g>
-<g data-task="U17" data-state="active">
-<rect x="502" y="663" width="208" height="128" rx="12" fill="#e0edff" stroke="#86b2e4" stroke-width="1.5"/>
-<text x="516" y="688" text-anchor="start" fill="#144e95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="720" letter-spacing="0">U17</text>
-<text x="696" y="688" text-anchor="end" fill="#144e95" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="670" letter-spacing="0.6">ACTIVE</text>
+<g data-task="U17" data-state="done">
+<rect x="502" y="663" width="208" height="128" rx="12" fill="#e5f4ef" stroke="#badad2" stroke-width="1.5"/>
+<text x="516" y="688" text-anchor="start" fill="#155c55" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="720" letter-spacing="0">U17</text>
+<text x="696" y="688" text-anchor="end" fill="#155c55" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="670" letter-spacing="0.6">DONE</text>
 <text x="516" y="717" text-anchor="start" fill="#173246" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="640" letter-spacing="0">Recheck access</text>
 <text x="516" y="741" text-anchor="start" fill="#173246" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="640" letter-spacing="0">and new data</text>
 <text x="516" y="773" text-anchor="start" fill="#425f70" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="500" letter-spacing="0">After 02 · 05</text>
@@ -99,10 +99,10 @@
 <text x="750" y="347" text-anchor="start" fill="#425f70" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="500" letter-spacing="0">After 07 · 08</text>
 </g>
 <g data-from="U07" data-to="U13"><path d="M711 299h20m-7 -6l7 6 -7 6" stroke="#11786f" stroke-width="3" fill="none" stroke-linejoin="round"/></g>
-<g data-task="U18" data-state="active">
-<rect x="736" y="379" width="208" height="128" rx="12" fill="#e0edff" stroke="#86b2e4" stroke-width="1.5"/>
-<text x="750" y="404" text-anchor="start" fill="#144e95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="720" letter-spacing="0">U18</text>
-<text x="930" y="404" text-anchor="end" fill="#144e95" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="670" letter-spacing="0.6">ACTIVE</text>
+<g data-task="U18" data-state="done">
+<rect x="736" y="379" width="208" height="128" rx="12" fill="#e5f4ef" stroke="#badad2" stroke-width="1.5"/>
+<text x="750" y="404" text-anchor="start" fill="#155c55" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="720" letter-spacing="0">U18</text>
+<text x="930" y="404" text-anchor="end" fill="#155c55" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="670" letter-spacing="0.6">DONE</text>
 <text x="750" y="433" text-anchor="start" fill="#173246" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="640" letter-spacing="0">Test a Bristol</text>
 <text x="750" y="457" text-anchor="start" fill="#173246" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="640" letter-spacing="0">ERG example</text>
 <text x="750" y="489" text-anchor="start" fill="#425f70" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="500" letter-spacing="0">After 14</text>
@@ -133,10 +133,10 @@
 <text x="984" y="347" text-anchor="start" fill="#425f70" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="500" letter-spacing="0">After 13</text>
 </g>
 <g data-from="U13" data-to="U15"><path d="M945 299h20m-7 -6l7 6 -7 6" stroke="#11786f" stroke-width="3" fill="none" stroke-linejoin="round"/></g>
-<g data-task="U16" data-state="active">
-<rect x="970" y="379" width="208" height="128" rx="12" fill="#e0edff" stroke="#86b2e4" stroke-width="1.5"/>
-<text x="984" y="404" text-anchor="start" fill="#144e95" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="720" letter-spacing="0">U16</text>
-<text x="1164" y="404" text-anchor="end" fill="#144e95" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="670" letter-spacing="0.6">ACTIVE</text>
+<g data-task="U16" data-state="done">
+<rect x="970" y="379" width="208" height="128" rx="12" fill="#e5f4ef" stroke="#badad2" stroke-width="1.5"/>
+<text x="984" y="404" text-anchor="start" fill="#155c55" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="720" letter-spacing="0">U16</text>
+<text x="1164" y="404" text-anchor="end" fill="#155c55" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="670" letter-spacing="0.6">DONE</text>
 <text x="984" y="433" text-anchor="start" fill="#173246" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="640" letter-spacing="0">Test all control</text>
 <text x="984" y="457" text-anchor="start" fill="#173246" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="640" letter-spacing="0">assignments</text>
 <text x="984" y="489" text-anchor="start" fill="#425f70" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="500" letter-spacing="0">After 13</text>

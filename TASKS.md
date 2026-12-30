@@ -1,6 +1,6 @@
 # Bristol · Would a recording change alter the research conclusion?
 
-**2026-12-30 04:21 UTC** · 12 of 19 complete · 4 active · 3 planned. Three external validation questions remain open.
+**2026-12-30 04:29 UTC** · 15 of 19 complete · 1 active · 3 planned. Three external validation questions remain open.
 
 [Current graph](Limits.svg) · [Current analysis](validation/next/limits/PLAN.md) · [Complete task table](tasks.csv) · [Archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) · [Data requirements](validation/PLAN.md)
 
@@ -31,12 +31,12 @@ flowchart LR
     U05 --> U14
     U15["U15 · Make a local decision check"]:::active
     U13 --> U15
-    U16["U16 · Extend to every control split"]:::active
+    U16["U16 · Extend to every control split"]:::done
     U13 --> U16
-    U17["U17 · Recheck access and new records"]:::active
+    U17["U17 · Recheck access and new records"]:::done
     U02 --> U17
     U05 --> U17
-    U18["U18 · Check a Bristol ERG precedent"]:::active
+    U18["U18 · Check a Bristol ERG precedent"]:::done
     U14 --> U18
     U19["U19 · Test signed signals and edge cases"]:::done
     U08 --> U19
@@ -78,9 +78,9 @@ flowchart LR
 | U13 | done | **[Use one gain for both waves](validation/next/limits/Joint.md)** · Check a single explanation against both contrasts. | U07 U08 |
 | U14 | done | **[Test scan coverage in Bristol](validation/next/limits/fit/README.md)** · Use fixed positions across the eligible archive and count exceptions. | U05 |
 | U15 | active | **Make a local decision check** · Enable a lab to test two measured groups without uploading data. | U13 |
-| U16 | active | **Extend to every control split** · Compare the common two-wave test with separate endpoints. | U13 |
-| U17 | active | **Recheck access and new records** · Document any source change and identify which questions it could answer. | U02 U05 |
-| U18 | active | **[Check a Bristol ERG precedent](validation/next/limits/clinic/README.md)** · Test what a Bristol archive could resolve and what would duplicate prior work. | U14 |
+| U16 | done | **[Extend to every control split](validation/next/limits/Population.md)** · Compare the common two-wave test with separate endpoints. | U13 |
+| U17 | done | **[Recheck access and new records](validation/next/limits/recheck/README.md)** · Document any source change and identify which questions it could answer. | U02 U05 |
+| U18 | done | **[Check a Bristol ERG precedent](validation/next/limits/clinic/README.md)** · Test what a Bristol archive could resolve and what would duplicate prior work. | U14 |
 | U19 | done | **[Test signed signals and edge cases](validation/next/limits/sign/README.md)** · Verify a counterexample and independent calculator cases. | U08 |
 | U09 | planned | **Verify numerical claims** · Reproduce the bounds and challenge the assumptions. | U04 U15 U02 U16 U19 |
 | U10 | planned | **Evaluate value for Bristol** · Show an actionable use and when to stop. | U14 U15 U04 U02 U17 U18 U16 |
