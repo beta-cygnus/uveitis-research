@@ -2,9 +2,19 @@
 
 **The best next test is a small retrospective comparison with an independent eye key.** A useful result would change a specific sentence about improvement, separate structural reporting from inflammation, or change which existing images receive masked review. A site already doing this consistently may have little use for another analysis.
 
+## If electrical records exist
+
+Start with the [Bristol review](START-WAVES.md) and [decision criteria](validation/next/limits/bristol/Decision.md). Identify a single functional comparison from one archive. Retain absolute a and b at the same strength, pre-flash reference, accepted trace IDs, animal and side, recording channel, session information and the original eligibility rules. Freeze the original conclusion and independent technical limits before testing. Compare [group](validation/next/limits/Use.md) and [animal-level](validation/next/limits/Eyes.md) assumptions. A claim about differing backgrounds requires the [corresponding comparators](validation/next/limits/Background.md). Use [the independent measurements](validation/next/limits/intraday/README.md) as checks on the logic only.
+
+**Shayan remains the highest-priority external lead.** Reopen the [latest source review](validation/next/limits/recheck/README.md) on a verifiable eye key, accepted voltages or an independently graded release. [Expert component scores](validation/next/limits/recheck/Near.md) would add information lost in aggregate summaries. Do not interpret fitted gain as visibility or replace a missing injury grade with thickness.
+
+## If only OCT records exist
+
 Start with the [review of two OCT orientations](validation/next/Impact.md) and the [offline example](START-HERE.md). Check whether days 21 and 35 exist for the same eyes before testing the disappearance question. Stop if no statement would change. Use the [mouse control](MouseGuide.md) to challenge the measurement assumption, then the [offline walkthrough](Profiles.md) to test the reporting argument. A [matched single-pair threshold](validation/profiles/mouse/Threshold.md) reproduced all 45 primary flags. Add complexity only if the extra strengths change interpretation at comparable error limits. The [four-source review](validation/leads/README.md) explains why a different starting date, an interpolated grade or a different recording gain can change the conclusion. Request no new measurements. Without a verified eye key, stop the longitudinal claim.
 
-If matched absolute electrical records exist, use the [recording check](RECORDINGS.md). Prioritize Shayan’s maximum week-10 a point and its original reference. At Bristol, independently bound the gain, strength-specific marker movement and any remaining error. If neither direction can be excluded, leave the direction of effective input unidentified. [One linked example](validation/next/calibration/bridge/Inputs.md) shows why. If comparable records do not exist, proceed only with the independent OCT question.
+## If several matched electrical strengths exist
+
+Use the complementary [recording check](RECORDINGS.md). Prioritize Shayan’s maximum week-10 a point and its original reference. At Bristol, independently bound the gain, strength-specific marker movement and any remaining error. If neither direction can be excluded, leave the direction of effective input unidentified. [One linked example](validation/next/calibration/bridge/Inputs.md) shows why. If comparable records do not exist, proceed only with the independent OCT question.
 
 ## Check these opportunities in order
 

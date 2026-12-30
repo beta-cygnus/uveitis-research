@@ -1,6 +1,6 @@
 # Check a two-group ERG comparison offline
 
-Save [Waves.html](../../../Waves.html) locally and open the file in a recent browser. No installation, data upload or web service is needed. Keep identifying information and individual traces outside the calculator. [The individual-eye view](Eyes.md) uses only local animal codes and previously accepted amplitudes. Printing includes every entered value.
+Save [Waves.html](../../../Waves.html) locally and open the file in a recent browser. No installation, data upload or web service is needed. Keep identifying information and individual traces outside the calculator. [The individual-eye view](Eyes.md) uses only local animal codes and previously accepted amplitudes. The group view prints the entered means. The individual views omit the input rows when printed. Keep all printed summaries local.
 
 **First try “Illustration · gain varies by eye”.** The group model says 4 µV is required even though the extra marking shift is zero. One gain per group can be a poor description of an archive. The [two versions of the same fictional study](handoff/README.md) show why retaining individual profiles matters.
 

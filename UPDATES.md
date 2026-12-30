@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Prepare the offline Bristol review and check all three views
+
+The [lab guide](START-WAVES.md), [decision summary](validation/next/limits/README.md) and [replay instructions](validation/next/limits/Checks.md) now cover the three worksheet views together. The browser check covers 144 layouts and verifies that reloading replaces entries in all three views. The local Clear action affects only one view. The [task list](TASKS.md) keeps the four-pixel Mdx sensitivity question under numerical verification. It has no bearing on the separate need for external eye records.
+
 ## 30 December 2026 · Publish the four-group comparison and the timing experiment
 
 The [offline worksheet](Waves.html) now checks a [four-group interaction](validation/next/limits/Background.md) using original comparators. Three fictional examples keep the observed cohort difference at −20 µV yet give interactions of zero, −20 or +20 µV. The [Bristol relevance review](validation/next/limits/bristol/Decision.md) finds a plausible use, with no confirmation of data access. A [new expert-grading lead](validation/next/limits/recheck/Near.md) lacks a verified per-eye feature sheet. External closure remains 0/3.

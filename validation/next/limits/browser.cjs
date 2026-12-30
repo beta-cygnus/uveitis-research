@@ -170,8 +170,22 @@ const capture=process.argv[3];
     assert(await page.locator('#reportLabel').isVisible());
     assert.equal(await page.evaluate(()=>localStorage.length+sessionStorage.length),0);
     await page.emulateMedia({media:'screen'});
+    await page.fill('#r0a','912.375');
+    await page.click('#showEye');
+    await page.fill('#eyeRows','two-group-canary');
+    await page.click('#showFour');
+    await page.fill('#fourRows','four-cell-canary');
+    assert.equal(await page.inputValue('#eyeRows'),'two-group-canary');
     await page.reload();
     assert.equal(await state(),'over');
+    assert.equal(await page.inputValue('#eyeSample'),'small');
+    assert.equal(await page.inputValue('#fourSample'),'balanced');
+    assert.notEqual(await page.inputValue('#r0a'),'912.375');
+    for(const id of ['eyeRows','fourRows']){
+      const rows=await page.inputValue('#'+id);
+      assert(!rows.includes('canary') && rows.split('\n').length>=5);
+    }
+    console.log('PASS reload resets all three views');
     assert.deepEqual(errors,[]);assert.deepEqual(requests,[]);
     console.log('PASS',n,'offline example layouts, exact boundary and modes, validation, clearing, no external requests');
   }finally{await browser.close();}

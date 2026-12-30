@@ -1,8 +1,8 @@
 # Bristol · Would a recording change alter the research conclusion?
 
-**2026-12-30 05:01 UTC** · 16 of 19 complete · 2 active · 1 planned. Three external validation questions remain open.
+**2026-12-30 05:08 UTC** · 17 of 19 complete · 1 active · 1 planned. Three external validation questions remain open.
 
-[Current graph](Limits.svg) · [Current analysis](validation/next/limits/PLAN.md) · [Complete task table](tasks.csv) · [Archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) · [Data requirements](validation/PLAN.md)
+[Current graph](Limits.svg) · [Current analysis](validation/next/limits/README.md) · [Complete task table](tasks.csv) · [Lab guide](START-WAVES.md) · [Data requirements](validation/PLAN.md)
 
 ```mermaid
 flowchart LR
@@ -51,7 +51,7 @@ flowchart LR
     U02 --> U09
     U16 --> U09
     U19 --> U09
-    U10["U10 · Evaluate value for Bristol"]:::active
+    U10["U10 · Evaluate value for Bristol"]:::done
     U14 --> U10
     U15 --> U10
     U04 --> U10
@@ -74,6 +74,7 @@ flowchart LR
 - [x] U09 · [Week 10 and gain stability](validation/next/limits/third/README.md)
 - [x] U09 · [Repeat records and uncertain links](validation/next/limits/intraday/Matching.md)
 - [x] U09 · [Full queue timing](validation/next/limits/Queue.md)
+- [ ] U09 · Check the four-pixel Mdx case
 - [x] U10 · [Bristol decision](validation/next/limits/bristol/Decision.md)
 - [x] U10 · [Four-cell archive comparison](validation/next/limits/Background.md)
 - [ ] U12 · Verification of downloads
@@ -100,11 +101,11 @@ The [four-cell question](validation/next/limits/BackgroundPlan.md) is conditiona
 | U15 | done | **[Make a local decision check](validation/next/limits/Use.md)** · Enable a lab to test two measured groups without uploading data. | U13 U18 |
 | U16 | done | **[Extend to every control split](validation/next/limits/Population.md)** · Compare the common two-wave test with separate endpoints. | U13 |
 | U19 | done | **[Test signed signals and edge cases](validation/next/limits/sign/README.md)** · Verify a counterexample and independent calculator cases. | U08 |
-| U09 | active | **Verify numerical claims** · Reproduce the bounds and challenge the assumptions. | U04 U15 U02 U16 U19 |
-| U10 | active | **Evaluate value for Bristol** · Show an actionable use and when to stop. | U14 U15 U04 U02 U17 U18 U16 |
+| U09 | active | **[Verify numerical claims](validation/next/limits/Checks.md)** · Reproduce the bounds and challenge the assumptions. | U04 U15 U02 U16 U19 |
+| U10 | done | **[Evaluate value for Bristol](validation/next/limits/README.md)** · Show an actionable use and when to stop. | U14 U15 U04 U02 U17 U18 U16 |
 | U12 | planned | **Verify the public package** · Check the release against the public commit. | U09 U10 U11 |
 
-Four slots are available. With fixed owners, the lead must complete U03 and U06 in sequence. A replay can assign U06 to Methods, run U03–U06 together and then start U02 alongside U07, U08 and U14. That takes seven equal stages instead of eight. U01 → U03 → U07 → U13 → U15 → U09 → U12 is a longest path. The [measured speedup](validation/next/limits/Batch.md) applies only to the timed simulation. The [schedule](validation/next/limits/Schedule.md) is a model of the work, not a reconstruction of elapsed research time.
+Four slots are available. With fixed owners, the lead must complete U03 and U06 in sequence. A replay can assign U06 to Methods, run U03–U06 together and then start U02 alongside U07, U08 and U14. That takes seven equal stages instead of eight. U01 → U03 → U07 → U13 → U15 → U09 → U12 is a longest path. [Measured queue speedup](validation/next/limits/Queue.md) covers local verification. [Simulation speedup](validation/next/limits/Batch.md) covers a separate calculation. The [schedule](validation/next/limits/Schedule.md) is a model of the work, not a reconstruction of elapsed research time.
 
 ## Previous recording analysis
 

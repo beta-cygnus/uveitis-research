@@ -1,10 +1,20 @@
 # Same-eye evidence in preclinical uveitis
 
-**[Download the Bristol kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-recording/Bristol-Recording-Kit.zip) · [Offline ERG calculator](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-recording/Calibration.html) · [One-page lab note](Calibration.pdf) · [Run the examples](RECORDINGS.md) · [Findings and limits](validation/next/calibration/README.md) · [Tasks](TASKS.md)**
+**[Start the Bristol review](START-WAVES.md) · [One-page lab note](Waves.pdf) · [Worksheet source](Waves.html) · [Evidence and limits](validation/next/limits/README.md) · [Current graph](Limits.svg) · [Tasks](TASKS.md) · [Updates](UPDATES.md)**
+
+**Could a recording difference change a sentence about retinal function?** The offline worksheet checks group means, individual eyes and a comparison across two disease backgrounds. All three views include examples and keep data local. The [proposed Bristol pilot](validation/next/limits/bristol/Decision.md) needs one existing comparison whose interpretation could change. No new animal work or remote upload is required.
+
+The [Shayan comparison](validation/next/limits/Contrast.md) still separates numerically after subtracting the shared trough if traces and weights match. A [simulation of 6,070,680 assignments](validation/next/limits/Population.md) and [individual counterexamples](validation/next/limits/mixedwitness/README.md) show why the absolute baseline, animal key and history of the recording gain can change the answer. These scenarios cannot establish recovery. Independent same-eye validation of inflammation and injury, visibility and retinal function remains **0 of 3**. [Access and evidence review](validation/next/limits/recheck/README.md).
+
+[Recheck the calculations](validation/next/limits/Checks.md) · [Measured speedup](validation/next/limits/Queue.md) · [Schedule proof](validation/next/limits/speedreview/README.md) · [Next decisions](NEXT.md)
+
+## Earlier recording and OCT studies
+
+**[Earlier recording kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-recording/Bristol-Recording-Kit.zip) · [Offline ERG calculator](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-recording/Calibration.html) · [One-page lab note](Calibration.pdf) · [Run the examples](RECORDINGS.md) · [Findings and limits](validation/next/calibration/README.md) · [Tasks](TASKS.md)**
 
 Could an apparent change in retinal response reflect the recording? In [one minipig right eye](validation/next/calibration/bridge/Inputs.md) with paired recordings and terminal tissue grades, an apparent requirement for lower effective input vanishes if shared trough movement can vary across strengths. With one defined set of assumptions, the permitted input range widens from 0.459–0.957 to 0.388–2.614 times baseline. This does not measure visibility. The [offline calculator](RECORDINGS.md) checks whether one starting profile is consistent with a lab's own accepted recordings across dates.
 
-**[Release checks](validation/next/calibration/Release.md) · [Full research package](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-recording/Bristol-Recording-Research.zip) · [Open the two-page Bristol note](SameEye.pdf) · [Five-minute walkthrough](START-HERE.md) · [Offline explorer](SameEye.html) · [Current results](validation/next/README.md) · [Task graph](Calibration.svg) · [Research updates](UPDATES.md)**
+**[Release checks](validation/next/calibration/Release.md) · [Full research package](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.28-recording/Bristol-Recording-Research.zip) · [Open the two-page Bristol note](SameEye.pdf) · [Five-minute walkthrough](START-HERE.md) · [Offline explorer](SameEye.html) · [Archive results](validation/next/README.md) · [Recording graph](Calibration.svg) · [Research updates](UPDATES.md)**
 
 Would a second archived OCT view change a statement about recovery in the same eye? [One Bristol example](validation/next/planes/README.md) shows why it is worth checking. All three central counts increased while 18 separate positions went from 30 to 11 optical peaks in total. That comparison demonstrates a sampling problem. It cannot identify cells or measure whole-eye inflammation.
 
@@ -16,7 +26,7 @@ The [three-visit recording check](validation/next/calibration/Linked.md) makes o
 
 **All three external questions remain open.** No eligible independent source in the [78-record review](validation/Evidence.md) provided the required same-eye inflammation and injury grades, comparable visibility or quality-accepted repeat ERGs. Separate controls challenge assumptions. They cannot fill a missing measurement in another study.
 
-[Earlier archive kit and checksums](validation/next/Verification.md) · [Tasks and dependencies](TASKS.md) · [Measurement and code checks](validation/next/Checks.md) · [Amdahl benchmark](validation/next/parallel/README.md) · [Full verification timing](validation/next/parallel/Batch.md) · [Updated timing and schedule proof](validation/next/calibration/Schedule.md) · [Next decisions](NEXT.md)
+[Earlier archive kit and checksums](validation/next/Verification.md) · [Tasks and dependencies](TASKS.md) · [Measurement and code checks](validation/next/Checks.md) · [Amdahl benchmark](validation/next/parallel/README.md) · [Full verification timing](validation/next/parallel/Batch.md) · [Earlier timing and schedule proof](validation/next/calibration/Schedule.md) · [Next decisions](NEXT.md)
 
 Independent, exploratory research. No institutional affiliation, endorsement or clinical use. The Bristol-derived counts and results are for non-commercial use under the [source terms](validation/next/planes/README.md). Other datasets retain their respective terms and credits.
 
