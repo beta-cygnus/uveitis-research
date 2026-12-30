@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Verify the public candidate and close the 19-task schedule
+
+All 1,209 files in the [anonymous download](validation/next/limits/Release.md) matched the Git snapshot. All 81 combined commands passed from the downloaded source. The [timing record](validation/next/limits/ReleaseTiming.md) reproduces the reported comparisons from 1,125 command durations. The [graph](Limits.svg) and [register](tasks.csv) close 19 project tasks and retain three external questions. No new same-eye evidence was obtained in the download check.
+
 ## 30 December 2026 · Test peak errors and measure the four-worker queue
 
 The offline [Peak worksheet](Peak.html) checks one follow-up. Reassign two right eyes in the [fictional example](validation/next/limits/Example.md) and the required per-animal peak allowance moves from 1.76 to 3.95 µV with identical group means. The [independent proof](validation/next/limits/third/fouraudit/README.md) and [worksheet checks](validation/next/limits/threshold/README.md) test the calculation and its assumptions. These examples supply no missing measurements. All three [external evidence requirements](TASKS.md) remain open.
