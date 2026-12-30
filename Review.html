@@ -361,7 +361,7 @@ function renderContrast(){
     html+='<div class="row resultline" data-contrast="'+key+'"><b>'+label+'</b><span>'+band+' pp</span><span class="tag">'+outcome+'</span></div>';
     if(omission&&col[4])html+=p(col[4]+' of 4 omissions allow either sign.');
   }
-  html+=p(referenceDay===13?'Every failed test here coincided with acuity below the measurement floor. A better task score cannot isolate contrast sensitivity.':'Five eyes of three mice had higher measured thresholds. Two others went from measurable to undetectable. One was unchanged.','note resultline');
+  html+=p(referenceDay===13?'Every failed test here coincided with acuity below the measurement floor. A better task score cannot isolate contrast sensitivity.':'Across the full eight eyes as printed, five eyes from three mice needed more contrast, two became undetectable and one tied.','note resultline');
   $('contrastResult').innerHTML=html;
 }
 for(const b of document.querySelectorAll('[data-floor]'))b.onclick=()=>{contrastFloor=b.dataset.floor==='1';renderContrast();};
@@ -377,8 +377,8 @@ function renderKiel(){
     rows+='<div data-band="'+k+'" class="kRow'+(k==='gap'?' kDiff':'')+'"><b>'+labels[k]+'</b><div aria-hidden="true" class="kTrack"><div class="kBand" style="left:'+((lo+.32)/.64*100)+'%;width:'+((hi-lo)/.64*100)+'%"></div></div><span class="kValue">'+fmt(lo,4)+' to '+fmt(hi,4)+'</span></div>';
   }
   const early=referenceDay===10,
-    title=early?'Every returning eye stayed below day 10.':'Average acuity rose from day 13.',
-    summary=early?'The difference between grade groups allows either sign.':omission?'The overall increase survives every one-mouse omission. The difference between grade groups can change sign.':'The increase is larger in eyes with a falling grade. Try omitting a mouse to check that difference.';
+    title=early?'At day 18 all eight eyes were below their day-10 acuity.':'Average acuity rose from day 13.',
+    summary=early?(omission?'One omission gives a positive grade-group difference and three give a negative difference.':'The difference between grade groups allows either sign.'):omission?'The overall increase survives every one-mouse omission. The difference between grade groups can change sign.':'The increase is larger in eyes with a falling grade. Try omitting a mouse to check that difference.';
   rows+=p('<strong>'+title+'</strong> '+summary,'scope resultline');
   rows+=p('Difference = lower-grade group minus other eyes. The groups always use the grade change from day 13 to 18. Each has four eyes from three mice before omissions. The combined mean uses all mice equally.');
   $('kielResult').innerHTML=rows;

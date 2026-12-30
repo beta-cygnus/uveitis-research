@@ -1,4 +1,4 @@
-# Acuity rose from day 13 but stayed below day 10
+# Day-18 acuity rose from day 13 but fell short of day 10
 
 All eight EAU eyes with day 18 measurements had lower grating acuity than on day 10. Against day 13, the **average change was positive even after omitting any one of the four mice**. The apparent advantage of eyes with falling fundus scores was more sensitive to which mice remained.
 
@@ -27,7 +27,7 @@ Average changes within animal in each subset, then weight the represented animal
 | Day 10 to 18 | Other | −0.2240 to −0.2037 | −0.3055 to −0.1375 |
 | Day 10 to 18 | Gap | −0.0308 to +0.0098 | −0.0868 to +0.0913 |
 
-Numbers are rounded. Each deletion removes one mouse from both subsets together and recalculates weights. Two of four deletions allow either sign for the day 13 gap. Among the four lower-score eyes three moved from below detection to measurable acuity. The fourth was below detection twice, leaving its direction unknown. These ranges describe sensitivity to censoring and selection, without accounting for measurement error or population sampling.
+Numbers are rounded. Each deletion removes one mouse from both subsets together and recalculates weights. Two of four deletions allow either sign for the day 13 gap. For the day 10 gap, three deletions each give a strictly negative range and one a strictly positive range. No individual day 10 deletion contains zero. Among the four lower-score eyes three moved from below detection to measurable acuity. The fourth was below detection twice, leaving its direction unknown. These ranges describe sensitivity to censoring and selection, without accounting for measurement error or population sampling.
 
 ## Contrast availability changes the comparison
 

@@ -111,6 +111,9 @@ def check(data):
             assert band + envelope == EXPECTED[ref, name]
         if ref == 3:
             assert sum(x['gap'][0] <= 0 <= x['gap'][1] for x in deletes) == 2
+        else:
+            assert sum(x['gap'][1] < 0 for x in deletes) == 3
+            assert sum(x['gap'][0] > 0 for x in deletes) == 1
         status = Counter()
         for r in data.values():
             prior, later = r[ref][3], r[4][3]

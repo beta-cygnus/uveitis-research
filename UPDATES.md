@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Check whether the same recording history can fit all three dates
+
+[The Oxford sensitivity analysis](validation/retrospective/grades/orlans/ThreeDates.md) tests 294 eye, strength and date comparisons together. One common history fails under a maximum scale ratio of 1.10. Two histories assigned after seeing each mouse's responses yield agreement at 1.054. This is a constructive sensitivity check with no recorded gain change inferred. We also checked [Ail’s article and combined supplement](validation/retrospective/nhpcheck/README.md) for separately countable vector marks and clarified that every returning Kiel eye was below day 10 **at day 18**. [Verification runner](validation/retrospective/runtime/replay.py) and [test suite](validation/retrospective/runtime/test_replay.py) freeze the 43-command queue before timing.
+
 ## 30 December 2026 · Test the visit, failed measurements and a third electrical time point
 
 The [offline review](Review.html) adds Kiel EAU with two reference dates, whole-mouse exclusions and both failure rules. [All eight returning eyes](validation/retrospective/kiel/Contrast.md) contribute to the median change limits. Failed tests can leave the day 13 direction unresolved. Corrected rounding of one earlier-reference [omission endpoint](validation/retrospective/kiel/Behavior.md) from −0.0869 to −0.0868 cpd. In a different [49-eye mouse archive](validation/retrospective/grades/orlans/Trajectory.md), four eyes show shorter-interval b-wave and peak disagreement despite agreement from month 1 to 6. The Shayan [week-10 chart model](validation/retrospective/directcheck/Radius.md) admits a reversal at about 2.203 pixels. This is conditional on the chosen SEM and axis model. [Three external requirements](validation/retrospective/Evidence.md) remain open. [Parallel replay protocol](validation/retrospective/TimingPlan.md).
