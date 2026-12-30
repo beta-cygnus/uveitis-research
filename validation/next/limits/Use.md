@@ -2,7 +2,7 @@
 
 Save [Waves.html](../../../Waves.html) locally and open the file in a recent browser. No installation, data upload or web service is needed. Keep identifiers and individual traces out of the calculator. Printing includes every entered value.
 
-**First try “Illustration · gain varies by eye”.** The group model says 4 µV is required even though the true trough shift is zero. One gain per group can be a poor description of an archive. The [two versions of the same fictional study](handoff/README.md) show why retaining individual profiles matters.
+**First try “Illustration · gain varies by eye”.** The group model says 4 µV is required even though the extra marking shift is zero. One gain per group can be a poor description of an archive. The [two versions of the same fictional study](handoff/README.md) show why retaining individual profiles matters.
 
 ## Before calculating
 

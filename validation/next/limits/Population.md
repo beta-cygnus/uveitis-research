@@ -4,6 +4,8 @@
 
 At the brighter of two control levels, no assignment admitted both changes with a net shared shift of at most 20 µV per group and gains from 1/1.15 to 1.15. At the next lower level, **222,350** did at nominal positions. Allowing ±4 pixels raised that count to **1,224,924**. These are the same control mice at different levels. Control choice and chart precision can change which explanations are excluded.
 
+**Sensitivity to averaging.** This exclusion assumes one gain per group. In the [individual-gain extension](mixing/README.md) the same brighter control family admits constructed fits under 20 µV once different mice can have different gains. Those constructions match the means only. Keep the original eye profiles and technical records.
+
 ## Separate versus shared explanations
 
 Here G = 1.15. The table uses the first chart reading, printed b changes at weeks 8 and 12 and a fixed assignment across dates. Each entry counts assignments that fit **both weeks**. Separate tests allow each signal to choose its own gain and chart coordinates with no additive shift. The joint test requires a single gain for both waves in each group on each date. One signed change of trough moves both wave amplitudes together. U is the largest allowed absolute net term on the follow-up scale.

@@ -1,6 +1,6 @@
 # Can averaging create an apparent trough shift?
 
-**Yes.** All four fictional eyes follow pure gain changes. No trough was moved. Yet fitting one gain per group needs at least **4 µV per group** at the first strength. Before using a minimum to prioritize waveform review, check whether each group could reasonably have one gain.
+**Yes.** All four fictional eyes follow pure gain changes. No extra trough marking shift was added. Yet fitting one gain per group needs at least **4 µV per group** at the first strength. Before using a minimum to prioritize waveform review, check whether each group could reasonably have one gain.
 
 ## Try the same records two ways
 

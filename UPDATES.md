@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · An assumption reverses the 20 µV result
+
+With hypothetical brighter control starting values, [one gain per group](validation/next/limits/Population.md) excluded every assignment at 20 µV. [Allowing gains to vary by mouse](validation/next/limits/mixing/README.md) permits an exact example at G = 1.15 with the **same gain per mouse at both follow-ups** and a maximum added shift of 18.60 µV or less. It matches the group means only. A more restrictive [distance scenario](validation/next/limits/distances/README.md) and 3.8-pixel chart allowance also admit a fit. Across the original 6,070,680 brighter assignments, at least 7.65 µV is still necessary under the stated limits at G = 1.15. These are stress tests with no measured cap for the original animals.
+
+The practical decision is to preserve individual waveforms, sides and animal weights. The three external validation questions remain open.
+
 ## 30 December 2026 · Test the assumption of one gain per group
 
 The [follow-up checks](validation/next/limits/MixingPlan.md) ask whether averaging can make an apparent trough shift out of differences in gain between eyes. Numerical verification and the Bristol review are running in parallel. All three external questions remain open.
