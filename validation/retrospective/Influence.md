@@ -16,7 +16,7 @@ All figures are µV rounded down. The second dark reading affects only week 12 h
 
 ## One omitted bilateral contribution in each group
 
-For weeks 8 and 12, the independent checker found explicit examples compatible with the marker locations, axes, printed dark means and original five-mouse SEMs within **two pixels**. Contrast before and after hypothetical omission in the very same example, in µV:
+For weeks 8 and 12, the independent checker found explicit examples compatible with the marker locations, axes, printed dark means and original five-mouse SEMs within **two pixels**. Contrast before and after hypothetical omission in the very same example, in µV.
 
 | Week | Full | Four mice per group | Reading tolerance |
 |---|---:|---:|---:|

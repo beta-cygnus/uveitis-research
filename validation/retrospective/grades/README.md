@@ -58,3 +58,5 @@ python -B -S detection.py --book /path/to/misawa.xlsx --stop /path/to/stop.xml
 ```
 
 The scripts check source digests, verify the study summaries and retain no individual records. The linked [Ahn et al.](https://doi.org/10.1371/journal.pone.0180109), [Misawa et al.](https://doi.org/10.1371/journal.pone.0281714) and [Sadiq et al.](https://doi.org/10.1186/s40942-020-00245-w) materials are used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes comprise aggregate summaries, within-record comparisons and missing-outcome bounds.
+
+[Oxford grading references](Oxford.md) · [Named primate example](NHP.md) · [Bounds when attendance is unclear](../nhpcheck/README.md)

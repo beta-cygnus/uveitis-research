@@ -1,0 +1,5 @@
+# Reference check after seeing the paired thickness data
+
+This extension is post hoc. The paired changes and signs in [Ahn](README.md) are already known. The [Oxford framework](https://doi.org/10.1016/j.xops.2026.101316) motivates a reference comparison expressed as a percentage of the original thickness. It does not justify applying a human gene-therapy grading rule to an acute anterior uveitis cohort.
+
+Use B for affected baseline, C for fellow baseline and E for affected follow-up. Compare the observed percentage change 100(E−B)/B and the substituted 100(C−B)/B. Report median absolute difference in percentage points. Count discrepancies strictly above 10 percentage points, retaining an exact tie separately. This is a scale comparison only. Do not assign any Oxford grade. Keep the same 35 usable rows and repeat after collapsing numerically identical rows. Verify arithmetic on the printed acuity labels in the separate Oxford illustration without assigning a shared subject or time to other figures.

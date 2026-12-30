@@ -1,10 +1,10 @@
 # Bristol · Retrospective comparisons in the same eye
 
-**2026-12-30 09:09 UTC** · 10 of 17 complete · 3 active · 4 planned · 0 of 3 external requirements met.
+**2026-12-30 09:13 UTC** · 11 of 17 complete · 2 active · 4 planned · 0 of 3 external requirements met.
 
 [Review criteria](validation/PLAN.md) · [Study plan](validation/retrospective/Plan.md) · [Supplement](validation/retrospective/shayan/README.md) · [Assignment unit](validation/retrospective/Assignment.md) · [Register](tasks.csv) · [Updates](UPDATES.md)
 
-This register has 186 completed tasks and 3 external entries among 196 records. Earlier entries appear below as dated history.
+This register has 187 completed tasks and 3 external entries among 196 records. Earlier entries appear below as dated history.
 
 Q1 needs separate expert ratings of inflammation and injury at both visits. Q2 needs independently masked visibility assessments of comparable fields. Q3 needs qualified absolute ERGs repeated in those same eyes. A different species or cohort can test a method without satisfying this joint target.
 
@@ -37,7 +37,7 @@ flowchart LR
     RA07 --> RA11
     RA08 --> RA11
     RA10 --> RA11
-    RA12["RA12 · Check linked preclinical responses"]:::active
+    RA12["RA12 · Check linked preclinical responses"]:::done
     RA05 --> RA12
     RA13["RA13 · Test individual mouse influence"]:::done
     RA09 --> RA13
@@ -76,7 +76,7 @@ flowchart LR
 | RA09 | done | Lead | **[Compare dark and light responses](validation/retrospective/Adaptation.md)** · Directly compare the reported changes and sensitivity to scaling. | RA05 |
 | RA10 | active | Sources | **Screen independent preclinical records** · Record actual fields, study overlap and limits. | RA06 |
 | RA11 | planned | Grading | **Recheck the three evidence requirements** · Assess all three criteria in each independent source. | RA07 RA08 RA10 |
-| RA12 | active | Function | **Check linked preclinical responses** · Compare raw and relative changes within keyed right eyes. | RA05 |
+| RA12 | done | Function | **[Check linked preclinical responses](validation/retrospective/Animal.md)** · Compare raw and relative changes within keyed right eyes. | RA05 |
 | RA13 | done | Methods | **[Test individual mouse influence](validation/retrospective/Influence.md)** · Check whether an admissible bilateral deletion changes the direction. | RA09 |
 | RA14 | active | Lead | **Build a retrospective review for Bristol** · Run a local comparison with explicit eligibility, weights and exclusions. | RA05 RA07 RA08 |
 | RA15 | planned | Methods | **Check the independent calculations** · Replay the public results and test the tool on withheld cases. | RA11 RA12 RA13 RA14 |

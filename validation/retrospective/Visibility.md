@@ -25,3 +25,5 @@ For a Bristol archive, distinguish the absence of cells, the absence of an opaci
 ## Reproduction
 
 [Summary table](leakage.json) groups opacity status, two cell indicators (OCT first), then positive, negative and missing leakage counts. Run `python -B -S coverage.py` here. Add `--misawa PATH` for the [original workbook](https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0281714.s001&type=supplementary). This reuses the [reader](grades/detection.py) and verifies the source hash. The new cross-tabulation is exploratory. Derived group counts from [Misawa et al.](https://doi.org/10.1371/journal.pone.0281714) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[Bound the number of earlier lesions hidden by missing views](visibility/README.md) · [Stress-test regional loss in a workshop table](regional/README.md)

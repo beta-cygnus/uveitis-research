@@ -1,0 +1,18 @@
+{
+ "month": [1, 6, 12, 48],
+ "dark": {
+  "a_gap_tenths": [-1566, -1894, -1450, -2370],
+  "b_gap_tenths": [-3775, -2570, -1060, -1733],
+  "axis_uv": 600,
+  "axis_px": 119,
+  "marker_gap_half_px": [-143, -112, -67, -91]
+ },
+ "light": {
+  "a_gap_tenths": [-223, -202, -123, -228],
+  "b_gap_tenths": [-1903, -580, -400, -1251],
+  "axis_uv": 300,
+  "axis_px": 119,
+  "marker_gap_half_px": [-143, -67, -47, -103]
+ },
+ "M12_Z_below_minus_30_above_plus_30": [true, true]
+}

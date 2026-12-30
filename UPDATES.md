@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · A real scale comparison in twelve paired right eyes
+
+The same-eye [comparison of dark and light responses](validation/retrospective/Animal.md) changes order in 8 of 12 animals at one or more recorded steps when expressed relative to baseline. These are observations from an adjacent ocular safety study. [Two human VKH panels](validation/retrospective/erg/VKH.md) expose a separate risk of substituting example graphs for source rows. New checks cover [Oxford grading references](validation/retrospective/grades/Oxford.md), [unconfirmed attendance in a primate cohort](validation/retrospective/grades/NHP.md), [previously obscured lesions](validation/retrospective/visibility/README.md) and [selective field loss](validation/retrospective/regional/README.md). No evidence requirement has been relaxed.
+
 ## 30 December 2026 · A direct Shayan comparison with and without bilateral pairs
 
 The [dark minus light contrast](validation/retrospective/Adaptation.md) is about +80.6 and +60.4 µV at weeks 8 and 12. Both signs persist at the selected pixel allowances and after any [one hypothetical mouse omission](validation/retrospective/Influence.md). With one omitted in **each** group there are [explicit reversing assignments](validation/retrospective/directcheck/README.md) within two pixels at both weeks. The study reports no exclusions. Individual mouse labels are unknown. One cage per group still limits interpretation. [Linked data records](validation/retrospective/shayan/Links.md) do not supply the missing labels.
