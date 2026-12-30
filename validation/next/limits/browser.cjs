@@ -89,7 +89,43 @@ const capture=process.argv[3];
     assert.deepEqual(await table(),[]);assert(await page.locator('#print').isDisabled());
     await page.click('#clearEye');assert.equal(await page.inputValue('#eyeGain'),'');
     assert.equal(await page.inputValue('#eyeRows'),'group,animal,eye,a0,b0,a1,b1\n');
+    await page.click('#showFour');
+    let fourLayouts=0;
+    const tests4=[
+      ['balanced','0.00',6],['minus','−20.00',0],['plus','+20.00',0],
+      ['back','−45.00',4],['coh','−45.00',4],['local',null,0]
+    ];
+    for(const w of [1280,1000,810,768,600,430,375,320]){
+      await page.setViewportSize({width:w,height:960});
+      for(const [k,v,n] of tests4){
+        await page.selectOption('#fourSample',k);
+        if(v)assert.equal(await text('fourTitle'),v+' µV on the peak');
+        assert.equal(await page.locator('#fourStates td[data-fit=yes]').count(),n);
+        assert.equal(await page.locator('#print').isDisabled(),k==='local');
+        await check('four groups '+k+' '+w);
+        if(capture&&w===1280&&k!=='local')
+          await page.pdf({path:path.join(capture,'four-'+k+'.pdf'),format:'A4'});
+        if(capture && k==='minus' && [1280,375,320].includes(w))
+          await page.screenshot({path:path.join(capture,'Four'+w+'.png'),fullPage:true});
+        fourLayouts++;
+      }
+    }
+    await page.selectOption('#fourSample','plus');
+    await page.fill('#fourGain','1.1');await page.fill('#fourLimit','2.16');
+    assert(await page.locator('#print').isDisabled());
+    await page.click('#runFour');
+    assert.equal((await page.locator('#fourStates td').allTextContents())[3],'Fits with shift');
+    await page.fill('#fourRows',(await page.inputValue('#fourRows')).split('\n').slice(0,4).join('\n'));
+    await page.click('#runFour');
+    assert(await page.locator('#print').isDisabled());
+    assert.equal(await page.locator('#fourStates tr').count(),0);
+    assert.equal(await page.inputValue('#fourSample'),'local');
+    await page.click('#clearFour');
+    assert.equal(await page.inputValue('#fourLimit'),'');
+    await page.click('#showEye');assert(await page.locator('#print').isDisabled());
     await page.click('#showGroup');
+    assert.equal(await page.locator('[aria-pressed=true]').count(),1);
+    console.log('PASS',fourLayouts,'four-cell layouts and required comparators');
     console.log('PASS',eyeLayouts,'individual eye layouts, display, parsing, stale result prevention, both date examples');
     await page.selectOption('#sample','mixed');
     await page.check('#common');

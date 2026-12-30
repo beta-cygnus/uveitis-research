@@ -4,6 +4,8 @@
 
 [Eligibility rules](../../../PLAN.md) · [Queries and access receipts](receipts.csv) · [Bibliographic matches](screen.csv) · [Control replay](Methods.md)
 
+See the [additional review of component grades](Near.md) for an independent two-expert lead and why small total scores do not establish injury direction.
+
 ## Shayan first
 
 The [NIH manuscript](https://pmc-oa-opendata.s3.amazonaws.com/PMC13842756.1/PMC13842756.1.xml), [three-object manifest](https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC13842756.) and [Europe PMC supplementary response](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13842756/supplementaryFiles) matched the 28 December copies byte for byte. The last response names an open-access limitation despite HTTP success. The [SD1 link](https://pmc.ncbi.nlm.nih.gov/articles/instance/13842756/bin/NIHMS2223742-supplement-1.pdf) returned an HTML download page here. Its PDF contents remain unverified. The two manuscript references to SD1 address body weight and cell analysis. Neither is an eye roster.

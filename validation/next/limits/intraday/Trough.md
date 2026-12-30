@@ -7,7 +7,7 @@
 | Page 30 | 25.4 | 45.2 | 19.8 | 25 | 70 |
 | Page 33 | 14.1 | 76.3 | 62.2 | 15 | 43 |
 
-Under unchanged underlying peaks with the baseline and positive peak marks fixed, g = 62.2/19.8 = 3.1414 and u = 14.1 − 25.4g = −65.69 µV. Let δ add to both printed distances when choosing a different a mark. Then A₁ + δ₁ = g(A₀ + δ₀), so **δ₁ − gδ₀ = 65.69 µV**. At least one |δ| must reach 65.69/(1+g) ≈ 15.86 µV. Allowing ±0.05 µV on every printed amplitude lowers that requirement to 15.764 µV. Earlier A low, B high and later A high, B low achieve the minimum.
+Under unchanged underlying peaks with the baseline and positive peak marks fixed, g = 62.2/19.8 = 3.1414 and u = 14.1 − 25.4g ≈ −65.69 µV. Let δ add to both printed distances when choosing a different a mark. Then A₁ + δ₁ = g(A₀ + δ₀), so **δ₁ − gδ₀ ≈ 65.69 µV**. At least one |δ| must reach 65.69/(1+g) ≈ 15.86 µV. Allowing ±0.05 µV on every printed amplitude lowers that requirement to about 15.764 µV. Earlier A low, B high and later A high, B low achieve the minimum.
 
 ## What the displayed lines allow
 

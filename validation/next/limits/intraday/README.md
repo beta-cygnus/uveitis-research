@@ -13,7 +13,7 @@ In this folder **D always means the signed peak above reference**, distinct from
 | Source and same-eye channel | Pairs | Mean ΔB, µV | Mean ΔD, µV | Mean absolute ΔD, µV | D ratios outside reciprocal 1.10 |
 |---|---:|---:|---:|---:|---:|
 | Rat dark right, same alphanumeric code | 9 | −3.79 | −0.06 | 22.33 | 9 |
-| Same animals, left | 9 | −15.66 | −11.10 | 19.74 | 7 |
+| Same report codes, left | 9 | −15.66 | −11.10 | 19.74 | 7 |
 | Rat dark right, stable full header and photopic pages | 7 | −9.76 | −4.81 | 21.32 | 7 |
 | Rat dark right, numeric suffix alone | 10 | +0.53 | +1.55 | 21.69 | 10 |
 | Human photopic controls, same visit | 17 | −0.40 | −0.98 | 4.49 | 10 |

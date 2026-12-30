@@ -21,7 +21,7 @@ The shifts are sufficient examples. The one-pixel result concerns week 10 only. 
 
 ## If gain must stay fixed
 
-[history.py](history.py) tests weeks 8 and 12. Reciprocal gains can differ between mice but each lies in [1/G,G]. Each eye can have a different signed trough term at each date with absolute value at most 20 µV, shared by its two waves.
+[history.py](history.py) tests weeks 8 and 12. Reciprocal gains can differ between mice but each lies in [1/G,G]. Each mouse must keep one reciprocal gain across both eyes and both follow-up dates. These exclusions do not cover a separate gain per eye. Each eye can have a different signed trough term at each date with absolute value at most 20 µV, shared by its two waves.
 
 | Selected earlier dot assignment | Residual lower bound, µV | Necessary maximum change in reciprocal gain |
 |---|---:|---:|
@@ -29,6 +29,8 @@ The shifts are sufficient examples. The one-pixel result concerns week 10 only. 
 | Mdx, G = 1.15 | 13.0015 | ≥0.02193 |
 
 Lower bounds are rounded down. Reciprocal gain changes are absolute differences in h = 1/g. They apply to those exact hypothetical dot assignments. Changing a pairing can change the required movement.
+
+The [movement bounds for every split](Movement.md) give a weaker universal requirement of 0.00928 at two pixels and 0.00104 at three, for G ≤ 1.15. These necessary conditions concern hypothetical assignments.
 
 ### Proof
 
@@ -53,9 +55,10 @@ The following table gives lower bounds on B with fixed gains. A positive value e
 | Every Mdx2cv split | 1.15 | 4 | 2 | +0.73 | +1.37 |
 | Every Mdx5cv split | 1.15 | 4 | 2 | +14.59 | +15.30 |
 | Every Mdx split | 1.15 | 2 | 1.45 | +6.38 | +6.97 |
+| Every Mdx split | 1.15 | 3 | 1.45 | +0.72 | +1.30 |
 | Every Mdx split | 1.15 | 4 | 1.45 | −5.01 | −4.43 |
 
-Thus at G ≤ 1.15 and two pixels the exclusion covers all 6,070,680 assignments. At four pixels this check covers all assignments in three panels, plus the selected Mdx roster. No two-week fit means no three-week fit under the same assumptions.
+At G ≤ 1.15 the two-pixel test and a post hoc intermediate test at three pixels exclude all 6,070,680 assignments. Tightening the allowance cannot undo an exclusion in another panel. At four pixels this check covers all assignments in three panels, plus the selected Mdx roster. No two-week fit means no three-week fit under the same assumptions.
 
 For any fixed data B is linear in h. Count the mice at H = G versus L = 1/G in each group, covering 36 count pairs. For each pair minimize the baseline term by oppositely sorting the scores A₀−λP₀ and the coefficients s(h−1). For an entire panel include zero coefficients for unused mice. Minimize each chart term independently, which allows more freedom than a fixed eye key would.
 

@@ -30,6 +30,7 @@
    el('eyeSample').value=key;set('eyeNote',notes[key]);
  }
  function showTab(eye){
+   el('fourPane').hidden=true;el('showFour').setAttribute('aria-pressed','false');
    el('groupPane').hidden=eye;el('eyePane').hidden=!eye;
    el('showEye').setAttribute('aria-pressed',String(eye));
    el('showGroup').setAttribute('aria-pressed',String(!eye));
@@ -94,6 +95,12 @@
    el('eyeLimit').value=sim?'20':key==='local'?'':'0';
    key==='local'?clearReport():run();
  }
+ el('showFour').addEventListener('click',()=>{
+   el('fourPane').hidden=false;el('eyePane').hidden=true;el('groupPane').hidden=true;
+   for(const id of ['showGroup','showEye','showFour'])
+     el(id).setAttribute('aria-pressed',String(id==='showFour'));
+   el('print').disabled=el('fourTable').hidden;
+ });
  el('showGroup').addEventListener('click',()=>showTab(false));
  el('showEye').addEventListener('click',()=>showTab(true));
  el('eyeSample').addEventListener('change',ev=>load(ev.target.value));

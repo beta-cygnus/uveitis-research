@@ -105,6 +105,7 @@ def main(root):
         pixels,lam = (2,"1.45") if name=="Mdx" else (4,"2")
         check(report(name,"1.15",pixels,lam)>0,"Panel-wide exclusion")
     check(total==6070680,"Assignment total")
+    check(report("Mdx","1.15",3,"1.45")>0,"Post hoc intermediate allowance")
     report("Mdx","1.15",4,"1.45")
 
 

@@ -5,7 +5,7 @@ from examples import examples
 
 here=Path(__file__).resolve().parent
 text=(here/"screen.html").read_text(encoding="utf8")
-for key in ("core","profiles","ui","eyes"):
+for key in ("core","profiles","ui","eyes","four"):
     tag="/* "+key.upper()+" */"
     if text.count(tag)!=1:
         raise ValueError("Unexpected placeholder")

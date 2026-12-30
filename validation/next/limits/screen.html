@@ -150,6 +150,28 @@ button:disabled{opacity:.65;cursor:default}
 #eyeResults{grid-template-columns:1fr 1fr}#eyeResults .result{grid-column:1/-1}
 #eyeNote{margin:6px 0 0}#eyePane .guide{display:grid;margin-top:6px}
 }
+#fourRows{display:block;box-sizing:border-box;width:100%;max-width:100%;margin:7px 0 9px;padding:10px 7px;border:1px solid #95abad;border-radius:7px;color:var(--ink);background:#f7faf9;font:15px/1.55 Consolas,monospace;resize:vertical;overflow-wrap:anywhere}
+#fourRows[aria-invalid=true]{border-color:#ad4816}
+#fourNote{border-left:3px solid #99cbbb;padding-left:12px;margin-bottom:16px}
+#fourTitle{font:normal 29px/1.2 Georgia,serif;margin:14px 0 10px}
+#fourFlag{font-size:14px;font-weight:600;color:var(--aqua)}
+#fourExplanation{color:#e2eef0}
+#runFour{background:var(--teal);border:none;color:white;width:100%;margin:14px 0 6px;min-height:44px}
+#fourError{font-size:14px;color:#8b3716;overflow-wrap:anywhere}
+#fourPane table{margin-top:10px}#interaction th:first-child{width:33%}
+#interaction tr:last-child{background:#edf6f2}#interaction tr:last-child>*{padding-inline:4px;font-weight:650}
+#fourStates td{font-weight:650}#fourStates td[data-fit=yes]{color:#0c6452}#fourStates td[data-fit=no]{color:#81441b}
+#fourPane details{margin-top:8px}
+@media screen and (max-width:515px){#switch{width:100%;display:grid;grid-template-columns:1fr 1fr}#switch button{font-size:14px;min-height:44px;padding:8px 2px}#showFour{grid-column:1/-1}#fourRows{font-size:16px}#fourPane table{font-size:14px}#interaction td,#interaction th{font-size:13px;padding-inline:2px}}
+@media print{
+#fourRows,#formatFour,#fourPane .paste,#fourPane details,#fourError{display:none!important}
+#fourTitle{font-size:14pt;margin:6px 0}#fourExplanation{font-size:10pt}
+#fourPane th,#fourPane td{font-size:9pt;padding:5px 2px}#fourPane table{margin-top:7px}
+#fourResults .panel{break-inside:avoid}#fourPane .layout{display:block}
+#fourPane .layout>.stack:first-child{grid-template-columns:1fr 1fr;margin-bottom:8px}
+#fourResults{grid-template-columns:1fr 1fr}#fourResults .result{grid-column:1/-1}
+#fourNote{margin:6px 0 0}#fourPane .guide{display:grid;margin-top:6px}
+}
 </style>
 </head>
 <body>
@@ -158,7 +180,7 @@ button:disabled{opacity:.65;cursor:default}
 <div class="actions"><span>Offline · no uploads</span><button id="print" type="button">Print review</button></div>
 </header>
 <main>
-<nav id="switch" aria-label="Input type"><button type="button" id="showGroup" aria-pressed="true" aria-controls="groupPane">Group means</button><button type="button" id="showEye" aria-pressed="false" aria-controls="eyePane">Individual eyes</button></nav>
+<nav id="switch" aria-label="Input type"><button type="button" id="showGroup" aria-pressed="true" aria-controls="groupPane">Group means</button><button type="button" id="showEye" aria-pressed="false" aria-controls="eyePane">Individual eyes</button><button type="button" id="showFour" aria-pressed="false" aria-controls="fourPane">Two backgrounds</button></nav>
 <div id="groupPane">
 <section class="intro">
 <h1>Can one recording change explain both waves?</h1>
@@ -301,6 +323,72 @@ button:disabled{opacity:.65;cursor:default}
 <details><summary>Example sources and limits</summary><p>The four-eye illustrations are fictional. The simulated weeks use group changes derived from Shayan et al., DOI 10.1016/j.exer.2026.111312, and starting means adapted from Liber et al., DOI 10.12751/g-node.91g71z, under CC BY-SA 4.0. The two synthetic eyes start identically within each mouse. Later signals reproduce aggregate means only. This worksheet assesses each week separately.</p></details></div>
 </div>
 </div>
+<div id="fourPane" hidden>
+<section class="intro">
+<h1>Does a difference in change depend on background?</h1>
+<p>Use all four groups from one archive. Compare cohorts 1 and 0 within each background, then compare B with A.</p>
+</section>
+<div class="layout">
+<div class="stack">
+<section class="panel">
+<div class="line"><h2>Two backgrounds, two cohorts</h2><span class="kicker" style="text-transform:none">01 · µV</span></div>
+<div class="selectline">
+<select id="fourSample" aria-label="Four-group examples">
+<option value="balanced">Illustration · equal contrasts</option>
+<option value="minus">Illustration · negative interaction</option>
+<option value="plus">Illustration · positive interaction</option>
+<option value="back">Gain by background</option>
+<option value="coh">Gain by cohort</option>
+<option value="local">My four groups</option>
+</select>
+<button id="clearFour" type="button">Clear table</button>
+</div>
+<p class="small" id="fourNote"></p>
+<label for="fourRows" class="paste">One row per accepted eye</label>
+<textarea id="fourRows" rows="6" autocapitalize="off" autocomplete="off" spellcheck="false" aria-describedby="formatFour"></textarea>
+<p class="small" id="formatFour">Use A0, A1, B0 and B1. A and B identify backgrounds. The group digit gives the cohort. The number after a or b gives the visit. Separate fields with tabs or commas.</p>
+<details><summary>Which comparisons are appropriate?</summary>
+<p>Include real comparators from an existing preclinical study at two comparable visits. Choose one stimulus, consistent baseline and accepted waveforms. Each animal may contribute to only one group. This analysis cannot handle matched crossover designs or a comparison with no reference cohort.</p>
+<p>Use 4 to 256 rows. Enter anonymous unique animal codes, L or R and positive amplitudes in µV for both waves at each visit. Average eyes equally within animal and animals equally within each group. Resolve exclusions outside this worksheet. Do not fill empty groups with historical values from other studies.</p>
+</details>
+</section>
+<section class="panel">
+<div class="line"><h2>Recording assumptions</h2><span class="kicker">02 · Model</span></div>
+<div class="controlrow">
+<label>Gain ceiling G<input id="fourGain" inputmode="decimal" autocomplete="off"></label>
+<label>Net shift per eye (µV)<input id="fourLimit" inputmode="decimal" autocomplete="off"></label>
+</div>
+<p class="small">Each scale must stay between 1/G and G. A signed shift may differ by eye and acts equally on both waves. The example limits are hypothetical.</p>
+<button type="button" id="runFour">Test the interaction</button>
+<p id="fourError" role="alert"></p>
+</section>
+</div>
+<div class="stack" id="fourResults">
+<section class="panel result" aria-live="polite" aria-atomic="true">
+<div class="line"><span class="kicker">Recorded interaction</span><span id="fourFlag"></span></div>
+<h2 id="fourTitle"></h2><p id="fourExplanation"></p>
+</section>
+<section class="panel" id="fourTable">
+<h2>Difference between changes</h2>
+<p class="small hint">Values in µV before correction. Subtract the earlier response from the later one in each group.</p>
+<table id="interaction"><thead><tr><th>Contrast</th><th>a</th><th>b</th><th>Peak</th></tr></thead><tbody id="contrasts"></tbody></table>
+<p class="small hint" id="rosterCounts"></p>
+</section>
+<section class="panel" id="fourTest">
+<h2>Can both interactions be zero?</h2>
+<table id="cellTest"><thead><tr><th>One gain for</th><th>Result</th></tr></thead><tbody id="fourStates"></tbody></table>
+<p class="small hint">Check the original session and channel assignments. Sharing a gain by background and sharing it by cohort are different assumptions. The data cannot choose between them.</p>
+<details><summary>How to read these rows</summary>
+<p>“Gain only” allows no added shift. “Fits with shift” needs some shift within the limit. “Over shift limit” means the peak comparison can be reconciled but the wave amplitudes cannot. “No peak fit” means the peak alone excludes an explanation even with more shift.</p>
+</details>
+</section>
+</div>
+</div>
+<div class="guide">
+<div><h3>Interpretation</h3><p class="note">This is a descriptive comparison of recorded means. It cannot establish causal effects or statistical significance. A two-group contrast alone cannot resolve this question.</p></div>
+<div><h3>Local review only</h3><p class="note">This view has separate inputs. Use anonymous animal codes. A printout contains summaries and limits only. Keep the full source and any small group counts on site.</p></div>
+</div>
+</div>
 <footer>Independent exploratory research · No institutional endorsement · No clinical or treatment decisions</footer>
 </main>
 <script>
@@ -314,6 +402,9 @@ button:disabled{opacity:.65;cursor:default}
 </script>
 <script>
 /* EYES */
+</script>
+<script>
+/* FOUR */
 </script>
 </body>
 </html>

@@ -1,5 +1,7 @@
 # Which part of the work speeds up?
 
+The [56-command replay](Queue.md) reached 3.12×, and the [largest simulation](Batch.md) reached 3.59×. The earlier benchmark below times the allocation calculation only.
+
 **Four local workers were fastest.** Reused workers took 434 ms per checked allocation run against 1,285 ms serially, a **2.96×** speedup. Including process startup and shutdown gave **1.81×**. These measurements cover the [original 24-batch allocation calculation](alloc.py). They do not time evidence discovery or the later two-wave simulation. The rerun takes less than two seconds locally. No cloud deployment is needed.
 
 [Timing plan before the comparison](https://github.com/beta-cygnus/uveitis-research/blob/b021a169be10ab3a631963c74814f75d174ec6ab/validation/next/limits/Timing.md) · [Raw timings and file digests](times.json) · [Task graph](../../../TASKS.md) · [Source for the dependencies](../../../tasks.csv)

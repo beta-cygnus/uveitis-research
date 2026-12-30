@@ -1,0 +1,35 @@
+# Which existing grades would change the answer?
+
+**30 December 2026 UTC. Q1 and Q2 remain open.** The clearest lead in this pass is E382. Independent experts scored the needed features separately, yet even the total for each eye at each visit could leave the direction of damage unknown. Before requesting images or fitting new models, check whether the original per-feature sheet survives. No one was contacted.
+
+## E382 · A near match for two visits
+
+[Chen et al., Disease grading](https://pmc.ncbi.nlm.nih.gov/articles/PMC7893745/#Sec4) describe examinations on days 10, 14 and/or 18–21. Two independent experts graded optic disc neuropathy, vasculitis, retinitis and structural damage separately in each mouse eye. Each component ran from 0 to 5 by halves. The paper sums four scores per eye and then averages the eyes per mouse. The schedule does not establish two observations of a particular eye. [Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7893745/#Fig1) contains a unilateral histology comparison and separate peak-stage photographs. [Supplement 1](https://doi.org/10.6084/m9.figshare.14059630) and [supplement 2](https://doi.org/10.6084/m9.figshare.14059636) show cell analyses. No accessible table joining the individual clinical components across dates was identified.
+
+**What the averaging removes.** For an exact bilateral mean m, the score S in one named eye satisfies
+
+```
+max(0, 2m − 35) ≤ S ≤ min(5, 2m)
+```
+
+That leaves every structural grade possible for 61 of the 81 quarter-point means, from 2.5 through 17.5 inclusive. This follows because seven other component scores can jointly take any half-point value between 0 and 35. This is a property of the stated scale with no assumed dependence among features. It is neither an observed frequency nor a description of how the graders reconciled their scores.
+
+Even retaining every eye's total could fail. In a **constructed example**, both eyes start at (2, 2, 1, 1) in the order given above. Both end at either (1, 0.5, 0.5, 2) or (1.5, 1.5, 1, 0). Every eye total falls from 6 to 4 and both scenarios show less vasculitis. Structural damage rises by one in the first scenario and falls by one in the second. The lab would need animal, side, date and separate grades at both visits. For Q2 it would also need independently masked judgments of whether the same field can be read, even where a disease grade was omitted.
+
+## Other previously indexed candidates
+
+* **E356.** [Jebson et al., Figs. 6–8](https://pmc.ncbi.nlm.nih.gov/articles/PMC12868682/#Fig6) include multiple ocular features in the methods and report severity at day 21. In the [Source Data workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC12868682.1/41467_2025_68264_MOESM7_ESM.xlsx), columns G and H under the score blocks contain 7 and 8 values on sheet FIGURE 7, 7 and 7 on FIGURE 8. The first column has seven positive scores in each sheet, while the adjacent incidence blocks have 70 and 85 in the “Yes” cells. Neither the threshold, roster nor the pairing should be inferred from adjacency. FIGURE 7 also has internal labels beginning with Figure 6. No side-by-date component series was evident. The study's human and mouse records are distinct.
+* **E438.** [Sampson et al., Figs. 1–2](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130772#pone-0130772-g001) show baseline and day-24 examples, but the clinical summaries select the more severe eye and the structural OCT examples are at day 24. A “worse eye” rule can select different sides at different visits.
+* **E524.** [Nakamura et al., Fig. 4H](https://pmc.ncbi.nlm.nih.gov/articles/PMC4960998/#i1552-5783-57-8-3747-f04) explicitly report a quality problem with severe inflammation. This concerned retinal whole mounts. It cannot serve as a longitudinal assessment of how well one could see a retinal field through the eye.
+* **D308/D310.** The [two-file collection](https://api.figshare.com/v2/collections/3635012/articles) describes a [naïve animal](https://api.figshare.com/v2/articles/4437089) and a [different experimental condition](https://api.figshare.com/v2/articles/4437086). The metadata do not establish two dates in one eye with separate damage grades.
+* **A prior rat-study deposit.** The [supplement](https://ndownloader.figshare.com/files/54887324) linked to [Figshare 29165573](https://doi.org/10.6084/m9.figshare.29165573) contains two illustrations, including representative histology, and no Word tables. Its metadata distinguish clinical anterior inflammation from histologic injury. No repeated retinal injury sheet was recovered.
+
+## A Portuguese-language lead
+
+[Liber's São Paulo thesis, pp. 81–84](https://teses.usp.br/teses/disponiveis/47/47135/tde-10052016-151624/publico/liber_corrigida.pdf#page=81) describes an adjacent chronic rabbit model. In one group the author reports cataract in all animals by day 24, six partial detachments among 15 animals, and earlier traction in two. The clinical day-17 examination was missing. A separate illustration shows serial ERGs from one animal. [Table 2 on p. 83](https://teses.usp.br/teses/disponiveis/47/47135/tde-10052016-151624/publico/liber_corrigida.pdf#page=83) was available through indexed table extraction. It gives visit counts, with no crosswalk between detachments, clinical grades and the example traces. Cataract presence does not measure regional visibility. The original page image could not be independently verified. Some extracted cells conflict with the totals, so we used only the two flare distributions consistent with the percentages reported on p. 81.
+
+**Could the margins force even one example?** Among the 14 evaluations at each of days 24 and 48, flare counts in increasing order from absent through moderate are (3, 6, 5) then (9, 4, 1). As a deliberately favorable sensitivity, assume the same 14 eyes and exactly four new structural cases after the two with earlier traction. Neither assumption is established by the available records. Every reassignment of the later grades gives 6–11 falls. Requiring no worsening gives 6–10. If f eyes have less flare, the number with both a fall and a new structural event can range from max(0, f + 4 − 14) to min(f, 4). Over the possible assignments, **anything from zero to all four** can coincide in either model. Even the difference in event proportions, falls minus non-falls, ranges from −1 to +2/3. These are attainable extremes under stated assumptions. No individual change is identified.
+
+## Replay and scope
+
+These are targeted checks of unadjudicated leads from the earlier search indexes and additional non-English sources. No new denominator of screened studies is claimed. Run `python -B -S near.py` for the scale proof, illustrative examples and flare assignment bounds. Add `--book PATH` for a digest and cell-count check on Jebson's original workbook. [Checker](near.py). The workbook summary adapts group counts from Jebson and colleagues, [article](https://doi.org/10.1038/s41467-025-68264-5), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

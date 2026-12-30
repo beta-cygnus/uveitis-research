@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Publish the four-group comparison and the timing experiment
+
+The [offline worksheet](Waves.html) now checks a [four-group interaction](validation/next/limits/Background.md) using original comparators. Three fictional examples keep the observed cohort difference at −20 µV yet give interactions of zero, −20 or +20 µV. The [Bristol relevance review](validation/next/limits/bristol/Decision.md) finds a plausible use, with no confirmation of data access. A [new expert-grading lead](validation/next/limits/recheck/Near.md) lacks a verified per-eye feature sheet. External closure remains 0/3.
+
+The [56-command timing experiment](validation/next/limits/Queue.md) measured 57.80 s on one slot and 18.51 s on four, a 3.12× speedup. One shared queue saved 20.6% relative to separate worker pools. Amdahl’s two-point prediction was 42.5% high at four slots. Three-pixel chart stress still excludes fixed per-mouse gains across the full brighter control family under the [specified conditions](validation/next/limits/third/README.md). At least one hypothetical mouse would require a [change in reciprocal gain](validation/next/limits/third/Movement.md) of 0.00928 or more at two pixels and 0.00104 or more at three. No original mouse calibration is known.
+
 ## 30 December 2026 · Add the third visit and check how much the identity assumptions matter
 
 [Week 10](validation/next/limits/third/README.md) still permits both hypothetical rosters when gains can change by date. Holding each mouse's gain fixed across the earlier and later visits excludes the selected chart examples. With G ≤ 1.15 and a two-pixel allowance, the exclusion covers the full brighter control family. The four-pixel test across all Mdx assignments remains inconclusive.
