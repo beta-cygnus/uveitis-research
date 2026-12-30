@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Tighten Shayan limits and separate accepted recordings
+
+[Printed group means](validation/retrospective/directcheck/Anchored.md) raise the week-12 lower bound after excluding one possible Reg mouse from +1.60 to +12.40 µV at four pixels. With one hypothetical omission per group the [week-10 bound](validation/retrospective/directcheck/Sharp.md) depends on the reported errors. No actual mouse was identified. The [search register](validation/retrospective/Search.md) separates 213 identifiers from retrieved tables, including 16 eyes with recorded vitreous cells despite zero haze. The [offline review](Review.html) now separates trace acceptance, both signal directions and group-specific comparisons. [Four independent checks](validation/retrospective/tool/Guards.md) cover sign changes from selection and pooling. The three external questions remain open.
+
 ## 30 December 2026 · One independent autoimmune series with 147 eye-visits
 
 Matched the [Kiel appendix](validation/retrospective/kiel/README.md) by mouse, side and visit. In the eight returning eyes the [day-18 acuity comparison](validation/retrospective/kiel/Behavior.md) changes direction when the reference switches from day 13 to day 10. Four eyes gaining measurable contrast change the group median. Only two eyes have numeric contrast at both late visits. The [OCT counts](validation/retrospective/kiel/OCT.md) and [8,400 late assignments](validation/retrospective/kiel/Sensitivity.md) explain why an apparent three-way link depends on inconsistent source tables. No electrical response, independent injury or masked visibility series can be recovered from these rows. External validation stays at 0/3.

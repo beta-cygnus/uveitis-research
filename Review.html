@@ -55,7 +55,7 @@ section[aria-label] .block>p{margin-top:8px} .resultline{margin:12px 0}#answers 
 <details><summary>Source, calculations and limits</summary>
 <p>Adapted from Sourd et al., DOI 10.1016/j.omta.2026.201726, Figure 2 and Figures S1–S4, © 2026 The Authors, CC BY 4.0. We transcribed amplitudes, subtracted dates and compared coverage. No endorsement is implied.</p>
 <p>For each eye use the printed summary below the numbered recordings. Depth is the magnitude of signed a. The b-wave runs from the trough to the peak. If both use the same trough, estimated peak P = b + signed a. The plotted guides support this reference. P is derived from the same pair of measurement labels.</p>
-<p>See the linked project report for the full numbered repeats, display rounding and gain sensitivity. The charts here use summary values. The two eyes of one animal are related.</p>
+<p>See validation/retrospective/grades/sourd in the project for numbered repeats, display rounding and gain sensitivity. The charts here use summary values. The two eyes of one animal are related.</p>
 </details>
 </div></section>
 <section id="desk" aria-label="Local table review" hidden>
@@ -221,6 +221,8 @@ function engine() {
     const {rows,detail}=parse(text),all=rows.filter(r=>r.allowed),joined=all.filter(r=>r.pair),omitted=all.filter(r=>!r.pair);
     const result={detail,n:rows.length,direction,all:split(all),joined:split(joined),omitted:split(omitted),
       qualified:split(rows.filter(r=>r.qualified)),total:{},incomplete:{},sharedUnits:{},sharedAnimals:{},excluded:{},traceUnknown:{},unknownScans:{}};
+    const accepted=all.filter(r=>r.trace==='1');
+    result.accepted={all:split(accepted),joined:split(accepted.filter(r=>r.pair)),omitted:split(accepted.filter(r=>!r.pair))};
     for(const g of groups){
       const sub=rows.filter(r=>r.group===g);
       result.total[g]={eyes:sub.length,animals:count(sub,'animal'),units:count(sub,'unit')};
@@ -237,7 +239,13 @@ function engine() {
       const paired=rows.filter(r=>r.knownI&&r.knownS);
       const comparable=rows.filter(r=>r.matchedViews);
       const qualified=rows.filter(r=>r.qualified);
-      result.fields={all:structure(rows,direction),pairedScans:structure(rows.filter(r=>r.pair),direction),
+      const stratified={};
+      for(const g of groups){
+        const sub=rows.filter(r=>r.group===g);
+        stratified[g]={comparable:structure(sub.filter(r=>r.matchedViews),direction),
+          qualified:structure(sub.filter(r=>r.qualified),direction),bounds:bounds(sub,direction)};
+      }
+      result.fields={stratified,all:structure(rows,direction),pairedScans:structure(rows.filter(r=>r.pair),direction),
         comparable:structure(comparable,direction),qualified:structure(qualified,direction),
         A:structure(rows.filter(r=>r.group==='A'),direction),B:structure(rows.filter(r=>r.group==='B'),direction),
         prior:structure(paired.filter(r=>has(r,'early')),direction,'early'),
@@ -322,16 +330,31 @@ function updateTable(o,given){
    if(pair)rows.push(['B − A · '+names[s].toLowerCase(),'','','',...cellList(u.BA)]);
  }
  const binary=pair?'Contrast in mean P change, B minus A':'Mean P change in group '+active[0];
- const seq=[a,b,c].map(y=>pair?y.BA:y[active[0]].changes).map(z=>z?z[2]:null);
- const risk=seq.some(v=>v>0)&&seq.some(v=>v<0);
+ const pick=y=>pair?y.BA:y[active[0]].changes;
+ const series=(source,column)=>[source.all,source.joined,source.omitted].map(x=>pick(x)?.[column]??null);
+ const opposite=(x,y)=>x!==null&&y!==null&&((x<0&&y>0)||(x>0&&y<0));
+ const notice=(source,id,acceptedOnly=false)=>{
+   let html='<div id="'+id+'">';
+   for(const ix of [1,2]){
+     const label=ix===1?'b-wave':'P (peak)';
+     const subject=pair?'Contrast in mean '+label+' change, B minus A':'Mean '+label+' change in group '+active[0];
+     const seq=series(source,ix);
+     const flipped=opposite(seq[0],seq[1]), split=opposite(seq[1],seq[2]);
+     const explain=flipped?'Direction reverses with the scan requirement.':
+       split?'The omitted subset differs in direction.':
+       opposite(seq[0],seq[2])?'All and omitted have opposite signs.':
+       seq[0]===null||seq[1]===null?'The scan comparison is unavailable.':'';
+     const labels=acceptedOnly?['All accepted','Both scans','Omitted']:['All reported','Both scans','Without both'];
+     html+='<div class="'+(flipped||split||opposite(seq[0],seq[2])?'warn':'scope')+' resultline"><strong>'+subject+' (µV)</strong> '+labels.map((v,i)=>v+' '+fmt(seq[i])).join(' &nbsp; · &nbsp; ')+(explain?'<p>'+explain+'</p>':'')+'</div>';
+   }
+   return html+'</div>';
+ };
  let main='<div class="row"><h2>Which records enter the comparison?</h2><span class="tag">'+(given?'Fictional example':'Local table')+' · '+qty(o.n,'eye')+'</span></div>';
  main+=p('Counts use every submitted eye before amplitude exclusions. Unit and animal counts refer to distinct codes.');
  main+=head(['Roster','Eyes','Animals','Units','Missing ERG pair','Trace excluded¹','Trace unknown²'],active.map(k=>[k,o.total[k].eyes,o.total[k].animals,o.total[k].units,o.incomplete[k],o.excluded[k],o.traceUnknown[k]]));
  main+=p('¹ Complete but flagged 0. ² Complete with unverified acceptance. Included only in descriptive results. No trace field means unknown.');
  if(sumBlock(a)){
-   main+='<div class="'+(risk?'warn':'scope')+' resultline"><strong>'+binary+' (µV)</strong> '+['All reported','Both scans','Without both'].map((v,i)=>v+' '+fmt(seq[i])).join(' &nbsp; · &nbsp; ');
-   if(risk)main+='<p>Direction differs across subsets. Keep the omitted eyes visible and check why scans were missing.</p>';
-   main+='</div>';
+   main+=notice(o,'coverageNotice');
  } else main+=p('No complete, non-excluded ERG pair. Electrical results are withheld.','warn resultline');
  for(const g of active){
    if(o.total[g].units===1)flags.push(g+' has one unit in the roster.');
@@ -354,6 +377,27 @@ function updateTable(o,given){
     t+='<h3>Sensitivity of the peak comparison</h3>'+p(binary+' in µV. For equal-unit weighting, first average animals within each represented unit. Leave out one animal at a time from the original animal-weighted result, skipping deletions that empty a group. The range is descriptive.');
     t+=head(['Subset','Equal-unit weights','Omit one animal'],ranges);
     body+=box('Do the amplitudes agree?',t);
+    const z=o.accepted;
+    let t2=p('Keep complete pairs explicitly flagged 1 for trace acceptance. This comparison does not require grades or matching fields. Both scans still requires two positive scan flags.');
+    if(!sumBlock(z.all))t2+=p('No accepted pair. Electrical summaries above describe unverified recordings only.','warn resultline');
+    else{
+      const acceptedRows=[];
+      for(const [label,summary] of [['All accepted',z.all],['Both scans',z.joined],['Omitted',z.omitted]]){
+        for(const g of active){
+          const v=summary[g];
+          acceptedRows.push([label+' · '+g,v.eyes,v.animals,v.units,...cellList(v.changes)]);
+        }
+        if(pair)acceptedRows.push(['B − A · '+label.toLowerCase(),'','','',...cellList(summary.BA)]);
+      }
+      if(active.some(k=>o.traceUnknown[k])){
+        const changed=[1,2].filter(ix=>opposite(series(o,ix)[0],series(z,ix)[0])).map(ix=>ix===1?'b-wave':'estimated peak');
+        if(changed.length)t2+=p('Dropping unverified traces reverses the '+changed.join(' and ')+' result across all recordings.','warn resultline');
+      }
+      t2+=notice(z,'acceptedNotice',true);
+      t2+=head(['Subset','Eyes','Animals','Units','Δ depth','Δ b','Δ P'],acceptedRows);
+      if(active.some(k=>[z.all,z.joined,z.omitted].some(v=>v[k].units===1)))t2+=p('At least one accepted subset has just one unit. Its trajectory cannot be separated from its group.','warn resultline');
+    }
+    body+='<div id="accepted">'+box('What remains after trace review?',t2)+'</div>';
  }
  if(o.detail)body+=fieldResults(o,active);
  else body+=box('Additional evidence needed',p('The short table can check scan coverage and electrical selection only. Use the extended header to include separate inflammation and structure observations, masked readability calls and trace eligibility.'));
@@ -368,11 +412,18 @@ function fieldResults(o,active){
   let txt=p('Count a structural '+what+' when inflammation fell versus when it did not. A tie is a non-fall. Gap = first proportion minus second, in percentage points. These are eye counts.');
   txt+=head(headings,sets.map(diffRow));
   txt+=p('Missing inflammation pairs · '+f.missingI+'  |  Structural ties among all graded eyes · '+f.all.sTies+'. Ties do not count as a structural change.');
+  if(active.length===2){
+    const sign=t=>t.fall[1]&&t.other[1]?Math.sign(t.fall[0]*t.other[1]-t.other[0]*t.fall[1]):null;
+    const flipped=(label,pool,left,right)=>sign(pool)&&sign(left)===-sign(pool)&&sign(right)===sign(left)?[label]:[];
+    const warnings=[...flipped('all graded',f.all,f.A,f.B),...flipped('comparable views',f.comparable,f.stratified.A.comparable,f.stratified.B.comparable),...flipped('full criteria',f.qualified,f.stratified.A.qualified,f.stratified.B.qualified)];
+    txt+=p(warnings.length?'Pooling reverses the direction seen in each group for '+warnings.join(', ')+'. Keep the group results separate.':'Compare groups separately. Changing the mix of groups can reverse a pooled comparison.',warnings.length?'warn resultline':'note resultline');
+    txt+=head(headings,active.flatMap(k=>[['Comparable · '+k,f.stratified[k].comparable],['Full criteria · '+k,f.stratified[k].qualified]]).map(diffRow));
+  }
   const pairRow=([name,t])=>[name,t.pairs.reduce(plus,0),t.pairs[2],t.pairs[1],t.pairs[3],t.pairs[0]];
   txt+='<h3>What changes within an animal?</h3>'+p('Retain animals with readings in both eyes and a fall in only one. Only the two “only” columns distinguish a direction. Between-eye exposure can still differ.');
   txt+=head(['Subset','Pairs','Fall eye only','Other only','Both','Neither'],sets.filter(([n])=>!n.startsWith('Group')).map(pairRow));
   if(f.prior.n){
-    txt+='<h3>Does the reference date matter?</h3>'+p('On the same eyes, keep the inflammation dates fixed and move just the structural reference earlier. The second comparison uses a different interval.');
+    txt+='<h3>Does the reference date matter?</h3>'+p('On the same eyes, keep the inflammation dates fixed and move just the structural reference earlier. The second comparison uses a different interval. This includes unverified and mismatched fields. Check earlier alignment and readability separately.');
     txt+=head(headings,[['Aligned',f.sameRoster],['Earlier',f.prior]].map(diffRow));
     txt+=head(['Reference','Pairs','Fall eye only','Other only','Both','Neither'],[['Aligned',f.sameRoster],['Earlier',f.prior]].map(pairRow));
   }
@@ -383,6 +434,10 @@ function fieldResults(o,active){
   visibility+=p('When inflammation is known, count every missing or noncomparable structural outcome as unknown. Among '+(o.n-f.missingI)+' eyes there are '+f.unresolved+' such outcomes. Let each be either direction.','meta');
   visibility+=head(['Structural '+what,'Possible event count'],[['Inflammation fell',intervals[0]],['Other',intervals[1]]]);
   visibility+=p(f.bounds.end?'Possible gap from '+pp(f.bounds.end[0])+' to '+pp(f.bounds.end[1])+' percentage points. These are missing-data limits.':'Both groups need an inflammation record to bound the gap.','scope resultline');
+  if(active.length===2)visibility+=head(['Group','Fall eyes','Other eyes','Possible gap, pp'],active.map(k=>{
+    const {counts,end}=f.stratified[k].bounds;
+    return [k,counts[0][2],counts[1][2],end?pp(end[0])+' to '+pp(end[1]):'—'];
+  }));
   const q=f.qualified;
   let outcome=p(q.n?'Of '+qty(q.n,'eligible eye')+' in '+qty(q.animals,'animal')+', '+qty(f.triple,'eye')+' in '+qty(f.tAnimals,'animal')+(f.triple===1?' shows':' show')+' all three changes.':'No eye meets the full criteria. There is no joint estimate.','positive resultline');
   outcome+=p('The counted pattern is a fall in inflammation, a structural '+what+' and a fall in b-wave amplitude. It requires a comparable field, separate readings and accepted ERGs. Those criteria cannot turn a proxy into an injury grade.');
