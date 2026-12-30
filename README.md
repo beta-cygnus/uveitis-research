@@ -1,12 +1,12 @@
 # Same-eye evidence in preclinical uveitis
 
-**[Download the working copy](https://github.com/beta-cygnus/uveitis-research/archive/refs/heads/main.zip) · [Start the Bristol review](START-WAVES.md) · [One-page lab note](Waves.pdf) · [Waves source](Waves.html) · [Peak source](Peak.html) · [Evidence and limits](validation/next/limits/README.md) · [Current graph](Limits.svg) · [Tasks](TASKS.md) · [Updates](UPDATES.md)**
+**[Download Bristol lab kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.30-waves/Bristol-Wave-Kit.zip) · [Start the Bristol review](START-WAVES.md) · [One-page lab note](Waves.pdf) · [Download Waves](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.30-waves/Waves.html) · [Download Peak](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.30-waves/Peak.html) · [Evidence and limits](validation/next/limits/README.md) · [Current graph](Limits.svg) · [Tasks](TASKS.md) · [Updates](UPDATES.md)**
 
 **Could a recording difference change a sentence about retinal function?** The offline worksheet checks group means, individual eyes and a comparison across two disease backgrounds. All three views include examples and keep data local. The [proposed Bristol pilot](validation/next/limits/bristol/Decision.md) needs one existing comparison whose interpretation could change. No new animal work or remote upload is required. [Peak](validation/next/limits/threshold/README.md) adds a separate peak-error check with two fictional rosters that have identical group means and different conclusions.
 
 The [Shayan comparison](validation/next/limits/Contrast.md) still separates numerically after subtracting the shared trough if traces and weights match. A [simulation of 6,070,680 assignments](validation/next/limits/Population.md) and [individual counterexamples](validation/next/limits/mixedwitness/README.md) show why the absolute baseline, animal key and history of the recording gain can change the answer. These scenarios cannot establish recovery. Independent same-eye validation of inflammation and injury, visibility and retinal function remains **0 of 3**. [Access and evidence review](validation/next/limits/recheck/README.md).
 
-[Recheck the calculations](validation/next/limits/Checks.md) · [Measured speedup](validation/next/limits/ReleaseTiming.md) · [Schedule proof](validation/next/limits/speedreview/README.md) · [Next decisions](NEXT.md)
+[Full research archive](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.30-waves/Bristol-Wave-Research.zip) · [Verification and checksums](validation/next/limits/Release.md) · [Recheck the calculations](validation/next/limits/Checks.md) · [Measured speedup](validation/next/limits/ReleaseTiming.md) · [Schedule proof](validation/next/limits/speedreview/README.md) · [Next decisions](NEXT.md)
 
 ## Earlier recording and OCT studies
 

@@ -1,6 +1,6 @@
 # What could change an interpretation of retinal function?
 
-If reading on GitHub, [download and extract the current project](https://github.com/beta-cygnus/uveitis-research/archive/refs/heads/main.zip). Open **[Waves.html](Waves.html)** from the extracted folder. Use a current desktop browser. All three views work offline. The examples are built in. No installation, accounts or new measurements are needed. The lab can keep all records on site. [One-page discussion note](Waves.pdf) · [Project and source credits](https://github.com/beta-cygnus/uveitis-research)
+If reading on GitHub, [download and extract the lab kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.30-waves/Bristol-Wave-Kit.zip). Open **[Waves.html](Waves.html)** from the extracted folder. Use a current desktop browser. All three views work offline. The examples are built in. No installation, accounts or new measurements are needed. The lab can keep all records on site. [One-page discussion note](Waves.pdf) · [Project and source credits](https://github.com/beta-cygnus/uveitis-research)
 
 ## Try this first
 

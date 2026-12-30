@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Publish the Bristol archive review and verify all eight downloads
+
+The [Bristol lab kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.30-waves/Bristol-Wave-Kit.zip) and [full research archive](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.30-waves/Bristol-Wave-Research.zip) are available in the [public release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.30-waves). The [receipt](validation/next/limits/Release.md) records every digest, the two extracted archives, nine regression batches and 81 current commands. Both worksheets ran offline from the downloaded kit. Start with the [fictional records](START-WAVES.md). The [three same-eye evidence requirements](TASKS.md) remain open.
+
 ## 30 December 2026 · Synchronize earlier diagrams with the current evidence criteria
 
 Two historical diagram checks caught stale descriptions after the three external criteria were clarified. Regenerating [Leads](Leads.svg) and [Mouse](Mouse.svg) changed only the three accessible titles in each chart. All coordinates, labels, dependencies and results are unchanged. The [current graph](Limits.svg) and [record of open evidence](TASKS.md) agree.
