@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="860" viewBox="0 0 1640 860" role="img" aria-labelledby="title desc">
+<title id="title">Bristol retrospective comparison task graph</title>
+<desc id="desc">Seven slots in an ideal four-worker schedule. Critical tasks are 01, 02, 06, 10, 11, 15 or 16, and 17. Both 15 and 16 depend on all of 11 to 14. Independent validation remains open.</desc>
+<style>text{font-family:"Segoe UI",Arial,sans-serif} .node{font-size:19px;font-weight:600}</style>
+<rect width="1640" height="860" fill="#f8fbfb"/>
+<rect width="1640" height="124" fill="#103448"/>
+<text x="40" y="36" fill="#96e3d4" text-anchor="start" font-size="16" font-weight="650">BRISTOL    /    RETROSPECTIVE RESEARCH     •     30 DEC 2026</text>
+<text x="38" y="86" fill="#ffffff" text-anchor="start" font-size="39" font-weight="600">How the same-eye review fits together</text>
+<text x="1598" y="50" fill="#ffffff" text-anchor="end" font-size="25" font-weight="600">14 / 17 tasks complete</text>
+<text x="1598" y="87" fill="#ffcc9a" text-anchor="end" font-size="21" font-weight="600">0 / 3 external requirements met</text>
+<defs>
+<marker id="a" orient="auto" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5"><path d="M0 0L10 5L0 10Z" fill="#678894"/></marker>
+<marker id="b" orient="auto" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5"><path d="M0 0L10 5L0 10Z" fill="#2261b3"/></marker>
+</defs>
+<text x="129.0" y="155" fill="#496675" text-anchor="middle" font-size="15" font-weight="650">SLOT  1</text>
+<text x="343.0" y="155" fill="#496675" text-anchor="middle" font-size="15" font-weight="650">SLOT  2</text>
+<text x="557.0" y="155" fill="#496675" text-anchor="middle" font-size="15" font-weight="650">SLOT  3</text>
+<text x="817.0" y="155" fill="#496675" text-anchor="middle" font-size="15" font-weight="650">SLOT  4</text>
+<text x="1031.0" y="155" fill="#496675" text-anchor="middle" font-size="15" font-weight="650">SLOT  5</text>
+<text x="1291.0" y="155" fill="#496675" text-anchor="middle" font-size="15" font-weight="650">SLOT  6</text>
+<text x="1511.0" y="155" fill="#496675" text-anchor="middle" font-size="15" font-weight="650">SLOT  7</text>
+<path d="M220 386 H236 V210 H249" fill="none" stroke="#2261b3" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b)"/>
+<path d="M220 386 H236 V328 H249" fill="none" stroke="#678894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<path d="M220 386 H236 V446 H249" fill="none" stroke="#678894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<path d="M220 386 H236 V564 H249" fill="none" stroke="#678894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<path d="M220 386 H236 V210 H249" fill="none" stroke="#2261b3" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b)"/>
+<path d="M434 210 H463" fill="none" stroke="#2261b3" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b)"/>
+<path d="M434 328 H463" fill="none" stroke="#678894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<path d="M434 446 H463" fill="none" stroke="#678894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<path d="M434 564 H463" fill="none" stroke="#678894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<path d="M648 210 H723" fill="none" stroke="#2261b3" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b)"/>
+<path d="M908 210 H937" fill="none" stroke="#2261b3" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b)"/>
+<path d="M648 328 H675 V375" fill="none" stroke="#678894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M648 446 H675 V375" fill="none" stroke="#678894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M675 375 H700 V350 H723" fill="none" stroke="#678894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<path d="M675 375 V272 H920 V229 H937" fill="none" stroke="#678894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<path d="M434 564 H450 V508 H698" fill="none" stroke="#678894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M698 508 V478 H723" fill="none" stroke="#678894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<path d="M698 508 V396 H817 V390" fill="none" stroke="#678894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<path d="M648 564 H684 V590 H723" fill="none" stroke="#678894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<path d="M908 350 H1154" fill="none" stroke="#678894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M908 478 H996 V350" fill="none" stroke="#678894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M908 590 H1082 V350" fill="none" stroke="#678894" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1122 210 H1154 V350" fill="none" stroke="#2261b3" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1154 210 H1197" fill="none" stroke="#2261b3" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b)"/>
+<path d="M1154 350 V455 H1197" fill="none" stroke="#2261b3" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b)"/>
+<path d="M1382 210 H1400 V332 H1417" fill="none" stroke="#2261b3" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b)"/>
+<path d="M1382 455 H1400 V332 H1417" fill="none" stroke="#2261b3" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#b)"/>
+<circle cx="675" cy="375" r="5.5" fill="#678894"/>
+<circle cx="698" cy="508" r="5.5" fill="#678894"/>
+<circle cx="996" cy="350" r="5.5" fill="#678894"/>
+<circle cx="1082" cy="350" r="5.5" fill="#678894"/>
+<circle cx="1154" cy="350" r="5.5" fill="#2261b3"/>
+<circle cx="1154" cy="210" r="5.5" fill="#2261b3"/>
+<text x="1031" y="333" fill="#334f61" text-anchor="middle" font-size="16" font-weight="600">All four required</text>
+<g data-task="RA01"><title>Define the retrospective comparison. Inputs U12.</title>
+<rect x="38" y="349" width="182" height="74" rx="10" fill="#e3f4ed" stroke="#2261b3" stroke-width="2.6"/>
+<text x="51" y="377" fill="#126951" text-anchor="start" font-size="15" font-weight="700">RA01</text>
+<text x="207" y="377" fill="#126951" text-anchor="end" font-size="15" font-weight="600">Done</text>
+<text x="51" y="404" fill="#103448" text-anchor="start" font-size="18" font-weight="650">Define question</text>
+</g>
+<g data-task="RA02"><title>Recover the Shayan supplement. Inputs RA01.</title>
+<rect x="252" y="173" width="182" height="74" rx="10" fill="#e3f4ed" stroke="#2261b3" stroke-width="2.6"/>
+<text x="265" y="201" fill="#126951" text-anchor="start" font-size="15" font-weight="700">RA02</text>
+<text x="421" y="201" fill="#126951" text-anchor="end" font-size="15" font-weight="600">Done</text>
+<text x="265" y="228" fill="#103448" text-anchor="start" font-size="18" font-weight="650">Supplement</text>
+</g>
+<g data-task="RA03"><title>Test an independent graded series. Inputs RA01.</title>
+<rect x="252" y="291" width="182" height="74" rx="10" fill="#e3f4ed" stroke="#94bcb4" stroke-width="1.5"/>
+<text x="265" y="319" fill="#126951" text-anchor="start" font-size="15" font-weight="700">RA03</text>
+<text x="421" y="319" fill="#126951" text-anchor="end" font-size="15" font-weight="600">Done</text>
+<text x="265" y="346" fill="#103448" text-anchor="start" font-size="18" font-weight="650">Graded series</text>
+</g>
+<g data-task="RA04"><title>Reproduce paired ERG results. Inputs RA01.</title>
+<rect x="252" y="409" width="182" height="74" rx="10" fill="#e3f4ed" stroke="#94bcb4" stroke-width="1.5"/>
+<text x="265" y="437" fill="#126951" text-anchor="start" font-size="15" font-weight="700">RA04</text>
+<text x="421" y="437" fill="#126951" text-anchor="end" font-size="15" font-weight="600">Done</text>
+<text x="265" y="464" fill="#103448" text-anchor="start" font-size="18" font-weight="650">Paired ERGs</text>
+</g>
+<g data-task="RA05"><title>Identify the assignment unit. Inputs RA01.</title>
+<rect x="252" y="527" width="182" height="74" rx="10" fill="#e3f4ed" stroke="#94bcb4" stroke-width="1.5"/>
+<text x="265" y="555" fill="#126951" text-anchor="start" font-size="15" font-weight="700">RA05</text>
+<text x="421" y="555" fill="#126951" text-anchor="end" font-size="15" font-weight="600">Done</text>
+<text x="265" y="582" fill="#103448" text-anchor="start" font-size="18" font-weight="650">Cage allocation</text>
+</g>
+<g data-task="RA06"><title>Recheck the publisher figures. Inputs RA02.</title>
+<rect x="466" y="173" width="182" height="74" rx="10" fill="#e3f4ed" stroke="#2261b3" stroke-width="2.6"/>
+<text x="479" y="201" fill="#126951" text-anchor="start" font-size="15" font-weight="700">RA06</text>
+<text x="635" y="201" fill="#126951" text-anchor="end" font-size="15" font-weight="600">Done</text>
+<text x="479" y="228" fill="#103448" text-anchor="start" font-size="18" font-weight="650">Figure check</text>
+</g>
+<g data-task="RA07"><title>Check visibility and missing views. Inputs RA03.</title>
+<rect x="466" y="291" width="182" height="74" rx="10" fill="#e3f4ed" stroke="#94bcb4" stroke-width="1.5"/>
+<text x="479" y="319" fill="#126951" text-anchor="start" font-size="15" font-weight="700">RA07</text>
+<text x="635" y="319" fill="#126951" text-anchor="end" font-size="15" font-weight="600">Done</text>
+<text x="479" y="346" fill="#103448" text-anchor="start" font-size="18" font-weight="650">Missing views</text>
+</g>
+<g data-task="RA08"><title>Test completeness of the ERG and OCT join. Inputs RA04.</title>
+<rect x="466" y="409" width="182" height="74" rx="10" fill="#e3f4ed" stroke="#94bcb4" stroke-width="1.5"/>
+<text x="479" y="437" fill="#126951" text-anchor="start" font-size="15" font-weight="700">RA08</text>
+<text x="635" y="437" fill="#126951" text-anchor="end" font-size="15" font-weight="600">Done</text>
+<text x="479" y="464" fill="#103448" text-anchor="start" font-size="18" font-weight="650">Eye linkage</text>
+</g>
+<g data-task="RA09"><title>Compare dark and light responses. Inputs RA05.</title>
+<rect x="466" y="527" width="182" height="74" rx="10" fill="#e3f4ed" stroke="#94bcb4" stroke-width="1.5"/>
+<text x="479" y="555" fill="#126951" text-anchor="start" font-size="15" font-weight="700">RA09</text>
+<text x="635" y="555" fill="#126951" text-anchor="end" font-size="15" font-weight="600">Done</text>
+<text x="479" y="582" fill="#103448" text-anchor="start" font-size="18" font-weight="650">Dark vs light</text>
+</g>
+<g data-task="RA10"><title>Screen independent preclinical records. Inputs RA06.</title>
+<rect x="726" y="173" width="182" height="74" rx="10" fill="#e3f4ed" stroke="#2261b3" stroke-width="2.6"/>
+<text x="739" y="201" fill="#126951" text-anchor="start" font-size="15" font-weight="700">RA10</text>
+<text x="895" y="201" fill="#126951" text-anchor="end" font-size="15" font-weight="600">Done</text>
+<text x="739" y="228" fill="#103448" text-anchor="start" font-size="18" font-weight="650">Find archives</text>
+</g>
+<g data-task="RA14"><title>Build a retrospective review for Bristol. Inputs RA05 RA07 RA08.</title>
+<rect x="726" y="313" width="182" height="74" rx="10" fill="#e3f4ed" stroke="#94bcb4" stroke-width="1.5"/>
+<text x="739" y="341" fill="#126951" text-anchor="start" font-size="15" font-weight="700">RA14</text>
+<text x="895" y="341" fill="#126951" text-anchor="end" font-size="15" font-weight="600">Done</text>
+<text x="739" y="368" fill="#103448" text-anchor="start" font-size="18" font-weight="650">Local review</text>
+</g>
+<g data-task="RA12"><title>Check linked preclinical responses. Inputs RA05.</title>
+<rect x="726" y="441" width="182" height="74" rx="10" fill="#e3f4ed" stroke="#94bcb4" stroke-width="1.5"/>
+<text x="739" y="469" fill="#126951" text-anchor="start" font-size="15" font-weight="700">RA12</text>
+<text x="895" y="469" fill="#126951" text-anchor="end" font-size="15" font-weight="600">Done</text>
+<text x="739" y="496" fill="#103448" text-anchor="start" font-size="18" font-weight="650">Animal signals</text>
+</g>
+<g data-task="RA13"><title>Test individual mouse influence. Inputs RA09.</title>
+<rect x="726" y="553" width="182" height="74" rx="10" fill="#e3f4ed" stroke="#94bcb4" stroke-width="1.5"/>
+<text x="739" y="581" fill="#126951" text-anchor="start" font-size="15" font-weight="700">RA13</text>
+<text x="895" y="581" fill="#126951" text-anchor="end" font-size="15" font-weight="600">Done</text>
+<text x="739" y="608" fill="#103448" text-anchor="start" font-size="18" font-weight="650">Mouse influence</text>
+</g>
+<g data-task="RA11"><title>Recheck the three evidence requirements. Inputs RA07 RA08 RA10.</title>
+<rect x="940" y="173" width="182" height="74" rx="10" fill="#e3f4ed" stroke="#2261b3" stroke-width="2.6"/>
+<text x="953" y="201" fill="#126951" text-anchor="start" font-size="15" font-weight="700">RA11</text>
+<text x="1109" y="201" fill="#126951" text-anchor="end" font-size="15" font-weight="600">Done</text>
+<text x="953" y="228" fill="#103448" text-anchor="start" font-size="18" font-weight="650">Evidence</text>
+</g>
+<g data-task="RA15"><title>Check the independent calculations. Inputs RA11 RA12 RA13 RA14.</title>
+<rect x="1200" y="173" width="182" height="74" rx="10" fill="#e4f0fe" stroke="#2261b3" stroke-width="2.6"/>
+<text x="1213" y="201" fill="#214e8b" text-anchor="start" font-size="15" font-weight="700">RA15</text>
+<text x="1369" y="201" fill="#214e8b" text-anchor="end" font-size="15" font-weight="600">Active</text>
+<text x="1213" y="228" fill="#103448" text-anchor="start" font-size="18" font-weight="650">Replay tests</text>
+</g>
+<g data-task="RA16"><title>Decide which Bristol question to take forward. Inputs RA11 RA12 RA13 RA14.</title>
+<rect x="1200" y="418" width="182" height="74" rx="10" fill="#e4f0fe" stroke="#2261b3" stroke-width="2.6"/>
+<text x="1213" y="446" fill="#214e8b" text-anchor="start" font-size="15" font-weight="700">RA16</text>
+<text x="1369" y="446" fill="#214e8b" text-anchor="end" font-size="15" font-weight="600">Active</text>
+<text x="1213" y="473" fill="#103448" text-anchor="start" font-size="18" font-weight="650">Bristol decision</text>
+</g>
+<g data-task="RA17"><title>Verify the public handoff. Inputs RA15 RA16.</title>
+<rect x="1420" y="295" width="182" height="74" rx="10" fill="#f2f4f7" stroke="#2261b3" stroke-width="2.6"/>
+<text x="1433" y="323" fill="#4e5b68" text-anchor="start" font-size="15" font-weight="700">RA17</text>
+<text x="1589" y="323" fill="#4e5b68" text-anchor="end" font-size="15" font-weight="600">Planned</text>
+<text x="1433" y="350" fill="#103448" text-anchor="start" font-size="18" font-weight="650">Verify release</text>
+</g>
+<rect x="1200" y="521" width="402" height="105" rx="10" fill="#e9f0fa" stroke="none" stroke-width="1"/>
+<text x="1219" y="550" fill="#2261b3" text-anchor="start" font-size="18" font-weight="650">Blue marks both critical paths</text>
+<text x="1219" y="577" fill="#334f61" text-anchor="start" font-size="17" font-weight="400">Each takes seven equal-time slots.</text>
+<text x="1219" y="601" fill="#334f61" text-anchor="start" font-size="17" font-weight="400">All incoming links must be satisfied.</text>
+<rect x="38" y="650" width="1564" height="50" rx="8" fill="#e8f0f2" stroke="none" stroke-width="1"/>
+<text x="55" y="683" fill="#103448" text-anchor="start" font-size="20" font-weight="650">4 workers reach the ideal seven-slot limit</text>
+<text x="1584" y="682" fill="#334f61" text-anchor="end" font-size="18" font-weight="500">17 tasks   /   27 dependencies   /   2.43× schedule ceiling   /   actual durations vary</text>
+<text x="40" y="739" fill="#103448" text-anchor="start" font-size="23" font-weight="650">External evidence still needed in the same eyes</text>
+<rect x="38" y="756" width="508" height="69" rx="10" fill="#fff2df" stroke="none" stroke-width="1"/>
+<text x="54" y="798" fill="#90491c" text-anchor="start" font-size="20" font-weight="700">Q1</text>
+<text x="103" y="797" fill="#694226" text-anchor="start" font-size="18" font-weight="550">Independent inflammation and injury grades</text>
+<rect x="566" y="756" width="508" height="69" rx="10" fill="#fff2df" stroke="none" stroke-width="1"/>
+<text x="582" y="798" fill="#90491c" text-anchor="start" font-size="20" font-weight="700">Q2</text>
+<text x="631" y="797" fill="#694226" text-anchor="start" font-size="18" font-weight="550">Masked visibility of matching retinal fields</text>
+<rect x="1094" y="756" width="508" height="69" rx="10" fill="#fff2df" stroke="none" stroke-width="1"/>
+<text x="1110" y="798" fill="#90491c" text-anchor="start" font-size="20" font-weight="700">Q3</text>
+<text x="1159" y="797" fill="#694226" text-anchor="start" font-size="18" font-weight="550">Repeated absolute ERGs with trace checks</text>
+</svg>

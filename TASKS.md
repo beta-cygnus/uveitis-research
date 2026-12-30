@@ -1,8 +1,8 @@
 # Bristol · Retrospective comparisons in the same eye
 
-**2026-12-30 09:54 UTC** · 14 of 17 complete · 2 active · 1 planned · 0 of 3 external requirements met.
+**2026-12-30 10:02 UTC** · 14 of 17 complete · 2 active · 1 planned · 0 of 3 external requirements met.
 
-[Review criteria](validation/PLAN.md) · [Study plan](validation/retrospective/Plan.md) · [Supplement](validation/retrospective/shayan/README.md) · [Assignment unit](validation/retrospective/Assignment.md) · [Register](tasks.csv) · [Updates](UPDATES.md)
+[Current graph](Retrospective.svg) · [Review criteria](validation/PLAN.md) · [Study plan](validation/retrospective/Plan.md) · [Supplement](validation/retrospective/shayan/README.md) · [Assignment unit](validation/retrospective/Assignment.md) · [Register](tasks.csv) · [Updates](UPDATES.md)
 
 This register has 190 completed tasks and 3 external entries among 196 records. Earlier entries appear below as dated history.
 

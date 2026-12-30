@@ -1,6 +1,6 @@
 # Same-eye evidence in preclinical uveitis
 
-**[Download Paired eye review](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Review.html) · [How to use it](validation/retrospective/Use.md) · [Study plan](validation/retrospective/Plan.md) · [Active tasks](TASKS.md)**
+**[Download Paired eye review](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Review.html) · [How to use it](validation/retrospective/Use.md) · [Study plan](validation/retrospective/Plan.md) · [Task graph](Retrospective.svg) · [Speed and limits](validation/retrospective/Schedule.md) · [Tasks](TASKS.md)**
 
 **[New retrospective comparison in experimental autoimmune uveitis](validation/retrospective/kiel/README.md)** · In the same eight eyes of four mice, [average acuity rose from day 13](validation/retrospective/kiel/Behavior.md) but day-18 acuity was below day 10 in every returning eye. Four more eyes became measurable for contrast. The [OCT tables](validation/retrospective/kiel/Sensitivity.md) cannot tell us which of the three eyes with falling fundus scores and improving acuity still had a high OCT score. Behavioural function, retinal electrical responses and tissue injury require separate evidence.
 

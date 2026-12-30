@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Check the critical paths and time 43 independent checks
+
+[Four workers](validation/retrospective/Schedule.md) brought median runtime from 4.816 to 1.475 seconds over 32 measured runs. Output hashes matched. The two-point Amdahl model failed, underpredicting the four-worker time by 21.15%. The [research graph](Retrospective.svg) has two seven-task critical paths and an ideal four-worker schedule of seven slots. Research discovery was not timed serially. [Register](TASKS.md) includes the three outstanding external decisions.
+
 ## 30 December 2026 · Check whether the same recording history can fit all three dates
 
 [The Oxford sensitivity analysis](validation/retrospective/grades/orlans/ThreeDates.md) tests 294 eye, strength and date comparisons together. One common history fails under a maximum scale ratio of 1.10. Two histories assigned after seeing each mouse's responses yield agreement at 1.054. This is a constructive sensitivity check with no recorded gain change inferred. We also checked [Ail’s article and combined supplement](validation/retrospective/nhpcheck/README.md) for separately countable vector marks and clarified that every returning Kiel eye was below day 10 **at day 18**. [Verification runner](validation/retrospective/runtime/replay.py) and [test suite](validation/retrospective/runtime/test_replay.py) freeze the 43-command queue before timing.
