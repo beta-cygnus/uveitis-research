@@ -175,6 +175,23 @@ U19,Audit,Test signed signals and edge cases,Verify a counterexample and indepen
 U09,Independent check,Verify numerical claims,Reproduce the bounds and challenge the assumptions.,U04 U15 U02 U16 U19,done,2026-12-30 05:26:29,validation/next/limits/Checks.md
 U10,Review,Evaluate value for Bristol,Show an actionable use and when to stop.,U14 U15 U04 U02 U17 U18 U16,done,2026-12-30 05:08:56,validation/next/limits/README.md
 U12,Release,Verify the public package,Check the release against the public commit.,U09 U10 U11,done,2026-12-30 05:42:32,validation/next/limits/Release.md
+RA01,Lead,Define the retrospective comparison,Separate full validation from narrower archival tests.,U12,done,2026-12-30 08:51:24,validation/retrospective/Plan.md
+RA02,Sources,Recover the Shayan supplement,"Confirm title, contents and attachments.",RA01,done,2026-12-30 08:51:24,validation/retrospective/shayan/README.md
+RA03,Grading,Test an independent graded series,"Resolve pairing, denominators and change directions.",RA01,active,2026-12-30 08:51:24,validation/retrospective/grades/README.md
+RA04,Function,Reproduce paired ERG results,Check eye keys and reproduce reported statistics.,RA01,active,2026-12-30 08:51:24,validation/retrospective/erg/README.md
+RA05,Lead,Identify the assignment unit,"Reconcile the allocation, analysis and stated limitation.",RA01,done,2026-12-30 08:51:24,validation/retrospective/Assignment.md
+RA06,Sources,Recheck the publisher figures,Compare display versions and any eye linkage.,RA02,active,2026-12-30 08:51:24,validation/retrospective/shayan/Figures.md
+RA07,Grading,Check visibility and missing views,Preserve exclusions and independently rated fields.,RA03,planned,2026-12-30 08:51:24,validation/retrospective/Visibility.md
+RA08,Function,Test completeness of the ERG and OCT join,Compare the full roster to matched and complete rows.,RA04,planned,2026-12-30 08:51:24,validation/retrospective/Coverage.md
+RA09,Lead,Compare dark and light responses,Directly compare the reported changes and sensitivity to scaling.,RA05,active,2026-12-30 08:51:24,validation/retrospective/Adaptation.md
+RA10,Sources,Screen independent preclinical records,"Record actual fields, study overlap and limits.",RA06,planned,2026-12-30 08:51:24,validation/retrospective/Search.md
+RA11,Grading,Recheck the three evidence requirements,Assess all three criteria in each independent source.,RA07 RA08 RA10,planned,2026-12-30 08:51:24,validation/retrospective/Evidence.md
+RA12,Function,Check linked preclinical responses,Compare raw and relative changes within keyed right eyes.,RA05,planned,2026-12-30 08:51:24,validation/retrospective/Animal.md
+RA13,Methods,Test individual mouse influence,Check whether an admissible bilateral deletion changes the direction.,RA09,planned,2026-12-30 08:51:24,validation/retrospective/Influence.md
+RA14,Lead,Build a retrospective review for Bristol,"Run a local comparison with explicit eligibility, weights and exclusions.",RA05 RA07 RA08,planned,2026-12-30 08:51:24,validation/retrospective/Use.md
+RA15,Methods,Check the independent calculations,Replay the public results and test the tool on withheld cases.,RA11 RA12 RA13 RA14,planned,2026-12-30 08:51:24,validation/retrospective/Checks.md
+RA16,Lead,Decide which Bristol question to take forward,Give one bounded use case and stopping rule.,RA11 RA12 RA13 RA14,planned,2026-12-30 08:51:24,validation/retrospective/README.md
+RA17,Release,Verify the public handoff,Test the exact public download and retain the three open questions unless met.,RA15 RA16,planned,2026-12-30 08:51:24,validation/retrospective/Release.md
 Q1,External,Verified same-eye export,"Independent animal, eye, visit and endpoint keys with separate expert assessments of inflammation and structural damage at both visits",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked visibility grades and comparable field coverage in the same eyes at each visit,T3,external,2026-12-28 04:16:55,fields/README.md
 Q3,External,Functional endpoint,"Quality-qualified repeat absolute ERGs linked to those same eyes with matched measures, settings, reference and units over time",F2 M3,external,2026-12-28 04:16:55,mouse/README.md

@@ -1,5 +1,7 @@
 # Did an independent archive close the same-eye gaps?
 
+**Later on 30 December.** The [publisher attachment was recovered](../../../retrospective/shayan/README.md). We verified the body-weight and cell-analysis figures. It contains no eye-level crosswalk. The access record below refers to the earlier check. [Assignment limitation](../../../retrospective/Assignment.md).
+
 **30 December 2026 UTC. No direct closure.** Two open workbooks add practical checks. In a mouse uveitis study, blindly joining the rows gives the *largest possible positive* association between two blinded scores in both groups. In an independent aging-rat archive, two additional zero columns can reverse the direction of a control ERG summary. The [electrical simulation](Control.md) then asks how much discrepancy remains under *every* possible cross-date pairing.
 
 [Eligibility rules](../../../PLAN.md) · [Queries and access receipts](receipts.csv) · [Bibliographic matches](screen.csv) · [Control replay](Methods.md)

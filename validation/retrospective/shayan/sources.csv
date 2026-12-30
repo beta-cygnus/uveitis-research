@@ -1,0 +1,5 @@
+id,time_utc,status,format,bytes,sha256,url
+nih_xml,2026-12-30T08:47:15+00:00,200,xml,111607,a9bf0031229382dca5e8f918ea6149a61029f87a8bf645d61eb1df68fff5353e,https://pmc-oa-opendata.s3.amazonaws.com/PMC13842756.1/PMC13842756.1.xml
+pmc_sd1,2026-12-30T08:47:15+00:00,200,html,1817,b6d4d34e5358a86f45a1b34081b61ed947764d1b37c6896b775f7d7b7f7cf519,https://pmc.ncbi.nlm.nih.gov/articles/instance/13842756/bin/NIHMS2223742-supplement-1.pdf
+metadata,2026-12-30T08:47:16+00:00,200,xml,1873,7224a27863720d1e9dfbd22f3842c5b60bcf57f08b05414dfbf4cf353a61d92c,https://api.elsevier.com/content/article/PII:S0014483526004689?httpAccept=text/xml
+publisher,2026-12-30T08:47:16+00:00,200,pdf,362439,d84782720baaa2bf343d0d77035a870c77bfb239da82405a366ff5438e28541e,https://ars.els-cdn.com/content/image/1-s2.0-S0014483526004689-mmc1.pdf

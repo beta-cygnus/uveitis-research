@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Read the Shayan supplement and verify the assignment unit
+
+The three-page [publisher attachment](validation/retrospective/shayan/README.md) contains two supplementary figures. No eye roster or waveform table is present. The author manuscript explicitly describes [one randomized cage per diet](validation/retrospective/Assignment.md). Eye-level records can inform measurement comparisons, but they cannot separate the two cages from diet. The authors acknowledge this limit.
+
+The [retrospective plan](validation/retrospective/Plan.md) tests the dark versus light b-wave contrast directly and sets the limits for comparisons in other sources. [Current tasks](TASKS.md) preserve the original three external requirements. No lab contact or data transfer is involved.
+
 ## 30 December 2026 · Bound the remaining four-worker scheduling gain
 
 The [work bound](validation/next/limits/ReleaseTiming.md#how-much-more-could-ordering-alone-save) leaves under 0.20 seconds inside the driver in each priority run if recorded job lengths stay fixed. This is less than 0.8% of driver time. The [task register](TASKS.md) now assigns separate roles for the roster, grading, field review and ERG checks if a suitable independent archive appears. All three evidence questions remain open. The released software and its measurements are unchanged.

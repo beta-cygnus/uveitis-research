@@ -1,5 +1,7 @@
 # Shayan follow-up on denominator evidence
 
+**30 December update.** [The publisher PDF has now been read](retrospective/shayan/README.md). Its contents match the cited topics, with no eye records. Retain the [cage-level assignment](retrospective/Assignment.md) in all inferences. The earlier access notes below describe the original search.
+
 **The authors explicitly report one cohort, no excluded mice or eyes and no technical failures requiring exclusion.** See Animals (P9) in the [NIH manuscript XML](https://pmc-oa-opendata.s3.amazonaws.com/PMC13842756.1/PMC13842756.1.xml). Statistical analysis (P18) describes five matched mice per group, both eyes averaged at each time. Captions P39–P41 distinguish eye dots from mouse-level summaries. These statements support ten eyes as the intended denominator. They cannot verify every eye × visit result or supply cross-panel linkage. Fewer distinct marker locations alone cannot establish attrition.
 
 ## Can bilateral averaging explain the discrepancy?

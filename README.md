@@ -1,6 +1,10 @@
 # Same-eye evidence in preclinical uveitis
 
-**[Download Bristol lab kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.30-waves/Bristol-Wave-Kit.zip) · [Start the Bristol review](START-WAVES.md) · [One-page lab note](Waves.pdf) · [Download Waves](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.30-waves/Waves.html) · [Download Peak](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.30-waves/Peak.html) · [Evidence and limits](validation/next/limits/README.md) · [Current graph](Limits.svg) · [Tasks](TASKS.md) · [Updates](UPDATES.md)**
+**[Current retrospective comparison](validation/retrospective/Plan.md) · [Active tasks](TASKS.md)**
+
+[Shayan’s publisher supplement](validation/retrospective/shayan/README.md) contains no eye roster. The [assignment check](validation/retrospective/Assignment.md) confirms one cage per condition, a limitation the authors acknowledge. Compare recorded changes descriptively. An eye key would improve the measurement analysis, but the two cages cannot identify a diet effect independently of cage differences.
+
+**[Download Bristol lab kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.30-waves/Bristol-Wave-Kit.zip) · [Start the Bristol review](START-WAVES.md) · [One-page lab note](Waves.pdf) · [Download Waves](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.30-waves/Waves.html) · [Download Peak](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.30-waves/Peak.html) · [Evidence and limits](validation/next/limits/README.md) · [Earlier wave graph](Limits.svg) · [Tasks](TASKS.md) · [Updates](UPDATES.md)**
 
 **Could a recording difference change a sentence about retinal function?** The offline worksheet checks group means, individual eyes and a comparison across two disease backgrounds. All three views include examples and keep data local. The [proposed Bristol pilot](validation/next/limits/bristol/Decision.md) needs one existing comparison whose interpretation could change. No new animal work or remote upload is required. [Peak](validation/next/limits/threshold/README.md) adds a separate peak-error check with two fictional rosters that have identical group means and different conclusions.
 
