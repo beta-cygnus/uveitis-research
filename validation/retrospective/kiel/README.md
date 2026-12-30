@@ -4,7 +4,7 @@
 
 [Markus Stöcker’s dissertation at Kiel University](https://macau.uni-kiel.de/servlets/MCRFileNodeServlet/macau_derivate_00005086/Dissertation_MSt%C3%B6cker_2022.pdf#page=78) provides mouse, eye, visit, group, fundus grade, behavioural acuity and contrast. We matched those labels within this independent EAU study. It supplies **behavioural visual function**. It has no corresponding individual ERG series, independent injury grades or masked field-visibility judgments.
 
-**A different reference date changes the wording.** All eight returning eyes were below their day-10 acuity at day 18. Their average nevertheless increased from day 13 even allowing for floor values and leaving out any one mouse. [Reference-date check](Behavior.md) · [What OCT can add](OCT.md) · [Effect of conflicting tables](Sensitivity.md) · [Related EAU reports](Search.md)
+**A different reference date changes the wording.** All eight returning eyes were below their day-10 acuity at day 18. Their average nevertheless increased from day 13 even allowing for floor values and leaving out any one mouse. [What happens to failed contrast tests?](Contrast.md) · [Reference-date check](Behavior.md) · [What OCT can add](OCT.md) · [Effect of conflicting tables](Sensitivity.md) · [Related EAU reports](Search.md)
 
 ## Who contributed?
 

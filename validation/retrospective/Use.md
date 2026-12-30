@@ -16,6 +16,10 @@ The [Kiel behavioural series](kiel/README.md) illustrates why the reference date
 
 The page makes no external requests or application storage writes. It has no file upload. Use coded data in a permitted local browser without third-party extensions. The browser, clipboard, print destination and operating system remain outside the page's control. A printout omits pasted rows and identifiers but still contains potentially sensitive small counts. Review it locally. Do not paste identifiable observations or commit private records to the repository.
 
+## A separate autoimmune uveitis comparison
+
+In **Kiel EAU** the same [eight mouse eyes](kiel/README.md) contribute throughout. Compare day 18 first with day 13 and then day 10. The day 13 to 18 fundus grouping stays fixed. Choose **Omit any one** to show the [range of four whole-mouse exclusions](kiel/Behavior.md). Read the contrast comparison twice, treating failures as unordered or as worse than all measured results. **Allow a floor** varies the lowest printed level. This is a [sensitivity analysis of detection limits](kiel/Contrast.md). It does not turn failed tests into measured thresholds. The printed medians comparison always uses days 13 and 18 and is labelled separately.
+
 ## One row per eye in a preverified interval
 
 Use a plain comma-separated table, one exact header and one response per run. Extra columns and quoted CSV are unsupported. Use the built-in templates. Preserve incomplete rows for the denominator. Columns ending in 0 and 1 refer to the earlier and later measurements. Units must be consistent. The tool cannot discover a side swap or a different field mislabeled with the same code.

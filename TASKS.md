@@ -1,10 +1,10 @@
 # Bristol · Retrospective comparisons in the same eye
 
-**2026-12-30 09:48 UTC** · 13 of 17 complete · 1 active · 3 planned · 0 of 3 external requirements met.
+**2026-12-30 09:54 UTC** · 14 of 17 complete · 2 active · 1 planned · 0 of 3 external requirements met.
 
 [Review criteria](validation/PLAN.md) · [Study plan](validation/retrospective/Plan.md) · [Supplement](validation/retrospective/shayan/README.md) · [Assignment unit](validation/retrospective/Assignment.md) · [Register](tasks.csv) · [Updates](UPDATES.md)
 
-This register has 189 completed tasks and 3 external entries among 196 records. Earlier entries appear below as dated history.
+This register has 190 completed tasks and 3 external entries among 196 records. Earlier entries appear below as dated history.
 
 Q1 needs separate expert ratings of inflammation and injury at both visits. Q2 needs independently masked visibility assessments of comparable fields. Q3 needs qualified absolute ERGs repeated in those same eyes. A different species or cohort can test a method without satisfying this joint target.
 
@@ -33,7 +33,7 @@ flowchart LR
     RA05 --> RA09
     RA10["RA10 · Screen independent preclinical records"]:::done
     RA06 --> RA10
-    RA11["RA11 · Recheck the three evidence requirements"]:::active
+    RA11["RA11 · Recheck the three evidence requirements"]:::done
     RA07 --> RA11
     RA08 --> RA11
     RA10 --> RA11
@@ -45,12 +45,12 @@ flowchart LR
     RA05 --> RA14
     RA07 --> RA14
     RA08 --> RA14
-    RA15["RA15 · Check the independent calculations"]:::planned
+    RA15["RA15 · Check the independent calculations"]:::active
     RA11 --> RA15
     RA12 --> RA15
     RA13 --> RA15
     RA14 --> RA15
-    RA16["RA16 · Decide which Bristol question to take forward"]:::planned
+    RA16["RA16 · Decide which Bristol question to take forward"]:::active
     RA11 --> RA16
     RA12 --> RA16
     RA13 --> RA16
@@ -75,12 +75,12 @@ flowchart LR
 | RA08 | done | Function | **[Test completeness of the ERG and OCT join](validation/retrospective/Coverage.md)** · Compare the full roster to matched and complete rows. | RA04 |
 | RA09 | done | Lead | **[Compare dark and light responses](validation/retrospective/Adaptation.md)** · Directly compare the reported changes and sensitivity to scaling. | RA05 |
 | RA10 | done | Sources | **[Screen independent preclinical records](validation/retrospective/Search.md)** · Record actual fields, study overlap and limits. | RA06 |
-| RA11 | active | Grading | **Recheck the three evidence requirements** · Assess all three criteria in each independent source. | RA07 RA08 RA10 |
+| RA11 | done | Grading | **[Recheck the three evidence requirements](validation/retrospective/Evidence.md)** · Assess all three criteria in each independent source. | RA07 RA08 RA10 |
 | RA12 | done | Function | **[Check linked preclinical responses](validation/retrospective/Animal.md)** · Compare raw and relative changes within keyed right eyes. | RA05 |
 | RA13 | done | Methods | **[Test individual mouse influence](validation/retrospective/Influence.md)** · Check whether an admissible bilateral deletion changes the direction. | RA09 |
 | RA14 | done | Lead | **[Build a retrospective review for Bristol](validation/retrospective/Use.md)** · Run a local comparison with explicit eligibility, weights and exclusions. | RA05 RA07 RA08 |
-| RA15 | planned | Methods | **Check the independent calculations** · Replay the public results and test the tool on withheld cases. | RA11 RA12 RA13 RA14 |
-| RA16 | planned | Lead | **Decide which Bristol question to take forward** · Give one bounded use case and stopping rule. | RA11 RA12 RA13 RA14 |
+| RA15 | active | Methods | **Check the independent calculations** · Replay the public results and test the tool on withheld cases. | RA11 RA12 RA13 RA14 |
+| RA16 | active | Lead | **Decide which Bristol question to take forward** · Give one bounded use case and stopping rule. | RA11 RA12 RA13 RA14 |
 | RA17 | planned | Release | **Verify the public handoff** · Test the exact public download and retain the three open questions unless met. | RA15 RA16 |
 
 ---

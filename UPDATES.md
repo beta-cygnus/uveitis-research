@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Test the visit, failed measurements and a third electrical time point
+
+The [offline review](Review.html) adds Kiel EAU with two reference dates, whole-mouse exclusions and both failure rules. [All eight returning eyes](validation/retrospective/kiel/Contrast.md) contribute to the median change limits. Failed tests can leave the day 13 direction unresolved. Corrected rounding of one earlier-reference [omission endpoint](validation/retrospective/kiel/Behavior.md) from −0.0869 to −0.0868 cpd. In a different [49-eye mouse archive](validation/retrospective/grades/orlans/Trajectory.md), four eyes show shorter-interval b-wave and peak disagreement despite agreement from month 1 to 6. The Shayan [week-10 chart model](validation/retrospective/directcheck/Radius.md) admits a reversal at about 2.203 pixels. This is conditional on the chosen SEM and axis model. [Three external requirements](validation/retrospective/Evidence.md) remain open. [Parallel replay protocol](validation/retrospective/TimingPlan.md).
+
 ## 30 December 2026 · Tighten Shayan limits and separate accepted recordings
 
 [Printed group means](validation/retrospective/directcheck/Anchored.md) raise the week-12 lower bound after excluding one possible Reg mouse from +1.60 to +12.40 µV at four pixels. With one hypothetical omission per group the [week-10 bound](validation/retrospective/directcheck/Sharp.md) depends on the reported errors. No actual mouse was identified. The [search register](validation/retrospective/Search.md) separates 213 identifiers from retrieved tables, including 16 eyes with recorded vitreous cells despite zero haze. The [offline review](Review.html) now separates trace acceptance, both signal directions and group-specific comparisons. [Four independent checks](validation/retrospective/tool/Guards.md) cover sign changes from selection and pooling. The three external questions remain open.

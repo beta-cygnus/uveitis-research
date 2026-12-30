@@ -33,6 +33,24 @@ const cases=JSON.parse(fs.readFileSync(path.join(__dirname,'cases.json'),'utf8')
         await fit()
       }
     }
+    await click('#kiel')
+    assert.equal(await page.isVisible('#study'),false)
+    for(const day of [10,13])for(const omit of [0,1]){
+      await click('[data-day="'+day+'"]')
+      await click('[data-omit="'+omit+'"]')
+      const bound=await text('[data-band="all"] .kValue')
+      assert.equal(bound,(day===10?['−0.1949 to −0.1796','−0.2395 to −0.1275']:['+0.065 to +0.126','+0.0205 to +0.1832'])[omit])
+      for (const floor of [0,1]){
+        await click('[data-floor="'+floor+'"]')
+        const unordered=await text('[data-contrast="0"]')
+        const ranked=await text('[data-contrast="1"]')
+        assert(unordered.includes(day===13 || (omit && floor)?'Either direction':'More required'),unordered)
+        assert(ranked.includes(day===10?'More required':omit && floor?'Either direction':'Less required'),ranked)
+        if(day===10&&!omit)assert(unordered.includes('+5.885 to +41.375'),unordered)
+        if(day===13&&!omit)assert(ranked.includes('≤ −13.275'),ranked)
+        await fit()
+      }
+    }
     await click('#review');await click('#demo')
     assert.match(await text('#answers'),/Fictional example/)
     assert.match(await text('#answers'),/1 eye in 1 animal shows/)
@@ -83,6 +101,6 @@ const cases=JSON.parse(fs.readFileSync(path.join(__dirname,'cases.json'),'utf8')
   await page.reload()
   assert.equal(await page.inputValue('#raw'),'')
   assert.deepEqual(issues,[])
-  console.log('PASS 4 widths, all 9 reference settings, extended review, both headers, 24 fixtures, print, invalidation, no external requests or storage')
+  console.log('PASS 4 widths, 9 Oxford and 8 Kiel settings, extended review, both headers, 24 fixtures, print, invalidation, no external requests or storage')
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1})

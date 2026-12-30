@@ -23,7 +23,9 @@ Average changes within animal in each subset, then weight the represented animal
 | Day 13 to 18 | Other | +0.0155 to +0.0765 | −0.0533 to +0.1375 |
 | Day 13 to 18 | Gap | +0.0303 to +0.1727 | −0.0307 to +0.2135 |
 | Day 10 to 18 | All | −0.1949 to −0.1796 | −0.2395 to −0.1275 |
-| Day 10 to 18 | Gap | −0.0308 to +0.0098 | −0.0869 to +0.0913 |
+| Day 10 to 18 | Lower score | −0.2345 to −0.2142 | −0.2905 to −0.1533 |
+| Day 10 to 18 | Other | −0.2240 to −0.2037 | −0.3055 to −0.1375 |
+| Day 10 to 18 | Gap | −0.0308 to +0.0098 | −0.0868 to +0.0913 |
 
 Numbers are rounded. Each deletion removes one mouse from both subsets together and recalculates weights. Two of four deletions allow either sign for the day 13 gap. Among the four lower-score eyes three moved from below detection to measurable acuity. The fourth was below detection twice, leaving its direction unknown. These ranges describe sensitivity to censoring and selection, without accounting for measurement error or population sampling.
 
@@ -34,6 +36,6 @@ Numbers are rounded. Each deletion removes one mouse from both subsets together 
 - Day 13 has two numerical thresholds in 16 EAU eyes. Day 18 has six in eight eyes. Just two eyes have thresholds on both dates. Neither has a lower fundus score. One threshold improved and one was unchanged.
 - Day 10 and day 18 have six paired thresholds. Five worsened and one was unchanged. The three reportable pairs in the lower-score subset all worsened.
 
-The archive can show recovery of the ability to report a threshold. It cannot quantify a contrast improvement from an unmeasurable day 13 value.
+The [failed-test analysis](Contrast.md) tests two ways of handling the unmeasured thresholds. The archive can show recovery of the ability to report a threshold. It cannot quantify a contrast improvement from an unmeasurable day 13 value.
 
 Run `python -B -S behavior.py` to display the frozen bounds. With pypdf installed, `python -B behavior.py --pdf Stoecker.pdf` checks the document and independent reading hashes, recomputes the bounds with fractions and verifies paired counts. [The checker](behavior.py) exports no individual rows.

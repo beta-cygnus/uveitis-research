@@ -4,6 +4,8 @@
 
 For Bristol, this changes the question to ask of an existing report. Does keeping the estimated peak alongside the b-wave change the direction of the result for this specific strength, eye and interval? Here it does not at DA10. The imaging tables support a separate conditional count, with no documented link between a particular electrical trace and a particular structural change.
 
+A [three-date comparison](Trajectory.md) checks whether a result at months 1 and 3 holds at month 6. On the same 49 eyes eligible across three dates and two strengths, the changes agree end to end but four eyes show opposing directions in shorter intervals.
+
 ## Which eyes and dates?
 
 [Orlans et al. (2021)](https://doi.org/10.1038/s41467-021-25204-3) report an Oxford mouse study of inherited retinal degeneration. [Supplementary Figures 3 and 4, PDF pages 5–6](https://pmc-oa-opendata.s3.amazonaws.com/PMC8368061.1/41467_2021_25204_MOESM1_ESM.pdf#page=5) specify visits, sides and two cohorts of 17 mice. Use months **1 and 3** in both cohorts. Month 1 is a follow-up, not an untreated baseline.
