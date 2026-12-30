@@ -133,19 +133,19 @@
 </g>
 <text x="46" y="734" font-size="26" font-weight="700" fill="#854507" text-anchor="start" letter-spacing="0">Three questions still need independent records</text>
 <text x="1494" y="734" font-size="18" font-weight="400" fill="#405d70" text-anchor="end" letter-spacing="0">Completing a calculation cannot supply a missing observation.</text>
-<g id="Q1" data-status="external" data-requires="F1 T1"><title>Verified same-eye export · One independent archive with eligible animal, eye, visit and exact endpoint keys Requires F1 T1</title>
+<g id="Q1" data-status="external" data-requires="F1 T1"><title>Verified same-eye export · Independent animal, eye, visit and endpoint keys with separate expert assessments of inflammation and structural damage at both visits Requires F1 T1</title>
 <rect x="46" y="754" width="464" height="103" rx="10" fill="#fff6e7" stroke="#e3c38d" stroke-width="1.4"/>
 <text x="64" y="783" font-size="15" font-weight="700" fill="#854507" text-anchor="start" letter-spacing="0.6">Q1  /  EXTERNAL</text>
 <text x="64" y="812" font-size="21" font-weight="700" fill="#123246" text-anchor="start" letter-spacing="0">Same eye and interval</text>
 <text x="64" y="837" font-size="17" font-weight="400" fill="#405d70" text-anchor="start" letter-spacing="0">Separate inflammation and injury at both visits.</text>
 </g>
-<g id="Q2" data-status="external" data-requires="T3"><title>Visibility evidence · Independent masked grades and comparable field coverage at each visit Requires T3</title>
+<g id="Q2" data-status="external" data-requires="T3"><title>Visibility evidence · Independent masked visibility grades and comparable field coverage in the same eyes at each visit Requires T3</title>
 <rect x="538" y="754" width="464" height="103" rx="10" fill="#fff6e7" stroke="#e3c38d" stroke-width="1.4"/>
 <text x="556" y="783" font-size="15" font-weight="700" fill="#854507" text-anchor="start" letter-spacing="0.6">Q2  /  EXTERNAL</text>
 <text x="556" y="812" font-size="21" font-weight="700" fill="#123246" text-anchor="start" letter-spacing="0">Comparable visibility</text>
 <text x="556" y="837" font-size="17" font-weight="400" fill="#405d70" text-anchor="start" letter-spacing="0">Confirm the field and obtain masked rereads.</text>
 </g>
-<g id="Q3" data-status="external" data-requires="F2 M3"><title>Functional endpoint · Quality-qualified linked amplitudes with the same measure and units over time Requires F2 M3</title>
+<g id="Q3" data-status="external" data-requires="F2 M3"><title>Functional endpoint · Quality-qualified repeat absolute ERGs linked to those same eyes with matched measures, settings, reference and units over time Requires F2 M3</title>
 <rect x="1030" y="754" width="464" height="103" rx="10" fill="#fff6e7" stroke="#e3c38d" stroke-width="1.4"/>
 <text x="1048" y="783" font-size="15" font-weight="700" fill="#854507" text-anchor="start" letter-spacing="0.6">Q3  /  EXTERNAL</text>
 <text x="1048" y="812" font-size="21" font-weight="700" fill="#123246" text-anchor="start" letter-spacing="0">Retinal function</text>
