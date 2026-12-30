@@ -1,0 +1,100 @@
+'use strict';
+const {chromium}=require('playwright'),assert=require('node:assert/strict');
+const {pathToFileURL}=require('url'), path=require('node:path');
+const root=path.resolve(__dirname,'../../..');
+const url=pathToFileURL(path.resolve(process.argv[2]||path.join(root,'Waves.html'))).href;
+const capture=process.argv[3];
+(async()=>{
+  const browser=await chromium.launch({headless:true,executablePath:process.env.OCT_CHROME||undefined,
+    args:['--disable-background-networking','--disable-gpu']});
+  const errors=[],requests=[];
+  try{
+    const page=await browser.newPage({offline:true,viewport:{width:1280,height:960}});
+    page.on('pageerror',e=>errors.push(e.message));
+    page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
+    page.on('request',r=>{if(r.url()!==url)requests.push(r.url())});
+    await page.goto(url,{waitUntil:'load'});
+    const text=id=>page.locator('#'+id).innerText();
+    const state=()=>page.locator('#out').getAttribute('data-state');
+    const check=async (name)=>{
+      const over=await page.evaluate(()=>{
+        const all=[...document.querySelectorAll('header,main,section,th,td,button,input,select,h1,h2,p,details,summary,label')];
+        return all.filter(e=>e.getBoundingClientRect().width>0 && (
+          e.getBoundingClientRect().right>innerWidth+1 || e.getBoundingClientRect().left< -1 ||
+          (e.scrollWidth>e.clientWidth+2 && !['SELECT'].includes(e.nodeName))))
+          .map(e=>[e.tagName,e.id,e.scrollWidth,e.clientWidth]);
+      });
+      assert.deepEqual(over,[],name+JSON.stringify(over));
+      assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+    };
+    const cases=[
+      ['split','over','40.58 µV'],['split8','stop',''],['ou','fit','6.33 µV'],
+      ['ou45','stop',''],['mixed','over','4.00 µV'],['plain','fit','0.00 µV'],['own','incomplete','']
+    ];
+    let n=0;
+    for (let w of [1280,1000,810,768,600,430,375,320]){
+      await page.setViewportSize({width:w,height:960});
+      for(const [key,st,amt] of cases){
+        await page.selectOption('#sample',key);
+        assert.equal(await state(),st,key);
+        if(amt)assert.equal(await text('amount'),amt);
+        if(st==='over'||st==='fit'){
+          await page.locator('#fitdata summary').click();
+          assert(await page.locator('#witness').isVisible());
+        }
+        await check(key+' '+w);
+        if(capture && key==='split' && [1280,375,320].includes(w)){
+          await page.screenshot({path:path.join(capture,'Waves'+w+'.png'),fullPage:true});
+        }
+        n++;
+      }
+    }
+    await page.selectOption('#sample','mixed');
+    await page.check('#common');
+    assert.equal(await text('amount'),'4.00 µV');
+    await page.selectOption('#sample','split');
+    await page.check('#common');
+    assert.equal(await state(),'stop');
+    await page.check('#distinct');
+    await page.fill('#budget','41');
+    assert.equal(await state(),'fit');
+    await page.fill('#budget','40.58');
+    assert.equal(await state(),'over');
+    assert.match(await text('reason'),/rounding/);
+    await page.fill('#gain','0.95');
+    assert.equal(await state(),'incomplete');
+    assert(await page.locator('#print').isDisabled());
+    await page.fill('#gain','1.15');
+    await page.fill('#r0a','-100');assert.equal(await state(),'incomplete');
+    assert.equal(await page.inputValue('#sample'),'own');
+    await page.fill('#r0a','1000');
+    assert(await page.locator('#negative').isVisible());
+    await page.click('#clear');
+    assert.equal(await state(),'incomplete');
+    for(const id of ['witness','changes','amount','fitnote','equal','negative']){
+      assert.equal(await page.locator('#'+id).textContent(),'');
+    }
+    assert.equal(await page.locator('input:focus').getAttribute('id'),'r0a');
+    for(const [i,v] of ['100','110','5','15','1','11','1','11','1','94'].entries()){
+      await page.fill('#'+['r0a','r0b','r1a','r1b','v0a','v0b','v1a','v1b','gain','budget'][i],v);
+    }
+    assert.equal(await text('amount'),'94.00 µV');
+    assert.equal(await text('ribbon'),'On the boundary');
+    if(capture){
+      await page.setViewportSize({width:1280,height:960});
+      for(const key of ['split','split8','ou','ou45','plain','mixed']){
+        await page.selectOption('#sample',key);
+        await page.pdf({path:path.join(capture,'print-'+key+'.pdf'),format:'A4'});
+        assert.equal(await page.locator('.printedValue').count(),0);
+      }
+    }
+    await page.emulateMedia({media:'print'});
+    assert(await page.locator('#reportLabel').isVisible());
+    assert.equal(await page.evaluate(()=>localStorage.length+sessionStorage.length),0);
+    await page.emulateMedia({media:'screen'});
+    await page.reload();
+    assert.equal(await state(),'over');
+    assert.deepEqual(errors,[]);assert.deepEqual(requests,[]);
+    console.log('PASS',n,'offline example layouts, exact boundary and modes, validation, clearing, no external requests');
+  }finally{await browser.close();}
+})().catch(err=>{console.error(err);process.exitCode=1;});

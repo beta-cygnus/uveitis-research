@@ -1,0 +1,17 @@
+"""Build or verify the offline paired ERG worksheet. No remote assets."""
+from pathlib import Path
+import sys
+
+here=Path(__file__).resolve().parent
+text=(here/"screen.html").read_text(encoding="utf8")
+for key in ("core","ui"):
+    tag="/* "+key.upper()+" */"
+    if text.count(tag)!=1:
+        raise ValueError("Unexpected placeholder")
+    text=text.replace(tag,(here/(key+".js")).read_text(encoding="utf8").strip())
+target=here.parents[2]/"Waves.html"
+if "--write" in sys.argv:
+    target.write_text(text,encoding="utf8",newline="\n")
+if text!=target.read_text(encoding="utf8"):
+    raise ValueError("Rebuild the worksheet")
+print("PASS offline paired ERG worksheet, bytes",len(text.encode()))

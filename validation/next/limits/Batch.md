@@ -1,6 +1,6 @@
 # How fast is the two-wave simulation?
 
-**Use four local workers and the early peak check.** The revised replay took a median **3.12 seconds** versus 11.18 seconds on one worker. That is **3.59×** with 89.7% parallel efficiency. Both implementations checked the same 144 rows of results against the reference. There is no charge for remote compute. These measurements concern local software only.
+**Use four local workers and the early peak check.** The revised replay took a median **3.12 seconds** versus 11.18 seconds on one worker. That is **3.59×** with 89.7% parallel efficiency. Both implementations checked the same 144 rows of results against the reference. There is no charge for remote compute. These measurements concern local software only. The timer starts with chart inputs already imported. It covers loading controls, preparing cases, running the workers and checking the combined result.
 
 [Original timing plan](https://github.com/beta-cygnus/uveitis-research/blob/72e47259c1f7f26387f565f27cce417685719bcc/validation/next/limits/BatchPlan.md) · [Revised timing plan](FastPlan.md) · [Original timings](batch.json) · [Paired comparison](compare.json) · [Revised timings](fast.json) · [Task schedule](Schedule.md)
 

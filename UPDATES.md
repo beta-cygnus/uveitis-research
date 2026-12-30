@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Offline ERG review and the owner bottleneck
+
+The [worksheet](Waves.html) checks a paired a- and b-wave comparison from eight group means. [Start with the counterexample](validation/next/limits/handoff/README.md). Gain differences between eyes produce a 4 µV minimum in the group model with no actual trough shift. A [second source check](validation/next/limits/recheck/Standalone.md) rules out using another workbook to calibrate trough errors. All three independent validation questions remain open.
+
+The [updated graph](Limits.svg) tracks 16 of 19 tasks complete with 36 dependencies. The [independent schedule check](validation/next/limits/speedreview/README.md) shows why a fourth slot saves one of eight equal stages only if a task is delegated. The [four-worker 3.59× speedup](validation/next/limits/Batch.md) belongs to the checked computation. Agent wall-time improvement is unknown.
+
 ## 30 December 2026 · Speed up all 6,070,680 control assignments and challenge the result
 
 [Revised timing](validation/next/limits/Batch.md) · [Joint control results](validation/next/limits/Population.md) · [Independent proof](validation/next/limits/popreview/README.md) · [Current graph](Limits.svg). Four workers achieved 3.59× on the revised replay. At G=1.15 and a net 20 µV allowance, zero assignments at the brighter setting and 222,350 at the adjacent setting fit both weeks using the first nominal chart reading. The [time restriction](validation/next/limits/drift/README.md) is sensitive to chart precision. The [latest source checks](validation/next/limits/recheck/README.md) found no direct closure. Retain the original eye keys and the status of zero entries.

@@ -1,6 +1,6 @@
 # Does the starting waveform change the answer?
 
-**Yes. Preserve the absolute a and b values at the original flash setting.** In the [Shayan comparison](Contrast.md), we know how the two groups changed. We do not know their initial amplitudes. We asked how often a single recording explanation would remain possible across **all 6,070,680 ordered assignments** of two five-mouse groups from four unrelated wild-type control panels.
+**Yes. Preserve the absolute a and b values at the original flash setting.** In the [Shayan comparison](Contrast.md), we have printed group b changes and chart estimates of a changes. We do not know their initial amplitudes. We asked how often a single recording explanation would remain possible across **all 6,070,680 ordered assignments** of two five-mouse groups from four wild-type control panels from one separate study.
 
 At the brighter of two control levels, no assignment admitted both changes with a net shared shift of at most 20 µV per group and gains from 1/1.15 to 1.15. At the next lower level, **222,350** did at nominal positions. Allowing ±4 pixels raised that count to **1,224,924**. These are the same control mice at different levels. Control choice and chart precision can change which explanations are excluded.
 

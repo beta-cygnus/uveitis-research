@@ -157,23 +157,23 @@ K08,Performance,Verify the expanded graph,Check dependencies and the extra degre
 K07,Review,Reassess practical value,Say what the laboratory could rule out and what remains unknown.,K04 K06,done,2026-12-28 22:19:59,validation/next/calibration/README.md
 K09,Release,Check the published work,Reproduce the new calculations and public release receipts.,K07 K08,done,2026-12-28 22:22:04,validation/next/calibration/Checks.md
 U01,Lead,Set the decision criteria,Name the reported outcome and the conditions that would change a lab decision.,K09,done,2026-12-28 22:37:50,validation/next/limits/PLAN.md
-U02,Source,Check the Shayan records,"Verify public files, marker definitions and limits on the examples.",U01,done,2026-12-28 22:38:48,validation/next/limits/shayan/README.md
 U03,Lead,Look for measured gain,Distinguish electrical calibration from contact and biological variability.,U01,done,2026-12-28 22:43:33,validation/next/limits/Gain.md
 U04,Waveforms,Measure trough sensitivity,Compare readings of an independent stored waveform and check units.,U01,done,2026-12-28 22:43:33,validation/next/limits/markers/README.md
 U05,Evidence,Revisit the three gaps,Check the other leads and independent series against the criteria.,U01,done,2026-12-28 22:43:33,validation/next/limits/evidence/README.md
 U06,Lead,Test the published comparison,Bound the dark response contrast after removing a shared trough.,U01,done,2026-12-28 22:45:46,validation/next/limits/Contrast.md
-U07,Repeat data,Test independent recordings,Show what actual repeat measurements can constrain.,U03,done,2026-12-28 22:52:06,validation/next/limits/repeat/README.md
+U02,Source,Check the Shayan records,"Verify public files, marker definitions and limits on the examples.",U01,done,2026-12-28 22:38:48,validation/next/limits/shayan/README.md
+U07,Repeat data,Test independent recordings,Show what actual repeat measurements can constrain.,U03 U04,done,2026-12-28 22:52:06,validation/next/limits/repeat/README.md
 U08,Methods,Stress the gain assumptions,Find recording differences needed to erase the group comparison.,U06 U03,done,2026-12-28 22:52:06,validation/next/limits/Bounds.md
-U13,Methods,Use one gain for both waves,Check a single explanation against both contrasts.,U07 U08,done,2026-12-30 04:13:24,validation/next/limits/Joint.md
 U14,Evidence,Test scan coverage in Bristol,Use fixed positions across the eligible archive and count exceptions.,U05,done,2026-12-30 04:13:24,validation/next/limits/fit/README.md
-U15,Tool,Make a local decision check,Enable a lab to test two measured groups without uploading data.,U13,active,2026-12-30 04:13:24,validation/next/limits/Use.md
-U16,Methods,Extend to every control split,Compare the common two-wave test with separate endpoints.,U13,done,2026-12-30 04:29:36,validation/next/limits/Population.md
+U11,Performance,Check the schedule,Prove a feasible allocation and compare predicted and actual run times.,U06 U08,done,2026-12-30 04:19:02,validation/next/limits/Schedule.md
+U13,Methods,Use one gain for both waves,Check a single explanation against both contrasts.,U07 U08,done,2026-12-30 04:13:24,validation/next/limits/Joint.md
 U17,Source,Recheck access and new records,Document any source change and identify which questions it could answer.,U02 U05,done,2026-12-30 04:29:36,validation/next/limits/recheck/README.md
 U18,Lab fit,Check a Bristol ERG precedent,Test what a Bristol archive could resolve and what would duplicate prior work.,U14,done,2026-12-30 04:29:36,validation/next/limits/clinic/README.md
+U15,Tool,Make a local decision check,Enable a lab to test two measured groups without uploading data.,U13 U18,done,2026-12-30 04:36:33,validation/next/limits/Use.md
+U16,Methods,Extend to every control split,Compare the common two-wave test with separate endpoints.,U13,done,2026-12-30 04:29:36,validation/next/limits/Population.md
 U19,Audit,Test signed signals and edge cases,Verify a counterexample and independent calculator cases.,U08,done,2026-12-30 04:19:02,validation/next/limits/sign/README.md
-U09,Independent check,Verify numerical claims,Reproduce the bounds and challenge the assumptions.,U04 U15 U02 U16 U19,planned,2026-12-28 22:37:50,validation/next/limits/Checks.md
-U10,Review,Evaluate value for Bristol,Show an actionable use and when to stop.,U14 U15 U04 U02 U17 U18 U16,planned,2026-12-28 22:37:50,validation/next/limits/README.md
-U11,Performance,Check the schedule,Prove a feasible allocation and compare predicted and actual run times.,U06,done,2026-12-30 04:19:02,validation/next/limits/Schedule.md
+U09,Independent check,Verify numerical claims,Reproduce the bounds and challenge the assumptions.,U04 U15 U02 U16 U19,active,2026-12-30 04:36:33,validation/next/limits/Checks.md
+U10,Review,Evaluate value for Bristol,Show an actionable use and when to stop.,U14 U15 U04 U02 U17 U18 U16,active,2026-12-30 04:36:33,validation/next/limits/README.md
 U12,Release,Verify the public package,Check the release against the public commit.,U09 U10 U11,planned,2026-12-28 22:37:50,validation/next/limits/Release.md
 Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
 Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md

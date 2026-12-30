@@ -19,18 +19,22 @@ For a fraction s of serial work and p workers, ideal speedup is `1 / [s + (1−s
 
 ## Exact scheduling result for the current work
 
-With one equally long task per slot and K09 already complete, the path U01 → U03 → U07 → U13 → U15 → U09 → U12 requires seven stages. This allocation respects every dependency, so it **attains that lower bound**.
+With U06 assigned to Methods for a repeat run, one equally long task per slot and K09 already complete, the path U01 → U03 → U07 → U13 → U15 → U09 → U12 requires seven stages. This allocation respects every dependency, so it **attains that lower bound**.
 
 | Stage | Slot 1 | Slot 2 | Slot 3 | Slot 4 |
 |---|---|---|---|---|
 | 1 | U01 | | | |
-| 2 | U03 | U05 | U06 | U02 |
-| 3 | U07 | U08 | U14 | U17 |
-| 4 | U13 | U18 | U04 | U19 |
-| 5 | U15 | U16 | U11 | |
+| 2 | U03 | U04 | U05 | U06 |
+| 3 | U07 | U08 | U14 | U02 |
+| 4 | U13 | U11 | U17 | U18 |
+| 5 | U15 | U16 | U19 | |
 | 6 | U09 | U10 | | |
 | 7 | U12 | | | |
 
+The original owner labels stay in the task log. If they bind, the same lead must do U03 and U06, both needed for U08. Methods also owns U08, U13 and U16 in succession. This gives a lower bound of eight stages via U01 → (U03 then U06) → U08 → U13 → U16 → U09 → U12, attained by moving U06 to stage 3, U08 to stage 4 and the dependent tasks one stage later with available space. With fixed owners four slots therefore give 19/8 = **2.375×**. With delegation the slot numbers above are interchangeable across stages.
+
+[An independent enumeration](speedreview/README.md) checks both schedules including deliberate idle slots. The three new links are prerequisites for accepting the finished outputs. Some preparatory work began earlier. For a conservative replay, treat all links as finish-to-start constraints.
+
 An exhaustive breadth-first search over completed-task sets gives **19, 11, 8 and 7** stages for one through four slots. A fifth slot cannot shorten the path. In this equal-duration model four slots give 19/7 = **2.71×** the serial rate. This is a feasible schedule for the expanded graph. The graph was updated as new questions arose. It is not an elapsed-time reconstruction. The four research roles worked concurrently on sourcing, Bristol applicability, independent numerical checks and integration. There is no controlled serial equivalent of the research effort.
 
-Run `python -B -S schedule.py` here to verify all 19 task nodes and 33 internal edges. `python -B -S clockwork.py` checks the timing record. Add `--measure` for a new run on the local machine. The code verifies both result tables on every observation and prints fresh JSON without replacing the original.
+Run `python -B -S schedule.py` here to verify all 19 task nodes and 36 internal edges. Compared with the initial graph, U07 uses U04 for marked troughs, U11 uses the U08 calculation, and the U15 examples include U18. `python -B -S clockwork.py` checks the timing record. Add `--measure` for a new run on the local machine. The code verifies both result tables on every observation and prints fresh JSON without replacing the original.

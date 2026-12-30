@@ -1,0 +1,17 @@
+animal,eye,visit,step,a_uv,b_uv,accepted
+DEMO_A1,L,0,1,100,300,yes
+DEMO_A1,L,0,2,150,400,yes
+DEMO_A1,L,1,1,100,300,yes
+DEMO_A1,L,1,2,150,400,yes
+DEMO_A2,L,0,1,300,500,yes
+DEMO_A2,L,0,2,350,700,yes
+DEMO_A2,L,1,1,300,500,yes
+DEMO_A2,L,1,2,350,700,yes
+DEMO_B1,L,0,1,100,300,yes
+DEMO_B1,L,0,2,150,400,yes
+DEMO_B1,L,1,1,108,324,yes
+DEMO_B1,L,1,2,162,432,yes
+DEMO_B2,L,0,1,300,500,yes
+DEMO_B2,L,0,2,350,700,yes
+DEMO_B2,L,1,1,276,460,yes
+DEMO_B2,L,1,2,322,644,yes

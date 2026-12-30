@@ -47,7 +47,7 @@ def render():
     rect(0,0,1680,171,"#102f43",r=0)
     txt(40,39,"PRECLINICAL UVEITIS    /    BRISTOL    /    30 DEC 2026",18,"#a6e2d9",650,letter=1)
     txt(38,100,"Same-eye research plan",47,"white",680)
-    txt(41,142,"Four slots reach the seven-stage minimum if tasks take equal time. Arrows mark one longest path.",22,"#cde1e7")
+    txt(41,142,"Seven equal stages if Methods takes U06. Keeping the original owners takes eight.",22,"#cde1e7")
     for i,(key,title,color) in enumerate([("done","COMPLETE","#9aeadb"),("active","ACTIVE","#abd5ff"),("planned","PLANNED","#dfebf0")]):
         x=1278+i*147
         txt(x,81,str(c[key]),45,color,700,"middle")
@@ -80,8 +80,8 @@ def render():
                 svg.append(f'<g data-from="{prev}" data-to="{k}"><path d="M{x-25} {y+62}h20m-7 -6l7 6 -7 6" stroke="#11786f" stroke-width="3" fill="none" stroke-linejoin="round"/></g>')
     rect(980,674,666,116,"#f1f6f7")
     txt(1001,708,"How to read the graph",21,INK,650)
-    txt(1001,740,"Each card lists its direct prerequisites by number.",19)
-    txt(1001,768,"K09 is the prior release. Stage lengths are illustrative.",19)
+    txt(1001,740,"Arrows mark a longest path. Each card lists its inputs.",19)
+    txt(1001,768,"K09 is the prior release. This is an idealized schedule.",19)
     txt(36,852,"External evidence still needed",28,INK,680)
     for i,(key,name,detail) in enumerate([("Q1","Inflammation and injury","Separate grades in the same eye at two visits."),("Q2","Comparable visibility","Masked field readability at both visits."),("Q3","Retinal function","Accepted absolute ERGs linked to those eyes.")]):
         need(sr[key]["status"]=="external","Update external status")

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Paired ERG review · Research worksheet</title>
+<style>
+:root{--paper:#f5f6f3;--card:#fff;--ink:#102f3d;--mute:#516a74;--line:#d6e0e1;--teal:#086558;--aqua:#9eedce;--night:#103343;--orange:#ffe2a9;--soft:#e3f3ed;--link:#194f73}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.47 "Segoe UI",Arial,sans-serif}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(30px,3.5vw,46px)/1.13 Georgia,serif;letter-spacing:-.8px;margin:0 0 10px;text-wrap:balance}
+h2{font-size:20px;font-weight:650;letter-spacing:-.3px}
+h3{font-size:16px}
+main,header{width:min(1150px,94%);margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #bdcdcf;padding:18px 0;gap:10px;flex-wrap:wrap}
+.brand,.actions,.line,.row,.group{display:flex;align-items:center;gap:10px}
+.brand{font-size:18px;font-weight:650}
+.actions{gap:18px;font-size:14px}
+.brand svg{background:var(--teal);border-radius:9px;padding:5px;width:39px;height:39px}
+header span{color:var(--teal);font-weight:600}
+button,select,input{font:inherit;color:inherit;font-variant-numeric:tabular-nums;background:var(--card);max-width:100%;min-width:0}
+button,select,summary{cursor:pointer}
+button{padding:8px 14px;border:1px solid #97b0b2;border-radius:7px;font-weight:600}
+button:hover,summary:hover{color:var(--teal);background:var(--soft)}
+:focus-visible{outline:3px solid #287bc0;outline-offset:3px}
+.intro{padding:24px 0}
+.intro p{color:var(--mute);font-size:17px}
+.layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px;align-items:start}
+.stack{display:grid;gap:16px;min-width:0}
+.panel{padding:24px;border:1px solid var(--line);background:var(--card);border-radius:14px;min-width:0}
+.line{justify-content:space-between;flex-wrap:wrap}
+.small,small,.note{color:var(--mute);font-size:14px;line-height:1.48}
+select,input{border:1px solid #95abad;border-radius:7px;padding:9px 10px;width:100%}
+input{text-align:right;min-height:43px}
+input[aria-invalid=true]{border-color:#ad4816;box-shadow:inset 0 0 0 1px #ad4816}
+select{margin:10px 0}
+.selectline{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:9px}
+.selectline button{font-size:14px;min-height:44px}
+label,.kicker{font-weight:650}
+.kicker{color:var(--teal);font-size:12px;letter-spacing:1.4px;text-transform:uppercase}
+#origin{border-left:3px solid #99cbbb;padding-left:12px;margin-bottom:18px}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;font-size:15px;text-align:right;table-layout:fixed}
+th,td{padding:8px 6px;overflow-wrap:anywhere;vertical-align:middle}
+th{font-weight:600}
+thead{font-size:14px;color:var(--mute)}
+thead th{border-bottom:1px solid var(--line)}
+tr>*:first-child{text-align:left;padding-left:0}
+tr>*:last-child{padding-right:0}
+tr+tr>*{border-top:1px solid #e2e8e7}
+#levels td{padding:5px 3px}
+#levels th:first-child{width:33%}
+#levels input{font-size:15px}
+#levels td:last-child{padding-right:0}
+#levels small{font-size:13px}
+#levels .start>*{border-top:1px solid #b6c8cd}
+.n{font-family:Georgia,serif;color:var(--teal);font-size:22px;font-weight:400}
+.hint{margin-top:11px}
+.controlrow{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:13px 0 12px}
+.controlrow input{margin:5px 0}
+.controlrow label{font-size:15px}
+#interval{font-variant-numeric:tabular-nums}
+fieldset{padding:0;margin:13px 0 0;min-width:0;border:none}
+legend{font-size:14px;font-weight:650;padding:0;margin-bottom:7px}
+.mode{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.mode label{border:1px solid #adbdc1;border-radius:8px;display:flex;align-items:center;padding:10px;gap:6px;font-weight:600;font-size:14px}
+.mode label:has(:checked){background:var(--soft);color:var(--teal);border-color:var(--teal)}
+.mode input{width:17px;min-width:17px;min-height:17px;height:17px;margin:0;accent-color:var(--teal)}
+.result{background:var(--night);color:white;border-color:var(--night);position:relative;overflow-wrap:anywhere}
+.result .kicker{color:var(--aqua)}
+#headline{font:normal 29px/1.2 Georgia,serif;margin:12px 0}
+#amount{font-size:clamp(32px,4vw,50px);font-weight:600;line-height:1.2;letter-spacing:-1px;font-variant-numeric:tabular-nums;margin:14px 0 2px}
+#reason{color:#e6f0f1;margin-top:12px}
+#descriptor{color:#c9dce0;font-size:14px}
+#ribbon{font-size:13px;font-weight:650;background:#255162;padding:4px 10px;border-radius:6px}
+.result[data-state=over] #ribbon{background:var(--orange);color:#70450e}
+.result[data-state=fit] #ribbon{background:var(--aqua);color:#11473d}
+.result[data-state=stop] #ribbon{background:#ecd8fa;color:#5f3272}
+.result .compare{margin-top:16px;color:#d5e7e9;font-size:14px;border-top:1px solid #50707b;padding-top:13px}
+.breakdown h2{margin-bottom:7px}
+#summary th:first-child{width:29%}
+#summary tr:last-child{background:#edf6f2}
+#summary tr:last-child>*{font-weight:650;color:#115b4e}
+#summary tr:last-child th{padding-left:4px}
+#summary tr:last-child td:last-child{padding-right:4px}
+#summary th,#summary td{padding-top:10px;padding-bottom:10px}
+#assumptions{margin-top:14px}
+details{min-width:0}
+summary{font-weight:650;padding:7px 0;color:var(--link)}
+details p{margin:7px 0;font-size:14px}
+#fitdata{border-top:1px solid var(--line);margin-top:15px;padding-top:8px}
+#fitdata table{font-size:14px}
+#fitdata th:first-child{width:37%}
+.warning{padding:10px 12px;border:1px solid #d9c098;background:#fffaee;border-radius:8px;color:#684515;font-size:14px;margin-top:12px}
+.guide{margin:19px 0;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.guide h3{margin-bottom:5px}
+footer{font-size:13px;color:var(--mute);padding:18px 0 26px;border-top:1px solid #c2d2d4}
+#reportLabel,.printedValue{display:none}
+#interval{overflow-wrap:anywhere}
+@media(max-width:940px){.layout{gap:15px}.panel{padding:18px}.intro{padding:20px 0}.controlrow{gap:9px}table{font-size:14px}.mode label{font-size:13px}.actions{gap:10px}}
+@media(max-width:800px){main,header{width:min(620px,94%)}.layout,.guide{grid-template-columns:1fr}.guide{gap:14px}.stack{gap:14px}.intro p{font-size:16px}#levels input{font-size:16px}.result{padding:22px}}
+@media(max-width:485px){.panel{padding:14px}.intro h1{font-size:30px}.brand{font-size:16px}.brand svg{width:32px;height:32px}.actions span{display:none}.actions button{min-height:44px}.mode label{font-size:13px;padding:9px 6px}.selectline{grid-template-columns:1fr}.selectline button{margin-bottom:9px}.group{flex-wrap:wrap}.controlrow{grid-template-columns:1fr}.controlrow label{display:grid;grid-template-columns:1fr 38%;align-items:center;gap:8px}#levels input{padding:8px 5px}thead{font-size:13px}#levels th:first-child{width:35%}th,td{padding-left:3px;padding-right:3px}.mode{grid-template-columns:1fr}.mode label{min-height:44px}#summary th,#summary td{font-size:13px}.brand{gap:6px}#summary th:first-child{width:27%}}
+@media screen and (max-width:400px){#levels th:first-child{width:27%}#levels input{padding:8px 3px}}
+@media screen and (max-width:349px){#levels th:first-child{width:22%}#levels tbody th{font-size:13px}#levels input{font-size:16px;letter-spacing:-.25px}#levels thead th{font-size:12px}#summary thead th{font-size:12px}}
+@page{margin:12mm}
+@media print{body{background:white;font-size:10pt}header,main{width:100%}.layout{grid-template-columns:1fr 1fr;gap:12px}.guide{grid-template-columns:1fr 1fr}button,select,.actions,.guide details,.mode input{display:none!important}.panel{padding:10px;border-color:#9aa9a9}.result{background:white;color:var(--ink)}.result *{color:var(--ink)!important}#headline{font-size:16pt}#amount{font-size:22pt}.intro{padding:12px 0}h1{font-size:22pt}h2{font-size:14pt}input,#levels input,.small,small,table,#summary th,#summary td,.note,details p{font-size:9pt}input{padding:2px;min-height:24px;border:none}.controlrow{grid-template-columns:1fr 1fr}#reportLabel{display:block;font-size:11pt;font-weight:600;margin:5px 0}.mode label:not(:has(:checked)){display:none}.guide{margin:12px 0}.panel,.guide{break-inside:avoid}.controlrow label{display:block}#levels th:first-child{width:36%}
+  body{font:9pt/1.28 Arial,sans-serif}
+  header{padding:0 0 6px}.brand{font-size:13pt}.brand svg,.guide,#assumptions,.selectline,button,select,input{display:none!important}
+  .printedValue{display:block;font:9pt/1.24 Arial,sans-serif;overflow-wrap:anywhere;text-align:right}
+  .controlrow .printedValue{font-weight:bold;font-size:11pt;text-align:left;margin:4px 0}
+  .controlrow,.stack{gap:7px}.controlrow label,legend,.mode label,#summary th,#summary td,.small,.note,table,thead,#fitdata table,details p,#ribbon,#other,#reason,#descriptor,.warning{font-size:9pt;line-height:1.25}
+  .intro{padding:10px 0}.intro h1{font-size:19pt;margin-bottom:5px}.intro p{font-size:10pt}
+  h2{font-size:12pt}#reportLabel{font-size:10pt}#origin,.breakdown h2{margin-bottom:6px}
+  #summary th,#summary td,th,td,#levels td{padding:4px 2px}
+  #amount{font-size:20pt;margin:5px 0}#headline{margin:6px 0;font-size:14pt}#reason,.hint,.warning{margin-top:7px}
+  #other,#fitdata{margin-top:6px;padding-top:6px}.mode{grid-template-columns:1fr}.mode label{padding:4px}
+  summary{padding:2px 0}.kicker{font-size:8pt}.controlrow,fieldset{margin:8px 0}
+  #fitdata summary{display:none}footer{margin-top:10px;font-size:8pt;padding:7px 0}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 38 38" aria-hidden="true"><path d="M1 21H8L12 31L18 7L23 19L27 13L32 21H37" fill="none" stroke="#e9fff5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Paired ERG review</div>
+<div class="actions"><span>Offline · no uploads</span><button id="print" type="button">Print review</button></div>
+</header>
+<main>
+<section class="intro">
+<h1>Can one recording change explain both waves?</h1>
+<p>Compare two group means at two visits. Test whether gain and a shifted trough could erase both differences in change.</p>
+</section>
+<noscript>JavaScript is required for this local calculation.</noscript>
+<div class="layout">
+<div class="stack">
+<section class="panel">
+<div class="line"><h2>Wave amplitudes</h2><span class="kicker" style="text-transform:none">01 · µV</span></div>
+<div class="selectline">
+<select id="sample" aria-label="Load a worked example or enter local values">
+<option value="split">Shayan · simulated week 12</option>
+<option value="split8">Shayan · simulated week 8</option>
+<option value="ou">Bristol · day 0 to 180</option>
+<option value="ou45">Bristol · day 45 to 180</option>
+<option value="mixed">Illustration · gain varies by eye</option>
+<option value="plain">Illustration · same response</option>
+<option value="own">My group means</option>
+</select><button id="clear" type="button">Clear values</button>
+</div>
+<p id="reportLabel"></p>
+<p class="small" id="origin"></p>
+<table id="levels"><thead><tr><th>Group · visit</th><th>a magnitude</th><th>b amplitude</th></tr></thead>
+<tbody id="entries"></tbody></table>
+<p class="small hint">Use positive magnitudes. Measure a from the pre-flash baseline to the trough and b from that trough to the b-wave peak, even if it is below baseline. Enter the absolute value at each visit.</p>
+</section>
+<section class="panel">
+<div class="line"><h2>Recording assumptions</h2><span class="kicker">02 · Model</span></div>
+<div class="controlrow">
+<label for="gain">Gain ceiling G<input id="gain" inputmode="decimal" autocomplete="off"></label>
+<label for="budget">Net trough limit (µV)<input id="budget" inputmode="decimal" autocomplete="off"></label>
+</div>
+<p class="small" id="interval"></p>
+<fieldset><legend>How can gain vary?</legend><div class="mode">
+<label><input type="radio" name="mode" id="distinct" checked>Separate by group</label>
+<label><input type="radio" name="mode" id="common">One for both groups</label>
+</div></fieldset>
+<p class="small hint">Within each group both waves always share one gain and one net shift. The example limits are hypothetical. Use historical technical checks to justify local limits.</p>
+</section>
+</div>
+<div class="stack">
+<section class="panel result" aria-live="polite" aria-atomic="true" id="out">
+<div class="line"><span class="kicker">Joint result</span><span id="ribbon"></span></div>
+<h2 id="headline"></h2>
+<div id="amount"></div><p id="descriptor"></p>
+<p id="reason"></p><p id="other" class="compare"></p>
+</section>
+<section class="panel breakdown" id="detailsPanel">
+<h2>Change from the first visit</h2>
+<p class="small">Changes in µV. The last column is Group 2 minus Group 1.</p>
+<table id="summary"><thead><tr><th>Signal</th><th>Group 1</th><th>Group 2</th><th>Difference</th></tr></thead><tbody id="changes"></tbody></table>
+<p class="small hint">Peak = b − a. This cancels a shared trough. It measures peak voltage relative to the pre-flash baseline.</p>
+<p id="negative" class="warning" hidden></p>
+<details id="fitdata">
+<summary>Inspect the minimum fit</summary>
+<p id="fitnote"></p>
+<table><thead><tr><th>At the limit</th><th>Group 1</th><th>Group 2</th></tr></thead><tbody id="witness"></tbody></table>
+<p class="small" id="equal"></p>
+</details>
+</section>
+<section class="panel">
+<h2>Before using this result</h2>
+<p class="small hint">Verify the eyes, stimulus, adaptation, accepted traces, reference and weights for both waves. Different gains across eyes can mimic a trough shift in a group mean. Check individual profiles before interpreting the minimum.</p>
+<details id="assumptions"><summary>How to interpret the model</summary>
+<p>For each wave, subtract the group’s signed net shift from the later amplitude, divide by the group gain and subtract its first amplitude. The model asks whether these corrected changes could agree between groups, separately for a and b. It keeps corrected amplitudes nonnegative.</p>
+<p>The net term is the later marking error minus the gain times the first error. It applies once to a change. A per-visit error needs a different calculation.</p>
+<p>Inputs are treated as exact decimals. Displayed values are rounded. The calculator does not propagate chart uncertainty, handle gain variation within a group, infer the true recording error or test statistical significance.</p>
+</details>
+</section>
+</div>
+</div>
+<section class="guide">
+<div><h3>Keep the source records local</h3><p class="note">Use de-identified group summaries only. This file makes no network requests, keeps no application history and writes nothing automatically. A printout will contain your inputs.</p></div>
+<div><h3>What to check next</h3><p class="note">If the answer changes with the gain assumption, inspect session and channel assignments. If it depends on a large shift, check the marked trough on the stored waveform.</p>
+<details><summary>Example sources and credits</summary><p>Shayan et al., Experimental Eye Research, DOI 10.1016/j.exer.2026.111312, Fig. 4. The simulated baselines use a five-mouse split of wild-type controls in Liber et al., DOI 10.12751/g-node.91g71z. Adaptations use bilateral means, grouping and imposed changes. Derived control summaries are CC BY-SA 4.0.</p><p>Ou et al., Journal of Cellular and Molecular Medicine, DOI 10.1111/jcmm.15016, Fig. 1. The plotted control and diabetic group means are digitized and rounded. This adjacent retinal study is not uveitis validation.</p></details></div>
+</section>
+<footer>Independent exploratory research · No institutional endorsement · No clinical or treatment decisions</footer>
+</main>
+<script>
+/* CORE */
+</script>
+<script>
+/* UI */
+</script>
+</body>
+</html>

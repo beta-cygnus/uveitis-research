@@ -1,0 +1,9 @@
+# Independent calculator checks
+
+Run `python -B -S check.py` in this directory with Python 3.12 and Node.js 24. The script uses only the standard libraries. All inputs are synthetic. The check compares the [JavaScript solver](../core.js) with the [rational Python reference](../testdata/README.md), which additionally excludes strictly better offsets by eliminating inequalities. It checks the **minimum with nonnegative corrected waves**. Multiple sets of attaining gains can be valid.
+
+Of 3,210 tests, 2,110 had no fit, 384 needed no shift and 716 needed a positive shift allowance. The two gain modes contributed 1,605 cases each. Overlapping challenges included 2,072 cases with a negative peak relative to baseline, 131 with an entire rectangle of feasible gain pairs, and 75 returned examples with a corrected wave exactly zero. Coverage includes the 56 earlier fixtures, exhaustive arrays of ones and twos, degenerate peaks, reproducible decimal cases and the near neighbors of exact boundaries. These counts describe a constructed software test set.
+
+Every reported fit must satisfy the gain limits and mode, equal corrected changes for each wave, nonnegative corrected amplitudes and the exact minimum returned by the reference. Checks also cover 283 rejected inputs, tiny signed differences and rounded values, the missing-result display and the default gain mode. The [Node runner](runner.cjs) exchanges local JSON with [Python](check.py) without network access.
+
+The optional `--time` mode times a warmed Node process on the 56 earlier fixtures with 20 repeats per batch, one discarded batch and five measured batches. A local median was about 0.069 ms per solve. Startup, browser rendering, validation against Python and file reads are excluded. At this scale, use the exact calculator locally. A slower test suite gives no reason to simplify the user's calculation.
