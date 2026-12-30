@@ -1,8 +1,8 @@
 # Bristol · Would a recording change alter the research conclusion?
 
-**2026-12-30 04:13 UTC** · 10 of 19 complete · 6 active · 3 planned. Three external validation questions remain open.
+**2026-12-30 04:21 UTC** · 12 of 19 complete · 4 active · 3 planned. Three external validation questions remain open.
 
-[Current analysis](validation/next/limits/PLAN.md) · [Complete task table](tasks.csv) · [Archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) · [Data requirements](validation/PLAN.md)
+[Current graph](Limits.svg) · [Current analysis](validation/next/limits/PLAN.md) · [Complete task table](tasks.csv) · [Archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) · [Data requirements](validation/PLAN.md)
 
 ```mermaid
 flowchart LR
@@ -38,7 +38,7 @@ flowchart LR
     U05 --> U17
     U18["U18 · Check a Bristol ERG precedent"]:::active
     U14 --> U18
-    U19["U19 · Test signed signals and edge cases"]:::active
+    U19["U19 · Test signed signals and edge cases"]:::done
     U08 --> U19
     U09["U09 · Verify numerical claims"]:::planned
     U04 --> U09
@@ -54,7 +54,7 @@ flowchart LR
     U17 --> U10
     U18 --> U10
     U16 --> U10
-    U11["U11 · Check the schedule"]:::active
+    U11["U11 · Check the schedule"]:::done
     U06 --> U11
     U12["U12 · Verify the public package"]:::planned
     U09 --> U12
@@ -80,11 +80,11 @@ flowchart LR
 | U15 | active | **Make a local decision check** · Enable a lab to test two measured groups without uploading data. | U13 |
 | U16 | active | **Extend to every control split** · Compare the common two-wave test with separate endpoints. | U13 |
 | U17 | active | **Recheck access and new records** · Document any source change and identify which questions it could answer. | U02 U05 |
-| U18 | active | **Check a Bristol ERG precedent** · Test what a Bristol archive could resolve and what would duplicate prior work. | U14 |
-| U19 | active | **Test signed signals and edge cases** · Verify a counterexample and independent calculator cases. | U08 |
+| U18 | active | **[Check a Bristol ERG precedent](validation/next/limits/clinic/README.md)** · Test what a Bristol archive could resolve and what would duplicate prior work. | U14 |
+| U19 | done | **[Test signed signals and edge cases](validation/next/limits/sign/README.md)** · Verify a counterexample and independent calculator cases. | U08 |
 | U09 | planned | **Verify numerical claims** · Reproduce the bounds and challenge the assumptions. | U04 U15 U02 U16 U19 |
 | U10 | planned | **Evaluate value for Bristol** · Show an actionable use and when to stop. | U14 U15 U04 U02 U17 U18 U16 |
-| U11 | active | **Check the schedule** · Prove a feasible allocation and compare predicted and actual run times. | U06 |
+| U11 | done | **[Check the schedule](validation/next/limits/Schedule.md)** · Prove a feasible allocation and compare predicted and actual run times. | U06 |
 | U12 | planned | **Verify the public package** · Check the release against the public commit. | U09 U10 U11 |
 
 Four agents can cover the source, gain, waveform and evidence searches at once. The lead can also start the group comparison without waiting for the source searches. The unit-time path U01 → U03 → U07 → U13 → U15 → U09 → U12 needs at least seven stages. A measured software speedup applies only to the timed calculation.

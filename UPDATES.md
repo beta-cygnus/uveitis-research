@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Prove the four-slot schedule and test a Bristol ERG example
+
+[Current graph](Limits.svg) · [Task list](TASKS.md) · [Audit and timings](validation/next/limits/Schedule.md). Four slots attain seven equal-duration stages. A local rerun was 2.96× faster with four reused workers. [Ou et al. worked example](validation/next/limits/clinic/README.md) shows how an earlier record could constrain a recording explanation in diabetic retina. [Signed peak check](validation/next/limits/sign/README.md) shows why the level at which gain can vary matters. [Population timing plan](validation/next/limits/BatchPlan.md) covers the new two-wave calculation.
+
 ## 30 December 2026 · Carry one reference through both Shayan follow-ups
 
 [The joint test](validation/next/limits/Joint.md) asks whether one recording gain for both waves can remove a difference in mean changes. In a selected control split at week 12, separate checks all pass at G=1.15 while the shared fit requires 40.58 µV of net trough allowance. Across both dates the answer depends on chart reading and starting levels. The [Bristol scan review](validation/next/limits/fit/README.md) gives a reason to verify the original field selection before any reread. [Next test on all control splits](validation/next/limits/PopulationPlan.md) · [Live task graph](TASKS.md). Three external questions remain open.
