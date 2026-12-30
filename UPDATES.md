@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Test the assumption of one gain per group
+
+The [follow-up checks](validation/next/limits/MixingPlan.md) ask whether averaging can make an apparent trough shift out of differences in gain between eyes. Numerical verification and the Bristol review are running in parallel. All three external questions remain open.
+
 ## 30 December 2026 · Offline ERG review and the owner bottleneck
 
 The [worksheet](Waves.html) checks a paired a- and b-wave comparison from eight group means. [Start with the counterexample](validation/next/limits/handoff/README.md). Gain differences between eyes produce a 4 µV minimum in the group model with no actual trough shift. A [second source check](validation/next/limits/recheck/Standalone.md) rules out using another workbook to calibrate trough errors. All three independent validation questions remain open.
