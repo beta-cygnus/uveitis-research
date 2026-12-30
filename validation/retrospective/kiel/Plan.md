@@ -1,0 +1,8 @@
+# Kiel paired reanalysis plan
+
+Exploratory, after reading the published group summaries and viewing some appendix rows, before extracting the complete table or examining the same-eye changes. Use only [Stöcker's public Kiel dissertation](https://macau.uni-kiel.de/servlets/MCRFileNodeServlet/macau_derivate_00005086/Dissertation_MSt%C3%B6cker_2022.pdf#page=78). No claim of independent replication of uveitis injury or electrical outcomes.
+
+* Read the original mouse, side, visit, group, fundus score, acuity and contrast columns from the appendix. Check visit counts and any discrepancies against published tables. Inventory first-visit rows as visit code 0 because the legend and body give different day labels. Do not substitute either label or a fellow eye.
+* Compare all adjacent intervals with unambiguous labels (days 7–10, 10–13, 13–18). Count eligible eyes and animals, including complete bilateral pairs and observations without follow-up. Compare signs of change in acuity for eyes with a strictly lower fundus score versus all others. Keep ties, floor readings, no-response codes and unavailable observations explicit. Show control coverage without attributing any effect.
+* Focus on the last interval for a within-eye check of apparent recovery. Compare the published or recalculated cross-sectional medians to the medians in the paired cohort and to paired changes. Check consistency within animals. Do not assume absent dates represent random attrition. If useful, bound what the earlier visit alone can tell us about outcomes in non-returning eyes.
+* Keep optical coherence tomography, contrast, visibility, retinal injury and ERG separate. Use no cross-tab or repeated column order as an identity key. Do not publish the original records.

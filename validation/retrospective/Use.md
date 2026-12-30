@@ -4,6 +4,8 @@
 
 **Begin with a report sentence that could change.** For example, “The b-wave decreased in eyes with paired local scans.” Before reviewing results, specify a response, two dates, the area to be compared, the unit of assignment and the rule for accepting a trace. If the archive lacks that definition or the original eye labels, stop at a descriptive audit.
 
+The [Kiel behavioural series](kiel/README.md) illustrates why the reference date and test availability matter. Keep behavioural acuity and contrast out of the ERG columns. A composite fundus score cannot be entered as an independent inflammation grade.
+
 ## A three-minute walkthrough
 
 1. Save [Review.html](../../Review.html) and open the saved file in a modern browser. It works without a server. The Oxford page shows actual printed measurements for two primates, both eyes. Switch between DA10, DA3 and LA3. Look at the change in trough depth alongside the b-wave and the estimated peak. An eye-level recording cannot localize a lesion.
@@ -46,7 +48,7 @@ group,unit,animal,eye,a0,b0,a1,b1,scan0,scan1,i0,i1,s0,s1,early,matched,v0a,v0b,
 
 * Average eye changes within animal and then average animals equally. The separate unit-weighted calculation first averages animals within each represented unit. One-animal deletion bounds skip deletions that empty a group. They omit measurement uncertainty. A missing contrast is displayed as a dash.
 * The electrical analysis retains complete non-rejected amplitudes, with the unverified count shown separately. It compares all reported, both scans present and the omitted subset. An animal can contribute to each subset with a different weight. The assigned groups, side and unit keys remain fixed.
-* The structural comparison uses complete grade pairs and strict directions. A tie in inflammation counts as a non-fall. Show all eligible eyes first, then animals with only one falling eye. The two discordant structural outcomes within that subset are the most informative about direction. A second reference date also changes the interval. Compare on identical rows only.
+* The structural comparison uses complete grade pairs and strict directions. A tie in inflammation counts as a non-fall. Show all eligible eyes first, then animals with only one falling eye. The two discordant structural outcomes within that subset are the most informative about direction. A second reference date also changes the interval. The date comparison retains every row with both grade pairs and the earlier value, including unverified or mismatched fields. Verify earlier field alignment and readability separately before interpretation.
 * For visibility limits, use every eye with known inflammation change. Count structural events in complete, comparable fields. Unknown structural results and fields without verified comparability can each contribute zero or one. Subtract the largest possible non-fall fraction from the smallest fall fraction for the lower endpoint, and reverse for the upper. Eyes with missing inflammation lack a group and stay outside these limits.
 * **Full criteria** requires complete measurements, 1 at both scan dates, matched field, four positive independent readability flags and accepted traces. The triple count describes a fall in inflammation, a change in the chosen structural direction and a fall in b. It does not test independence, localize a functional effect, adjudicate tissue injury or close a project validation requirement.
 

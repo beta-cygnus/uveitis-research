@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · One independent autoimmune series with 147 eye-visits
+
+Matched the [Kiel appendix](validation/retrospective/kiel/README.md) by mouse, side and visit. In the eight returning eyes the [day-18 acuity comparison](validation/retrospective/kiel/Behavior.md) changes direction when the reference switches from day 13 to day 10. Four eyes gaining measurable contrast change the group median. Only two eyes have numeric contrast at both late visits. The [OCT counts](validation/retrospective/kiel/OCT.md) and [8,400 late assignments](validation/retrospective/kiel/Sensitivity.md) explain why an apparent three-way link depends on inconsistent source tables. No electrical response, independent injury or masked visibility series can be recovered from these rows. External validation stays at 0/3.
+
 ## 30 December 2026 · An offline paired-eye review with three real archive checks
 
 [Download the worksheet](https://raw.githubusercontent.com/beta-cygnus/uveitis-research/main/Review.html) and [open the walkthrough](validation/retrospective/Use.md). The Oxford example shows a [small sign change when image eligibility changes](validation/retrospective/grades/sourd/Selection.md) that is unstable across repeats. Calculations reproduced the [Melbourne subsets](validation/retrospective/Coverage.md) and [macaque matched results](validation/retrospective/foci/Matched.md). Four widths and all nine source settings passed browser tests, with [880 extended comparisons](validation/retrospective/tool/qa.cjs), four hand examples and 20 rejected inputs. No server is required.
