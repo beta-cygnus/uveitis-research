@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Peak error in a two-visit ERG comparison</title>
+<style>
+:root{--ink:#112f41;--muted:#46606f;--line:#ccdbde;--green:#006a5e;--soft:#e4f4ef;--warm:#864411;--pale:#fff0d9;--sky:#edf4f7}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7f8;color:var(--ink);font:16px/1.46 system-ui,"Segoe UI",sans-serif}
+main,header{max-width:1224px;margin:auto;padding:0 28px}
+main{padding-bottom:24px}
+header,.flex,.between{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+header{padding-top:20px;padding-bottom:18px}
+header strong{font-size:14px;letter-spacing:.02em}
+header strong:before{content:'';display:inline-block;width:7px;height:15px;background:var(--green);margin-right:8px;vertical-align:-2px}
+button,select,textarea,input{font:inherit;color:var(--ink);border:1px solid #98afb8;border-radius:7px;max-width:100%;min-width:0;background:white}
+input,select,button{min-height:43px;padding:8px 11px}
+button{font-weight:650;font-size:14px;cursor:pointer}
+button:hover{background:var(--sky)}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #1671aa;outline-offset:2px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(27px,3vw,39px);line-height:1.13;letter-spacing:-.032em;margin:6px 0 10px}
+h2{font-size:19px;line-height:1.25;letter-spacing:-.02em}
+h3{font-size:16px;line-height:1.3}
+.lead{border-top:1px solid var(--line);padding:22px 0 24px}
+.lead p{max-width:860px;color:var(--muted);font-size:16px}
+.kicker{font-size:11px;text-transform:uppercase;color:var(--green);font-weight:750;letter-spacing:.09em}
+.grid{display:grid;grid-template-columns:minmax(320px,.84fr) minmax(0,1.25fr);gap:18px;align-items:start}
+.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}
+select{width:100%;margin:15px 0 7px;font-size:15px}
+label{display:block;font-weight:650;font-size:14px}
+textarea{display:block;width:100%;margin:7px 0 8px;min-height:160px;padding:11px 10px;font:13px/1.48 ui-monospace,Consolas,monospace;resize:vertical;white-space:pre;overflow:auto;tab-size:3}
+input{width:100%;display:block;margin-top:6px;font-variant-numeric:tabular-nums}
+.hint,summary,.note{font-size:14px;color:var(--muted)}
+summary{font-weight:650;color:var(--green);cursor:pointer}
+details{margin:8px 0}
+details p{margin:8px 0;font-size:14px;color:var(--muted)}
+fieldset{padding:13px 0 0;border:0;border-top:1px solid var(--line);margin:15px 0 0;min-width:0}
+.controls{display:grid;grid-template-columns:1fr 1.22fr 1.35fr;gap:10px;margin:9px 0}
+.controls label{font-size:13px}
+#run{background:var(--green);border-color:var(--green);color:white;width:100%;font-size:16px;margin-top:15px}
+#run:hover{background:#004f45}
+#err{font-size:14px;color:#91351a;font-weight:600;margin-top:7px;overflow-wrap:anywhere}
+#err:empty{display:none}
+.result{background:var(--ink);padding:21px;border-radius:13px;color:white}
+.result .kicker{color:#92e2cf}
+.result p{color:#d7e8ed;margin:8px 0 1px;font-size:15px}
+.result h2{font-size:clamp(23px,2.4vw,30px);margin-top:8px}
+.result h2,.result p,td,th,.note,.hint,details p,#reading{overflow-wrap:anywhere}
+.stack{display:grid;gap:14px;min-width:0}
+.stack>*,.grid>*{min-width:0}
+table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{padding:12px 5px;border-bottom:1px solid var(--line);text-align:right;vertical-align:middle}
+td:first-child,th:first-child{padding-left:0;text-align:left}
+th:last-child,td:last-child{padding-right:0}
+thead th{font-size:12px;color:var(--muted);font-weight:650;vertical-align:bottom}
+thead th:first-child{width:22%}
+thead th:last-child{width:33%}
+td:nth-child(2){font-weight:700}
+td span{font-size:12px;font-weight:700;display:inline-block;border-radius:6px;padding:5px 8px;text-align:left;line-height:1.26;background:var(--sky)}
+[data-outcome=gap] span{background:var(--pale);color:var(--warm)}
+[data-outcome=joint] span{background:var(--soft);color:var(--green)}
+#reading{font-size:14px;line-height:1.5;margin-top:14px}
+#note{margin:10px 0 3px}
+#report{font-variant-numeric:tabular-nums}
+.smallrow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:13px}
+.smallrow button{font-size:13px;min-height:34px;padding:4px 10px}
+#basis{margin-top:11px}
+.guide{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid var(--line);margin:20px 0 0;padding:17px 0 0}
+.guide p{margin-top:5px}
+footer{margin:20px 0 0;color:var(--muted);font-size:12px;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+@media(max-width:960px){.grid{grid-template-columns:1fr}.controls{grid-template-columns:1fr 1fr 1fr}main,header{max-width:770px}.controls label{font-size:14px}}
+@media(max-width:580px){
+ main,header{padding-left:13px;padding-right:13px}
+ header{padding-top:14px;padding-bottom:13px}.lead{padding:15px 0}
+ .panel,.result{padding:15px}.guide{grid-template-columns:1fr}
+ .controls label{font-size:12px}.controls{gap:7px}
+ input{padding:7px}select{font-size:14px}
+ table,thead,tbody,tr,td,th{display:block}
+ tr{display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"mode state" "peak trough";align-items:center;gap:9px;border-bottom:1px solid var(--line);padding:12px 0}
+ thead{display:none}
+ th,td{width:auto;border:0;padding:0;text-align:left}
+ th{grid-area:mode}td:last-child{text-align:right;grid-area:state}
+ td:nth-child(2){grid-area:peak}td:nth-child(3){grid-area:trough}
+ td:nth-child(2):before,td:nth-child(3):before{content:attr(data-title);display:block;font-size:11px;color:var(--muted);font-weight:500}
+}
+@media(max-width:390px){.controls{grid-template-columns:1fr 1fr}.controls label:first-child{grid-column:1/-1}}
+@media print{
+ @page{size:A4;margin:14mm}
+ body{background:white;font-size:10pt}header,main{max-width:none;padding:0}.grid,.stack{display:block}
+ .lead{padding:10px 0}.lead p{font-size:10pt}
+ .panel,.result{padding:12px;break-inside:avoid;margin:8px 0}
+ .result{background:white;color:var(--ink);border:1px solid var(--line)}
+ .result p,.result .kicker{color:var(--ink)}
+ header .flex,#setup,button,details,#err{display:none!important}
+ h1{font-size:20pt}.result h2{font-size:16pt}
+ h2{font-size:13pt}td,th{font-size:9pt;padding:7px 4px}
+ .guide{grid-template-columns:1fr 1fr;gap:10px}
+ p,.result p,.hint,#reading,.note,#basis,footer{font-size:9pt}.guide{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header>
+<strong>Retinal function &nbsp; / &nbsp; ERG</strong>
+<div class="flex"><span class="hint">Offline · No uploads</span><button type="button" id="print" disabled>Print summary</button></div>
+</header>
+<main>
+<section class="lead">
+<div class="kicker">Two groups · One follow-up · One flash setting</div>
+<h1>How much peak error could erase the difference?</h1>
+<p>Compare both groups’ changes in the signed peak, measured from the pre-flash reference. Test a separate peak error at each date and see what happens when different eyes can have different recording gains.</p>
+</section>
+<div class="grid">
+<section class="panel" id="setup">
+<div class="between"><h2>Accepted recordings</h2><span class="kicker" style="text-transform:none">Inputs in µV</span></div>
+<select id="preset" aria-label="Examples and local records">
+<option value="week8">Simulation · week 8</option>
+<option value="grouped">Illustration · paired eyes</option>
+<option value="swapped">Illustration · reassigned eyes</option>
+<option value="exact">Illustration · exact boundary</option>
+<option value="caution">Illustration · invalid adjustment</option>
+<option value="local">My accepted recordings</option>
+</select>
+<p class="hint" id="context"></p>
+<div class="smallrow"><label for="rows">One row per eye</label><button id="clear" type="button">Clear table</button></div>
+<textarea id="rows" rows="8" wrap="off" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="rules"></textarea>
+<details id="rules"><summary>Which rows and columns belong here?</summary>
+<p>Paste a comma- or tab-separated table with its header. Use R and V as group labels. Enter anonymous animal codes, then L or R for the side. Use one unique code per animal and keep the same animal in one group. Each animal has equal weight, shared across its included eyes.</p>
+<p>Use absolute positive amplitudes in µV. At baseline enter a0 and b0. At follow-up enter a1 and b1. Measure a from baseline to trough as a positive depth and b from that trough to the b-wave peak. A negative value of b − a is allowed. Never use zero as a missing value.</p>
+<p>Review all exclusions and confirm matched visits, reference, side, accepted traces, adaptation and stimulus before using the results. Include 2 to 256 rows. Keep original identifiers and all records on site.</p>
+</details>
+<fieldset>
+<h3>What limits can you justify?</h3>
+<div class="controls">
+<label>Gain ceiling G<input id="gain" inputmode="decimal" autocomplete="off"></label>
+<label>Peak error (µV)<input id="peak" inputmode="decimal" autocomplete="off"></label>
+<label>Trough shift (µV)<input id="shift" inputmode="decimal" autocomplete="off"></label>
+</div>
+<p class="hint">G is the ceiling. Follow-up gain ranges from 1/G to G. Each eye can have its own signed peak and trough errors on each date, even when gain is shared. Examples use hypothetical limits.</p>
+<button id="run" type="button">Compare gain assumptions</button>
+<p id="err" role="alert"></p>
+</fieldset>
+</section>
+<div class="stack">
+<section class="result" aria-live="polite" aria-atomic="true">
+<div class="kicker" id="tag">Peak sensitivity</div>
+<h2 id="headline">Choose records and limits</h2>
+<p id="summary">Compare the four assumptions to see which ones affect the conclusion.</p>
+</section>
+<section id="report" class="panel" hidden>
+<h2>How is the recording gain shared?</h2>
+<p class="hint" id="note"></p>
+<table aria-label="Model-specific error limits">
+<thead><tr><th scope="col">One gain for</th><th scope="col">Peak minimum<br>µV per date</th><th scope="col">Example shift<br>µV per date</th><th scope="col">At your limits</th></tr></thead>
+<tbody id="answers"></tbody>
+</table>
+<p id="reading"></p>
+<p id="basis" class="hint"></p>
+<details id="precise"><summary>Exact comparisons and checks</summary><p id="raw" class="note"></p></details>
+</section>
+<section class="panel">
+<h3>What would change the interpretation?</h3>
+<p class="hint" style="margin-top:6px">Check which eyes shared a session or channel. Verify both peak times, the voltage reference and the accepted trial list. Only use a gain model that the recording history supports.</p>
+</section>
+</div>
+</div>
+<section class="guide">
+<div><h3>What the minimum means</h3><p class="hint">The peak is b − a. A shared trough error cancels. The minimum is the smallest separate error on b at each date that allows equal mean peak changes. The example shift applies to both waves at the selected gains. Other gains may require less shift.</p></div>
+<div><h3>Scope of this review</h3><p class="hint">A fit is one possible explanation. It cannot show that a recording error occurred, that the eyes were correctly linked or that an intervention worked. This page tests one follow-up at a time. Use the original analysis unit and preserve the full roster.</p></div>
+</section>
+<footer>Independent preclinical research. No clinical use. Printouts include limits and small counts. Input rows are omitted. Keep them local. Reload between studies. The simulated week uses Shayan et al. (10.1016/j.exer.2026.111312) and paired controls adapted from Liber et al. (10.12751/g-node.91g71z) under CC BY-SA 4.0. Control sides were reordered and centered. Follow-up profiles are invented.</footer>
+</main>
+<script>
+'use strict';
+// Group-mean feasibility for positive conventional amplitudes and signed b-a.
+// Reduced fractions keep equality, endpoint saturation and zero exact.
+const WaveCheck = (() => {
+  function q(n,d=1n) {
+    if (!d) throw Error('Undefined ratio');
+    if (d<0n) { n=-n; d=-d; }
+    let a=n<0n?-n:n,b=d;
+    while (b) {const prev=b;b=a%b;a=prev;}
+    return {n:n/a,d:d/a};
+  }
+  function parse(s) {
+    if((typeof s!=='string' && typeof s!=='number') || (typeof s==='number'&&!Number.isFinite(s))) throw Error('Expected a decimal number.');
+    s=String(s).trim();
+    if (s.length>32 || !/^(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)$/.test(s))
+      throw Error('Use a nonnegative decimal with a period and up to 32 characters.');
+    const [i,f='']=s.split('.');
+    return q(BigInt(i+f),10n**BigInt(f.length));
+  }
+  const neg=a=>q(-a.n,a.d), plus=(a,b)=>q(a.n*b.d+b.n*a.d,a.d*b.d);
+  const minus=(a,b)=>plus(a,neg(b)), mul=(a,b)=>q(a.n*b.n,a.d*b.d);
+  const div=(a,b)=>q(a.n*b.d,a.d*b.n), abs=a=>a.n<0n?neg(a):a;
+  const cmp=(a,b)=>{const d=a.n*b.d-b.n*a.d;return d<0n?-1:d>0n?1:0;};
+  const max=(a,b)=>cmp(a,b)>0?a:b, min=(a,b)=>cmp(a,b)<0?a:b;
+  const fraction=a=>a.d===1n?String(a.n):a.n+'/'+a.d;
+  const zero=q(0n),one=q(1n);
+  function show(a,places=2) {
+    if (!a)return '—';
+    const k=10n**BigInt(places);
+    const t=(abs(a).n*k*2n+a.d)/(a.d*2n);
+    const digits=String(t).padStart(places+1,'0');
+    const num=places?digits.slice(0,-places)+'.'+digits.slice(-places):digits;
+    if (!t && a.n!==0n){
+      const edge=places?'0.'+'0'.repeat(places-1)+'1':'1';
+      return a.n<0n?'between −'+edge+' and 0':'<'+edge;
+    }
+    return (a.n<0n?'−':'')+num;
+  }
+  function cross(l,r) {
+    // a x + b y = c
+    const det=minus(mul(l[0],r[1]),mul(r[0],l[1]));
+    if(!det.n)return null;
+    return [div(minus(mul(l[2],r[1]),mul(r[2],l[1])),det),
+            div(minus(mul(l[0],r[2]),mul(r[0],l[2])),det)];
+  }
+  const evalAt=(line,x,y)=>minus(plus(mul(line[0],x),mul(line[1],y)),line[2]);
+  const wave=(r,i)=>minus(r[i+1],r[i]);
+  const form=(R,V,i)=>[neg(R[i+2]),V[i+2],minus(V[i],R[i])];
+  function inputs(r,v,g) {
+    if (!Array.isArray(r)||!Array.isArray(v)||r.length!==4||v.length!==4)
+      throw Error('Each group needs four positive wave amplitudes.');
+    const R=Array.from(r,parse),V=Array.from(v,parse),G=parse(g);
+    if(R.concat(V).some(a=>a.n<=0n))throw Error('Enter positive wave magnitudes in µV.');
+    if(cmp(G,one)<0)throw Error('The gain ceiling must be at least 1.');
+    return [R,V,G];
+  }
+  function contrasts(r,v,g) {
+    const [R,V]=inputs(r,v,g);
+    const a=minus(minus(V[2],V[0]),minus(R[2],R[0]));
+    const b=minus(minus(V[3],V[1]),minus(R[3],R[1]));
+    return [a,b,minus(b,a)];
+  }
+  function solve(r,v,g,shared=false) {
+    if(typeof shared!=='boolean')throw Error('Expected a Boolean gain mode.');
+    const [R,V,G]=inputs(r,v,g),L=div(one,G);
+    const lr=min(R[2],R[3]),lv=min(V[2],V[3]);
+    const p=[neg(wave(R,2)),wave(V,2),minus(wave(V,0),wave(R,0))];
+    const z=form(R,V,1),same=[one,neg(one),zero];
+    const edges=[[one,zero,L],[one,zero,G],[zero,one,L],[zero,one,G],
+      p,z,same,[minus(z[0],lv),minus(z[1],lv),z[2]],
+      [plus(z[0],lr),plus(z[1],lr),z[2]]];
+    // Fix signs and the active nonnegative bound. On each resulting piece
+    // U is linear-fractional with positive denominator. Check every vertex.
+    let best=null;
+    for(let i=0;i<edges.length;i++)for(let j=0;j<i;j++) {
+      const hit=cross(edges[i],edges[j]); if(!hit)continue;
+      const [x,y]=hit;
+      if(cmp(min(x,y),L)<0 || cmp(max(x,y),G)>0 ||
+         evalAt(p,x,y).n || (shared && cmp(x,y)))continue;
+      const m=evalAt(z,x,y);
+      let uV=div(m,plus(x,y)),uR=neg(uV);
+      if(cmp(uV,lv)>0){uV=lv;uR=div(minus(mul(y,uV),m),x);}
+      if(cmp(uR,lr)>0){uR=lr;uV=div(plus(m,mul(x,uR)),y);}
+      const U=max(abs(uR),abs(uV));
+      if(best && cmp(U,best.U)>=0)continue;
+      const delta=[];
+      for(let k=0;k<2;k++){
+        const rr=mul(x,minus(R[k+2],uR)),vv=mul(y,minus(V[k+2],uV));
+        if(rr.n<0n || vv.n<0n || cmp(minus(rr,R[k]),minus(vv,V[k])))
+          throw Error('Internal consistency check failed.');
+        delta.push(minus(rr,R[k]));
+      }
+      best={U,uR,uV,gR:div(one,x),gV:div(one,y),delta};
+    }
+    return best;
+  }
+  return {solve,parse,show,fraction,cmp,contrasts,minus,plus,mul,div,q,neg,min,max,one,zero,abs};
+})();
+if(typeof module!=='undefined' && module.exports)module.exports=WaveCheck;
+'use strict';
+// Two-dimensional support test for a fixed set of measured eye profiles.
+const EyeCheck = (()=>{
+ const W=typeof module!=='undefined' && module.exports ? require('./core.js') : WaveCheck;
+ const {q,parse,abs,minus,plus,mul,div,neg,cmp,min,max,one,zero}=W;
+ const MODES=['common','group','animal','eye'];
+ const FOUR=['common','background','cohort','cell','animal','eye'];
+ const cells=['A0','A1','B0','B1'];
+ const header='group,animal,eye,a0,b0,a1,b1';
+ const header4='cell,animal,eye,a0,b0,a1,b1';
+ function read(text,four=false){
+   if(typeof text!=='string'||text.length>200000)throw Error('Use a small plain-text table.');
+   const lines=text.replace(/^\uFEFF/,'').trim().split(/\r\n|\r|\n/);
+   const sep=lines[0].includes('\t')?'\t':',';
+   const fields=lines[0].split(sep).map(s=>s.trim());
+   if(fields.length!==7 || (four?header4:header).split(',').some((key,i)=>fields[i]!==key))
+     throw Error('Keep the seven column names in the order shown.');
+   return lines.slice(1).map(x=>x.split(sep).map(s=>s.trim()));
+ }
+ function prepare(rows,four=false){
+   if(typeof four!=='boolean')throw Error('Select the input design.');
+   const groups=four?cells:['R','V'];
+   if(!Array.isArray(rows)||rows.length<groups.length||rows.length>256)
+     throw Error('Use '+groups.length+' to 256 eye rows with every group represented.');
+   const owners=new Map(), identities=new Set(),counts=new Map();
+   const n=Object.fromEntries(groups.map(id=>[id,0]));
+   const data=rows.map((r,i)=>{
+     const issue=s=>{throw Error('Line '+(i+2)+'. '+s);};
+     if(!Array.isArray(r)||r.length!==7)issue('Each eye needs exactly seven fields.');
+     const [g,id,side,...wave]=r;
+     if(!groups.includes(g)||!['L','R'].includes(side))issue(four?'Use A0, A1, B0 or B1, and eye L or R.':'Use group R or V, and eye L or R.');
+     if(typeof id!=='string'||!/^[A-Za-z0-9][A-Za-z0-9_-]{0,31}$/.test(id))
+       issue('Use a short animal code with letters, digits, hyphens or underscores.');
+     const prev=owners.get(id.toUpperCase());
+     if(prev && prev.id!==id)issue('Two animal codes differ only by letter case.');
+     if(prev && prev.g!==g)issue('An animal cannot be in both groups. Use unique codes.');
+     const eye=id+':'+side;
+     if(identities.has(eye))issue('Repeated animal and eye. Use one row per eye.');
+     identities.add(eye);
+     if(!prev)n[g]++;
+     owners.set(id.toUpperCase(),{g,id});counts.set(id,(counts.get(id)||0)+1);
+     let vals;
+     try{vals=wave.map(parse);}catch{issue('Use all four decimal amplitudes in µV.');}
+     if(vals.some(x=>x.n<=0n))issue('Every amplitude must be positive.');
+     return {g,id,eye,vals};
+   });
+   if(groups.some(k=>!n[k]))throw Error(four?'Include all four cells. Missing comparators cannot be inferred.':'Both groups must be represented.');
+   const arms={};
+   for(const g of groups)arms[g]={n:n[g],eyes:0,means:[zero,zero,zero,zero],positive:true};
+   const target=[zero,zero];
+   for (const row of data){
+     const {g,id,vals}=row,arm=arms[g];
+     const w=q(1n,BigInt(n[g]*counts.get(id)));
+     const signW=['R','A1','B0'].includes(g)?neg(w):w;
+     row.w=w;row.signW=signW;arm.eyes++;
+     row.p=minus(vals[3],vals[2]);
+     if(row.p.n<0n)arm.positive=false;
+     for(let j=0;j<4;j++)arm.means[j]=plus(arm.means[j],mul(w,vals[j]));
+     target[0]=plus(target[0],mul(signW,vals[0]));
+     target[1]=plus(target[1],mul(signW,minus(vals[1],vals[0])));
+   }
+   for(const [g,arm] of Object.entries(arms)){
+     const a=arm.means[2],p=minus(arm.means[3],a);
+     arm.D=null;
+     if(arm.positive && p.n>0n){
+       arm.D=zero;
+       for(const r of data)if(r.g===g){
+         arm.D=plus(arm.D,mul(r.w,abs(minus(div(r.vals[2],a),div(r.p,p)))));
+       }
+       arm.D=div(arm.D,q(2n));
+     }
+   }
+   return {data,arms,target,modes:four?FOUR:MODES};
+ }
+ function blocks(data,U,mode){
+   const b=new Map();
+   for(const r of data){
+     const key={common:'*',group:r.g,background:r.g[0],cohort:r.g[1],cell:r.g,animal:r.id,eye:r.eye}[mode];
+     const {vals:[,,a,y],p,signW:w}=r;
+     const obj=b.get(key)||{lo:zero,hi:zero,p:zero};
+     const l=mul(w,minus(a,min(U,min(a,y)))),h=mul(w,plus(a,U));
+     obj.lo=plus(obj.lo,min(l,h));obj.hi=plus(obj.hi,max(l,h));
+     obj.p=plus(obj.p,mul(w,p));
+     b.set(key,obj);
+   }
+   return Array.from(b.values());
+ }
+ // For normal (a,p), support of the sum is the sum of block supports.
+ // Both signs are checked. Horizontal edges and through-origin edges
+ // include every possible polygon edge, even for segments and points.
+ function inside({data,target,modes},G,U,mode){
+   if(!modes.includes(mode))throw Error('Unknown gain assignment.');
+   if(cmp(G,one)<0 || U.n<0n)throw Error('Check the limits.');
+   return supportInteger(blocks(data,U,mode),target,G);
+ }
+// All signs and equalities are preserved by multiplying vectors by one denominator.
+function supportInteger(B,target,G){
+  function lcm(x,y){
+    if(x%y===0n)return x;
+    let a=x,b=y;
+    while(b){const t=a%b;a=b;b=t}
+    return (x/a)*y;
+  }
+  let d=lcm(target[0].d,target[1].d);
+  for(const b of B){
+    d=lcm(d,b.lo.d);d=lcm(d,b.hi.d);d=lcm(d,b.p.d);
+  }
+  const scale=x=>x.n*(d/x.d),ta=scale(target[0]),tp=scale(target[1]);
+  const pieces=B.map(b=>({lo:scale(b.lo),hi:scale(b.hi),p:scale(b.p)}));
+  const top=G.n*G.n,bottom=G.d*G.d,denom=G.n*G.d;
+  function both(a,p) {
+    const goal=(a*ta+p*tp)*denom;
+    let minimum=0n,maximum=0n;
+    for(const b of pieces){
+      const fixed=p*b.p,l=a*(a>=0n?b.lo:b.hi)+fixed,h=a*(a>=0n?b.hi:b.lo)+fixed;
+      minimum+=l*(l<0n?top:bottom);
+      maximum+=h*(h>0n?top:bottom);
+    }
+    return minimum<=goal && goal<=maximum;
+  }
+  if(!both(0n,1n))return 'peak';
+  if(!both(1n,0n))return 'over';
+  for(const b of pieces)if(b.p!==0n){
+    if(!both(b.p,-b.lo) || (b.lo!==b.hi && !both(b.p,-b.hi)))return 'over';
+  }
+  return 'fits';
+}
+ function evaluate(rows,g,u,four=false){
+   const prep=prepare(rows,four),G=parse(g),U=parse(u);
+   if(cmp(G,one)<0)throw Error('Set the gain ceiling to at least 1.');
+   const states={};
+   let gainFit=false;
+   for(const mode of prep.modes){
+     // Background and cohort are alternatives, not nested partitions.
+     if(!four && gainFit){states[mode]='gain';continue;}
+     const z=inside(prep,G,zero,mode);
+     gainFit=z==='fits';
+     states[mode]=z==='fits'?'gain':(!U.n||z==='peak'?z:inside(prep,G,U,mode));
+   }
+   return {arms:prep.arms,states};
+ }
+ function contrast(arms){
+   const change=k=>{
+     const [a,b,c,d]=arms[k].means;
+     const da=minus(c,a),db=minus(d,b);
+     return [da,db,minus(db,da)];
+   };
+   const diff=(x,y)=>x.map((v,j)=>minus(v,y[j]));
+   const A=diff(change('A1'),change('A0')),B=diff(change('B1'),change('B0'));
+   return {A,B,interaction:diff(B,A)};
+ }
+ return {MODES,FOUR,cells,header,header4,read,prepare,evaluate,inside,contrast};
+})();
+if(typeof module!=='undefined' && module.exports)module.exports=EyeCheck;
+'use strict';
+// Exact per-date errors for paired R and V eye profiles. Baseline h = 1.
+// E minimizes the peak-only discrepancy. D is sufficient for the chosen h
+// before checking corrected amplitude signs. No constrained optimum is implied.
+const PeakThreshold = (()=>{
+  const node=typeof module!=='undefined' && module.exports;
+  const W=node ? require('../core.js') : WaveCheck;
+  const Eyes=node ? require('../profiles.js') : EyeCheck;
+  const {one,zero,plus,minus,mul,div,neg,abs,cmp,parse}=W;
+  function requireCheck(ok){
+    if(!ok)throw Error('Peak correction failed its exact consistency check.');
+  }
+
+  function assign(blocks,baseline,L,H){
+    // Numerator = sum c_j h_j - baseline. If attainable, choose its exact
+    // zero by interpolation between minimizing and maximizing assignments.
+    let low=neg(baseline), high=neg(baseline);
+    for(const b of blocks){
+      b.lo=b.c.n===0n ? one : b.c.n>0n ? L : H;
+      b.hi=b.c.n===0n ? one : b.c.n>0n ? H : L;
+      low=plus(low,mul(b.c,b.lo));
+      high=plus(high,mul(b.c,b.hi));
+    }
+    if(low.n<=0n && high.n>=0n){
+      const t=cmp(low,high) ? div(neg(low),minus(high,low)) : zero;
+      for(const b of blocks)b.h=plus(b.lo,mul(t,minus(b.hi,b.lo)));
+      return zero;
+    }
+
+    // Fixed sign. At the minimum ratio r, minimizing numerator - r*denom
+    // assigns H exactly where signed c_j/mass_j < r. A tie can stay at L.
+    const sign=low.n>0n ? one : neg(one);
+    let num=neg(mul(sign,baseline)), den=zero;
+    for(const b of blocks){
+      b.cost=mul(sign,b.c);
+      b.rate=div(b.cost,b.mass);
+      num=plus(num,mul(b.cost,L));
+      den=plus(den,mul(b.mass,plus(one,L)));
+    }
+    blocks.sort((a,b)=>cmp(a.rate,b.rate));
+    let best=div(num,den), count=0;
+    const step=minus(H,L);
+    for(let i=0;i<blocks.length;i++){
+      const b=blocks[i];
+      num=plus(num,mul(b.cost,step));
+      den=plus(den,mul(b.mass,step));
+      const candidate=div(num,den);
+      if(cmp(candidate,best)<0){best=candidate;count=i+1;}
+    }
+    blocks.forEach((b,i)=>{b.h=i<count ? H : L;});
+    return best;
+  }
+
+  function solve(prep,G,mode){
+    if(!Eyes.MODES.includes(mode) || !prep.arms.R || !prep.arms.V)
+      throw Error('Use two groups and a listed gain assignment.');
+    if(cmp(G,one)<0)throw Error('Set the gain ceiling to at least 1.');
+    const L=div(one,G), index=new Map();
+    const rows=prep.data.map(r=>{
+      const key={common:'*',group:r.g,animal:r.id,eye:r.eye}[mode];
+      if(!index.has(key))index.set(key,{mass:zero,c:zero});
+      const block=index.get(key);
+      block.mass=plus(block.mass,r.w);
+      block.c=plus(block.c,mul(r.signW,r.p));
+      return {r,block};
+    });
+    const E=assign([...index.values()],prep.target[1],L,G);
+    let den=zero, peak=zero, depth=zero;
+    for(const {r,block:{h}} of rows){
+      requireCheck(cmp(h,L)>=0 && cmp(h,G)<=0);
+      const [a0,b0,a1]=r.vals;
+      den=plus(den,mul(r.w,plus(one,h)));
+      peak=plus(peak,mul(r.signW,minus(mul(h,r.p),minus(b0,a0))));
+      depth=plus(depth,mul(r.signW,minus(mul(h,a1),a0)));
+    }
+    const e=div(peak,den), u=div(depth,den), D=abs(u);
+    requireCheck(cmp(abs(e),E)===0);
+    let positive=true, negativeP=false, residualA=zero, residualB=zero;
+    for(const {r,block:{h}} of rows){
+      const [a0,b0,a1,b1]=r.vals, w=r.signW;
+      const e1=w.n>0n ? e : neg(e), e0=neg(e1);
+      const u1=w.n>0n ? u : neg(u), u0=neg(u1);
+      // Subtract both errors at their measurement scale before multiplying by h.
+      const A0=minus(a0,u0), B0=minus(minus(b0,u0),e0);
+      const A1=mul(h,minus(a1,u1)), B1=mul(h,minus(minus(b1,u1),e1));
+      if([a0,b0,a1,b1,A0,B0,A1,B1].some(v=>v.n<=0n))positive=false;
+      if(cmp(B0,A0)<0 || cmp(B1,A1)<0)negativeP=true;
+      residualA=plus(residualA,mul(w,minus(A1,A0)));
+      residualB=plus(residualB,mul(w,minus(B1,B0)));
+    }
+    requireCheck(residualA.n===0n && residualB.n===0n);
+    return {E,D,positive,negativeP,verified:true};
+  }
+
+  function evaluate(rows,g){
+    const prep=Eyes.prepare(rows), G=parse(g);
+    return Object.fromEntries(Eyes.MODES.map(mode=>[mode,solve(prep,G,mode)]));
+  }
+  return {evaluate,solve};
+})();
+if(typeof module!=='undefined' && module.exports)module.exports=PeakThreshold;
+'use strict';
+(()=>{
+  const W=WaveCheck, T=PeakThreshold, X=EyeCheck;
+  const by=id=>document.getElementById(id);
+  const set=(id,value)=>by(id).textContent=value;
+  const labels={common:'All eyes',group:'Each group',animal:'Each animal',eye:'Each eye'};
+  const pair=["group,animal,eye,a0,b0,a1,b1\nR,A1,L,100,160,100,160\nR,A1,R,400,460,400,460\nR,A2,L,100,160,100,160\nR,A2,R,400,460,400,460\nV,B1,L,100,160,100,520\nV,B1,R,400,460,400,520\nV,B2,L,100,160,100,280\nV,B2,R,400,460,400,40", "group,animal,eye,a0,b0,a1,b1\nR,A1,L,100,160,100,160\nR,A1,R,400,460,400,460\nR,A2,L,100,160,100,160\nR,A2,R,400,460,400,460\nV,B1,L,100,160,100,520\nV,B1,R,400,460,400,40\nV,B2,L,100,160,100,280\nV,B2,R,400,460,400,520"];
+  const examples={
+    week8:["group,animal,eye,a0,b0,a1,b1\nR,R1,L,533.277006,1109.529826,537.806929,1050.003106\nR,R1,R,463.337006,998.269826,414.020780,889.848354\nR,R2,L,494.312418,993.809411,487.731231,918.725269\nR,R2,R,425.012418,784.909411,409.884223,698.712826\nR,R3,L,401.167638,852.069964,385.184742,790.320755\nR,R3,R,377.327638,768.929964,311.772097,673.843424\nR,R4,L,410.252007,803.342567,365.209285,845.236535\nR,R4,R,404.072007,819.502567,353.901080,683.597437\nR,R5,L,366.911897,810.815475,321.014474,613.494543\nR,R5,R,339.331897,698.615475,291.725072,463.512235\nV,V1,L,363.473413,730.434919,446.635790,604.233626\nV,V1,R,359.093413,707.514919,356.785712,576.868648\nV,V2,L,377.051532,768.183632,429.444681,855.552151\nV,V2,R,305.151532,591.763632,276.348107,572.452693\nV,V3,L,296.654197,623.193816,335.372134,746.122155\nV,V3,R,290.374197,622.553816,242.767355,629.912741\nV,V4,L,316.200825,713.481432,302.782014,894.194478\nV,V4,R,232.000825,493.201432,169.864069,502.782846\nV,V5,L,326.805887,600.956728,306.549470,648.320451\nV,V5,R,296.525887,631.576728,223.278021,518.921263",'1.10','3','20','Synthetic week 8. Paired control recordings supply the starts. The follow-ups use anonymous chart points. These are invented eye links.'],
+    grouped:[pair[0],'1.10','2','10','Fictional bilateral pairs. Compare each animal with the reassigned illustration. One peak is below the reference.'],
+    swapped:[pair[1],'1.10','2','10','Fictional. Two right eyes exchange animal codes. All group means stay the same. Never change a real roster to seek agreement.'],
+    exact:[X.header+'\nR,A,L,80,250,80,250\nV,B,L,80,250,80,262','1','3','0','Fictional. A 12 µV difference remains without corrections. Opposite 3 µV errors in each group and date can remove it.'],
+    caution:[X.header+'\nR,A,L,1,10,1,10\nV,B,L,1,10,101,110','1','0','25','Fictional. The peaks agree without a change. Correcting a and b in this example produces a nonpositive amplitude.'],
+    local:[X.header+'\n','','','','Use anonymous animal codes only. Replace all examples with accepted amplitudes and set your limits.']
+  };
+  const ids=['rows','gain','peak','shift'];
+  const modes=X.MODES;
+  const fmt=(v,d=3)=>W.show(v,d);
+  function reset(){
+    by('report').hidden=true;
+    by('print').disabled=true;
+    by('precise').open=false;
+    for(const id of ['answers','reading','note','basis','raw','err'])set(id,'');
+    for(const id of ids)by(id).removeAttribute('aria-invalid');
+    set('tag','Peak sensitivity');
+    set('headline','Check the inputs');
+    set('summary','Use Compare gain assumptions after entering or changing values.');
+  }
+  function compare(){
+    reset();
+    let active='rows';
+    try{
+      const rows=X.read(by('rows').value), prepared=X.prepare(rows);
+      const numbers=ids.slice(1).map(id=>{
+        active=id;
+        let z;
+        try{z=W.parse(by(id).value);}
+        catch{throw Error('Enter a nonnegative decimal in every limit field.');}
+        if(id==='gain'&&W.cmp(z,W.one)<0)throw Error('Set the gain ceiling to at least 1.');
+        return z;
+      });
+      active=null;
+      const [g,peak,trough]=numbers, raw=[];
+      let gaps=0,valid=0,negative=[],invalid=[],high=[];
+      const result=T.evaluate(rows,by('gain').value);
+      for(const mode of modes){
+        const r=result[mode];
+        if(!r.verified)throw Error('An exact arithmetic check failed.');
+        const peakOK=W.cmp(peak,r.E)>=0;
+        const both=peakOK && r.positive && W.cmp(trough,r.D)>=0;
+        const state=both?'joint':peakOK?'peak':'gap';
+        const name=labels[mode];
+        const msg=both?'Both waves fit':peakOK?'Peak possible':'Peak gap remains';
+        if(state==='gap')gaps++;
+        if(both)valid++;
+        if(!r.positive)invalid.push(name);
+        else if(peakOK && !both)high.push(name);
+        if(r.negativeP)negative.push(name);
+        const tr=document.createElement('tr');
+        tr.dataset.outcome=state;tr.dataset.mode=mode;
+        const th=document.createElement('th');th.scope='row';th.textContent=name;tr.append(th);
+        const cell=(value,title)=>{
+          const td=document.createElement('td');td.textContent=value;td.dataset.title=title;tr.append(td);
+        };
+        cell(fmt(r.E),'Peak minimum · µV');
+        cell(r.positive?fmt(r.D):'Invalid','Example shift · µV');
+        const td=document.createElement('td'),tag=document.createElement('span');
+        tag.textContent=msg;td.append(tag);tr.append(td);
+        by('answers').append(tr);
+        raw.push(name+' — minimum '+W.fraction(r.E)+' µV, shift '+W.fraction(r.D)+' µV'+
+          (r.positive?'':', nonpositive amplitude')+(r.negativeP?', signed peak below zero':'')+'.');
+      }
+      const local=by('preset').value==='local';
+      set('tag',local?'Local comparison':by('preset').selectedOptions[0].textContent);
+      const arm=prepared.arms;
+      const delta=k=>W.minus(W.minus(arm[k].means[3],arm[k].means[2]),
+                             W.minus(arm[k].means[1],arm[k].means[0]));
+      const obs=W.minus(delta('V'),delta('R'));
+      set('headline',gaps===4?'The peak gap survives all four models':
+         valid===4?'All four models allow equal changes':
+         gaps===0 && !valid?'Peak agreement alone is inconclusive':
+         gaps===0?'The peak can match in all four models':
+         'Gain sharing changes the answer');
+      const conclusion=valid===0?'No valid two-wave example was found within these limits.':
+        valid===1?'One gain model has a valid two-wave example.':
+        valid+' gain models have a valid two-wave example.';
+      set('summary','Measured V minus R difference in peak change is '+fmt(obs,2)+' µV. '+conclusion);
+      set('note',['R','V'].map(k=>k+' · '+arm[k].n+' animal'+(arm[k].n===1?'':'s')+' / '+
+        arm[k].eyes+' eye'+(arm[k].eyes===1?'':'s')).join('     |     '));
+      let notes=[];
+      if(gaps)notes.push('A remaining peak gap rules out agreement at your peak limit, regardless of trough shift.');
+      if(invalid.length)notes.push('A nonpositive adjusted amplitude invalidates the displayed construction for '+invalid.join(', ')+'. Another construction may work.');
+      if(high.length)notes.push('The example exceeds the trough limit for '+high.join(', ')+'. Other choices may work.');
+      if(negative.length)notes.push('Below-reference adjusted peaks occur in '+(negative.length===4?'every example':negative.join(', '))+'. Check the sign convention.');
+      if(!notes.length)notes.push('A two-wave fit preserves positive a and b magnitudes in one example. It does not identify the actual recording error.');
+      set('reading',notes.join(' '));
+      set('basis','Gain ceiling '+by('gain').value.trim()+'. Peak limit '+by('peak').value.trim()+
+        ' µV and trough limit '+by('shift').value.trim()+' µV per date. Comparisons use exact values before rounding.');
+      set('raw',raw.join(' '));
+      by('report').hidden=false;
+      by('print').disabled=false;
+    }catch(e){
+      reset();
+      set('err',e.message);
+      if(active){by(active).setAttribute('aria-invalid','true');by(active).focus();}
+    }
+  }
+  function choice(id){
+    by('preset').value=id;
+    const data=examples[id];
+    ids.forEach((k,i)=>by(k).value=data[i]);
+    set('context',data[4]);
+    if(id!=='local')compare();else reset();
+  }
+  for(const id of ids)by(id).addEventListener('input',()=>{
+    if(id==='rows'){
+      by('preset').value='local';
+      set('context',examples.local[4]);
+    }
+    reset();
+  });
+  by('clear').addEventListener('click',()=>{choice('local');by('rows').focus();});
+  by('preset').addEventListener('change',()=>choice(by('preset').value));
+  by('run').addEventListener('click',compare);
+  by('print').addEventListener('click',()=>{if(!by('report').hidden)window.print();});
+  choice('week8');
+})();
+</script>
+</body>
+</html>

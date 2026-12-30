@@ -175,6 +175,6 @@ U19,Audit,Test signed signals and edge cases,Verify a counterexample and indepen
 U09,Independent check,Verify numerical claims,Reproduce the bounds and challenge the assumptions.,U04 U15 U02 U16 U19,done,2026-12-30 05:26:29,validation/next/limits/Checks.md
 U10,Review,Evaluate value for Bristol,Show an actionable use and when to stop.,U14 U15 U04 U02 U17 U18 U16,done,2026-12-30 05:08:56,validation/next/limits/README.md
 U12,Release,Verify the public package,Check the release against the public commit.,U09 U10 U11,active,2026-12-30 05:26:29,validation/next/limits/Release.md
-Q1,External,Verified same-eye export,"One independent archive with eligible animal, eye, visit and exact endpoint keys",F1 T1,external,2026-12-28 04:16:55,archive/README.md
-Q2,External,Visibility evidence,Independent masked grades and comparable field coverage at each visit,T3,external,2026-12-28 04:16:55,fields/README.md
-Q3,External,Functional endpoint,Quality-qualified linked amplitudes with the same measure and units over time,F2 M3,external,2026-12-28 04:16:55,mouse/README.md
+Q1,External,Verified same-eye export,"Independent animal, eye, visit and endpoint keys with separate expert assessments of inflammation and structural damage at both visits",F1 T1,external,2026-12-28 04:16:55,archive/README.md
+Q2,External,Visibility evidence,Independent masked visibility grades and comparable field coverage in the same eyes at each visit,T3,external,2026-12-28 04:16:55,fields/README.md
+Q3,External,Functional endpoint,"Quality-qualified repeat absolute ERGs linked to those same eyes with matched measures, settings, reference and units over time",F2 M3,external,2026-12-28 04:16:55,mouse/README.md

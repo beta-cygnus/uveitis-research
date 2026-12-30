@@ -1,12 +1,12 @@
 # Same-eye evidence in preclinical uveitis
 
-**[Start the Bristol review](START-WAVES.md) · [One-page lab note](Waves.pdf) · [Worksheet source](Waves.html) · [Evidence and limits](validation/next/limits/README.md) · [Current graph](Limits.svg) · [Tasks](TASKS.md) · [Updates](UPDATES.md)**
+**[Download the working copy](https://github.com/beta-cygnus/uveitis-research/archive/refs/heads/main.zip) · [Start the Bristol review](START-WAVES.md) · [One-page lab note](Waves.pdf) · [Waves source](Waves.html) · [Peak source](Peak.html) · [Evidence and limits](validation/next/limits/README.md) · [Current graph](Limits.svg) · [Tasks](TASKS.md) · [Updates](UPDATES.md)**
 
-**Could a recording difference change a sentence about retinal function?** The offline worksheet checks group means, individual eyes and a comparison across two disease backgrounds. All three views include examples and keep data local. The [proposed Bristol pilot](validation/next/limits/bristol/Decision.md) needs one existing comparison whose interpretation could change. No new animal work or remote upload is required.
+**Could a recording difference change a sentence about retinal function?** The offline worksheet checks group means, individual eyes and a comparison across two disease backgrounds. All three views include examples and keep data local. The [proposed Bristol pilot](validation/next/limits/bristol/Decision.md) needs one existing comparison whose interpretation could change. No new animal work or remote upload is required. [Peak](validation/next/limits/threshold/README.md) adds a separate peak-error check with two fictional rosters that have identical group means and different conclusions.
 
 The [Shayan comparison](validation/next/limits/Contrast.md) still separates numerically after subtracting the shared trough if traces and weights match. A [simulation of 6,070,680 assignments](validation/next/limits/Population.md) and [individual counterexamples](validation/next/limits/mixedwitness/README.md) show why the absolute baseline, animal key and history of the recording gain can change the answer. These scenarios cannot establish recovery. Independent same-eye validation of inflammation and injury, visibility and retinal function remains **0 of 3**. [Access and evidence review](validation/next/limits/recheck/README.md).
 
-[Recheck the calculations](validation/next/limits/Checks.md) · [Measured speedup](validation/next/limits/Queue.md) · [Schedule proof](validation/next/limits/speedreview/README.md) · [Next decisions](NEXT.md)
+[Recheck the calculations](validation/next/limits/Checks.md) · [Measured speedup](validation/next/limits/ReleaseTiming.md) · [Schedule proof](validation/next/limits/speedreview/README.md) · [Next decisions](NEXT.md)
 
 ## Earlier recording and OCT studies
 
@@ -115,9 +115,11 @@ No reviewed independent preclinical cohort supplied a testable series for all th
 
 ## Reproduce the calculations
 
-Run `python -B -S validation/next/replay.py --node` for the 48 current checks. See [the replay guide](validation/next/Checks.md) for optional browser tests and the distinction between source inspection and arithmetic reproduction.
+Run `python -B -S validation/next/limits/additional.py --all --browser` from the project root for all 81 current checks. Omit `--browser` for 79. See [dependencies and tests](validation/next/limits/Checks.md) and [timing scope](validation/next/limits/ReleaseTiming.md).
 
-From the full project with Python 3.11 or later, run `python -B -S validation/leads/replay.py --python-only` for the current profile calculations and evidence checks, then `python -B -S verify.py --python-only` for the core analyses. With Node 18+, remove `--python-only` to include JavaScript checks. Add `--browser` for offline browser checks using Playwright and Chromium. See [reproduction instructions](validation/leads/Verification.md) for scope, optional files and test counts.
+For the earlier comparison, run `python -B -S validation/next/replay.py --node` for 48 checks. See [the replay guide](validation/next/Checks.md) for optional browser tests and the distinction between source inspection and arithmetic reproduction.
+
+From the full project with Python 3.11 or later, run `python -B -S validation/leads/replay.py --python-only` for the earlier profile calculations and evidence checks, then `python -B -S verify.py --python-only` for the core analyses. With Node 18+, remove `--python-only` to include JavaScript checks. Add `--browser` for offline browser checks using Playwright and Chromium. See [reproduction instructions](validation/leads/Verification.md) for scope, optional files and test counts.
 
 ## Evidence standards
 

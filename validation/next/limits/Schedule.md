@@ -1,6 +1,6 @@
 # Which part of the work speeds up?
 
-The [56-command replay](Queue.md) reached 3.12×, and the [largest simulation](Batch.md) reached 3.59×. The earlier benchmark below times the allocation calculation only.
+The [75-command replay](ReleaseTiming.md) took 73.21 seconds with one worker and 24.66 seconds with four (2.97×). Reordering the four-worker queue saved 16.5% compared with appending the new commands. The [56-command replay](Queue.md) reached 3.12×, and the [largest simulation](Batch.md) reached 3.59×. The earlier benchmark below times the allocation calculation only.
 
 **Four local workers were fastest.** Reused workers took 434 ms per checked allocation run against 1,285 ms serially, a **2.96×** speedup. Including process startup and shutdown gave **1.81×**. These measurements cover the [original 24-batch allocation calculation](alloc.py). They do not time evidence discovery or the later two-wave simulation. The rerun takes less than two seconds locally. No cloud deployment is needed.
 

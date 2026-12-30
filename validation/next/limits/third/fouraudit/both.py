@@ -27,13 +27,16 @@ def dot(x, y):
 
 
 def support(groups, cap2, n, lo, hi, divisor):
+    return weighted(groups, cap2, (lo,)*(5-n) + (hi,)*n, divisor)
+
+
+def weighted(groups, cap2, w, divisor):
     # x is in half pixels. Relax each bilateral average to a box of radius 8.
     # For any centered z and N >= sqrt(20 sum(z^2)), Cauchy gives
     #   (N + 5 z) . x <= 5 N cap2
     # since mean(x) + sem(x) <= cap2. For any multiple t >= 0, an upper
     # bound on w.x is t*5*N*cap2 + max_box (w - t*(N+5*z)).x .
     # Search for useful rational t, z. Failure to optimize can only loosen it.
-    w = (lo,)*(5-n) + (hi,)*n
     radius = 8
     extra = radius * sum(map(abs, w))
     best = None

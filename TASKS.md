@@ -1,6 +1,6 @@
 # Bristol · Would a recording change alter the research conclusion?
 
-**2026-12-30 05:26 UTC** · 18 of 19 complete · 1 active · 0 planned. Three external validation questions remain open.
+**2026-12-30 05:41 UTC** · 18 of 19 complete · 1 active · 0 planned. Three external validation questions remain open.
 
 [Current graph](Limits.svg) · [Current analysis](validation/next/limits/README.md) · [Complete task table](tasks.csv) · [Lab guide](START-WAVES.md) · [Data requirements](validation/PLAN.md)
 
@@ -68,16 +68,27 @@ flowchart LR
     classDef planned fill:#ffffff,color:#415a6d,stroke:#bdcfdc
 ```
 
+### Evidence still needed
+
+[Reviewed 30 December 2026](validation/next/limits/recheck/README.md) · Shayan remains the first lead. Q1–Q3 require independent records with the same animal, eye, visit and measure. None of the simulations close these gaps.
+
+| Open | What would count |
+|---|---|
+| Q1 · Inflammation and injury | Separate expert assessments of inflammation and structural damage at both visits. |
+| Q2 · Visibility | Masked field grades and comparable coverage at both visits. |
+| Q3 · Function | Accepted absolute ERGs linked to the same eyes, with matched settings, trace quality, reference and repeat records. |
+
 ### Current acceptance checks
 
 - [x] U09 · [Independent profile checker](validation/next/limits/profilecheck/README.md)
 - [x] U09 · [Week 10 and gain stability](validation/next/limits/third/README.md)
 - [x] U09 · [Repeat records and uncertain links](validation/next/limits/intraday/Matching.md)
-- [x] U09 · [Full queue timing](validation/next/limits/Queue.md)
+- [x] U09 · [Original 56-command timing](validation/next/limits/Queue.md)
 - [x] U09 · [Check the four-pixel Mdx case](validation/next/limits/third/Edge.md)
 - [x] U09 · [Independent peak error and control sides](validation/next/limits/third/Peak.md)
 - [x] U09 · [Replay alternative trial sets](validation/next/limits/third/peakmarks/README.md)
-- [ ] U12 · Time the expanded verification suite
+- [x] U12 · [Check the companion worksheet and independent proof](validation/next/limits/threshold/README.md)
+- [x] U12 · [Time the expanded verification suite](validation/next/limits/ReleaseTiming.md)
 - [x] U10 · [Bristol decision](validation/next/limits/bristol/Decision.md)
 - [x] U10 · [Four-cell archive comparison](validation/next/limits/Background.md)
 - [ ] U12 · Verification of downloads
@@ -108,7 +119,7 @@ The [four-cell question](validation/next/limits/BackgroundPlan.md) is conditiona
 | U10 | done | **[Evaluate value for Bristol](validation/next/limits/README.md)** · Show an actionable use and when to stop. | U14 U15 U04 U02 U17 U18 U16 |
 | U12 | active | **Verify the public package** · Check the release against the public commit. | U09 U10 U11 |
 
-Four slots are available. With fixed owners, the lead must complete U03 and U06 in sequence. A replay can assign U06 to Methods, run U03–U06 together and then start U02 alongside U07, U08 and U14. That takes seven equal stages instead of eight. U01 → U03 → U07 → U13 → U15 → U09 → U12 is a longest path. [Measured queue speedup](validation/next/limits/Queue.md) covers local verification. [Simulation speedup](validation/next/limits/Batch.md) covers a separate calculation. The [schedule](validation/next/limits/Schedule.md) is a model of the work, not a reconstruction of elapsed research time.
+Four slots are available. With fixed owners, the lead must complete U03 and U06 in sequence. A replay can assign U06 to Methods, run U03–U06 together and then start U02 alongside U07, U08 and U14. That takes seven equal stages instead of eight. U01 → U03 → U07 → U13 → U15 → U09 → U12 is a longest path. [Measured queue speedup](validation/next/limits/ReleaseTiming.md) covers 75 local checks. Four workers took 24.66 seconds against 73.21 for one. [Simulation speedup](validation/next/limits/Batch.md) covers a separate calculation. The [schedule](validation/next/limits/Schedule.md) uses equal durations. Actual research time was not measured.
 
 ## Previous recording analysis
 
@@ -670,9 +681,9 @@ flowchart TB
 
 | ID | Status | Evidence or exit condition | Requires | Owner |
 |---|---|---|---|---|
-| Q1 | external | **[Verified same-eye export](archive/README.md)** · One independent archive with eligible animal, eye, visit and exact endpoint keys | F1 T1 | External |
-| Q2 | external | **[Visibility evidence](fields/README.md)** · Independent masked grades and comparable field coverage at each visit | T3 | External |
-| Q3 | external | **[Functional endpoint](mouse/README.md)** · Quality-qualified linked amplitudes with the same measure and units over time | F2 M3 | External |
+| Q1 | external | **[Verified same-eye export](archive/README.md)** · Independent animal, eye, visit and endpoint keys with separate expert assessments of inflammation and structural damage at both visits | F1 T1 | External |
+| Q2 | external | **[Visibility evidence](fields/README.md)** · Independent masked visibility grades and comparable field coverage in the same eyes at each visit | T3 | External |
+| Q3 | external | **[Functional endpoint](mouse/README.md)** · Quality-qualified repeat absolute ERGs linked to those same eyes with matched measures, settings, reference and units over time | F2 M3 | External |
 
 ## Earlier work
 

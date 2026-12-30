@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Test peak errors and measure the four-worker queue
+
+The offline [Peak worksheet](Peak.html) checks one follow-up. Reassign two right eyes in the [fictional example](validation/next/limits/Example.md) and the required per-animal peak allowance moves from 1.76 to 3.95 µV with identical group means. The [independent proof](validation/next/limits/third/fouraudit/README.md) and [worksheet checks](validation/next/limits/threshold/README.md) test the calculation and its assumptions. These examples supply no missing measurements. All three [external evidence requirements](TASKS.md) remain open.
+
+For [75 fixed checks](validation/next/limits/ReleaseTiming.md), 15 measured runs give median times of 73.21 seconds with one worker and 24.66 with four. Starting long tasks earlier saved 16.5% compared with the original four-worker order. The [19-task dependency graph](Limits.svg) describes a separate scheduling problem. The [full 81-check run](validation/next/limits/Checks.md) includes six later checks. The last task is to verify a public download.
+
 ## 30 December 2026 · Close the numerical review and fix the workload for the release check
 
 The complete [75-command verification](validation/next/limits/Checks.md) passed locally. With a fixed gain per mouse and a net shift limit of 20 µV, [one hypothetical allocation](validation/next/limits/third/Edge.md) of mice with nonnegative peaks survives the first chart reading at the four-pixel tolerance and G = 1.15. None survives the second, even allowing signed peaks. This is a sensitivity result. The [accepted trial list](validation/next/limits/third/peakmarks/README.md) matters when examining a separate source of peak error.

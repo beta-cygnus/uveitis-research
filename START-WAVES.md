@@ -1,6 +1,6 @@
 # What could change an interpretation of retinal function?
 
-Open **[Waves.html](Waves.html)** from the extracted folder. Use a current desktop browser. All three views work offline. The examples are built in. No installation, accounts or new measurements are needed. The lab can keep all records on site. [One-page discussion note](Waves.pdf) · [Project and source credits](https://github.com/beta-cygnus/uveitis-research)
+If reading on GitHub, [download and extract the current project](https://github.com/beta-cygnus/uveitis-research/archive/refs/heads/main.zip). Open **[Waves.html](Waves.html)** from the extracted folder. Use a current desktop browser. All three views work offline. The examples are built in. No installation, accounts or new measurements are needed. The lab can keep all records on site. [One-page discussion note](Waves.pdf) · [Project and source credits](https://github.com/beta-cygnus/uveitis-research)
 
 ## Try this first
 
@@ -17,6 +17,12 @@ Set the gain ceiling and net shift allowance using independent local evidence wh
 
 Use anonymous animal codes only. Print shows the entered means in the summary view. The individual views print group summaries without the input rows. Keep even small counts local. Reload the page between studies. Clear affects only the current view.
 
+## If the positive peak could also move
+
+Open [Peak.html](Peak.html). It uses the same seven columns as Individual eyes in Waves. Start with the simulated week 8, then increase the peak allowance from 3 to 4 µV and press **Compare gain assumptions**. Three gain models now permit a two-wave explanation. One common gain across all eyes still fails. Try the paired and reassigned illustrations. Two right-eye assignments can change what a per-animal gain allows without changing the group means.
+
+In Peak, both error limits apply **on each date**, including baseline. Waves uses a **net** trough shift across dates. The two limits cannot be copied across without adjustment. Only the peak threshold is minimized in Peak. A displayed shift is one constructed example. Neither file identifies a measurement error. [Definitions and checks](https://github.com/beta-cygnus/uveitis-research/blob/main/validation/next/limits/threshold/README.md)
+
 ## Other tools in the folder
 
 * **[Calibration.html](Calibration.html)** tests whether the same eye's responses across several strengths could have remained unchanged under recording changes. Read [the note](Calibration.pdf). Try the [matched](validation/next/limits/handoff/matched.csv) and [permuted](validation/next/limits/handoff/crossed.csv) fictional records in **Your archive**. Set both **Shift limit** and **Allowance per value** to 0 µV for this comparison. The change in linkage is invisible to a simple group comparison. These files use a different layout from Waves.
@@ -26,4 +32,4 @@ Use anonymous animal codes only. Print shows the entered means in the summary vi
 
 [Methods and limits](https://github.com/beta-cygnus/uveitis-research/tree/main/validation/next/limits) · [Individual input guide](https://github.com/beta-cygnus/uveitis-research/blob/main/validation/next/limits/Eyes.md) · [Background comparison](https://github.com/beta-cygnus/uveitis-research/blob/main/validation/next/limits/Background.md) · [Task graph](Limits.svg)
 
-The Liber control derivatives in Waves are bilateral averages and constructed group scenarios under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) from [Liber et al.](https://doi.org/10.12751/g-node.91g71z). Sources for chart readings include [Shayan et al.](https://doi.org/10.1016/j.exer.2026.111312) and [Ou et al.](https://doi.org/10.1111/jcmm.15016). Bristol-derived OCT summaries in SameEye use Lindsay Nicholson and Amy Ward's [3D OCT Images of Murine Uveitis](https://doi.org/10.5523/bris.ypfrg4sz8jwi2ehjqjubbq526). Contains information licensed under the [Non-Commercial Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/non-commercial-government-licence/version/2/). Use this kit containing the Bristol summaries for non-commercial research. The Liber derivatives retain their own CC BY-SA terms. Other sources retain their terms and credits.
+The Liber control derivatives in Waves and Peak include bilateral averages, centered side differences and constructed group scenarios under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) from [Liber et al.](https://doi.org/10.12751/g-node.91g71z). Sources for chart readings include [Shayan et al.](https://doi.org/10.1016/j.exer.2026.111312) and [Ou et al.](https://doi.org/10.1111/jcmm.15016). Bristol-derived OCT summaries in SameEye use Lindsay Nicholson and Amy Ward's [3D OCT Images of Murine Uveitis](https://doi.org/10.5523/bris.ypfrg4sz8jwi2ehjqjubbq526). Contains information licensed under the [Non-Commercial Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/non-commercial-government-licence/version/2/). Use this kit containing the Bristol summaries for non-commercial research. The Liber derivatives retain their own CC BY-SA terms. Other sources retain their terms and credits.

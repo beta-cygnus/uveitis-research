@@ -4,7 +4,7 @@
 
 **The lab decision.** Preserve the reference and the positive peak as well as the trough. If the archive contains alternative accepted marks or repeat reads of the same trace, compute the absolute change in peak relative to reference. Review the same accepted trial set and the signs across both groups and dates. A single difference over 3 µV does not establish a coordinated error. A change between two readers is not an error against a known truth. Use the lab's original values and uncertainty limits before applying this reasoning.
 
-[Analysis record](SidePlan.md) · [Control sides](Paired.md) · [All 96 cases](peak_floor.csv) · [Independent enumeration](fouraudit/README.md) · [Previous net-shift calculation](README.md)
+[Try your own paired records](../threshold/README.md) · [Analysis record](SidePlan.md) · [Control sides](Paired.md) · [All 96 cases](peak_floor.csv) · [Independent enumeration](fouraudit/README.md) · [Previous net-shift calculation](README.md)
 
 **What happens in one independent exam?** The [stored trial comparison](peakmarks/README.md) changes P by at most 1.56 µV when the highest of three neighboring samples replaces the original mark. Holding time fixed and dropping one trial at a time gives a minimum covering radius of 3.33–8.67 µV across four signals. Those alternatives overlap, and no such trial exclusion was established in Shayan. This suggests checking accepted trial membership first.
 

@@ -36,3 +36,18 @@ Additional intermediate ticks are outside this test. The separate week-12 a tick
 [peak.py](peak.py) checks a different question at week 8 with G = 1.10, either reading separately, and the [paired side differences](../differences.csv). It enumerates disjoint sets, assigns endpoint gains by sorting ten peaks per arm, and optimizes each centered b term individually. Half-difference rounding affects only pairs with unequal gains because the two errors cancel otherwise. Across 968 panel, reading and count combinations, the lower bound on V minus R in corrected P change is 12.63446 µV. An extra error on P at each visit must reach at least 3.15145 µV to erase it. The divisor is two plus the sum of the two mean reciprocal gains.
 
 Control derivatives adapt [Liber et al.](https://doi.org/10.12751/g-node.91g71z) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) through bilateral summaries, reassignment and bounds.
+
+## Optional independent check of each reading
+
+Run `python -B -S partition.py` here. [This check](partition.py) uses a separate subdivision of the gain ranges to verify the [narrow result](../Edge.md). The limits are G = 1.15 and a net shift up to 20 µV. Allow ±0.05 µV for each printed week-8 b mean.
+
+| Reading and condition | After three successive multiplier tests | After checking the full gain box | After subdivision |
+|---|---:|---:|---:|
+| First, every mouse has nonnegative week-8 P | 2,129 → 1,047 → 468 | 11 | 1 |
+| Second, either sign of P allowed | 428 → 115 → 17 | 10 | 0 |
+
+The first three tests use 1.45, 1.23 and 1.30 with the rational chart bounds above. Intermediate counts depend on the order and choice of bounds. For each surviving group assignment, take all 1,024 endpoints of the ten reciprocal gain intervals. Each gives lower bounds on two residuals, the week-12 a contrast after allowing the full shift and the reversed week-8 peak contrast. When measured P is nonnegative, raising a reciprocal gain in R or lowering one in V can only reduce that peak residual. The resulting lower bounds also apply to the original gains.
+
+Within a box the two residuals for fixed data are affine in the gains. If some nonnegative multiplier makes the first bound plus that multiple of the second strictly positive at every corner, the whole box is excluded. The script checks the intersection of the allowed multiplier intervals. For a closer test, split each V interval one quarter of the way from its lower to its upper endpoint. Check all 32 resulting boxes separately, each with 1,024 corners.
+
+Only R ranks 1, 5, 6, 14, 15 and V ranks 7, 9, 10, 11, 12 remain for the first reading. The [positive example](../fourfit/Positive.md) demonstrates feasibility. This identifies a hypothetical grouping under the assumptions. It supplies no eye identities. Repeating subdivision on the R intervals for this last group assignment excludes it if either the printed tolerance falls to ±0.049 µV or the net shift limit falls to 19.995 µV, with the other limit unchanged.

@@ -2,7 +2,7 @@
 
 **Worth one retrospective comparison if an existing statement could change.** Choose a result for which the lab already has the original, accepted electroretinograms (ERGs). Compare the published group interpretation with what survives at the individual-eye level. If no such record exists or a technical review has already resolved the issue, stop.
 
-[One-page lab note](../../../Waves.pdf) · [Try the offline examples](../../../START-WAVES.md) · [Worksheet source](../../../Waves.html) · [Bristol rationale](bristol/Decision.md) · [Reproduce the checks](Checks.md)
+[One-page lab note](../../../Waves.pdf) · [Try the offline examples](../../../START-WAVES.md) · [Worksheet source](../../../Waves.html) · [Test peak error](threshold/README.md) · [Bristol rationale](bristol/Decision.md) · [Reproduce the checks](Checks.md)
 
 ## What a lab could decide
 
@@ -24,7 +24,7 @@ For a pilot, write down the original report sentence and expected decision befor
 
 **Independent measurements constrain interpretation.** In [nine right-eye rat pairs matched by report code](intraday/README.md), the mean signed peak change was −0.06 µV while the mean absolute change was 22.33 µV. [Matching rules](intraday/Matching.md) matter. In another archive, 13 control eyes had repeat ERGs and OCT summaries. A [stored waveform check](markers/README.md) shows that moving the positive peak can look like a trough shift. None provides a transferable bound on gain, optical transmission or reader disagreement for Shayan.
 
-**The baseline and positive peak deserve separate checks.** In the [brighter control simulation](third/Peak.md), G = 1.10 and four-pixel chart tolerance, allowing 3 µV of independent peak error per recording leaves at least 0.60 µV of separation at week 8 even with separate eye gains. Around 3.15 µV a deliberately coordinated example fits both waves at weeks 8 and 12. This assumes separate trough errors on each date, including baseline. The [earlier limit](third/README.md) applies to the net shift. [Both archived control sides](third/Paired.md) were checked. These values do not estimate an error tolerance for Shayan.
+**The baseline and positive peak deserve separate checks.** In the [brighter control simulation](third/Peak.md), G = 1.10 and four-pixel chart tolerance, allowing 3 µV of independent peak error per recording leaves at least 0.60 µV of separation at week 8 even with separate eye gains. Around 3.15 µV a deliberately coordinated example fits both waves at weeks 8 and 12. This assumes separate trough errors on each date, including baseline. The [earlier limit](third/README.md) applies to the net shift. [Both archived control sides](third/Paired.md) were checked. These values do not estimate an error tolerance for Shayan. The [Peak worksheet](../../../Peak.html) recomputes the single-follow-up threshold from the lab’s own table.
 
 ## What remains external
 
@@ -36,4 +36,4 @@ For a pilot, write down the original report sentence and expected decision befor
 
 The [Bristol-linked electrical precedent](clinic/README.md) and [public Bristol OCT comparison](fit/README.md) support a targeted archive review. They do not demonstrate a demand for this tool, a change in disease or a clinical benefit. Use only the original study's comparators. No new animal work, transfer of individual records or hosted service is needed.
 
-[Analysis plan](PLAN.md) · [External criteria](../../PLAN.md) · [Current tasks](../../../TASKS.md) · [Task graph](../../../Limits.svg) · [Parallel schedule](Schedule.md) · [Measured timing](Queue.md) · [Funding context and stopping rules](bristol/Decision.md)
+[Analysis plan](PLAN.md) · [External criteria](../../PLAN.md) · [Current tasks](../../../TASKS.md) · [Task graph](../../../Limits.svg) · [Parallel schedule](Schedule.md) · [Measured timing](ReleaseTiming.md) · [Funding context and stopping rules](bristol/Decision.md)
