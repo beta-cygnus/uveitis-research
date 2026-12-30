@@ -1,0 +1,130 @@
+{
+  "1R": {
+    "DA3": {
+      "lower": "187/269",
+      "upper": "193/258",
+      "overlap": true,
+      "extra_uv": "0"
+    },
+    "DA10": {
+      "lower": "167/266",
+      "upper": "181/263",
+      "overlap": true,
+      "extra_uv": "0"
+    },
+    "LA3": {
+      "lower": "2319/2861",
+      "upper": "2411/2777",
+      "overlap": true,
+      "extra_uv": "0"
+    },
+    "DA3+DA10": {
+      "lower": "187/269",
+      "upper": "181/263",
+      "overlap": false,
+      "extra_uv": "41/75"
+    },
+    "DA3+DA10+LA3": {
+      "lower": "2319/2861",
+      "upper": "181/263",
+      "overlap": false,
+      "extra_uv": "622/95"
+    }
+  },
+  "1L": {
+    "DA3": {
+      "lower": "31/43",
+      "upper": "100/123",
+      "overlap": true,
+      "extra_uv": "0"
+    },
+    "DA10": {
+      "lower": "157/203",
+      "upper": "163/200",
+      "overlap": true,
+      "extra_uv": "0"
+    },
+    "LA3": {
+      "lower": "2663/3951",
+      "upper": "2769/3671",
+      "overlap": true,
+      "extra_uv": "0"
+    },
+    "DA3+DA10": {
+      "lower": "157/203",
+      "upper": "100/123",
+      "overlap": true,
+      "extra_uv": "0"
+    },
+    "DA3+DA10+LA3": {
+      "lower": "157/203",
+      "upper": "2769/3671",
+      "overlap": false,
+      "extra_uv": "356/341"
+    }
+  },
+  "2R": {
+    "DA3": {
+      "lower": "2020/2143",
+      "upper": "2180/2111",
+      "overlap": true,
+      "extra_uv": "0"
+    },
+    "DA10": {
+      "lower": "33/50",
+      "upper": "11/12",
+      "overlap": true,
+      "extra_uv": "0"
+    },
+    "LA3": {
+      "lower": "1865/736",
+      "upper": "1941/724",
+      "overlap": true,
+      "extra_uv": "0"
+    },
+    "DA3+DA10": {
+      "lower": "2020/2143",
+      "upper": "11/12",
+      "overlap": false,
+      "extra_uv": "232/341"
+    },
+    "DA3+DA10+LA3": {
+      "lower": "1865/736",
+      "upper": "11/12",
+      "overlap": false,
+      "extra_uv": "114272/6281"
+    }
+  },
+  "2L": {
+    "DA3": {
+      "lower": "2480/2949",
+      "upper": "2720/2541",
+      "overlap": true,
+      "extra_uv": "0"
+    },
+    "DA10": {
+      "lower": "35/47",
+      "upper": "83/89",
+      "overlap": true,
+      "extra_uv": "0"
+    },
+    "LA3": {
+      "lower": "271/222",
+      "upper": "1983/1478",
+      "overlap": true,
+      "extra_uv": "0"
+    },
+    "DA3+DA10": {
+      "lower": "2480/2949",
+      "upper": "83/89",
+      "overlap": true,
+      "extra_uv": "0"
+    },
+    "DA3+DA10+LA3": {
+      "lower": "271/222",
+      "upper": "83/89",
+      "overlap": false,
+      "extra_uv": "39851/6891"
+    }
+  }
+}

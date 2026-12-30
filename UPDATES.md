@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · New paired evidence from Oxford and from 24 macaque eyes
+
+[Sourd et al. reanalysis](validation/retrospective/grades/sourd/README.md) identifies a DA10 b-wave fall with a higher calculated peak in both eyes of one of two primates. The [24 plotting panels](validation/retrospective/grades/sourd/Markers.md) support the trough reference. A [test allowing separate eye and response multipliers](validation/retrospective/grades/sourd/Ratios.md) survives all displayed repeat choices. A week-10 eye-level measurement cannot establish function at the week-12 focal atrophy finding. A coauthor is on the [Bristol–Oxford award](https://www.fightforsight.org.uk/news/research/2026-resvrn2603-coplandxuedick/). This independent work uses only the published sources.
+
+In a [different series](validation/retrospective/foci/README.md), 8 of 13 eyes with fewer foci and 6 of 11 others had a thinner outer nuclear layer. [Matching within animal](validation/retrospective/foci/Matched.md) gives 6/11 on each side. Foci and thickness remain proxies. Also checked [two equipment comparisons](validation/retrospective/erg/Rosenberg.md) and [unlinked grade and ERG plots](validation/retrospective/ratio/README.md). There is still no direct external replication.
+
 ## 30 December 2026 · A real scale comparison in twelve paired right eyes
 
 The same-eye [comparison of dark and light responses](validation/retrospective/Animal.md) changes order in 8 of 12 animals at one or more recorded steps when expressed relative to baseline. These are observations from an adjacent ocular safety study. [Two human VKH panels](validation/retrospective/erg/VKH.md) expose a separate risk of substituting example graphs for source rows. New checks cover [Oxford grading references](validation/retrospective/grades/Oxford.md), [unconfirmed attendance in a primate cohort](validation/retrospective/grades/NHP.md), [previously obscured lesions](validation/retrospective/visibility/README.md) and [selective field loss](validation/retrospective/regional/README.md). No evidence requirement has been relaxed.

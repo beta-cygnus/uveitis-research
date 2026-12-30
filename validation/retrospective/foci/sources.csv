@@ -1,0 +1,9 @@
+id,time_utc,status,format,bytes,sha256,url
+safety,2026-12-30T09:08:54+00:00,200,xml,73760,0de89f03957e15cb05a6dfdb61de16a3624ad47f5634e885223f5f53522acd8d,https://pmc-oa-opendata.s3.amazonaws.com/PMC11781330.1/PMC11781330.1.xml
+foci,2026-12-30T09:08:54+00:00,200,xml,100126,44febd022596f0f95f156e03e5d324d85d5c38019bf4e08ed266dc7dc2e7f168,https://pmc-oa-opendata.s3.amazonaws.com/PMC8114007.1/PMC8114007.1.xml
+atrophy,2026-12-30T09:06:41+00:00,200,xml,61923,c412f0e1709230a7677dd6e5050d782b95e08984d8f8af527314d3a6cbb2e4de,https://pmc-oa-opendata.s3.amazonaws.com/PMC11179412.1/PMC11179412.1.xml
+S1,2026-12-30T09:09:35+00:00,200,pdf,97394,57d38242d76ea7f0d86ed54571e8dd5fc15cb1b2cd5fa7e25f91618a9485fa16,https://pmc-oa-opendata.s3.amazonaws.com/PMC8114007.1/tvst-10-6-15_s001.pdf
+S2,2026-12-30T09:09:35+00:00,200,pdf,106267,670ffa921adfe9fcaae6b5abbbb40b1b752c3c108b78aa8a0a38f2b22fe3c76e,https://pmc-oa-opendata.s3.amazonaws.com/PMC8114007.1/tvst-10-6-15_s002.pdf
+crossref,2026-12-30T09:11:15+00:00,200,json,14064,b252891e09a025b84d7b0cb9a33e7dc19ecf16e7d8b2555804235e811550f13c,https://api.crossref.org/works/10.1167/tvst.10.6.15
+epmc,2026-12-30T09:11:15+00:00,200,json,9518,7d742eb0cea236d05d5391bf46340510e9290050062886f2d7a50e74ff0fad19,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1167%2Ftvst.10.6.15%22&resultType=core&format=json
+search,2026-12-30T09:11:16+00:00,200,json,341,807e809a7c31ed1737d89a83b4811c7a64b33ee0154f14d5efd7487d843e336a,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3A%22longitudinal+evaluation+of+hyper-reflective+foci%22+OR+TITLE_ABS%3A%22hPDE6A%22%29+AND+%28TITLE_ABS%3A%22correction%22+OR+TITLE_ABS%3A%22erratum%22+OR+PUB_TYPE%3A%22published+erratum%22%29&format=json
