@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Add the third visit and check how much the identity assumptions matter
+
+[Week 10](validation/next/limits/third/README.md) still permits both hypothetical rosters when gains can change by date. Holding each mouse's gain fixed across the earlier and later visits excludes the selected chart examples. With G ≤ 1.15 and a two-pixel allowance, the exclusion covers the full brighter control family. The four-pixel test across all Mdx assignments remains inconclusive.
+
+In [independent rat reports](validation/next/limits/intraday/Matching.md) even hiding every key still forces earlier b marks in at least seven eyes if all ten repeat. The [one-page discussion note](Waves.pdf) and [four-cell evaluation plan](validation/next/limits/BackgroundPlan.md) focus on what an existing archive could answer. No decision about therapy or animal work is proposed.
+
 ## 30 December 2026 · Use the eye-level records before averaging
 
 [Individual eyes](validation/next/limits/Eyes.md) in [Waves.html](Waves.html) now tests whether a gain shared across both groups, within groups, within animals or only within eyes can fit both waves. An independent solver matched 856 decisions on fictional data. [A more restrictive Shayan construction](validation/next/limits/mixedwitness/Dots.md) also matches the dots and SEM caps within four pixels. One cap is within 0.023 pixel of that limit.

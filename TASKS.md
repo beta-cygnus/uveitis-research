@@ -1,6 +1,6 @@
 # Bristol · Would a recording change alter the research conclusion?
 
-**2026-12-30 04:36 UTC** · 16 of 19 complete · 2 active · 1 planned. Three external validation questions remain open.
+**2026-12-30 04:55 UTC** · 16 of 19 complete · 2 active · 1 planned. Three external validation questions remain open.
 
 [Current graph](Limits.svg) · [Current analysis](validation/next/limits/PLAN.md) · [Complete task table](tasks.csv) · [Archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) · [Data requirements](validation/PLAN.md)
 
@@ -67,6 +67,20 @@ flowchart LR
     classDef active fill:#e4f0ff,color:#12559e,stroke:#90b8e4
     classDef planned fill:#ffffff,color:#415a6d,stroke:#bdcfdc
 ```
+
+### Current acceptance checks
+
+- [x] U09 · [Independent profile checker](validation/next/limits/profilecheck/README.md)
+- [x] U09 · [Week 10 and gain stability](validation/next/limits/third/README.md)
+- [x] U09 · [Repeat records and uncertain links](validation/next/limits/intraday/Matching.md)
+- [ ] U09 · Full queue timing
+- [ ] U10 · Bristol decision
+- [ ] U10 · Four-cell archive comparison
+- [ ] U12 · Verification of downloads
+
+The [four-cell question](validation/next/limits/BackgroundPlan.md) is conditional on existing comparator groups. These checks belong to their parent tasks. The three external questions require independent evidence.
+
+### All tasks
 
 | Task | Status | Evidence | Prerequisites |
 |---|---|---|---|

@@ -4,7 +4,7 @@
 
 A practical test for an existing archive is to fit a multiplier using one response and challenge it with a second response from that exam. Preserve both peak times and account for the trial set and mark definitions. These public studies illustrate the test. Neither supplies an upper bound on gain or reader disagreement for Shayan, or an eye-level validation of uveitis.
 
-[Source checks and replay](Methods.md) · [Trough example](Trough.md) · [Human plan](Plan.md) · [Rat plan](RatPlan.md) · [Clinical comparison in birdshot uveitis](Birdshot.md)
+[Source checks and replay](Methods.md) · [Trough example](Trough.md) · [What survives uncertain linkage](Matching.md) · [Human plan](Plan.md) · [Rat plan](RatPlan.md) · [Clinical comparison in birdshot uveitis](Birdshot.md)
 
 ## How much would have to change?
 

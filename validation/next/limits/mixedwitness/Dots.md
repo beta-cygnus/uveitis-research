@@ -13,6 +13,8 @@ These are deliberately selected assignments of anonymous points. **No observed e
 
 Variation is the larger of the two groups' total variations between the normalized contributions of the ten eyes to final a and P = b−a. The actual multiplicative gains in these examples range from 0.83368 to 1.19928 in DMDnull and 0.86994 to 1.14934 in Mdx. The extrema are rounded. Some matches approach the chosen limits closely, including a cap within 0.023 pixel of the boundary. There is no claim of robustness to smaller allowances.
 
+The [three-date check](../third/README.md) adds week 10. It tests which conclusions survive if each animal must retain one gain across visits.
+
 ## What was compared
 
 The [Shayan author manuscript](https://pmc-oa-opendata.s3.amazonaws.com/PMC13842756.1/PMC13842756.1.xml) specifies individual eye dots and mean ± SEM from five bilateral mouse averages in Statistical Analysis (P18) and Figure 4 (P41). Results P21 reports the [dark-adapted b changes](../../../../mouse/means.csv) to one decimal place. We use the printed values exactly as candidate means. The underlying unrounded values are unknown.
