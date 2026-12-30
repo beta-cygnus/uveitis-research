@@ -11,6 +11,8 @@
 
 These shifts work in the displayed constructions. Other choices could require less. Variation is half the sum of absolute differences between normalized final contributions to a and to P = b−a, using the same weights for both. The shifted examples move each a dot in the first reading down in R and up in V, with fixed ticks. All examples retain the printed b changes. These constructions reproduce group means only. They impose no individual dot or error-bar restrictions.
 
+A [stronger, separate check](Dots.md) also enforces the plotted eye dots and SEM caps at both dates. That construction allows gains to vary by visit and needs the specified chart allowance.
+
 ## Reproduction
 
 Run `python -B -S witness.py` here. The [exact check](witness.py) uses five [bilateral starting means](../scales/README.md) per group, assigning the same starting values to the two synthetic eyes of each mouse.

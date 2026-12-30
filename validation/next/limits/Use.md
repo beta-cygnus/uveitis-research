@@ -1,10 +1,10 @@
 # Check a two-group ERG comparison offline
 
-Save [Waves.html](../../../Waves.html) locally and open the file in a recent browser. No installation, data upload or web service is needed. Keep identifiers and individual traces out of the calculator. Printing includes every entered value.
+Save [Waves.html](../../../Waves.html) locally and open the file in a recent browser. No installation, data upload or web service is needed. Keep identifying information and individual traces outside the calculator. [The individual-eye view](Eyes.md) uses only local animal codes and previously accepted amplitudes. Printing includes every entered value.
 
 **First try “Illustration · gain varies by eye”.** The group model says 4 µV is required even though the extra marking shift is zero. One gain per group can be a poor description of an archive. The [two versions of the same fictional study](handoff/README.md) show why retaining individual profiles matters.
 
-## Before calculating
+## Group means
 
 1. Choose one existing comparison, two groups, a reference and a later visit. Save the original interpretation. Use the same fixed roster and weights across visits, and the same accepted traces, convention, flash, adaptation and pre-flash reference for both waves. Average at the original analysis unit. If the lab weighted two eyes within a mouse, preserve that rule. Do not join by row position or response size.
 2. At each visit enter **absolute positive amplitudes in µV**. Use a = baseline to trough magnitude and b = trough to the b-wave peak. The signed peak relative to baseline is P = b − a. A trough change cancels in P if the baseline and b marker stay fixed. A nonpositive P is allowed. Missing records, changes from baseline and arbitrary zero placeholders are unsuitable inputs.

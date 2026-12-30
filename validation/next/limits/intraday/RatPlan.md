@@ -1,0 +1,7 @@
+# Archived rat printouts
+
+30 December 2026 UTC. An exploratory check distinct from the Melbourne analysis. The article, group table and three sample pages of its 34-page open supplement were inspected before this plan.
+
+* Account for every supplied page and identify pairs by animal code, side and printed examination time. Keep ambiguous labels separate and check the original instrument report page numbers. Use the dark 3.0 label as printed. Do not convert the authors’ strength units. Use right eyes as primary and left eyes as a companion sensitivity, with one unit per animal. Verify scope against the published table, including the number. No silent row repairs or imputed readings.
+* For every readable, distinct scotopic pair summarize the printed A depth, B from trough and conditional peak D = B − A. Show sign failures explicitly. Compare before-after changes and exact positive D ratios to corresponding apparent shared offsets. Use reciprocal ceilings of 1.05, 1.10, 1.15 and 1.20. A forced fit can absorb biological changes and does not establish recording gain. Inspect a high-offset example against its mark and waveform.
+* If photopic blocks are linkable, test the same within-eye gain across scotopic and photopic flash and flicker where positive. Also inspect the implication of sharing a session multiplier across sides. Do not assume that flash adaptation or electrode conditions were identical. Preserve differences in protocol, timing and print resolution. No calibration transferred to another device, species or disease.

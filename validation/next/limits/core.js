@@ -94,6 +94,6 @@ const WaveCheck = (() => {
     }
     return best;
   }
-  return {solve,parse,show,fraction,cmp,contrasts,minus};
+  return {solve,parse,show,fraction,cmp,contrasts,minus,plus,mul,div,q,neg,min,max,one,zero,abs};
 })();
 if(typeof module!=='undefined' && module.exports)module.exports=WaveCheck;

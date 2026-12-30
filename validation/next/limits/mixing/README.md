@@ -4,7 +4,7 @@
 
 How much of the original exclusion survives? At G = 1.15, even a much more flexible fit in this stress test still needs **over 7.65 µV** somewhere across the two dates. This lower bound applies only if no group has final signal-share distance above 0.181, every final peak is nonnegative, and the brighter control assignments are used as hypothetical starts. A lab with actual profiles can test its own assumptions directly.
 
-[Plan](../MixingPlan.md) · [Independent control measurements](../distances/README.md) · [Proof for unknown profiles](../mixingproof/README.md) · [Numerical certificates](support.csv) · [Constructive examples](../mixedwitness/README.md)
+[Plan](../MixingPlan.md) · [Independent control measurements](../distances/README.md) · [Proof for unknown profiles](../mixingproof/README.md) · [Numerical certificates](support.csv) · [Constructive examples](../mixedwitness/README.md) · [Additional chart constraints](../mixedwitness/Dots.md)
 
 ## What the control eyes tell us
 

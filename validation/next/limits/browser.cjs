@@ -18,7 +18,7 @@ const capture=process.argv[3];
     const state=()=>page.locator('#out').getAttribute('data-state');
     const check=async (name)=>{
       const over=await page.evaluate(()=>{
-        const all=[...document.querySelectorAll('header,main,section,th,td,button,input,select,h1,h2,p,details,summary,label')];
+        const all=[...document.querySelectorAll('header,main,section,th,td,button,input,select,textarea,h1,h2,p,details,summary,label')];
         return all.filter(e=>e.getBoundingClientRect().width>0 && (
           e.getBoundingClientRect().right>innerWidth+1 || e.getBoundingClientRect().left< -1 ||
           (e.scrollWidth>e.clientWidth+2 && !['SELECT'].includes(e.nodeName))))
@@ -49,6 +49,48 @@ const capture=process.argv[3];
         n++;
       }
     }
+    await page.click('#showEye');
+    const table=()=>page.locator('#eyeStates td').allTextContents();
+    const eyeTests=[
+      ['small',['Over shift limit','Over shift limit','Gain only','Gain only']],
+      ['together',['Over shift limit','Over shift limit','Over shift limit','Gain only']],
+      ['mdx8',null],['mdx12',null],['local',[]]
+    ];
+    let eyeLayouts=0;
+    for(const w of [1280,1000,810,768,600,430,375,320]){
+      await page.setViewportSize({width:w,height:960});
+      for(const [key,answer] of eyeTests){
+        await page.selectOption('#eyeSample',key);
+        const actual=await table();
+        if(answer)assert.deepEqual(actual,answer,key);
+        else {
+          assert.deepEqual(actual.slice(2),['Fits with shift','Fits with shift']);
+          assert(['No peak fit','Over shift limit'].includes(actual[1]));
+        }
+        await check('individual '+key+' '+w);
+        if(capture&&w===1280&&key!=='local')
+          await page.pdf({path:path.join(capture,'eyes-'+key+'.pdf'),format:'A4'});
+        if(capture && key==='mdx12' && [1280,375,320].includes(w))
+          await page.screenshot({path:path.join(capture,'Eyes'+w+'.png'),fullPage:true});
+        eyeLayouts++;
+      }
+    }
+    await page.selectOption('#eyeSample','small');
+    const initial=await page.inputValue('#eyeRows');
+    await page.fill('#eyeRows',initial+'\nR,A1,L,1,2,1,2');
+    assert.deepEqual(await table(),[]);assert(await page.locator('#print').isDisabled());
+    await page.click('#runEye');assert.match(await text('eyeError'),/Repeated/);
+    await page.fill('#eyeRows',initial.replaceAll(',','\t'));
+    await page.click('#runEye');
+    assert.deepEqual(await table(),eyeTests[0][1]);assert.equal(await page.inputValue('#eyeSample'),'local');
+    await page.fill('#eyeLimit','4');await page.click('#runEye');
+    assert.deepEqual(await table(),['Fits with shift','Fits with shift','Gain only','Gain only']);
+    await page.fill('#eyeGain','0.99');await page.click('#runEye');
+    assert.deepEqual(await table(),[]);assert(await page.locator('#print').isDisabled());
+    await page.click('#clearEye');assert.equal(await page.inputValue('#eyeGain'),'');
+    assert.equal(await page.inputValue('#eyeRows'),'group,animal,eye,a0,b0,a1,b1\n');
+    await page.click('#showGroup');
+    console.log('PASS',eyeLayouts,'individual eye layouts, display, parsing, stale result prevention, both date examples');
     await page.selectOption('#sample','mixed');
     await page.check('#common');
     assert.equal(await text('amount'),'4.00 µV');

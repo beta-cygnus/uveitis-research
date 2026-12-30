@@ -2,6 +2,8 @@
 
 **No numeric upper limit for the Shayan recordings was recovered.** Use independent measurements to choose demanding examples. Only an appropriate local comparison could justify a limit for those recordings. A limit chosen because it makes a result look robust would be circular.
 
+A [subsequent check of linked repeat data](intraday/README.md) found 13 human control eyes with paired ERG and OCT and a separate repeat series in rats. Individual variation can be substantial even if a group mean barely changes. Neither series calibrates the Shayan recording chain.
+
 ## Which numbers mean what?
 
 | Evidence | Observed scale | Relevance and limitation |

@@ -119,6 +119,37 @@ footer{font-size:13px;color:var(--mute);padding:18px 0 26px;border-top:1px solid
   summary{padding:2px 0}.kicker{font-size:8pt}.controlrow,fieldset{margin:8px 0}
   #fitdata summary{display:none}footer{margin-top:10px;font-size:8pt;padding:7px 0}
 }
+#switch{display:flex;align-items:center;gap:4px;background:#e3ebe8;padding:4px;border-radius:10px;margin:18px 0 0;width:fit-content}
+#switch button{background:transparent;color:#40605d;border:none;font-size:15px;min-height:40px}
+#switch button[aria-pressed=true]{background:var(--teal);color:white}
+#eyeNote{border-left:3px solid #99cbbb;padding-left:12px;margin-bottom:16px}
+#eyeRows{display:block;background:#f7faf9;box-sizing:border-box;width:100%;max-width:100%;margin:7px 0 9px;padding:12px;border:1px solid #95abad;border-radius:7px;color:var(--ink);font:14px/1.55 Consolas,monospace;resize:vertical;overflow-wrap:anywhere}
+#eyeRows[aria-invalid=true]{border-color:#ad4816}
+#eyeError{color:#8b3716;font-size:14px;overflow-wrap:anywhere}
+#columnHelp{margin-top:8px}
+#runEye{background:var(--teal);border:none;color:white;width:100%;margin:14px 0 6px;min-height:44px}
+button:disabled{opacity:.65;cursor:default}
+#eyeTitle{font:normal 28px/1.22 Georgia,serif;margin:14px 0 10px}
+#eyeExplanation{color:#e2eef0}
+#eyeFlag{font-size:14px;color:var(--aqua);font-weight:600}
+#eyePane table{margin-top:12px}#eyePane td,#eyePane th{overflow-wrap:anywhere}
+#shareTable th:first-child{width:45%}#eyeStats th:first-child{width:43%}
+#eyeStates td{font-weight:650}
+#eyeStates td[data-fit=yes]{color:#0c6452}
+#eyeStates td[data-fit=no]{color:#81441b}
+#eyeStats tbody tr:last-child{background:#edf6f2}
+#eyeStats tbody tr:last-child th{padding-left:5px}
+#eyeStats tbody tr:last-child td:last-child{padding-right:5px}
+@media(max-width:485px){#switch button{font-size:14px;padding:7px 11px;min-height:44px}#eyeRows{font-size:16px;padding:10px 7px;letter-spacing:-.25px}#eyePane table{font-size:14px}}
+@media print{
+#switch,#eyeRows,#formatEye,#columnHelp,#eyePane .paste,#eyePane details,#eyeError{display:none!important}
+#eyeTitle{font-size:14pt;margin:6px 0}#eyeExplanation{font-size:10pt}
+#eyePane th,#eyePane td{font-size:9pt;padding:5px 2px}#eyePane table{margin-top:7px}
+#eyeResults .panel{break-inside:avoid}
+#eyePane .layout{display:block}#eyePane .layout>.stack:first-child{grid-template-columns:1fr 1fr;margin-bottom:8px}
+#eyeResults{grid-template-columns:1fr 1fr}#eyeResults .result{grid-column:1/-1}
+#eyeNote{margin:6px 0 0}#eyePane .guide{display:grid;margin-top:6px}
+}
 </style>
 </head>
 <body>
@@ -127,6 +158,8 @@ footer{font-size:13px;color:var(--mute);padding:18px 0 26px;border-top:1px solid
 <div class="actions"><span>Offline · no uploads</span><button id="print" type="button">Print review</button></div>
 </header>
 <main>
+<nav id="switch" aria-label="Input type"><button type="button" id="showGroup" aria-pressed="true" aria-controls="groupPane">Group means</button><button type="button" id="showEye" aria-pressed="false" aria-controls="eyePane">Individual eyes</button></nav>
+<div id="groupPane">
 <section class="intro">
 <h1>Can one recording change explain both waves?</h1>
 <p>Compare two group means at two visits. Test whether gain and a shifted trough could erase both differences in change.</p>
@@ -203,13 +236,84 @@ footer{font-size:13px;color:var(--mute);padding:18px 0 26px;border-top:1px solid
 <div><h3>What to check next</h3><p class="note">If the answer changes with the gain assumption, inspect session and channel assignments. If it depends on a large shift, check the marked trough on the stored waveform.</p>
 <details><summary>Example sources and credits</summary><p>Shayan et al., Experimental Eye Research, DOI 10.1016/j.exer.2026.111312, Fig. 4. The simulated baselines use a five-mouse split of wild-type controls in Liber et al., DOI 10.12751/g-node.91g71z. Adaptations use bilateral means, grouping and imposed changes. Derived control summaries are CC BY-SA 4.0.</p><p>Ou et al., Journal of Cellular and Molecular Medicine, DOI 10.1111/jcmm.15016, Fig. 1. The plotted control and diabetic group means are digitized and rounded. This adjacent retinal study is not uveitis validation.</p></details></div>
 </section>
+</div>
+<div id="eyePane" hidden>
+<section class="intro">
+<h1>Does the answer depend on who shares a gain?</h1>
+<p>Compare the same two group changes with four ways of assigning recording gain. Use one stimulus at two visits.</p>
+</section>
+<div class="layout">
+<div class="stack">
+<section class="panel">
+<div class="line"><h2>Paired eye records</h2><span class="kicker" style="text-transform:none">01 · µV</span></div>
+<div class="selectline">
+<select id="eyeSample" aria-label="Individual eye examples">
+<option value="small">Illustration · four eyes</option>
+<option value="together">Illustration · two bilateral animals</option>
+<option value="mdx8">Shayan · simulated week 8</option>
+<option value="mdx12">Shayan · simulated week 12</option>
+<option value="local">My accepted records</option>
+</select>
+<button type="button" id="clearEye">Clear table</button>
+</div>
+<p class="small" id="eyeNote"></p>
+<label for="eyeRows" class="paste">One row per included eye</label>
+<textarea id="eyeRows" rows="7" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="formatEye"></textarea>
+<p class="small" id="formatEye">Use the header shown and separate fields with commas or tabs. R and V are the groups. L and R are the sides. Use unique animal codes. Keep names and original identifiers out.</p>
+<details id="columnHelp"><summary>Which records belong here?</summary>
+<p>Use only reviewed animal records with matched eyes, accepted traces, an unchanged roster and one common flash setting. Resolve any missing or excluded observation first. This table cannot identify omissions. Keep a separate list of all eligible animals and reasons for exclusion.</p>
+<p>For a0 and b0 use the initial positive a-wave magnitude and b-wave amplitude in µV. For a1 and b1 use the later values. Measure a from pre-flash baseline to trough and b from the same trough to the b-wave peak. Enter plain decimals. Never substitute zero for missing measurements.</p>
+<p>Both eyes of an animal must use the same code. Each animal contributes equally in its group. Each of its included eyes gets an equal share. Use 2–256 eye rows. The two worksheet views keep separate inputs.</p></details>
+</section>
+<section class="panel">
+<div class="line"><h2>Recording assumptions</h2><span class="kicker">02 · Model</span></div>
+<div class="controlrow">
+<label>Gain ceiling G<input id="eyeGain" inputmode="decimal" autocomplete="off"></label>
+<label>Net shift per eye (µV)<input id="eyeLimit" inputmode="decimal" autocomplete="off"></label>
+</div>
+<p class="small">Gain ranges from 1/G to G. Each eye may have its own added shift, shared by a and b. All example limits are hypothetical.</p>
+<button type="button" id="runEye">Compare gain models</button>
+<p id="eyeError" role="alert"></p>
+</section>
+</div>
+<div class="stack" id="eyeResults">
+<section class="panel result" aria-live="polite" aria-atomic="true">
+<div class="line"><span class="kicker">Joint result</span><span id="eyeFlag"></span></div>
+<h2 id="eyeTitle"></h2><p id="eyeExplanation"></p>
+</section>
+<section class="panel" id="profileTable">
+<h2>Can the two corrected changes agree?</h2>
+<table id="shareTable"><thead><tr><th>One gain for</th><th>Result</th></tr></thead><tbody id="eyeStates"></tbody></table>
+<p class="small hint">A fit allows the same change across groups for a and the same change across groups for b. The two changes may differ. “Gain only” means no extra trough shift is required.</p>
+</section>
+<section class="panel" id="armTable">
+<h2>What entered the comparison</h2>
+<table id="eyeStats"><thead><tr><th>Group</th><th>R</th><th>V</th></tr></thead><tbody id="eyeMeans"></tbody></table>
+<p class="small hint" id="distanceInfo"></p>
+<details><summary>What does the distance measure?</summary>
+<p>Compute each eye’s share of the group’s later a response and of its later peak P = b − a, using the original weights. Take half the sum of the absolute differences. Zero means the signals weight the eyes identically. This is a description of the roster. It cannot diagnose an error.</p></details>
+</section>
+</div>
+</div>
+<div class="guide">
+<div><h3>Check before interpreting</h3><p class="note">Confirm individual traces and the group roster first. A fit is an example under the stated limits. It cannot establish that a recording changed, that a treatment worked or that the rows were correctly linked.</p></div>
+<div><h3>Local review only</h3><p class="note">The table stays in this browser. Print includes summary values and excludes individual rows. Close or reload to clear both views.</p>
+<details><summary>Example sources and limits</summary><p>The four-eye illustrations are fictional. The simulated weeks use group changes derived from Shayan et al., DOI 10.1016/j.exer.2026.111312, and starting means adapted from Liber et al., DOI 10.12751/g-node.91g71z, under CC BY-SA 4.0. The two synthetic eyes start identically within each mouse. Later signals reproduce aggregate means only. This worksheet assesses each week separately.</p></details></div>
+</div>
+</div>
 <footer>Independent exploratory research · No institutional endorsement · No clinical or treatment decisions</footer>
 </main>
 <script>
 /* CORE */
 </script>
 <script>
+/* PROFILES */
+</script>
+<script>
 /* UI */
+</script>
+<script>
+/* EYES */
 </script>
 </body>
 </html>

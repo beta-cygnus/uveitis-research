@@ -12,7 +12,7 @@ const sources={
  ou45:{R:['97.687948','269.033897','89.040927','191.587897'],V:['130.182334','349.190774','59.370820','128.648971'],G:'1.20',U:'10',
    note:'Ou et al., Figure 1. Same final visit. Day 45 is an alternative reference selected after inspection. This is a sensitivity check in diabetic retina.'},
  mixed:{R:['200','400','200','400'],V:['200','400','192','392'],G:'1.10',U:'0',
-   note:'Synthetic trap. Two eyes start at (100, 300) and (300, 500) in each group. Group 1 stays fixed. Group 2 gains are 1.08 and 0.92. The actual trough shifts are zero, despite a positive group minimum.'},
+   note:'Synthetic trap. Two eyes start at (100, 300) and (300, 500) in each group. Group 1 stays fixed. Group 2 gains are 1.08 and 0.92. The added marking shifts are zero, despite a positive group minimum.'},
  plain:{R:['100','220','95','215'],V:['110','240','105','235'],G:'1',U:'0',
    note:'Synthetic check. Both groups change by the same amount on both waves.'},
  own:{R:['','','',''],V:['','','',''],G:'',U:'',
@@ -137,6 +137,7 @@ by('clear').addEventListener('click',()=>{load('own');by('r0a').focus();});
 by('print').addEventListener('click',()=>window.print());
 let wasOpen=false;
 window.addEventListener('beforeprint',()=>{
+ if(by('groupPane').hidden)return;
  update();wasOpen=by('fitdata').open;by('fitdata').open=true;
  document.querySelectorAll('.printedValue').forEach(el=>el.remove());
  for (const id of all){
@@ -144,6 +145,6 @@ window.addEventListener('beforeprint',()=>{
    span.textContent=by(id).value.trim();by(id).after(span);
  }
 });
-window.addEventListener('afterprint',()=>{by('fitdata').open=wasOpen;document.querySelectorAll('.printedValue').forEach(el=>el.remove());});
+window.addEventListener('afterprint',()=>{if(by('groupPane').hidden)return;by('fitdata').open=wasOpen;document.querySelectorAll('.printedValue').forEach(el=>el.remove());});
 load('split');
 })();
