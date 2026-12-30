@@ -1,6 +1,6 @@
 # Bristol · Would a recording change alter the research conclusion?
 
-**2026-12-28 22:52 UTC** · 8 of 15 complete · 3 active · 4 planned. Three external validation questions remain open.
+**2026-12-30 04:13 UTC** · 10 of 19 complete · 6 active · 3 planned. Three external validation questions remain open.
 
 [Current analysis](validation/next/limits/PLAN.md) · [Complete task table](tasks.csv) · [Archive kit](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.28-archive) · [Data requirements](validation/PLAN.md)
 
@@ -24,22 +24,36 @@ flowchart LR
     U08["U08 · Stress the gain assumptions"]:::done
     U06 --> U08
     U03 --> U08
-    U13["U13 · Use one gain for both waves"]:::active
+    U13["U13 · Use one gain for both waves"]:::done
     U07 --> U13
     U08 --> U13
-    U14["U14 · Test scan coverage in Bristol"]:::active
+    U14["U14 · Test scan coverage in Bristol"]:::done
     U05 --> U14
-    U15["U15 · Make a local decision check"]:::planned
+    U15["U15 · Make a local decision check"]:::active
     U13 --> U15
+    U16["U16 · Extend to every control split"]:::active
+    U13 --> U16
+    U17["U17 · Recheck access and new records"]:::active
+    U02 --> U17
+    U05 --> U17
+    U18["U18 · Check a Bristol ERG precedent"]:::active
+    U14 --> U18
+    U19["U19 · Test signed signals and edge cases"]:::active
+    U08 --> U19
     U09["U09 · Verify numerical claims"]:::planned
     U04 --> U09
     U15 --> U09
     U02 --> U09
+    U16 --> U09
+    U19 --> U09
     U10["U10 · Evaluate value for Bristol"]:::planned
     U14 --> U10
     U15 --> U10
     U04 --> U10
     U02 --> U10
+    U17 --> U10
+    U18 --> U10
+    U16 --> U10
     U11["U11 · Check the schedule"]:::active
     U06 --> U11
     U12["U12 · Verify the public package"]:::planned
@@ -61,15 +75,19 @@ flowchart LR
 | U06 | done | **[Test the published comparison](validation/next/limits/Contrast.md)** · Bound the dark response contrast after removing a shared trough. | U01 |
 | U07 | done | **[Test independent recordings](validation/next/limits/repeat/README.md)** · Show what actual repeat measurements can constrain. | U03 |
 | U08 | done | **[Stress the gain assumptions](validation/next/limits/Bounds.md)** · Find recording differences needed to erase the group comparison. | U06 U03 |
-| U13 | active | **Use one gain for both waves** · Check a single explanation against both contrasts. | U07 U08 |
-| U14 | active | **Test scan coverage in Bristol** · Use fixed positions across the eligible archive and count exceptions. | U05 |
-| U15 | planned | **Make a local decision check** · Enable a lab to test two measured groups without uploading data. | U13 |
-| U09 | planned | **Verify numerical claims** · Reproduce the bounds and challenge the assumptions. | U04 U15 U02 |
-| U10 | planned | **Evaluate value for Bristol** · Show an actionable use and when to stop. | U14 U15 U04 U02 |
+| U13 | done | **[Use one gain for both waves](validation/next/limits/Joint.md)** · Check a single explanation against both contrasts. | U07 U08 |
+| U14 | done | **[Test scan coverage in Bristol](validation/next/limits/fit/README.md)** · Use fixed positions across the eligible archive and count exceptions. | U05 |
+| U15 | active | **Make a local decision check** · Enable a lab to test two measured groups without uploading data. | U13 |
+| U16 | active | **Extend to every control split** · Compare the common two-wave test with separate endpoints. | U13 |
+| U17 | active | **Recheck access and new records** · Document any source change and identify which questions it could answer. | U02 U05 |
+| U18 | active | **Check a Bristol ERG precedent** · Test what a Bristol archive could resolve and what would duplicate prior work. | U14 |
+| U19 | active | **Test signed signals and edge cases** · Verify a counterexample and independent calculator cases. | U08 |
+| U09 | planned | **Verify numerical claims** · Reproduce the bounds and challenge the assumptions. | U04 U15 U02 U16 U19 |
+| U10 | planned | **Evaluate value for Bristol** · Show an actionable use and when to stop. | U14 U15 U04 U02 U17 U18 U16 |
 | U11 | active | **Check the schedule** · Prove a feasible allocation and compare predicted and actual run times. | U06 |
 | U12 | planned | **Verify the public package** · Check the release against the public commit. | U09 U10 U11 |
 
-Four researchers can cover the source, gain, waveform and evidence searches at once. The lead can also start the group comparison without waiting for the source searches. The unit-time path U01 → U03 → U07 → U13 → U15 → U09 → U12 needs at least seven stages. A measured software speedup applies only to the timed calculation.
+Four agents can cover the source, gain, waveform and evidence searches at once. The lead can also start the group comparison without waiting for the source searches. The unit-time path U01 → U03 → U07 → U13 → U15 → U09 → U12 needs at least seven stages. A measured software speedup applies only to the timed calculation.
 
 ## Previous recording analysis
 

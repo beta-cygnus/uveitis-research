@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Carry one reference through both Shayan follow-ups
+
+[The joint test](validation/next/limits/Joint.md) asks whether one recording gain for both waves can remove a difference in mean changes. In a selected control split at week 12, separate checks all pass at G=1.15 while the shared fit requires 40.58 µV of net trough allowance. Across both dates the answer depends on chart reading and starting levels. The [Bristol scan review](validation/next/limits/fit/README.md) gives a reason to verify the original field selection before any reread. [Next test on all control splits](validation/next/limits/PopulationPlan.md) · [Live task graph](TASKS.md). Three external questions remain open.
+
 ## 28 December 2026 · Test recording changes against real voltage scales
 
 The [independent control stress](validation/next/limits/Bounds.md) checks 6,070,680 ordered group assignments twice. With G=1.10, different gains can erase the b-wave difference at both dates in 3,345,785 assignments, and the derived peak difference in none. At G=1.15, almost all two-date peak fits come from one panel. [Repeated recordings](validation/next/limits/repeat/README.md) show why a mathematical shift can fail when a mark must remain at a displayed trough. [Next test](validation/next/limits/JointPlan.md) requires one gain to explain both waves. [Timing plan](validation/next/limits/Timing.md). These are sensitivity calculations. The three external tests still need same-eye observations.
