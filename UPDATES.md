@@ -2,6 +2,12 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Compare the original uveitis observations and the ERG inclusion rules
+
+A [direct publisher check](validation/retrospective/shayan/Figures.md) confirms the two Shayan figure means that differ from the NIH manuscript. The original eye roster remains unavailable. In an [independent longitudinal uveitis archive](validation/retrospective/grades/README.md), a baseline fellow eye reverses seven of 35 change directions when deliberately used as a substitute. In another series, six of 21 [fully negative opacity and cell records](validation/retrospective/Visibility.md) with a leakage result had recorded leakage.
+
+For a [two-group paired ERG comparison](validation/retrospective/erg/README.md), the [contrast changes direction by OCT completeness](validation/retrospective/Coverage.md). These datasets test different questions. The 32 electrical pairs come from a separate intraday study in Parkinson's disease and controls. No individual observations are included. The three preclinical requirements stay open.
+
 ## 30 December 2026 · Read the Shayan supplement and verify the assignment unit
 
 The three-page [publisher attachment](validation/retrospective/shayan/README.md) contains two supplementary figures. No eye roster or waveform table is present. The author manuscript explicitly describes [one randomized cage per diet](validation/retrospective/Assignment.md). Eye-level records can inform measurement comparisons, but they cannot separate the two cages from diet. The authors acknowledge this limit.

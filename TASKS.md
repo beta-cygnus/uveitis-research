@@ -1,10 +1,10 @@
 # Bristol · Retrospective comparisons in the same eye
 
-**2026-12-30 08:51 UTC** · 3 of 17 complete · 4 active · 10 planned · 0 of 3 external requirements met.
+**2026-12-30 08:58 UTC** · 8 of 17 complete · 3 active · 6 planned · 0 of 3 external requirements met.
 
 [Review criteria](validation/PLAN.md) · [Study plan](validation/retrospective/Plan.md) · [Supplement](validation/retrospective/shayan/README.md) · [Assignment unit](validation/retrospective/Assignment.md) · [Register](tasks.csv) · [Updates](UPDATES.md)
 
-This register has 179 completed tasks and 3 external entries among 196 records. Earlier entries appear below as dated history.
+This register has 184 completed tasks and 3 external entries among 196 records. Earlier entries appear below as dated history.
 
 Q1 needs separate expert ratings of inflammation and injury at both visits. Q2 needs independently masked visibility assessments of comparable fields. Q3 needs qualified absolute ERGs repeated in those same eyes. A different species or cohort can test a method without satisfying this joint target.
 
@@ -17,27 +17,27 @@ flowchart LR
     U12 --> RA01
     RA02["RA02 · Recover the Shayan supplement"]:::done
     RA01 --> RA02
-    RA03["RA03 · Test an independent graded series"]:::active
+    RA03["RA03 · Test an independent graded series"]:::done
     RA01 --> RA03
-    RA04["RA04 · Reproduce paired ERG results"]:::active
+    RA04["RA04 · Reproduce paired ERG results"]:::done
     RA01 --> RA04
     RA05["RA05 · Identify the assignment unit"]:::done
     RA01 --> RA05
-    RA06["RA06 · Recheck the publisher figures"]:::active
+    RA06["RA06 · Recheck the publisher figures"]:::done
     RA02 --> RA06
-    RA07["RA07 · Check visibility and missing views"]:::planned
+    RA07["RA07 · Check visibility and missing views"]:::done
     RA03 --> RA07
-    RA08["RA08 · Test completeness of the ERG and OCT join"]:::planned
+    RA08["RA08 · Test completeness of the ERG and OCT join"]:::done
     RA04 --> RA08
     RA09["RA09 · Compare dark and light responses"]:::active
     RA05 --> RA09
-    RA10["RA10 · Screen independent preclinical records"]:::planned
+    RA10["RA10 · Screen independent preclinical records"]:::active
     RA06 --> RA10
     RA11["RA11 · Recheck the three evidence requirements"]:::planned
     RA07 --> RA11
     RA08 --> RA11
     RA10 --> RA11
-    RA12["RA12 · Check linked preclinical responses"]:::planned
+    RA12["RA12 · Check linked preclinical responses"]:::active
     RA05 --> RA12
     RA13["RA13 · Test individual mouse influence"]:::planned
     RA09 --> RA13
@@ -67,16 +67,16 @@ flowchart LR
 |---|---|---|---|---|
 | RA01 | done | Lead | **[Define the retrospective comparison](validation/retrospective/Plan.md)** · Separate full validation from narrower archival tests. | U12 |
 | RA02 | done | Sources | **[Recover the Shayan supplement](validation/retrospective/shayan/README.md)** · Confirm title, contents and attachments. | RA01 |
-| RA03 | active | Grading | **Test an independent graded series** · Resolve pairing, denominators and change directions. | RA01 |
-| RA04 | active | Function | **Reproduce paired ERG results** · Check eye keys and reproduce reported statistics. | RA01 |
+| RA03 | done | Grading | **[Test an independent graded series](validation/retrospective/grades/README.md)** · Resolve pairing, denominators and change directions. | RA01 |
+| RA04 | done | Function | **[Reproduce paired ERG results](validation/retrospective/erg/README.md)** · Check eye keys and reproduce reported statistics. | RA01 |
 | RA05 | done | Lead | **[Identify the assignment unit](validation/retrospective/Assignment.md)** · Reconcile the allocation, analysis and stated limitation. | RA01 |
-| RA06 | active | Sources | **Recheck the publisher figures** · Compare display versions and any eye linkage. | RA02 |
-| RA07 | planned | Grading | **Check visibility and missing views** · Preserve exclusions and independently rated fields. | RA03 |
-| RA08 | planned | Function | **Test completeness of the ERG and OCT join** · Compare the full roster to matched and complete rows. | RA04 |
+| RA06 | done | Sources | **[Recheck the publisher figures](validation/retrospective/shayan/Figures.md)** · Compare display versions and any eye linkage. | RA02 |
+| RA07 | done | Grading | **[Check visibility and missing views](validation/retrospective/Visibility.md)** · Preserve exclusions and independently rated fields. | RA03 |
+| RA08 | done | Function | **[Test completeness of the ERG and OCT join](validation/retrospective/Coverage.md)** · Compare the full roster to matched and complete rows. | RA04 |
 | RA09 | active | Lead | **Compare dark and light responses** · Directly compare the reported changes and sensitivity to scaling. | RA05 |
-| RA10 | planned | Sources | **Screen independent preclinical records** · Record actual fields, study overlap and limits. | RA06 |
+| RA10 | active | Sources | **Screen independent preclinical records** · Record actual fields, study overlap and limits. | RA06 |
 | RA11 | planned | Grading | **Recheck the three evidence requirements** · Assess all three criteria in each independent source. | RA07 RA08 RA10 |
-| RA12 | planned | Function | **Check linked preclinical responses** · Compare raw and relative changes within keyed right eyes. | RA05 |
+| RA12 | active | Function | **Check linked preclinical responses** · Compare raw and relative changes within keyed right eyes. | RA05 |
 | RA13 | planned | Methods | **Test individual mouse influence** · Check whether an admissible bilateral deletion changes the direction. | RA09 |
 | RA14 | planned | Lead | **Build a retrospective review for Bristol** · Run a local comparison with explicit eligibility, weights and exclusions. | RA05 RA07 RA08 |
 | RA15 | planned | Methods | **Check the independent calculations** · Replay the public results and test the tool on withheld cases. | RA11 RA12 RA13 RA14 |
