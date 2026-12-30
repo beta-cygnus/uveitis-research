@@ -78,6 +78,17 @@ flowchart LR
 | Q2 · Visibility | Masked field grades and comparable coverage at both visits. |
 | Q3 · Function | Accepted absolute ERGs linked to the same eyes, with matched settings, trace quality, reference and repeat records. |
 
+**Parallel work when an eligible archive appears.** Shayan remains the first named lead. Confirm the eligible animal, side, visit, test and accepted trace identifiers before any cross-table join. Then allocate the four available slots together. Keep the reviews independent of each other's conclusions until all four have recorded their coverage.
+
+| Slot | Work with existing records | Output before combining results |
+|---|---|---|
+| Lead | Verify the roster, visit timing, missing records and analysis weights | Complete eligible denominator and exclusions |
+| Grading | Q1 · Check independent inflammation and injury assessments | Two grades per eye at each matched visit, with reader provenance |
+| Imaging | Q2 · Check field overlap and masked visibility | Comparable and ungradable fields by visit |
+| Methods | Q3 · Check accepted absolute ERGs and repeat quality | Waveform membership, gain and marking limits, and qualified pairs |
+
+Only combine the subset with verified common keys and report all exclusions from the original roster. Fall back to individual evidence questions if linkage fails. A missing archive is a data dependency and will not be resolved by another simulation. [Why four slots](validation/next/limits/speedreview/README.md) · [What faster ordering can still save](validation/next/limits/ReleaseTiming.md#how-much-more-could-ordering-alone-save)
+
 ### Current acceptance checks
 
 - [x] U09 · [Independent profile checker](validation/next/limits/profilecheck/README.md)

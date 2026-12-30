@@ -2,6 +2,10 @@
 
 Each entry describes a meaningful research change. See the [commit history](https://github.com/beta-cygnus/uveitis-research/commits/main/) for exact file versions. Dates are UTC. This is an independent analysis of public work.
 
+## 30 December 2026 · Bound the remaining four-worker scheduling gain
+
+The [work bound](validation/next/limits/ReleaseTiming.md#how-much-more-could-ordering-alone-save) leaves under 0.20 seconds inside the driver in each priority run if recorded job lengths stay fixed. This is less than 0.8% of driver time. The [task register](TASKS.md) now assigns separate roles for the roster, grading, field review and ERG checks if a suitable independent archive appears. All three evidence questions remain open. The released software and its measurements are unchanged.
+
 ## 30 December 2026 · Publish the Bristol archive review and verify all eight downloads
 
 The [Bristol lab kit](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.30-waves/Bristol-Wave-Kit.zip) and [full research archive](https://github.com/beta-cygnus/uveitis-research/releases/download/v2026.12.30-waves/Bristol-Wave-Research.zip) are available in the [public release](https://github.com/beta-cygnus/uveitis-research/releases/tag/v2026.12.30-waves). The [receipt](validation/next/limits/Release.md) records every digest, the two extracted archives, nine regression batches and 81 current commands. Both worksheets ran offline from the downloaded kit. Start with the [fictional records](START-WAVES.md). The [three same-eye evidence requirements](TASKS.md) remain open.

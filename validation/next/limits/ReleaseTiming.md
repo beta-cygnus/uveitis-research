@@ -22,6 +22,43 @@ The fixed-work model is `T(p) = T(1) × [s + (1−s)/p]`. From the first two med
 
 Four-slot efficiency was 74.2%. Inside the four-slot driver, median summed command duration was 97.55 seconds and the median longest command was 18.40 seconds. The priority order raised the median share of occupied slot time from 80.83% to 99.21%, even as summed command time rose from 95.09 to 97.55 seconds. Fewer slots sat idle toward the end of the run. A waiting subprocess counts as occupied. This statistic measures neither CPU utilization nor research-agent time.
 
+## How much more could ordering alone save?
+
+**Under the measured job lengths, less than 0.20 seconds in each priority run.** Assume each of the 75 jobs must run once, occupies one of four workers, and takes the duration observed in that particular run. Let W be the sum of those durations, L the longest and D the elapsed time inside the driver. Four workers can deliver at most 4D seconds of work, and one worker has to finish the longest job. Any schedule therefore needs at least `B = max(W/4, L)`. The time saved by a different order can be at most `D − B`. This bound does not assume the minimum is attainable.
+
+| Priority run | Work W, s | Longest L, s | Lower bound B, s | Driver D, s | Room to save, s | Share of D |
+|---|---:|---:|---:|---:|---:|---:|
+| 2 | 97.546 | 18.401 | 24.387 | 24.580 | 0.194 | 0.788% |
+| 8 | 97.756 | 18.420 | 24.439 | 24.634 | 0.195 | 0.791% |
+| 15 | 96.176 | 17.945 | 24.044 | 24.237 | 0.193 | 0.797% |
+
+Each row uses the full recorded precision before rounding. The bound is conditional on unchanged job lengths. Changing contention, algorithms or the number of workers can change those lengths. The outside wall clock in the Amdahl table also includes launching the driver and receiving its output. Even allowing that overhead to disappear, the bound on the saving stays below 0.28 seconds for all three priority runs. The old four-worker order left 5.59–5.68 seconds between the driver and its own bound. The paired timing comparison above measures the improvement we actually obtained.
+
+Recompute from [the observations](release_times.json) with Python in this directory. Each assertion compares integer nanoseconds. `gap4` is four times the upper bound on possible savings.
+
+```python
+import json
+from pathlib import Path
+
+runs = json.loads(Path("release_times.json").read_text(encoding="utf8"))["runs"]
+seen = []
+for i, run in enumerate(runs, 1):
+    if run["condition"] != 4:
+        continue
+    t, d, w = run["times_ns"], run["driver_ns"], run["wall_ns"]
+    assert len(t) == 75 and 0 < min(t) <= max(t) <= d <= w
+    bound4 = max(sum(t), 4 * max(t))
+    gap4 = 4 * d - bound4
+    assert 0 <= gap4 < 4 * 200_000_000
+    assert 1000 * gap4 < 8 * (4 * d)
+    assert 4 * w - bound4 < 4 * 280_000_000
+    print(i, bound4 / 4e9, gap4 / 4e9, 100 * gap4 / (4 * d))
+    seen.append(i)
+assert seen == [2, 8, 15]
+```
+
+The [19-task research schedule](speedreview/README.md) has a different lower bound and its own seven-stage construction. This timing calculation says nothing about how long it takes researchers to find or release new data.
+
 ## What was measured
 
 The test used the full anonymous [source download](https://github.com/beta-cygnus/uveitis-research/tree/cd9708785167f8d4fb99a401c5e9d431dc63ed92) on one shared machine with Python 3.12.14 and Node v24.15.0. Its 1,191 files were checked against the Git archive and again after execution. One warm-up preceded 15 timed runs. All 1,125 command observations completed, including the offline Waves browser check in every run. Wall time includes launching the driver and collecting results. The machine was not reserved exclusively. Three repetitions per condition describe local variation only.
